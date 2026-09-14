@@ -1,0 +1,2 @@
+﻿enabled,package_name,track,release_name,version_codes,status,language,release_notes,note
+FALSE,com.example.app,internal,1.0.0,AUTO,draft,en-US,Initial internal testing release.,默认不启用。status 建议先 draft；completed 才会接近提审/对用户可见。version_codes=AUTO 表示用刚刚上传的 AAB versionCode。

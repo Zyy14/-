@@ -1,0 +1,2 @@
+﻿enabled,package_name,default_language,contact_website,contact_email,contact_phone,note
+TRUE,com.example.app,en-US,https://example.com,support@example.com,,对应 edits.details。隐私政策链接不在此 API，需在 Play 控制台 App content 填写。
