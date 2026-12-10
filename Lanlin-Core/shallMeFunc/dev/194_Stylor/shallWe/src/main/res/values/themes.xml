@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ShallWe.Base" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">#FAF6F2</item>
+        <item name="android:statusBarColor">#FAF6F2</item>
+        <item name="android:navigationBarColor">#F0E8E0</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <style name="Theme.ShallWe" parent="Theme.ShallWe.Base" />
+</resources>

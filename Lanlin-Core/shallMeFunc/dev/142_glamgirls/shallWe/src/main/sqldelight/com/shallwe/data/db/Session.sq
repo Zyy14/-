@@ -1,0 +1,107 @@
+CREATE TABLE session (
+  id INTEGER NOT NULL PRIMARY KEY,
+  token TEXT NOT NULL,
+  im_token TEXT NOT NULL,
+  user_id INTEGER NOT NULL,
+  nickname TEXT NOT NULL
+);
+
+CREATE TABLE device (
+  id INTEGER NOT NULL PRIMARY KEY,
+  device_id TEXT NOT NULL
+);
+
+selectSession:
+SELECT token, im_token AS imToken, user_id AS userId, nickname
+FROM session
+WHERE id = 1;
+
+upsertSession:
+INSERT OR REPLACE INTO session(id, token, im_token, user_id, nickname)
+VALUES (1, ?, ?, ?, ?);
+
+deleteSession:
+DELETE FROM session;
+
+selectDevice:
+SELECT device_id AS deviceId
+FROM device
+WHERE id = 1;
+
+upsertDevice:
+INSERT OR REPLACE INTO device(id, device_id)
+VALUES (1, ?);
+
+CREATE TABLE favorite (
+  user_id TEXT NOT NULL PRIMARY KEY
+);
+
+CREATE TABLE pref (
+  key TEXT NOT NULL PRIMARY KEY,
+  value TEXT NOT NULL
+);
+
+CREATE TABLE thread (
+  user_id TEXT NOT NULL PRIMARY KEY,
+  relation_id TEXT NOT NULL,
+  nickname TEXT NOT NULL,
+  avatar TEXT NOT NULL,
+  last_message TEXT NOT NULL,
+  updated_at INTEGER NOT NULL
+);
+
+CREATE TABLE chat_message (
+  id TEXT NOT NULL PRIMARY KEY,
+  relation_id TEXT NOT NULL,
+  mine INTEGER NOT NULL,
+  body TEXT NOT NULL,
+  created_at INTEGER NOT NULL
+);
+
+selectFavorites:
+SELECT user_id
+FROM favorite;
+
+insertFavorite:
+INSERT OR REPLACE INTO favorite(user_id)
+VALUES (?);
+
+deleteFavorite:
+DELETE FROM favorite
+WHERE user_id = ?;
+
+selectPref:
+SELECT value
+FROM pref
+WHERE key = ?;
+
+upsertPref:
+INSERT OR REPLACE INTO pref(key, value)
+VALUES (?, ?);
+
+selectThreads:
+SELECT user_id AS userId, relation_id AS relationId, nickname, avatar, last_message AS lastMessage, updated_at AS updatedAt
+FROM thread
+ORDER BY updated_at DESC;
+
+upsertThread:
+INSERT OR REPLACE INTO thread(user_id, relation_id, nickname, avatar, last_message, updated_at)
+VALUES (?, ?, ?, ?, ?, ?);
+
+selectMessages:
+SELECT id, mine, body, created_at AS createdAt
+FROM chat_message
+WHERE relation_id = ?
+ORDER BY created_at ASC;
+
+insertMessage:
+INSERT OR REPLACE INTO chat_message(id, relation_id, mine, body, created_at)
+VALUES (?, ?, ?, ?, ?);
+
+deleteThread:
+DELETE FROM thread
+WHERE relation_id = :relationId OR user_id = :userId;
+
+deleteThreadMessages:
+DELETE FROM chat_message
+WHERE relation_id = :relationId;

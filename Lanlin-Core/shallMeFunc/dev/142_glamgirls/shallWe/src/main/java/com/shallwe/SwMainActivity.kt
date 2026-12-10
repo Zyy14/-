@@ -1,0 +1,46 @@
+package com.shallwe
+
+import android.graphics.Color
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.displayCutout
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.union
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color as ComposeColor
+import com.shallwe.ui.shell.SwShellContent
+
+class SwMainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.dark(Color.parseColor("#1A1A2E")),
+            navigationBarStyle = SystemBarStyle.dark(Color.parseColor("#16213E")),
+        )
+        super.onCreate(savedInstanceState)
+        setContent {
+            Box(
+                Modifier
+                    .fillMaxSize()
+                    .background(ComposeColor(0xFF1A1A2E))
+                    .windowInsetsPadding(
+                        WindowInsets.statusBars
+                            .union(WindowInsets.displayCutout)
+                            .union(WindowInsets.navigationBars),
+                    )
+                    .imePadding(),
+            ) {
+                SwShellContent(hostMode = false)
+            }
+        }
+    }
+}

@@ -1,0 +1,72 @@
+{
+  "branches": {
+    "dev/142_glamgirls": {
+      "active": true,
+      "commit": "86e9778cfb410000fa835196f8e8c5c9f93a5475",
+      "files": 107,
+      "tree": "045d3bb583401225954e7df11d6434291bd99bd1"
+    },
+    "dev/163_aura": {
+      "active": true,
+      "commit": "a4d437903118251663ac83ceacea764d1d1e43dc",
+      "files": 110,
+      "tree": "f90f8c3e9566663d140abe7a4dddf97f7e8a5c4c"
+    },
+    "dev/169_fitgrils": {
+      "active": true,
+      "commit": "1779509b16bd9db14d4c0fa91167700479750439",
+      "files": 109,
+      "tree": "955f8e8963628987d74312b011bc88864b25138d"
+    },
+    "dev/192_flowar": {
+      "active": true,
+      "commit": "78772d6e1f46269f0fa29be3e9b8e5da699088fc",
+      "files": 109,
+      "tree": "26cfc11e3225dd116620a90afca10bff670384f2"
+    },
+    "dev/194_Stylor": {
+      "active": true,
+      "commit": "98795c4ad50b4a4848d6da31e1ce6d815c9d0816",
+      "files": 112,
+      "tree": "5c51bd9193fc5f7bb921b4e23da3b9b6eb9f75a6"
+    },
+    "dev/203_bestie": {
+      "active": true,
+      "commit": "762012afa363b512963c79f42ac2ea6de74d21a6",
+      "files": 105,
+      "tree": "ce7be8a06348949485ed732c789ac35371a2dc02"
+    },
+    "dev/224_Sovira": {
+      "active": true,
+      "commit": "14a0d0b86c25504ec7c2b98a3fe5bac3678e89d3",
+      "files": 106,
+      "tree": "556d71f6c834c10a4c597625a11c29d07d7be164"
+    },
+    "dev/67_whispr": {
+      "active": true,
+      "commit": "d542c2efa676cb37d98c34fc869660f1ebb2b9a2",
+      "files": 106,
+      "tree": "7b8dd1cae51881363c9aa5ee3d03cf8b249ae684"
+    },
+    "main": {
+      "active": true,
+      "commit": "1779509b16bd9db14d4c0fa91167700479750439",
+      "files": 109,
+      "tree": "955f8e8963628987d74312b011bc88864b25138d"
+    }
+  },
+  "bundle_sha256": "6baa90b8229dd65c2a35ffd486e400181719a6a3485b17ba70417760c3b2a31a",
+  "source": "https://codeup.aliyun.com/6366640f0cd435624679b545/Lanlin-Core/shallMeFunc.git",
+  "source_commits": 33,
+  "source_refs": [
+    "refs/heads/dev/142_glamgirls 86e9778cfb410000fa835196f8e8c5c9f93a5475",
+    "refs/heads/dev/163_aura a4d437903118251663ac83ceacea764d1d1e43dc",
+    "refs/heads/dev/169_fitgrils 1779509b16bd9db14d4c0fa91167700479750439",
+    "refs/heads/dev/192_flowar 78772d6e1f46269f0fa29be3e9b8e5da699088fc",
+    "refs/heads/dev/194_Stylor 98795c4ad50b4a4848d6da31e1ce6d815c9d0816",
+    "refs/heads/dev/203_bestie 762012afa363b512963c79f42ac2ea6de74d21a6",
+    "refs/heads/dev/224_Sovira 14a0d0b86c25504ec7c2b98a3fe5bac3678e89d3",
+    "refs/heads/dev/67_whispr d542c2efa676cb37d98c34fc869660f1ebb2b9a2",
+    "refs/heads/main 1779509b16bd9db14d4c0fa91167700479750439"
+  ]
+}
