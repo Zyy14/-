@@ -1,0 +1,6 @@
+{
+  "id": "plain_white",
+  "label": "无胶囊纯白",
+  "main_fill_gradient": [[255, 255, 255], [255, 255, 255]],
+  "enabled": false
+}

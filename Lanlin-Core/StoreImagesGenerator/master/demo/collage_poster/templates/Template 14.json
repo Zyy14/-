@@ -1,0 +1,218 @@
+{
+  "id": "Template 14",
+  "label": "模版14：（  紫罗兰线条）",
+  "engine": "designer_ai",
+  "toolflow_enabled": false,
+  "tiles": 4,
+  "source_draft": "1b682745-a2f9-4dc3-bfaa-3edd0f345b5b",
+  "preview_images": [
+    {
+      "path": "references/Template 14/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 14/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 14/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 14/evidence/page_3.png",
+      "label": "效果图 4"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Edit the supplied reference image rather than generating a new layout, and add only the revised foreground. There is no phone or phone screen in the reference, so do not add one. Preserve the exact top headline region as two centered lines with the same line boxes, scale, spacing, and alignment, but replace the words with “Snap” on line one and “Your Story” on line two, styled in the new burgundy, mint, coral, charcoal, and ivory brand palette. Preserve the large central person region, body scale, seated placement, and approximate crop, while keeping the same woman and changing her styling to a coral bomber jacket over a charcoal top; change her action so she holds and prepares to use a compact instant camera. Keep all decorative elements at their original positions, sizes, tilts, overlaps, and attachment points: redesign the upper-right note as a mint “SNAP!” photography sticker; make the tilted lower-left card a close-up of the same woman in the new styling; make the bottom-center burst a close-up of the same instant camera or matching film pack; make the tilted lower-right card show the same woman with that corresponding camera product; and replace the small right-edge accent with a coral-and-mint enamel flash charm. Do not alter or describe the background, and do not add any new foreground element.",
+      "decor_prompt": "Create a chroma-key overlay on a perfectly uniform pure green background. Include only the person and decorative overlays, matching their exact regions, scale, crop, angles, overlaps, and relationships from the reference. Keep the large central woman in the same seated area and approximate crop, but restyle her in a coral bomber jacket over a charcoal top and change her action so she is holding and preparing to use a compact instant camera. Preserve the small upper-right note in place but redesign it as a mint photography sticker with small coral “SNAP!” lettering. Preserve the tilted lower-left card as a coordinated close-up of the same woman in the new outfit. Preserve the bottom-center burst and make it a close-up of the same instant camera or its matching film pack. Preserve the tilted lower-right card as another image of the same woman with that same camera product; do not substitute an unrelated person or object. Replace the small right-edge accent with a coral-and-mint enamel flash charm while retaining its size and placement. Use the new burgundy, mint, coral, charcoal, and ivory brand palette. Do not draw any background, phone, phone screen, interface, or main headline text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "### 1. REFERENCE = COMPOSITION ONLY\n\nUse reference.png only as a guide for the original composition and layout.\n\nPreserve the original 1290×2796 vertical proportions, overall composition, major element positions, approximate sizes, spacing, alignment, cropping, overlaps, and visual hierarchy.\n\nKeep the original title area, character's compositional role, and major decorative element positions recognizable.\n\nDo not add a phone or device frame if none exists in the reference.\n\n### 2. PRODUCT DOCUMENT = CREATIVE AUTHORITY\n\nUse the Product document as the sole authority for the product's category, core functionality, target audience, emotional tone, and visual identity.\n\nIdentify the product's actual purpose before designing the background, character, decorative artwork, typography, and color palette.\n\nAll creative decisions must directly reflect the current product. Do not introduce unrelated themes or reuse a visual identity from another product.\n\n### 3. COMPLETE BACKGROUND RECREATION\n\nCompletely redesign and regenerate the entire background from scratch.\n\nThe original background is NOT a visual reference. Do not preserve or reuse any part of its original background design.\n\nIndependently recreate ALL background visual properties according to the current Product document:\n\n- Colors and color relationships.\n- Textures, materials, and surface treatments.\n- Shapes, patterns, and graphic structures.\n- Visual layers, depth, and spatial composition.\n- Lighting, shadows, gradients, and atmosphere.\n- Background decorations and supporting visual details.\n\nDo not simply recolor, retouch, extend, or rearrange the original background. Do not retain its original visual structures or decorative arrangements.\n\nCreate a completely new background with its own visual identity, using product-relevant creative elements and a coherent visual composition.\n\nThe background must be redesigned as a complete visual environment, not as a flat color replacement or a collection of isolated decorative objects.\n\nAllow the background to use entirely different colors, textures, graphic elements, spatial layers, and atmospheric treatments from the reference.\n\nEnsure the new background integrates naturally with the character, headline, and foreground decorations, creating one unified product visual.\n\nDo not impose a fixed background style, preset color palette, material, texture, or decorative theme. Determine the entire background art direction from the current Product document.\n\n### 4. CHARACTER AND IDENTITY\n\nUse model.png as the facial identity reference only.\n\nPreserve the woman's recognizable facial identity and her original compositional role.\n\nAdapt her clothing, pose, props, activity, and styling to naturally represent the actual product and its core use cases.\n\nHer appearance, lighting, shadows, and environment must belong to the same visual concept.\n\nDo not copy unrelated clothing, scenery, or props from model.png.\n\n### 5. PRODUCT-RELEVANT DECORATIVE ARTWORK\n\nRedesign all decorative elements according to the current Product document.\n\nEvery small card, close-up, sticker, accessory, and graphic detail must have a meaningful connection to the product's actual functionality and visual identity.\n\nCreate a consistent relationship between the character, background, and supporting visual elements.\n\nUse editorial scrapbook styling, photographic treatments, illustrations, or other visual languages only when appropriate to the product.\n\nDo not turn a secondary feature into the main visual theme. Avoid generic decorations, unrelated objects, and arbitrary visual combinations.\n\n### 6. HEADLINE AND TYPOGRAPHY\n\nPreserve the original title region's position, dimensions, alignment, line count, and typographic hierarchy.\n\nRedesign the headline styling according to the current product's visual identity.\n\nReplace every original readable title, eyebrow, brand name, and headline with exactly the supplied title copy.\n\nDo not retain original wording or invent additional headlines.\n\n### 7. UNIFIED VISUAL IDENTITY\n\nThe background, character, decorative artwork, headline, colors, lighting, and textures must feel like parts of the same newly created brand identity.\n\nPrioritize visual coherence, product relevance, strong composition, and natural integration.\n\nPreserve the original layout structure while allowing complete creative freedom over the visual appearance of every surface that is designated to change.\n\n### 8. OUTPUT\n\nCanvas: 1290×2796, portrait orientation.\n\nPreserve the original page proportions and composition.\n\nThe final result must look like a completely new product-specific App Store visual, with a fully regenerated background and redesigned visual identity, rather than a modified or recolored version of the reference.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 14/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Edit the middle image using the reference as the fixed composition and add only the replacement foreground. There is no phone in the reference, so do not add one. Preserve the central app-interface region in the same position and size, retaining only its functional layout: a narrow top header, a large section heading below it, one wide control row, one horizontal feature banner, a row of compact filter chips, and a two-column content-card area underneath; remove all original interface-specific content so these regions can later receive the user’s screenshots. Preserve the top title region as two centered lines with the same footprint, alignment, and relative sizing, but replace the wording with “Find Your” on line one and “Next Trail” on line two. Preserve the three overlapping lower cards, their positions, sizes, angles, stacking order, portrait areas, and the small horizontal detail image attached to the left card. Restyle the people in those same cropped regions as outdoor explorers wearing hiking jackets and beanies, using a folded map, binoculars, and a compact trail accessory. Keep each person’s prop coordinated with the product shown in that person’s card, and change the attached detail image to a close-up of that same corresponding trail product. Preserve the positions and sizes of the lower-left sticker, the lower-center mascot, and the adjacent compact badge, but redraw them as a compass patch, a coral trail-pin character, and a saved-route icon. Replace the branding with forest green, glacier blue, warm coral, cream, and charcoal. Do not describe or generate the background.",
+      "decor_prompt": "Create only the people-and-decoration overlay on a pure chroma green background. Preserve the three overlapping card-shaped overlays across the lower portion in exactly the same positions, sizes, tilts, overlap order, and approximate portrait crops as the reference. Keep the people within those same card regions and at the same scale, but restyle them as outdoor explorers: one in a glacier-blue hiking jacket examining a folded trail map, one in a forest-green shell holding compact binoculars, and one in a warm coral windbreaker presenting a small hiking accessory. Keep the small horizontal detail image attached to the left card in its original location and size, and make it a close-up of the same trail product associated with that card rather than an unrelated object. Coordinate every card’s person, prop, and detail image as one featured outdoor product. Preserve the small decorative overlay positions and sizes: replace the lower-left knitted star with a cream-and-yellow compass patch; replace the pink eye-flower near the lower center with a coral trail-pin mascot; replace the adjacent compact badge with a forest-green saved-route icon. Use glacier blue, forest green, warm coral, cream, and charcoal. Do not draw any background, phone, app screen, central interface, or main title text.",
+      "models": [
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "### 1. REFERENCE = COMPOSITION ONLY\n\nUse reference.png only as a guide for the original composition and layout.\n\nPreserve the original 1290×2796 vertical proportions, overall composition, major element positions, approximate sizes, spacing, alignment, cropping, overlaps, and visual hierarchy.\n\nKeep the original title area, character's compositional role, and major decorative element positions recognizable.\n\nDo not add a phone or device frame if none exists in the reference.\n\n### 2. PRODUCT DOCUMENT = CREATIVE AUTHORITY\n\nUse the Product document as the sole authority for the product's category, core functionality, target audience, emotional tone, and visual identity.\n\nIdentify the product's actual purpose before designing the background, character, decorative artwork, typography, and color palette.\n\nAll creative decisions must directly reflect the current product. Do not introduce unrelated themes or reuse a visual identity from another product.\n\n### 3. COMPLETE BACKGROUND RECREATION\n\nCompletely redesign and regenerate the entire background from scratch.\n\nThe original background is NOT a visual reference. Do not preserve or reuse any part of its original background design.\n\nIndependently recreate ALL background visual properties according to the current Product document:\n\n- Colors and color relationships.\n- Textures, materials, and surface treatments.\n- Shapes, patterns, and graphic structures.\n- Visual layers, depth, and spatial composition.\n- Lighting, shadows, gradients, and atmosphere.\n- Background decorations and supporting visual details.\n\nDo not simply recolor, retouch, extend, or rearrange the original background. Do not retain its original visual structures or decorative arrangements.\n\nCreate a completely new background with its own visual identity, using product-relevant creative elements and a coherent visual composition.\n\nThe background must be redesigned as a complete visual environment, not as a flat color replacement or a collection of isolated decorative objects.\n\nAllow the background to use entirely different colors, textures, graphic elements, spatial layers, and atmospheric treatments from the reference.\n\nEnsure the new background integrates naturally with the character, headline, and foreground decorations, creating one unified product visual.\n\nDo not impose a fixed background style, preset color palette, material, texture, or decorative theme. Determine the entire background art direction from the current Product document.\n\n### 4. CHARACTER AND IDENTITY\n\nUse model.png as the facial identity reference only.\n\nPreserve the woman's recognizable facial identity and her original compositional role.\n\nAdapt her clothing, pose, props, activity, and styling to naturally represent the actual product and its core use cases.\n\nHer appearance, lighting, shadows, and environment must belong to the same visual concept.\n\nDo not copy unrelated clothing, scenery, or props from model.png.\n\n### 5. PRODUCT-RELEVANT DECORATIVE ARTWORK\n\nRedesign all decorative elements according to the current Product document.\n\nEvery small card, close-up, sticker, accessory, and graphic detail must have a meaningful connection to the product's actual functionality and visual identity.\n\nCreate a consistent relationship between the character, background, and supporting visual elements.\n\nUse editorial scrapbook styling, photographic treatments, illustrations, or other visual languages only when appropriate to the product.\n\nDo not turn a secondary feature into the main visual theme. Avoid generic decorations, unrelated objects, and arbitrary visual combinations.\n\n### 6. HEADLINE AND TYPOGRAPHY\n\nPreserve the original title region's position, dimensions, alignment, line count, and typographic hierarchy.\n\nRedesign the headline styling according to the current product's visual identity.\n\nReplace every original readable title, eyebrow, brand name, and headline with exactly the supplied title copy.\n\nDo not retain original wording or invent additional headlines.\n\n### 7. UNIFIED VISUAL IDENTITY\n\nThe background, character, decorative artwork, headline, colors, lighting, and textures must feel like parts of the same newly created brand identity.\n\nPrioritize visual coherence, product relevance, strong composition, and natural integration.\n\nPreserve the original layout structure while allowing complete creative freedom over the visual appearance of every surface that is designated to change.\n\n### 8. OUTPUT\n\nCanvas: 1290×2796, portrait orientation.\n\nPreserve the original page proportions and composition.\n\nThe final result must look like a completely new product-specific App Store visual, with a fully regenerated background and redesigned visual identity, rather than a modified or recolored version of the reference.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 14/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Use the reference image as the modification source and add or revise only the foreground elements; do not redesign the composition and do not describe or alter the background. There is no phone in the reference, so do not add one. Keep the centered tall app-page panel, its size and placement, and its screen-region divisions: a large hero-image area in the upper section, a supporting information and horizontal-tab area below it, and a lower list/detail region with a smaller rounded image card anchored toward the lower-left. Keep the title area centered above the panel with the same large playful two-line size, position, and alignment, but replace the original text with “Make / It Cosmic.” Keep the human subjects in the same upper hero-image and lower-left image-card regions with the same crop and approximate proportions. Keep the existing decorative elements in their current positions, sizes, overlaps, and relationships to the person or image card. Change only the title wording, the people’s clothing, props, and actions, the decorative objects and their colors, and the brand colors, shifting them to an indigo, teal, coral, lavender, and warm-cream cosmic-craft identity. Do not reproduce the original UI text or specific interface imagery; preserve only the functional area structure.",
+      "decor_prompt": "On a pure chroma-key green background, create only the replaceable people and decorative overlays for the existing foreground layout. Keep the same person placement, crop, and approximate proportions: one human subject occupying the right side of the large upper hero-image region, shown from behind or in a side/back view; and the same human subject as a smaller head-and-shoulders portrait inside the rounded image card anchored in the lower-left content region. Redesign the person for the cosmic-craft theme with a deep-indigo utility jacket, teal scarf, coral accents, and a small star-map crafting tool, changing the pose and action while keeping the framing. Keep all decoration positions, sizes, overlaps, and target relationships unchanged: replace the small upper-right postage-like card with a constellation craft-card detail; replace the small decorative accent overlapping the lower-left portrait with a glowing comet-shaped craft badge; replace the lower-left star sticker with a lavender crescent-moon sticker; and replace the lower-right cartoon-eye-and-round-medallion grouping with a friendly telescope-goggle character beside a textured planet medallion. Keep these elements attached to the same visual areas and pointing or overlapping toward the same subject/card relationships. Do not add a phone, screen, interface, background, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "### 1. REFERENCE = COMPOSITION ONLY\n\nUse reference.png only as a guide for the original composition and layout.\n\nPreserve the original 1290×2796 vertical proportions, overall composition, major element positions, approximate sizes, spacing, alignment, cropping, overlaps, and visual hierarchy.\n\nKeep the original title area, character's compositional role, and major decorative element positions recognizable.\n\nDo not add a phone or device frame if none exists in the reference.\n\n### 2. PRODUCT DOCUMENT = CREATIVE AUTHORITY\n\nUse the Product document as the sole authority for the product's category, core functionality, target audience, emotional tone, and visual identity.\n\nIdentify the product's actual purpose before designing the background, character, decorative artwork, typography, and color palette.\n\nAll creative decisions must directly reflect the current product. Do not introduce unrelated themes or reuse a visual identity from another product.\n\n### 3. COMPLETE BACKGROUND RECREATION\n\nCompletely redesign and regenerate the entire background from scratch.\n\nThe original background is NOT a visual reference. Do not preserve or reuse any part of its original background design.\n\nIndependently recreate ALL background visual properties according to the current Product document:\n\n- Colors and color relationships.\n- Textures, materials, and surface treatments.\n- Shapes, patterns, and graphic structures.\n- Visual layers, depth, and spatial composition.\n- Lighting, shadows, gradients, and atmosphere.\n- Background decorations and supporting visual details.\n\nDo not simply recolor, retouch, extend, or rearrange the original background. Do not retain its original visual structures or decorative arrangements.\n\nCreate a completely new background with its own visual identity, using product-relevant creative elements and a coherent visual composition.\n\nThe background must be redesigned as a complete visual environment, not as a flat color replacement or a collection of isolated decorative objects.\n\nAllow the background to use entirely different colors, textures, graphic elements, spatial layers, and atmospheric treatments from the reference.\n\nEnsure the new background integrates naturally with the character, headline, and foreground decorations, creating one unified product visual.\n\nDo not impose a fixed background style, preset color palette, material, texture, or decorative theme. Determine the entire background art direction from the current Product document.\n\n### 4. CHARACTER AND IDENTITY\n\nUse model.png as the facial identity reference only.\n\nPreserve the woman's recognizable facial identity and her original compositional role.\n\nAdapt her clothing, pose, props, activity, and styling to naturally represent the actual product and its core use cases.\n\nHer appearance, lighting, shadows, and environment must belong to the same visual concept.\n\nDo not copy unrelated clothing, scenery, or props from model.png.\n\n### 5. PRODUCT-RELEVANT DECORATIVE ARTWORK\n\nRedesign all decorative elements according to the current Product document.\n\nEvery small card, close-up, sticker, accessory, and graphic detail must have a meaningful connection to the product's actual functionality and visual identity.\n\nCreate a consistent relationship between the character, background, and supporting visual elements.\n\nUse editorial scrapbook styling, photographic treatments, illustrations, or other visual languages only when appropriate to the product.\n\nDo not turn a secondary feature into the main visual theme. Avoid generic decorations, unrelated objects, and arbitrary visual combinations.\n\n### 6. HEADLINE AND TYPOGRAPHY\n\nPreserve the original title region's position, dimensions, alignment, line count, and typographic hierarchy.\n\nRedesign the headline styling according to the current product's visual identity.\n\nReplace every original readable title, eyebrow, brand name, and headline with exactly the supplied title copy.\n\nDo not retain original wording or invent additional headlines.\n\n### 7. UNIFIED VISUAL IDENTITY\n\nThe background, character, decorative artwork, headline, colors, lighting, and textures must feel like parts of the same newly created brand identity.\n\nPrioritize visual coherence, product relevance, strong composition, and natural integration.\n\nPreserve the original layout structure while allowing complete creative freedom over the visual appearance of every surface that is designated to change.\n\n### 8. OUTPUT\n\nCanvas: 1290×2796, portrait orientation.\n\nPreserve the original page proportions and composition.\n\nThe final result must look like a completely new product-specific App Store visual, with a fully regenerated background and redesigned visual identity, rather than a modified or recolored version of the reference.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 14/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Edit the provided reference image rather than creating a new composition. Add or replace only the foreground elements on a 1290×2796 portrait canvas; do not describe or generate the background. There is no phone or device frame, so do not add one. Preserve the tall central interface area at the same position, size, and angle. Keep only its functional layout: an upper centered summary block with a circular media slot, short text rows, and a three-column information strip; a middle section heading followed by two stacked rounded list cards; and a lower section heading followed by stacked horizontal list cards. Do not preserve or describe the reference interface content, since these regions will later receive the user's own screenshot. Keep the title in the same top-centered area, with the same overall size, two-line structure, relative line scale, and alignment, but replace the wording with “Grow” on line one and “Together” on line two. There is no standalone foreground person, so do not add one. Keep all decoration footprints and overlap relationships unchanged: the small upper-right square accent and the clustered accents at the lower left, lower center-left, lower right, and far lower-right edge. Redesign them respectively as a seed-packet label, a gardening glove, a tilted botanical plant-tag card, a compact watering can with fresh sprouts, and a partially cropped terracotta plant saucer. Replace the original brand colors with deep evergreen, terracotta orange, golden yellow, and warm ivory.",
+      "decor_prompt": "Create only the overlay layer on a perfectly uniform pure chroma green background, sized 1290×2796. There is no standalone person in the reference, so do not add any person. Preserve the exact regions, approximate sizes, and overlap relationships of the existing decorations while changing their designs to an urban-gardening theme: place a small square seed-packet label at the upper right; place a compact gardening glove accent at the lower left; keep a small tilted botanical plant-tag card in the lower center-left position; place a compact watering can with fresh sprouts in the lower-right cluster; and place a partially cropped terracotta plant saucer at the far lower-right edge. Use deep evergreen, terracotta orange, golden yellow, and warm ivory. Do not draw any background scene, phone, device frame, screen interface, title area, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "### 1. REFERENCE = COMPOSITION ONLY\n\nUse reference.png only as a guide for the original composition and layout.\n\nPreserve the original 1290×2796 vertical proportions, overall composition, major element positions, approximate sizes, spacing, alignment, cropping, overlaps, and visual hierarchy.\n\nKeep the original title area, character's compositional role, and major decorative element positions recognizable.\n\nDo not add a phone or device frame if none exists in the reference.\n\n### 2. PRODUCT DOCUMENT = CREATIVE AUTHORITY\n\nUse the Product document as the sole authority for the product's category, core functionality, target audience, emotional tone, and visual identity.\n\nIdentify the product's actual purpose before designing the background, character, decorative artwork, typography, and color palette.\n\nAll creative decisions must directly reflect the current product. Do not introduce unrelated themes or reuse a visual identity from another product.\n\n### 3. COMPLETE BACKGROUND RECREATION\n\nCompletely redesign and regenerate the entire background from scratch.\n\nThe original background is NOT a visual reference. Do not preserve or reuse any part of its original background design.\n\nIndependently recreate ALL background visual properties according to the current Product document:\n\n- Colors and color relationships.\n- Textures, materials, and surface treatments.\n- Shapes, patterns, and graphic structures.\n- Visual layers, depth, and spatial composition.\n- Lighting, shadows, gradients, and atmosphere.\n- Background decorations and supporting visual details.\n\nDo not simply recolor, retouch, extend, or rearrange the original background. Do not retain its original visual structures or decorative arrangements.\n\nCreate a completely new background with its own visual identity, using product-relevant creative elements and a coherent visual composition.\n\nThe background must be redesigned as a complete visual environment, not as a flat color replacement or a collection of isolated decorative objects.\n\nAllow the background to use entirely different colors, textures, graphic elements, spatial layers, and atmospheric treatments from the reference.\n\nEnsure the new background integrates naturally with the character, headline, and foreground decorations, creating one unified product visual.\n\nDo not impose a fixed background style, preset color palette, material, texture, or decorative theme. Determine the entire background art direction from the current Product document.\n\n### 4. CHARACTER AND IDENTITY\n\nUse model.png as the facial identity reference only.\n\nPreserve the woman's recognizable facial identity and her original compositional role.\n\nAdapt her clothing, pose, props, activity, and styling to naturally represent the actual product and its core use cases.\n\nHer appearance, lighting, shadows, and environment must belong to the same visual concept.\n\nDo not copy unrelated clothing, scenery, or props from model.png.\n\n### 5. PRODUCT-RELEVANT DECORATIVE ARTWORK\n\nRedesign all decorative elements according to the current Product document.\n\nEvery small card, close-up, sticker, accessory, and graphic detail must have a meaningful connection to the product's actual functionality and visual identity.\n\nCreate a consistent relationship between the character, background, and supporting visual elements.\n\nUse editorial scrapbook styling, photographic treatments, illustrations, or other visual languages only when appropriate to the product.\n\nDo not turn a secondary feature into the main visual theme. Avoid generic decorations, unrelated objects, and arbitrary visual combinations.\n\n### 6. HEADLINE AND TYPOGRAPHY\n\nPreserve the original title region's position, dimensions, alignment, line count, and typographic hierarchy.\n\nRedesign the headline styling according to the current product's visual identity.\n\nReplace every original readable title, eyebrow, brand name, and headline with exactly the supplied title copy.\n\nDo not retain original wording or invent additional headlines.\n\n### 7. UNIFIED VISUAL IDENTITY\n\nThe background, character, decorative artwork, headline, colors, lighting, and textures must feel like parts of the same newly created brand identity.\n\nPrioritize visual coherence, product relevance, strong composition, and natural integration.\n\nPreserve the original layout structure while allowing complete creative freedom over the visual appearance of every surface that is designated to change.\n\n### 8. OUTPUT\n\nCanvas: 1290×2796, portrait orientation.\n\nPreserve the original page proportions and composition.\n\nThe final result must look like a completely new product-specific App Store visual, with a fully regenerated background and redesigned visual identity, rather than a modified or recolored version of the reference.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 14/evidence/page_3.png"
+    }
+  ]
+}

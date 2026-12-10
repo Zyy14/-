@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>背景描述池管理</title>
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}" />
+  <style>
+    :root {
+      --bg: #0f1117; --panel: #1a1d27; --panel2: #232735; --line: #2e3344;
+      --text: #e6e8ef; --muted: #9aa0b4; --accent: #6c8cff; --accent2: #4b6bff;
+      --danger: #ff5d6c; --ok: #35c98a; --radius: 10px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Microsoft YaHei", sans-serif; font-size: 14px; line-height: 1.5;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 24px; border-bottom: 1px solid var(--line); background: var(--panel);
+    }
+    .topbar h1 { font-size: 18px; margin: 0; }
+    .topbar .sub { color: var(--muted); font-size: 12px; margin: 2px 0 0; }
+    .topbar .right { display: flex; align-items: center; gap: 12px; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 24px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 18px; margin-bottom: 20px;
+    }
+    .card h2 { font-size: 15px; margin: 0 0 12px; }
+    .hint { color: var(--muted); font-size: 12px; margin: 4px 0 12px; }
+    label.field { display: block; margin-bottom: 10px; font-size: 13px; color: var(--muted); }
+    input[type="text"], textarea, select {
+      width: 100%; margin-top: 4px; padding: 8px 10px; background: var(--panel2);
+      border: 1px solid var(--line); border-radius: 8px; color: var(--text);
+      font-size: 13px; font-family: inherit;
+    }
+    textarea { resize: vertical; min-height: 90px; }
+    .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+    .row > .grow { flex: 1; min-width: 200px; }
+    button {
+      padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px;
+      background: var(--panel2); color: var(--text); cursor: pointer; font-size: 13px;
+    }
+    button:hover { border-color: var(--accent); }
+    button.primary { background: var(--accent2); border-color: var(--accent2); color: #fff; }
+    button.primary:hover { background: var(--accent); }
+    button.danger { color: var(--danger); }
+    button.danger:hover { border-color: var(--danger); }
+    button:disabled { opacity: .5; cursor: not-allowed; }
+    button.small { padding: 4px 9px; font-size: 12px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; font-size: 12px; }
+    td.frag { color: var(--muted); font-size: 12px; max-width: 420px; }
+    .tag { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 11px; }
+    .tag.builtin { background: #2a3350; color: #9fb4ff; }
+    .tag.user { background: #25402f; color: #7fe0b0; }
+    .actions { display: flex; gap: 6px; flex-wrap: wrap; }
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
+      background: var(--panel2); border: 1px solid var(--line); color: var(--text);
+      padding: 10px 18px; border-radius: 8px; opacity: 0; transition: opacity .2s;
+      pointer-events: none; z-index: 50;
+    }
+    .toast.show { opacity: 1; }
+    .toast.err { border-color: var(--danger); color: var(--danger); }
+    .toast.ok { border-color: var(--ok); }
+    .preview-wrap { margin-top: 12px; }
+    .preview-wrap img {
+      max-width: 280px; border-radius: 8px; border: 1px solid var(--line); display: block;
+    }
+    .preview-bar { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+    .cache-tip { font-size: 12px; color: var(--ok); }
+    .spinner { color: var(--muted); font-size: 13px; }
+    .infer-results { list-style: none; padding: 0; margin: 12px 0 0; }
+    .infer-results li {
+      font-size: 12px; padding: 5px 0; border-bottom: 1px solid var(--line);
+      display: flex; gap: 8px; align-items: baseline;
+    }
+    .infer-results li:last-child { border-bottom: none; }
+    .infer-results .ok-line { color: var(--ok); }
+    .infer-results .err-line { color: var(--danger); }
+    .infer-results .spinner { color: var(--muted); }
+    /* modal */
+    .overlay {
+      position: fixed; inset: 0; background: rgba(0,0,0,.6); display: none;
+      align-items: center; justify-content: center; z-index: 40;
+    }
+    .overlay.show { display: flex; }
+    .modal {
+      background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 22px; width: min(560px, 92vw); max-height: 88vh; overflow: auto;
+    }
+    .modal h3 { margin: 0 0 14px; font-size: 16px; }
+    .modal .modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>🎨 背景描述池管理</h1>
+      <p class="sub">增删改背景描述、批量导入、生成预览</p>
+    </div>
+    <div class="right">
+      <label class="field" style="margin:0">
+        模型
+        <select id="model-select" style="width:auto">
+          {% for m in models %}
+          <option value="{{ m.id }}" {% if m.id == default_model %}selected{% endif %}>{{ m.label }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <a href="/">← 返回生成器</a>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <!-- 新增 / 批量导入 -->
+    <div class="card">
+      <h2>新增背景描述</h2>
+      <div class="row">
+        <label class="field grow">
+          名称（中文，≤40 字）
+          <input type="text" id="add-label" placeholder="如：暖粉星芒" />
+        </label>
+      </div>
+      <label class="field">
+        描述片段（英文，喂给图像模型；只描述配色/渐变/光效/装饰氛围，勿写手机/UI/文字/人物）
+        <textarea id="add-fragment" placeholder="A warm pink to champagne-gold soft-glow gradient with delicate starlight glints..."></textarea>
+      </label>
+      <div class="row">
+        <button class="primary" id="add-btn">➕ 新增入池</button>
+        <button id="add-preview-btn">👁 先预览这段描述</button>
+      </div>
+      <div class="preview-wrap" id="add-preview"></div>
+
+      <hr style="border:none;border-top:1px solid var(--line);margin:18px 0" />
+
+      <h2>批量导入</h2>
+      <p class="hint">每行一条，格式 <code>名称 | 英文描述片段</code>（首个竖线分隔）。空行或无竖线的行会被跳过。</p>
+      <textarea id="bulk-text" rows="6"
+        placeholder="暖粉星芒 | A warm pink to champagne-gold soft-glow gradient...&#10;冷调极简 | A cool minimal low-saturation blue-gray gradient..."></textarea>
+      <div class="row" style="margin-top:10px">
+        <button class="primary" id="bulk-btn">📦 批量导入</button>
+      </div>
+
+      <hr style="border:none;border-top:1px solid var(--line);margin:18px 0" />
+
+      <h2>批量图片反推入池</h2>
+      <p class="hint">一次选多张背景图样本，逐张用多模态模型反推出描述片段并入池（每张独立成败，单张失败不影响其余）。图片只是「风格样本」，入池后仍由 AI 据片段重生背景。</p>
+      <div class="row">
+        <label class="field grow" style="margin:0">
+          选择多张背景图（可多选）
+          <input type="file" id="infer-files" accept="image/png,image/jpeg,image/webp" multiple />
+        </label>
+        <button class="primary" id="infer-btn">🖼 反推并入池</button>
+      </div>
+      <ul id="infer-results" class="infer-results"></ul>
+    </div>
+
+    <!-- 列表 -->
+    <div class="card">
+      <h2>背景描述池 <span class="hint" id="count" style="margin-left:6px"></span></h2>
+      <p class="hint">内置条目只读（不可改/删）；用户条目可编辑、删除、单独预览。</p>
+      <table>
+        <thead>
+          <tr>
+            <th style="width:130px">名称</th>
+            <th>描述片段</th>
+            <th style="width:80px">来源</th>
+            <th style="width:200px">操作</th>
+          </tr>
+        </thead>
+        <tbody id="list-body">
+          <tr><td colspan="4" class="spinner">加载中…</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 编辑弹窗 -->
+  <div class="overlay" id="edit-overlay">
+    <div class="modal">
+      <h3>编辑背景描述</h3>
+      <input type="hidden" id="edit-id" />
+      <label class="field">
+        名称
+        <input type="text" id="edit-label" />
+      </label>
+      <label class="field">
+        描述片段
+        <textarea id="edit-fragment" rows="5"></textarea>
+      </label>
+      <div class="modal-actions">
+        <button id="edit-cancel">取消</button>
+        <button class="primary" id="edit-save">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const $ = (s) => document.querySelector(s);
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) =>
+      ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+    function toast(msg, kind = 'ok') {
+      const t = $('#toast');
+      t.textContent = msg;
+      t.className = 'toast show ' + (kind === 'err' ? 'err' : 'ok');
+      clearTimeout(t._timer);
+      t._timer = setTimeout(() => { t.className = 'toast'; }, 2600);
+    }
+
+    async function jpost(url, body) {
+      const r = await fetch(url, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body || {}),
+      });
+      let data = {};
+      try { data = await r.json(); } catch {}
+      if (!r.ok || data.error) throw new Error(data.error || `请求失败 (${r.status})`);
+      return data;
+    }
+
+    function modelId() { return $('#model-select')?.value || ''; }
+
+    // ---------- 列表 ----------
+    async function loadList() {
+      const body = $('#list-body');
+      try {
+        const r = await fetch('/api/bg_prompts/full');
+        const data = await r.json();
+        const items = data.bg_prompts || [];
+        $('#count').textContent = `共 ${items.length} 条`;
+        if (!items.length) {
+          body.innerHTML = '<tr><td colspan="4" class="spinner">池子为空</td></tr>';
+          return;
+        }
+        body.innerHTML = items.map((it) => {
+          const isUser = it.source === 'user';
+          const tag = isUser
+            ? '<span class="tag user">用户</span>'
+            : '<span class="tag builtin">内置</span>';
+          const acts = isUser
+            ? `<button class="small" data-act="edit" data-id="${esc(it.id)}">编辑</button>
+               <button class="small" data-act="preview" data-id="${esc(it.id)}">预览</button>
+               <button class="small danger" data-act="delete" data-id="${esc(it.id)}">删除</button>`
+            : `<button class="small" data-act="preview" data-id="${esc(it.id)}">预览</button>`;
+          return `<tr data-id="${esc(it.id)}">
+            <td>${esc(it.label)}</td>
+            <td class="frag" data-frag="${esc(it.fragment)}">${esc(it.fragment)}</td>
+            <td>${tag}</td>
+            <td><div class="actions">${acts}</div>
+              <div class="preview-wrap" data-preview="${esc(it.id)}"></div></td>
+          </tr>`;
+        }).join('');
+      } catch (e) {
+        body.innerHTML = `<tr><td colspan="4" class="spinner">加载失败：${esc(e.message)}</td></tr>`;
+      }
+    }
+
+    // 事件委托：编辑 / 预览 / 删除
+    $('#list-body').addEventListener('click', async (e) => {
+      const btn = e.target.closest('button[data-act]');
+      if (!btn) return;
+      const id = btn.dataset.id;
+      const act = btn.dataset.act;
+      const row = btn.closest('tr');
+      if (act === 'delete') {
+        if (!confirm('确认删除这条背景描述？')) return;
+        btn.disabled = true;
+        try {
+          await jpost('/api/bg_prompts/delete', { id });
+          toast('已删除');
+          loadList();
+        } catch (err) { toast(err.message, 'err'); btn.disabled = false; }
+      } else if (act === 'edit') {
+        const label = row.children[0].textContent;
+        const fragment = row.querySelector('.frag').dataset.frag;
+        openEdit(id, label, fragment);
+      } else if (act === 'preview') {
+        const slot = row.querySelector(`[data-preview="${CSS.escape(id)}"]`);
+        await runPreview({ id }, slot, btn);
+      }
+    });
+
+    // ---------- 预览 ----------
+    // payload 可带 force:true 强制重跑并覆盖缓存；否则后端命中缓存直接返回（不走 AI）。
+    async function runPreview(payload, slot, btn) {
+      const forcing = !!payload.force;
+      slot.innerHTML = `<span class="spinner">${forcing ? '重新生成中' : '生成预览中'}…（走 AI，需几秒）</span>`;
+      if (btn) btn.disabled = true;
+      try {
+        const data = await jpost('/api/bg_prompts/preview', { ...payload, model: modelId() });
+        const url = `/outputs/${data.rel_path}?t=${Date.now()}`;
+        const tip = data.cached ? '<span class="cache-tip">已缓存</span>' : '';
+        slot.innerHTML =
+          `<img src="${url}" alt="预览" />
+           <div class="preview-bar">${tip}<button class="small" data-regen>🔄 重新生成</button></div>`;
+        slot.querySelector('[data-regen]').addEventListener('click', (ev) => {
+          runPreview({ ...payload, force: true }, slot, ev.currentTarget);
+        });
+      } catch (err) {
+        slot.innerHTML = `<span class="spinner">预览失败：${esc(err.message)}</span>`;
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    // ---------- 新增 ----------
+    $('#add-btn').addEventListener('click', async () => {
+      const label = $('#add-label').value.trim();
+      const fragment = $('#add-fragment').value.trim();
+      if (!label || !fragment) { toast('名称和描述都要填', 'err'); return; }
+      const btn = $('#add-btn');
+      btn.disabled = true;
+      try {
+        await jpost('/api/bg_prompts/add', { label, fragment });
+        toast('已入池');
+        $('#add-label').value = '';
+        $('#add-fragment').value = '';
+        $('#add-preview').innerHTML = '';
+        loadList();
+      } catch (err) { toast(err.message, 'err'); }
+      finally { btn.disabled = false; }
+    });
+
+    $('#add-preview-btn').addEventListener('click', () => {
+      const fragment = $('#add-fragment').value.trim();
+      if (!fragment) { toast('先填描述片段', 'err'); return; }
+      runPreview({ fragment }, $('#add-preview'), $('#add-preview-btn'));
+    });
+
+    // ---------- 批量导入 ----------
+    $('#bulk-btn').addEventListener('click', async () => {
+      const text = $('#bulk-text').value;
+      if (!text.trim()) { toast('粘贴点内容', 'err'); return; }
+      const btn = $('#bulk-btn');
+      btn.disabled = true;
+      try {
+        const data = await jpost('/api/bg_prompts/bulk', { text });
+        toast(`已导入 ${data.count} 条`);
+        $('#bulk-text').value = '';
+        loadList();
+      } catch (err) { toast(err.message, 'err'); }
+      finally { btn.disabled = false; }
+    });
+
+    // ---------- 多图反推入池 ----------
+    $('#infer-btn').addEventListener('click', async () => {
+      const input = $('#infer-files');
+      const files = Array.from(input.files || []);
+      if (!files.length) { toast('先选几张背景图', 'err'); return; }
+      const btn = $('#infer-btn');
+      const out = $('#infer-results');
+      btn.disabled = true;
+      out.innerHTML = `<li class="spinner">反推中…${files.length} 张（走 AI，逐张需几秒）</li>`;
+      try {
+        const fd = new FormData();
+        files.forEach((f) => fd.append('bg', f));
+        const r = await fetch('/api/bg_prompts/infer_bulk', { method: 'POST', body: fd });
+        let data = {};
+        try { data = await r.json(); } catch {}
+        if (!r.ok || data.error) throw new Error(data.error || `请求失败 (${r.status})`);
+        const ok = data.count || 0;
+        const failed = (data.total || 0) - ok;
+        toast(`已入池 ${ok} 条${failed ? `，${failed} 张失败` : ''}`, failed ? 'err' : 'ok');
+        // 逐张结果（成功显示入池名，失败显示原因）。
+        out.innerHTML = (data.results || []).map((res) =>
+          res.ok
+            ? `<li class="ok-line">✅ ${esc(res.filename)} → ${esc((res.item || {}).label || '')}</li>`
+            : `<li class="err-line">❌ ${esc(res.filename)}：${esc(res.error)}</li>`
+        ).join('');
+        input.value = '';
+        loadList();
+      } catch (err) {
+        out.innerHTML = '';
+        toast(err.message, 'err');
+      } finally {
+        btn.disabled = false;
+      }
+    });
+
+    // ---------- 编辑弹窗 ----------
+    function openEdit(id, label, fragment) {
+      $('#edit-id').value = id;
+      $('#edit-label').value = label;
+      $('#edit-fragment').value = fragment;
+      $('#edit-overlay').classList.add('show');
+    }
+    function closeEdit() { $('#edit-overlay').classList.remove('show'); }
+    $('#edit-cancel').addEventListener('click', closeEdit);
+    $('#edit-overlay').addEventListener('click', (e) => {
+      if (e.target === $('#edit-overlay')) closeEdit();
+    });
+    $('#edit-save').addEventListener('click', async () => {
+      const id = $('#edit-id').value;
+      const label = $('#edit-label').value.trim();
+      const fragment = $('#edit-fragment').value.trim();
+      if (!label || !fragment) { toast('名称和描述都要填', 'err'); return; }
+      const btn = $('#edit-save');
+      btn.disabled = true;
+      try {
+        await jpost('/api/bg_prompts/update', { id, label, fragment });
+        toast('已保存');
+        closeEdit();
+        loadList();
+      } catch (err) { toast(err.message, 'err'); }
+      finally { btn.disabled = false; }
+    });
+
+    // ---------- 初始化 ----------
+    loadList();
+  </script>
+</body>
+</html>

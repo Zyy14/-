@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit Collage Template"
+  short_description: "Audit collage template runtime input compliance"
+  default_prompt: "Use $audit-collage-template to audit demo/collage_poster templates for title, theme input, slogan, and hardcoded content compliance."

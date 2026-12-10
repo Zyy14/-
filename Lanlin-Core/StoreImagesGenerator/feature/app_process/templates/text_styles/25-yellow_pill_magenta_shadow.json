@@ -1,0 +1,48 @@
+{
+  "id": "yellow_pill_magenta_shadow",
+  "label": "黄胶囊品红错位投影（副标题右移灰字）",
+  "font_id": "Jellee-Bold",
+  "emphasis_mode": "first_n",
+  "emphasis_n": 1,
+  "main_size_frac": 0.14,
+  "sub_size_frac": 0.08,
+  "line_gap_frac": 0.6,
+  "block_rotate_deg": 3.0,
+  "sub_offset_x_frac": 0.16,
+  "effects": [
+    {
+      "type": "decor", "source": "shape", "shape": "pill", "mode": "band",
+      "which": "emphasis", "z": -30,
+      "fill": [255, 235, 90, 255],
+      "radius_frac": 0.5,
+      "pad_left_frac": 0.8, "pad_right_frac": 0.8,
+      "pad_top_frac": 0.2, "pad_bottom_frac": 0.2,
+      "shadow_color": [255, 255, 255, 255],
+      "shadow_offset": [10, 22],
+      "shadow_blur": 0, "shadow_alpha": 255
+    },
+    {
+      "type": "shadow", "z": -5, "which": "main",
+      "color": [235, 40, 150, 255], "offset": [5, 16], "blur": 0,
+      "stroke_width_frac": 0.1
+    },
+    {
+      "type": "stroke", "z": 10, "width_frac": 0.1, "which": "main",
+      "color": [25, 25, 25, 255]
+    },
+    {
+      "type": "fill", "z": 20, "kind": "solid", "which": "main",
+      "color": [255, 255, 255]
+    },
+    {
+      "type": "shadow", "z": -5, "which": "sub",
+      "color": [255, 255, 255, 200], "offset": [0, 3], "blur": 0,
+      "stroke_width_frac": 0.09
+    },
+    {
+      "type": "fill", "z": 20, "kind": "solid", "which": "sub",
+      "color": [70, 70, 75]
+    }
+  ],
+  "enabled": true
+}

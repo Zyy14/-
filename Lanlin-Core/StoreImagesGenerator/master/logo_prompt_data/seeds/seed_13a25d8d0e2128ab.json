@@ -1,0 +1,20 @@
+{
+  "id": "seed_13a25d8d0e2128ab",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character. The character is depicted from the chest up in profile, with a smooth, featureless silhouette for the face. She has long, flowing blonde hair tied in a high ponytail. Her right hand is gently placed on her chin in a thoughtful pose. She wears a simple white t-shirt. The background is a vibrant, ethereal swirling vortex of blue and purple hues, dotted with small, sparkling light particles, creating a magical and serene atmosphere. The overall design should have a gradient glow effect, emphasizing elegance and introspection. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 19
+  },
+  "created_at": "2026-09-10T11:43:47.525229+00:00",
+  "updated_at": "2026-09-10T11:43:47.525229+00:00"
+}

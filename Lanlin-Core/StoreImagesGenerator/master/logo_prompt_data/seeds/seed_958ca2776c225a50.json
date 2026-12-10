@@ -1,0 +1,20 @@
+{
+  "id": "seed_958ca2776c225a50",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo for Mango Smile, featuring a stylized, anthropomorphic mango. The mango is bright yellow with a subtle orange-yellow gradient on its underside, outlined in a bold black line. It has a simple, friendly black curved smile. A small, vibrant green leaf and a black stem extend from the top. Three glossy white teardrop shapes, resembling juice or sweat drops, are playfully placed around the mango. The background is a vibrant pink gradient, transitioning to a lighter pink, with soft, white cloud-like shapes forming the bottom edge. The design should have a soft 3D render style with subtle shadows and highlights, conveying a cheerful and refreshing mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 6
+  },
+  "created_at": "2026-09-10T11:43:48.276588+00:00",
+  "updated_at": "2026-09-10T11:43:48.276588+00:00"
+}

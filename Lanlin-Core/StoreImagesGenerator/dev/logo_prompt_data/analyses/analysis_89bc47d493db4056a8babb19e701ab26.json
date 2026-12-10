@@ -1,0 +1,37 @@
+{
+  "analysis_id": "analysis_89bc47d493db4056a8babb19e701ab26",
+  "theme": "word",
+  "asset_id": "asset_5298b8e3eff4b605784c5a660c9ef299",
+  "mode": "rediscover",
+  "status": "completed",
+  "dimensions": [
+    {
+      "id": "art_style",
+      "name_zh": "卡通Q版艺术风格",
+      "observation_zh": "所有的Logo/图标均采用Q版萌系卡通风格，角色形象圆润，带有夸张可爱的大眼睛、生动的表情和柔和的3D质感，非常符合现代社交或娱乐应用的视觉定位。",
+      "prompt_fragment": "cute kawaii cartoon mascot style, 3D rendered look, rounded glossy shapes, big expressive eyes, friendly character design",
+      "visible_evidence": "每一个单元格中的角色（如考拉、粉红泡泡、小熊、蓝色神鸟等）都具有圆滚滚的体态和极为呆萌的拟人化面部表情。",
+      "confidence": 0.98,
+      "action": "review"
+    },
+    {
+      "id": "color_palette",
+      "name_zh": "糖果色渐变色调",
+      "observation_zh": "整体色彩明亮鲜艳，主打粉红色、天蓝色、亮紫色和青绿色等高饱和度的糖果色，并带有细腻的渐变与高光，营造出梦幻、活力的氛围。",
+      "prompt_fragment": "vibrant pastel and candy-colored gradients, bright pinks, blues, purples, glossy highlight overlays",
+      "visible_evidence": "从“Twinkle”的亮粉色到“Siya”的渐变蓝紫，再到右下角小熊的青色背景，色彩搭配极为活泼温和。",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "layout_composition",
+      "name_zh": "应用图标网格排版",
+      "observation_zh": "图示呈现了一组排版整齐的社交或娱乐应用（App Icon）的设计展示，部分图标下方或内部带有艺术字体名称（如Twinkle、KoalaChat、Siya、Lyoo!）。",
+      "prompt_fragment": "app icon grid design, rounded square frames, integrated playful typography text logos",
+      "visible_evidence": "每个设计均处于正方形或圆角正方形的边框内，是典型的应用商店图标（App Store Icon）版式布局。",
+      "confidence": 0.92,
+      "action": "review"
+    }
+  ],
+  "created_at": "2026-09-10T15:02:05.259192+00:00"
+}

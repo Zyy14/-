@@ -1,0 +1,20 @@
+{
+  "id": "seed_55abd50bb023c989",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized, full-body female silhouette. The silhouette should have long, flowing hair and a confident pose with one hand on the hip. A vibrant, almost neon lime green glow should emanate from within the silhouette's torso and outline her form. The background is a solid, bright lime green. Scattered sparkling starbursts are present in the background. The overall aesthetic is energetic, fresh, and glamorous, with a minimalist approach to the character's features. The color palette is dominated by neon lime green, black for the silhouette, and subtle dark green accents. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 39
+  },
+  "created_at": "2026-09-10T11:43:47.530496+00:00",
+  "updated_at": "2026-09-10T11:43:47.530496+00:00"
+}

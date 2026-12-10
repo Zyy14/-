@@ -1,0 +1,10 @@
+{
+  "id": "block_caps",
+  "font_id": "RacingSansOne-Regular",
+  "label": "整句大标题",
+  "emphasis_mode": "uniform",
+  "main_size_frac": 0.15,
+  "main_stroke_rgba": [31, 31, 31, 255],
+  "main_stroke_frac": 0.08,
+  "sub_stroke_frac" : 0.08
+}

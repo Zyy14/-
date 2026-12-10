@@ -1,0 +1,20 @@
+{
+  "id": "seed_f4de01817c1615bd",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo for a brand focused on elegance and dreams, featuring a stylized female character. The character has long, dark, flowing hair and is depicted in a serene, tranquil pose, lying on soft, ethereal clouds. She wears a form-fitting, strapless dress that seamlessly blends into a vibrant purple and lavender gradient. Her eyes are gently closed, conveying peace. The background is a dreamy celestial scape with subtle stars and glowing nebulae in shades of deep purple, blue, and soft pink. The overall design should have a gradient glow effect, creating an otherworldly and luxurious aesthetic. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 11
+  },
+  "created_at": "2026-09-10T11:43:47.523050+00:00",
+  "updated_at": "2026-09-10T11:43:47.523050+00:00"
+}

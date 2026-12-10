@@ -1,0 +1,20 @@
+{
+  "id": "seed_c1a4572d8ffa2006",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a cheerful, plump, five-pointed star character with a soft, jelly-like texture. The star has large, round, dark blue eyes, rosy pink cheeks, and an open, smiling mouth. The character is rendered in a soft 3D style with iridescent highlights, giving it a bubbly appearance. The background is a vibrant blue gradient, transitioning from lighter at the top to darker at the bottom. Small, sparkling elements and light streaks surround the star, suggesting magic and joy. The overall aesthetic is bright, playful, and inviting, with a focus on smooth textures and glowing effects. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 12
+  },
+  "created_at": "2026-09-10T11:43:49.032758+00:00",
+  "updated_at": "2026-09-10T11:43:49.032758+00:00"
+}

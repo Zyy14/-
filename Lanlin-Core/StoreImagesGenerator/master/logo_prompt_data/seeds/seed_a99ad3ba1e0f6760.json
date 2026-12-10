@@ -1,0 +1,20 @@
+{
+  "id": "seed_a99ad3ba1e0f6760",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female silhouette. The silhouette should have long, flowing hair and be holding an open book, conveying elegance and intellectual curiosity. The entire figure should be outlined with a vibrant neon glow, transitioning smoothly from electric blue to deep purple. The background should be a dark, minimalist setting to enhance the glow effect. The composition should be centered, with the silhouette occupying most of the square canvas. The overall aesthetic should be sleek, sophisticated, and visually striking, with a focus on clean lines and luminous colors. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 17
+  },
+  "created_at": "2026-09-10T11:43:47.524707+00:00",
+  "updated_at": "2026-09-10T11:43:47.524707+00:00"
+}

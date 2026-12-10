@@ -1,0 +1,20 @@
+{
+  "id": "seed_3d89bdedbe0ca01d",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Senza', featuring stylized, bubbly, and slightly italicized script-like typography. The letters are thick, rounded, and flow together with subtle connections. The wordmark has a vibrant gradient fill, transitioning from white at the top to yellow-orange and then to a purple-blue at the bottom, creating a sense of depth. The background is a gradient from deep blue to teal. Behind and around the text are dynamic, sharp-edged 'explosion' shapes in bright yellow-orange, with smaller lightning bolt icons on the left. A small, stylized camera icon in purple, blue, and yellow is positioned above the 'za'. The overall design is energetic, playful, and creative. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 46
+  },
+  "created_at": "2026-09-10T11:43:46.739103+00:00",
+  "updated_at": "2026-09-10T11:43:46.739103+00:00"
+}

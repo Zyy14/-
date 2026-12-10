@@ -1,0 +1,216 @@
+{
+  "id": "Template 25",
+  "label": "模版25：（  拍立得）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 4,
+  "source_draft": "2beb0c83-d7e6-45c5-b132-b5bcfa5f96eb",
+  "preview_images": [
+    {
+      "path": "references/Template 25/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 25/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 25/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 25/evidence/page_3.png",
+      "label": "效果图 4"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Modify the reference image rather than creating a new composition, adding only the foreground layout. There is no phone or phone frame; do not add one. Keep the tall, borderless app screenshot panel centered in the lower two-thirds, upright and front-facing, at approximately 55% of the canvas width, beginning near 31% of the page height and ending near 96%. Preserve only its functional zoning: a compact header and control area at the top, a large primary content area beneath it arranged as a multi-item grid, a horizontal detail-and-control area below the grid, a narrow bottom navigation row, and a wide oval image region at the bottom. Replace the contents with the user's own screenshot while retaining those region boundaries. Keep the title as one large centered line across the upper fifth, spanning roughly 75% of the width, with tight line spacing, overlapping the upper focal area and remaining above the screenshot panel. Keep one person centered inside the wide oval image region at the bottom of the screenshot panel, shown from approximately mid-torso upward, with the top of the head lightly cropped by the oval boundary and occupying roughly half the canvas width. Keep the narrow repeated decorative strip clipped along the full left edge at roughly 12% of the width; the small tilted decoration immediately left of the screenshot around mid-height; the small square decoration overlapping the screenshot's upper-right edge; the small accents around the upper center; the medium decoration overlapping the screenshot's lower-right edge and pointing toward the person; and the medium tilted decoration overlapping the screenshot's lower-left area near the person. Preserve their relative sizes, tilts, clipping, overlaps, and targets. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create only the person-and-decoration overlay on a pure green background. Keep one person centered in a wide oval region in the lower central area, shown from approximately mid-torso upward, with the top of the head lightly cropped by the oval boundary and occupying roughly half the canvas width. Keep a narrow repeated decorative strip clipped along the full left edge at roughly 12% of the width; a small tilted decoration at the left around mid-height; a small square decoration in the upper-right area; several small accents around the upper center; a medium decoration at the lower right pointing toward the person; and a medium tilted decoration at the lower left near the person. Preserve all relative sizes, tilts, clipping, overlaps, and pointing relationships. Do not draw a phone, screen, title, or any other background elements. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Create a professionally art-directed App Store visual, 1290 × 2796 px, portrait.\n\n## 1. PRESERVE THE ORIGINAL COMPOSITION\n\nUse reference.png as the structural framework.\n\nPreserve the original layout, recognizable template identity, major element positions, proportions, scale, overlaps, cropping and visual hierarchy.\n\nKeep the dominant oversized decorative object across the top, the central upright device and screen area, the title placement, the lower person-related composition and all existing decorative zones.\n\nDo not create a new layout, move major elements, add new sections or change the overall composition.\n\n**Lock the structure, not the specific artwork.**\n\n## 2. TOP SIGNATURE OBJECT — PRESERVE ITS ROLE, VARY ITS DESIGN\n\nPreserve the large, prominent instant-camera / Polaroid / photo-printing themed object at the top of the composition.\n\nKeep its original visual position, approximate scale, dominant presence and relationship with the title.\n\nIts specific appearance MUST be independently adapted to the current Product document.\n\nAllow different camera models, silhouettes, proportions, materials, colors, finishes and photo-printing details across different projects.\n\nIt may take the form of a vintage instant camera, modern instant camera, compact photo printer, portable photo-printing device or another visually suitable instant-photo object.\n\nDo not force the same camera model, identical silhouette or fixed decorative design in every generation.\n\n**Keep the signature visual concept, but let the actual object design evolve with the product theme.**\n\nDo not remove this top visual anchor or replace it with an unrelated object.\n\n## 3. PRODUCT DOCUMENT — DRIVE THE VISUAL IDENTITY\n\nUse the current Product document as the primary creative direction.\n\nIndependently derive the appropriate:\n- Brand colors and color relationships\n- Top decorative object's design and materials\n- Typography and headline styling\n- Supporting decorative motifs\n- Main person's clothing, accessories and styling\n- Foreground graphic details\n\nEvery project must develop its own visual identity.\n\nDo not reuse a fixed theme, predefined color palette or identical decorative artwork from previous projects.\n\n## 4. BACKGROUND — CLEAN TWO-COLOR SYSTEM\n\nCompletely refresh the background according to the current Product document.\n\nUse a restrained two-color visual system:\n- One dominant, clean background color\n- One complementary supporting color for selected decorative elements and foreground details\n\nKeep the background visually simple, spacious and consistent.\n\nNo complicated gradients, busy patterns, excessive textures, scenery, photographic backgrounds or multiple competing color blocks.\n\nThe background should remain clean and visually quiet, similar to the original template's simplicity.\n\n## 5. DECORATIONS — PRODUCT-RELATED BUT RESTRAINED\n\nPreserve the existing decorative elements' general positions, quantity, scale and visual rhythm.\n\nChange their appearance and what they depict according to the current Product document.\n\nUse a limited selection of relevant decorative objects, graphic symbols, stickers, labels, small illustrations or visual accents.\n\nKeep the decorations coordinated with the top signature object and overall brand identity.\n\nDo not overcrowd the composition, randomly scatter objects or fill every empty space.\n\nAvoid excessive ornamental details and complicated visual effects.\n\n## 6. TYPOGRAPHY AND TITLE\n\nPreserve the original title area, alignment, approximate size and hierarchy.\n\nAdapt the typography to the current product's brand personality through suitable font styles, weights, spacing and visual emphasis.\n\nUse the current Product document for the app name and headline copy.\n\nKeep all text English, polished and clearly readable.\n\nDo not retain unrelated original wording or generate unnecessary copy.\n\n## 7. DEVICE SCREENSHOTS — EXACT CONTENT REPLACEMENT\n\nThe uploaded screenshot images are the ONLY source of truth for the corresponding app screens.\n\nReplace the original screen content with the uploaded screenshots, following their upload order and matching the existing devices.\n\nCompletely remove the old interface from every device that has a corresponding uploaded screenshot.\n\nPreserve the uploaded screenshots as faithfully as possible:\n- Do not redraw or regenerate any interface content.\n- Do not change text, icons, images, colors or internal layouts.\n- Do not blur, soften, distort, stretch or unnecessarily crop screenshots.\n- Preserve their original aspect ratios and sharp details.\n- Fit them naturally inside the existing device screen boundaries.\n\nNever leave the reference app's original UI inside a screen that should be replaced.\n\nDo not invent additional app screens or fictional interface content.\n\n## 8. PERSON — CLEAR AND NATURAL\n\nPreserve the main person's original visual region, approximate scale and role in the composition.\n\nUse the supplied model image only as the facial identity reference when available.\n\nAdapt clothing, accessories and styling to the current Product document.\n\nKeep the face sharp, recognizable, realistic and naturally proportioned.\n\nMaintain clear eyes, natural facial symmetry, realistic nose and mouth details, and natural skin texture.\n\nNo blurry faces, distorted facial structures, duplicated features, unnatural eyes, artificial expressions or alien-like appearances.\n\nMaintain realistic adult anatomy and natural body proportions.\n\n## 9. FINAL VISUAL DIRECTION\n\nThe final image must look like a refreshed version of the original template, not a completely new poster.\n\nPreserve:\n- The original composition and layout\n- The top signature instant-photo visual anchor\n- The central device arrangement\n- The title and lower visual composition\n- The original decorative positions and visual rhythm\n\nRefresh:\n- The top object's specific design\n- The background and brand colors\n- The decorative artwork\n- The typography\n- The model styling\n- The supporting graphic details\n\nKeep the overall result clean, cohesive, recognizable and commercially polished.\n\nNo excessive decoration. No unrelated themes. No invented app UI. No modified uploaded screenshots. No blurry faces. No Chinese characters.\n\nOutput: 1290 × 2796 px, portrait.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 25/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Modify the reference image by adding only the preserved foreground layout. Keep the upright phone centered in the lower two-thirds, approximately three-quarters of the canvas width, with no rotation; its upper edge begins around 30% of the canvas height, and its bottom edge is cropped by the lower boundary. Preserve the screen structure: a narrow top header, a large square image area below it, stacked compact control rows below the image, a narrow bottom control area, and a wide horizontal oval image area overlapping the lower screen. Keep the title as one large centered line across the upper-middle area, overlapping the oversized upper decoration and sitting in front of the phone's top edge. Keep one person inside the large square upper image area and one person cropped to the head and upper torso inside the wide oval lower image area; do not add people elsewhere. Keep the oversized decoration centered across the upper third, extending beyond both side edges and behind the title and phone. Preserve the small accents around it, the small tilted card-like decoration to the right of the phone around mid-height, the pair of overlapping small decorations attached to the upper-right edge of the lower oval image area, the small decoration overlapping the bottom-left corner, and the tall narrow looping decoration down the right edge, partially cropped by the edge. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create a pure green background layer containing only the people and decorations that will be composited over the base. Keep one person confined to the large square image area in the upper half of the centered phone screen, and keep the second person cropped to the head and upper torso inside the wide horizontal oval image area overlapping the lower phone screen; do not add people elsewhere. Keep the oversized decoration centered across the upper third, extending beyond both side edges. Preserve its overlap behind the title area and behind the phone's top edge. Keep the small accent decorations around it, the small tilted card-like decoration to the right of the phone around mid-height, the pair of overlapping small decorations attached to the upper-right edge of the lower oval image area, the small decoration overlapping the bottom-left corner, and the tall narrow looping decoration running down the right edge and partially cropped by that edge. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not draw the phone, screen interface, title text, or background artwork.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Create a professionally art-directed App Store visual, 1290 × 2796 px, portrait.\n\n## 1. PRESERVE THE ORIGINAL COMPOSITION\n\nUse reference.png as the structural framework.\n\nPreserve the original layout, recognizable template identity, major element positions, proportions, scale, overlaps, cropping and visual hierarchy.\n\nKeep the dominant oversized decorative object across the top, the central upright device and screen area, the title placement, the lower person-related composition and all existing decorative zones.\n\nDo not create a new layout, move major elements, add new sections or change the overall composition.\n\n**Lock the structure, not the specific artwork.**\n\n## 2. TOP SIGNATURE OBJECT — PRESERVE ITS ROLE, VARY ITS DESIGN\n\nPreserve the large, prominent instant-camera / Polaroid / photo-printing themed object at the top of the composition.\n\nKeep its original visual position, approximate scale, dominant presence and relationship with the title.\n\nIts specific appearance MUST be independently adapted to the current Product document.\n\nAllow different camera models, silhouettes, proportions, materials, colors, finishes and photo-printing details across different projects.\n\nIt may take the form of a vintage instant camera, modern instant camera, compact photo printer, portable photo-printing device or another visually suitable instant-photo object.\n\nDo not force the same camera model, identical silhouette or fixed decorative design in every generation.\n\n**Keep the signature visual concept, but let the actual object design evolve with the product theme.**\n\nDo not remove this top visual anchor or replace it with an unrelated object.\n\n## 3. PRODUCT DOCUMENT — DRIVE THE VISUAL IDENTITY\n\nUse the current Product document as the primary creative direction.\n\nIndependently derive the appropriate:\n- Brand colors and color relationships\n- Top decorative object's design and materials\n- Typography and headline styling\n- Supporting decorative motifs\n- Main person's clothing, accessories and styling\n- Foreground graphic details\n\nEvery project must develop its own visual identity.\n\nDo not reuse a fixed theme, predefined color palette or identical decorative artwork from previous projects.\n\n## 4. BACKGROUND — CLEAN TWO-COLOR SYSTEM\n\nCompletely refresh the background according to the current Product document.\n\nUse a restrained two-color visual system:\n- One dominant, clean background color\n- One complementary supporting color for selected decorative elements and foreground details\n\nKeep the background visually simple, spacious and consistent.\n\nNo complicated gradients, busy patterns, excessive textures, scenery, photographic backgrounds or multiple competing color blocks.\n\nThe background should remain clean and visually quiet, similar to the original template's simplicity.\n\n## 5. DECORATIONS — PRODUCT-RELATED BUT RESTRAINED\n\nPreserve the existing decorative elements' general positions, quantity, scale and visual rhythm.\n\nChange their appearance and what they depict according to the current Product document.\n\nUse a limited selection of relevant decorative objects, graphic symbols, stickers, labels, small illustrations or visual accents.\n\nKeep the decorations coordinated with the top signature object and overall brand identity.\n\nDo not overcrowd the composition, randomly scatter objects or fill every empty space.\n\nAvoid excessive ornamental details and complicated visual effects.\n\n## 6. TYPOGRAPHY AND TITLE\n\nPreserve the original title area, alignment, approximate size and hierarchy.\n\nAdapt the typography to the current product's brand personality through suitable font styles, weights, spacing and visual emphasis.\n\nUse the current Product document for the app name and headline copy.\n\nKeep all text English, polished and clearly readable.\n\nDo not retain unrelated original wording or generate unnecessary copy.\n\n## 7. DEVICE SCREENSHOTS — EXACT CONTENT REPLACEMENT\n\nThe uploaded screenshot images are the ONLY source of truth for the corresponding app screens.\n\nReplace the original screen content with the uploaded screenshots, following their upload order and matching the existing devices.\n\nCompletely remove the old interface from every device that has a corresponding uploaded screenshot.\n\nPreserve the uploaded screenshots as faithfully as possible:\n- Do not redraw or regenerate any interface content.\n- Do not change text, icons, images, colors or internal layouts.\n- Do not blur, soften, distort, stretch or unnecessarily crop screenshots.\n- Preserve their original aspect ratios and sharp details.\n- Fit them naturally inside the existing device screen boundaries.\n\nNever leave the reference app's original UI inside a screen that should be replaced.\n\nDo not invent additional app screens or fictional interface content.\n\n## 8. PERSON — CLEAR AND NATURAL\n\nPreserve the main person's original visual region, approximate scale and role in the composition.\n\nUse the supplied model image only as the facial identity reference when available.\n\nAdapt clothing, accessories and styling to the current Product document.\n\nKeep the face sharp, recognizable, realistic and naturally proportioned.\n\nMaintain clear eyes, natural facial symmetry, realistic nose and mouth details, and natural skin texture.\n\nNo blurry faces, distorted facial structures, duplicated features, unnatural eyes, artificial expressions or alien-like appearances.\n\nMaintain realistic adult anatomy and natural body proportions.\n\n## 9. FINAL VISUAL DIRECTION\n\nThe final image must look like a refreshed version of the original template, not a completely new poster.\n\nPreserve:\n- The original composition and layout\n- The top signature instant-photo visual anchor\n- The central device arrangement\n- The title and lower visual composition\n- The original decorative positions and visual rhythm\n\nRefresh:\n- The top object's specific design\n- The background and brand colors\n- The decorative artwork\n- The typography\n- The model styling\n- The supporting graphic details\n\nKeep the overall result clean, cohesive, recognizable and commercially polished.\n\nNo excessive decoration. No unrelated themes. No invented app UI. No modified uploaded screenshots. No blurry faces. No Chinese characters.\n\nOutput: 1290 × 2796 px, portrait.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 25/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Using the reference image as the edit target, preserve the foreground layout: keep the phone centered and upright at its existing size and crop; keep the screen's large centered content area with a heading area, compact controls and search area, two-column grid of four items, and bottom navigation strip. Keep the title centered across the upper-middle area, large, on one line, with the same close line spacing and alignment. Keep the person in the lower section inside the wide horizontal oval crop, at the same approximate scale and overlap. Keep the decorations in their existing positions, sizes, tilts, and overlaps around the upper device and left edge, with the small graphic near the lower right and pixel-style motif near the lower left. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Use a pure green background. Preserve the person's lower-section placement inside a wide horizontal oval crop, its approximate scale and overlap. Preserve the decorations' existing positions, sizes, tilts, and overlaps: scattered around the upper device and along the left edge, with a small graphic near the lower right and a pixel-style motif near the lower left. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Create a professionally art-directed App Store visual, 1290 × 2796 px, portrait.\n\n## 1. PRESERVE THE ORIGINAL COMPOSITION\n\nUse reference.png as the structural framework.\n\nPreserve the original layout, recognizable template identity, major element positions, proportions, scale, overlaps, cropping and visual hierarchy.\n\nKeep the dominant oversized decorative object across the top, the central upright device and screen area, the title placement, the lower person-related composition and all existing decorative zones.\n\nDo not create a new layout, move major elements, add new sections or change the overall composition.\n\n**Lock the structure, not the specific artwork.**\n\n## 2. TOP SIGNATURE OBJECT — PRESERVE ITS ROLE, VARY ITS DESIGN\n\nPreserve the large, prominent instant-camera / Polaroid / photo-printing themed object at the top of the composition.\n\nKeep its original visual position, approximate scale, dominant presence and relationship with the title.\n\nIts specific appearance MUST be independently adapted to the current Product document.\n\nAllow different camera models, silhouettes, proportions, materials, colors, finishes and photo-printing details across different projects.\n\nIt may take the form of a vintage instant camera, modern instant camera, compact photo printer, portable photo-printing device or another visually suitable instant-photo object.\n\nDo not force the same camera model, identical silhouette or fixed decorative design in every generation.\n\n**Keep the signature visual concept, but let the actual object design evolve with the product theme.**\n\nDo not remove this top visual anchor or replace it with an unrelated object.\n\n## 3. PRODUCT DOCUMENT — DRIVE THE VISUAL IDENTITY\n\nUse the current Product document as the primary creative direction.\n\nIndependently derive the appropriate:\n- Brand colors and color relationships\n- Top decorative object's design and materials\n- Typography and headline styling\n- Supporting decorative motifs\n- Main person's clothing, accessories and styling\n- Foreground graphic details\n\nEvery project must develop its own visual identity.\n\nDo not reuse a fixed theme, predefined color palette or identical decorative artwork from previous projects.\n\n## 4. BACKGROUND — CLEAN TWO-COLOR SYSTEM\n\nCompletely refresh the background according to the current Product document.\n\nUse a restrained two-color visual system:\n- One dominant, clean background color\n- One complementary supporting color for selected decorative elements and foreground details\n\nKeep the background visually simple, spacious and consistent.\n\nNo complicated gradients, busy patterns, excessive textures, scenery, photographic backgrounds or multiple competing color blocks.\n\nThe background should remain clean and visually quiet, similar to the original template's simplicity.\n\n## 5. DECORATIONS — PRODUCT-RELATED BUT RESTRAINED\n\nPreserve the existing decorative elements' general positions, quantity, scale and visual rhythm.\n\nChange their appearance and what they depict according to the current Product document.\n\nUse a limited selection of relevant decorative objects, graphic symbols, stickers, labels, small illustrations or visual accents.\n\nKeep the decorations coordinated with the top signature object and overall brand identity.\n\nDo not overcrowd the composition, randomly scatter objects or fill every empty space.\n\nAvoid excessive ornamental details and complicated visual effects.\n\n## 6. TYPOGRAPHY AND TITLE\n\nPreserve the original title area, alignment, approximate size and hierarchy.\n\nAdapt the typography to the current product's brand personality through suitable font styles, weights, spacing and visual emphasis.\n\nUse the current Product document for the app name and headline copy.\n\nKeep all text English, polished and clearly readable.\n\nDo not retain unrelated original wording or generate unnecessary copy.\n\n## 7. DEVICE SCREENSHOTS — EXACT CONTENT REPLACEMENT\n\nThe uploaded screenshot images are the ONLY source of truth for the corresponding app screens.\n\nReplace the original screen content with the uploaded screenshots, following their upload order and matching the existing devices.\n\nCompletely remove the old interface from every device that has a corresponding uploaded screenshot.\n\nPreserve the uploaded screenshots as faithfully as possible:\n- Do not redraw or regenerate any interface content.\n- Do not change text, icons, images, colors or internal layouts.\n- Do not blur, soften, distort, stretch or unnecessarily crop screenshots.\n- Preserve their original aspect ratios and sharp details.\n- Fit them naturally inside the existing device screen boundaries.\n\nNever leave the reference app's original UI inside a screen that should be replaced.\n\nDo not invent additional app screens or fictional interface content.\n\n## 8. PERSON — CLEAR AND NATURAL\n\nPreserve the main person's original visual region, approximate scale and role in the composition.\n\nUse the supplied model image only as the facial identity reference when available.\n\nAdapt clothing, accessories and styling to the current Product document.\n\nKeep the face sharp, recognizable, realistic and naturally proportioned.\n\nMaintain clear eyes, natural facial symmetry, realistic nose and mouth details, and natural skin texture.\n\nNo blurry faces, distorted facial structures, duplicated features, unnatural eyes, artificial expressions or alien-like appearances.\n\nMaintain realistic adult anatomy and natural body proportions.\n\n## 9. FINAL VISUAL DIRECTION\n\nThe final image must look like a refreshed version of the original template, not a completely new poster.\n\nPreserve:\n- The original composition and layout\n- The top signature instant-photo visual anchor\n- The central device arrangement\n- The title and lower visual composition\n- The original decorative positions and visual rhythm\n\nRefresh:\n- The top object's specific design\n- The background and brand colors\n- The decorative artwork\n- The typography\n- The model styling\n- The supporting graphic details\n\nKeep the overall result clean, cohesive, recognizable and commercially polished.\n\nNo excessive decoration. No unrelated themes. No invented app UI. No modified uploaded screenshots. No blurry faces. No Chinese characters.\n\nOutput: 1290 × 2796 px, portrait.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 25/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Modify only the foreground layout of the reference image. Keep the tall central screen panel upright and centered from the upper-middle through the lower-middle, at about two-thirds of the canvas width. Preserve its functional regions in order: a narrow top navigation row, a centered header area, one horizontal statistics row, one dominant square image region, a compact control row beneath it, a narrow decorative separator, a bordered stacked-list region, and two side-by-side bottom action buttons. Keep the main phone in the lower-center region, horizontal, slightly rotated counterclockwise, fully visible, and overlapped at both side edges by hands; preserve its single large edge-to-edge image region. Keep the title in the upper fifth as one large centered line spanning nearly the full width, with tight line spacing and overlap across the dominant top decoration. Keep the person-related content in the bottom fifth: hands entering from both sides and cropped by the side and bottom boundaries, with the same person remaining as a tightly cropped face-and-shoulders image inside the phone. Keep the oversized top decoration, surrounding small accents, the narrow tilted decoration beside the central panel, the small badge overlapping its lower-right edge, the lower pixel-like edge ornaments, and the tall coiled strip along the far-right edge in exactly the same positions, scales, tilts, crops, overlaps, attachment points, and target relationships. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create a pure green-screen overlay containing only the person-related layer and decorations from the reference composition, at 1290×2796. Keep two hands entering from the lower-left and lower-right sides in the bottom fifth, cropped at the side and bottom boundaries and positioned to overlap the side edges of the omitted horizontal device; keep the same person as the tightly cropped face-and-shoulders subject aligned inside the omitted device area. Keep a dominant oversized decoration centered across the top, extending from the top edge to roughly the upper third and slightly cropped at the sides. Keep small sparkle-like accents around it. Keep one narrow tilted decoration near the right side of the central omitted panel, one small badge overlapping that panel's lower-right area, pixel-like edge ornaments around the lower section, and one tall narrow coiled decoration running along the far-right edge from top to bottom with partial edge cropping. Preserve all sizes, tilts, overlaps, attachment points, and targets. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Use a uniform pure green background. Do not draw the page background, any phone, any screen interface, or any title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Create a professionally art-directed App Store visual, 1290 × 2796 px, portrait.\n\n## 1. PRESERVE THE ORIGINAL COMPOSITION\n\nUse reference.png as the structural framework.\n\nPreserve the original layout, recognizable template identity, major element positions, proportions, scale, overlaps, cropping and visual hierarchy.\n\nKeep the dominant oversized decorative object across the top, the central upright device and screen area, the title placement, the lower person-related composition and all existing decorative zones.\n\nDo not create a new layout, move major elements, add new sections or change the overall composition.\n\n**Lock the structure, not the specific artwork.**\n\n## 2. TOP SIGNATURE OBJECT — PRESERVE ITS ROLE, VARY ITS DESIGN\n\nPreserve the large, prominent instant-camera / Polaroid / photo-printing themed object at the top of the composition.\n\nKeep its original visual position, approximate scale, dominant presence and relationship with the title.\n\nIts specific appearance MUST be independently adapted to the current Product document.\n\nAllow different camera models, silhouettes, proportions, materials, colors, finishes and photo-printing details across different projects.\n\nIt may take the form of a vintage instant camera, modern instant camera, compact photo printer, portable photo-printing device or another visually suitable instant-photo object.\n\nDo not force the same camera model, identical silhouette or fixed decorative design in every generation.\n\n**Keep the signature visual concept, but let the actual object design evolve with the product theme.**\n\nDo not remove this top visual anchor or replace it with an unrelated object.\n\n## 3. PRODUCT DOCUMENT — DRIVE THE VISUAL IDENTITY\n\nUse the current Product document as the primary creative direction.\n\nIndependently derive the appropriate:\n- Brand colors and color relationships\n- Top decorative object's design and materials\n- Typography and headline styling\n- Supporting decorative motifs\n- Main person's clothing, accessories and styling\n- Foreground graphic details\n\nEvery project must develop its own visual identity.\n\nDo not reuse a fixed theme, predefined color palette or identical decorative artwork from previous projects.\n\n## 4. BACKGROUND — CLEAN TWO-COLOR SYSTEM\n\nCompletely refresh the background according to the current Product document.\n\nUse a restrained two-color visual system:\n- One dominant, clean background color\n- One complementary supporting color for selected decorative elements and foreground details\n\nKeep the background visually simple, spacious and consistent.\n\nNo complicated gradients, busy patterns, excessive textures, scenery, photographic backgrounds or multiple competing color blocks.\n\nThe background should remain clean and visually quiet, similar to the original template's simplicity.\n\n## 5. DECORATIONS — PRODUCT-RELATED BUT RESTRAINED\n\nPreserve the existing decorative elements' general positions, quantity, scale and visual rhythm.\n\nChange their appearance and what they depict according to the current Product document.\n\nUse a limited selection of relevant decorative objects, graphic symbols, stickers, labels, small illustrations or visual accents.\n\nKeep the decorations coordinated with the top signature object and overall brand identity.\n\nDo not overcrowd the composition, randomly scatter objects or fill every empty space.\n\nAvoid excessive ornamental details and complicated visual effects.\n\n## 6. TYPOGRAPHY AND TITLE\n\nPreserve the original title area, alignment, approximate size and hierarchy.\n\nAdapt the typography to the current product's brand personality through suitable font styles, weights, spacing and visual emphasis.\n\nUse the current Product document for the app name and headline copy.\n\nKeep all text English, polished and clearly readable.\n\nDo not retain unrelated original wording or generate unnecessary copy.\n\n## 7. DEVICE SCREENSHOTS — EXACT CONTENT REPLACEMENT\n\nThe uploaded screenshot images are the ONLY source of truth for the corresponding app screens.\n\nReplace the original screen content with the uploaded screenshots, following their upload order and matching the existing devices.\n\nCompletely remove the old interface from every device that has a corresponding uploaded screenshot.\n\nPreserve the uploaded screenshots as faithfully as possible:\n- Do not redraw or regenerate any interface content.\n- Do not change text, icons, images, colors or internal layouts.\n- Do not blur, soften, distort, stretch or unnecessarily crop screenshots.\n- Preserve their original aspect ratios and sharp details.\n- Fit them naturally inside the existing device screen boundaries.\n\nNever leave the reference app's original UI inside a screen that should be replaced.\n\nDo not invent additional app screens or fictional interface content.\n\n## 8. PERSON — CLEAR AND NATURAL\n\nPreserve the main person's original visual region, approximate scale and role in the composition.\n\nUse the supplied model image only as the facial identity reference when available.\n\nAdapt clothing, accessories and styling to the current Product document.\n\nKeep the face sharp, recognizable, realistic and naturally proportioned.\n\nMaintain clear eyes, natural facial symmetry, realistic nose and mouth details, and natural skin texture.\n\nNo blurry faces, distorted facial structures, duplicated features, unnatural eyes, artificial expressions or alien-like appearances.\n\nMaintain realistic adult anatomy and natural body proportions.\n\n## 9. FINAL VISUAL DIRECTION\n\nThe final image must look like a refreshed version of the original template, not a completely new poster.\n\nPreserve:\n- The original composition and layout\n- The top signature instant-photo visual anchor\n- The central device arrangement\n- The title and lower visual composition\n- The original decorative positions and visual rhythm\n\nRefresh:\n- The top object's specific design\n- The background and brand colors\n- The decorative artwork\n- The typography\n- The model styling\n- The supporting graphic details\n\nKeep the overall result clean, cohesive, recognizable and commercially polished.\n\nNo excessive decoration. No unrelated themes. No invented app UI. No modified uploaded screenshots. No blurry faces. No Chinese characters.\n\nOutput: 1290 × 2796 px, portrait.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 25/evidence/page_3.png"
+    }
+  ]
+}

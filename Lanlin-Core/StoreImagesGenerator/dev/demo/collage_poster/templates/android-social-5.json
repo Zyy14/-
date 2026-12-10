@@ -1,0 +1,49 @@
+{
+  "id": "android-social-5",
+  "label": "Android Social Five",
+  "platform": "android",
+  "toolflow_enabled": true,
+  "canvas": {"w": 1242, "h": 2208},
+  "tiles": 5,
+  "page_roles": ["gallery", "profile", "profile_detail", "call", "chat", "chat_list", "showcase"],
+  "required_roles": ["call"],
+  "max_chat_pages": 2,
+  "layout_profiles": {
+    "gallery": "tilted_overflow",
+    "profile": "clean_showcase",
+    "profile_detail": "tilted_overflow",
+    "call": "large_call",
+    "chat": "chat_focus",
+    "chat_list": "chat_focus",
+    "showcase": "clean_showcase"
+  },
+  "people_policy": {"female": "off", "male": "off"},
+  "preview_images": [
+    {"path": "references/android-social-5/preview/01.png", "label": "Android five-page frame"}
+  ],
+  "steps": [
+    {"id": "shot0", "type": "load_asset", "params": {"from": "screenshots", "index": 0}},
+    {"id": "shot1", "type": "load_asset", "params": {"from": "screenshots", "index": 1}},
+    {"id": "shot2", "type": "load_asset", "params": {"from": "screenshots", "index": 2}},
+    {"id": "shot3", "type": "load_asset", "params": {"from": "screenshots", "index": 3}},
+    {"id": "shot4", "type": "load_asset", "params": {"from": "screenshots", "index": 4}},
+    {"id": "wide", "type": "stitch_tiles", "inputs": ["shot0", "shot1", "shot2", "shot3", "shot4"]},
+    {"id": "g0", "type": "resolve_layout", "inputs": "shot0", "params": {"tile": 0, "layout": {"phone_anchor": "top", "phone_top_frac": 0.16, "phone_height_frac": 0.8, "title_center": [0.5, 0.09]}}},
+    {"id": "p0", "type": "place_phone", "inputs": ["wide", "shot0", "g0"], "params": {"mode": "composite"}},
+    {"id": "t0", "type": "gen_title", "inputs": ["p0", "g0"], "params": {"engine": "pil", "text_style_id": "big_first_crisp", "color_mode": "style_palette", "slogan_index": 0}},
+    {"id": "g1", "type": "resolve_layout", "inputs": "shot1", "params": {"tile": 1, "layout": {"phone_anchor": "top", "phone_top_frac": 0.16, "phone_height_frac": 0.8, "title_center": [0.5, 0.09]}}},
+    {"id": "p1", "type": "place_phone", "inputs": ["t0", "shot1", "g1"], "params": {"mode": "composite"}},
+    {"id": "t1", "type": "gen_title", "inputs": ["p1", "g1"], "params": {"engine": "pil", "text_style_id": "big_first_crisp", "color_mode": "style_palette", "slogan_index": 1}},
+    {"id": "g2", "type": "resolve_layout", "inputs": "shot2", "params": {"tile": 2, "layout": {"phone_anchor": "top", "phone_top_frac": 0.16, "phone_height_frac": 0.8, "title_center": [0.5, 0.09]}}},
+    {"id": "p2", "type": "place_phone", "inputs": ["t1", "shot2", "g2"], "params": {"mode": "composite"}},
+    {"id": "t2", "type": "gen_title", "inputs": ["p2", "g2"], "params": {"engine": "pil", "text_style_id": "big_first_crisp", "color_mode": "style_palette", "slogan_index": 2}},
+    {"id": "g3", "type": "resolve_layout", "inputs": "shot3", "params": {"tile": 3, "layout": {"phone_anchor": "top", "phone_top_frac": 0.16, "phone_height_frac": 0.8, "title_center": [0.5, 0.09]}}},
+    {"id": "p3", "type": "place_phone", "inputs": ["t2", "shot3", "g3"], "params": {"mode": "composite"}},
+    {"id": "t3", "type": "gen_title", "inputs": ["p3", "g3"], "params": {"engine": "pil", "text_style_id": "big_first_crisp", "color_mode": "style_palette", "slogan_index": 3}},
+    {"id": "g4", "type": "resolve_layout", "inputs": "shot4", "params": {"tile": 4, "layout": {"phone_anchor": "top", "phone_top_frac": 0.16, "phone_height_frac": 0.8, "title_center": [0.5, 0.09]}}},
+    {"id": "p4", "type": "place_phone", "inputs": ["t3", "shot4", "g4"], "params": {"mode": "composite"}},
+    {"id": "t4", "type": "gen_title", "inputs": ["p4", "g4"], "params": {"engine": "pil", "text_style_id": "big_first_crisp", "color_mode": "style_palette", "slogan_index": 4}},
+    {"id": "tiles", "type": "slice_tiles", "inputs": "t4"}
+  ],
+  "outputs": ["tiles"]
+}

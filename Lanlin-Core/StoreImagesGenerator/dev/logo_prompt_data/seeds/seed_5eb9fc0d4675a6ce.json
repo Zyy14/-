@@ -1,0 +1,20 @@
+{
+  "id": "seed_5eb9fc0d4675a6ce",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female silhouette with long, flowing, wavy hair, depicted from the waist up in a confident pose with one hand on her hip. The character should be rendered in a vibrant neon glow outline, primarily in shades of electric pink and warm orange. A large, incomplete circular neon ring should frame the character, with small glowing stars and dots scattered around it. The background should be a dark, textured gradient transitioning from deep magenta at the bottom to a fiery orange-red at the top, creating an energetic and glamorous atmosphere. The overall design should be sleek, modern, and convey a sense of allure and confidence. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 42
+  },
+  "created_at": "2026-09-10T11:43:47.531334+00:00",
+  "updated_at": "2026-09-10T11:43:47.531334+00:00"
+}

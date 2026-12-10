@@ -1,0 +1,20 @@
+{
+  "id": "seed_13e190a5ec4f3fd6",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character with long, wavy brown hair, fair skin, and expressive eyes. She has full, glossy pink lips and a confident, alluring expression. Her pose is elegant, with hands gently touching her hair, conveying movement and grace. She wears a simple white V-neck crop top. The background is a vibrant gradient from deep purple to bright pinkish-purple, with subtle swirling patterns and scattered white sparkles. The overall design should be clean, luminous, and energetic, with a gradient glow effect. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 55
+  },
+  "created_at": "2026-09-10T11:43:47.535483+00:00",
+  "updated_at": "2026-09-10T11:43:47.535483+00:00"
+}

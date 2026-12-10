@@ -1,0 +1,8 @@
+{
+  "id": "compact_pill",
+  "label": "紧凑排版",
+  "line_gap_frac": 0.12,
+  "side_margin_frac": 0.08,
+  "sub_size_frac": 0.048,
+  "enabled": false
+}

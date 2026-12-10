@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>模板可用</title>
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}" />
+  <style>
+    :root {
+      --bg: #0f1117; --panel: #1a1d27; --panel2: #232735; --line: #2e3344;
+      --text: #e6e8ef; --muted: #9aa0b4; --accent: #6c8cff;
+      --danger: #ff8b96; --ok: #35c98a; --radius: 10px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Microsoft YaHei", sans-serif; font-size: 14px; line-height: 1.5;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 24px; border-bottom: 1px solid var(--line); background: var(--panel);
+    }
+    .topbar h1 { font-size: 18px; margin: 0; }
+    .topbar .sub { color: var(--muted); font-size: 12px; margin: 2px 0 0; max-width: 720px; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 24px; }
+    .summary { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 14px 16px; margin-bottom: 10px;
+      display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; align-items: center;
+    }
+    .name { font-size: 15px; margin: 0; }
+    .meta { color: var(--muted); font-size: 12px; margin: 2px 0 0; }
+    .meta code { color: var(--text); }
+    .warn { color: var(--danger); font-size: 12px; margin: 6px 0 0; }
+    .switch { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+    .toast {
+      position: fixed; right: 16px; bottom: 16px; background: var(--panel2);
+      border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px;
+      display: none;
+    }
+    .toast.show { display: block; }
+    .empty { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>模板可用</h1>
+      <p class="sub">关掉的模板不会出现在主界面，随机生成和飞书导入也不会抽到。设计台再次更新发布会把开关重新打开。</p>
+    </div>
+    <a href="/">← 返回生成器</a>
+  </header>
+  <main class="wrap">
+    <p class="summary" id="summary">加载中…</p>
+    <div id="list"></div>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script>
+    const SOURCE = { designer: "设计台发布", handwritten: "手写" };
+
+    function esc(value) {
+      return String(value).replace(/[&<>"']/g, (ch) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+      }[ch]));
+    }
+
+    function toast(message) {
+      const node = document.getElementById("toast");
+      node.textContent = message;
+      node.classList.add("show");
+      clearTimeout(toast._timer);
+      toast._timer = setTimeout(() => node.classList.remove("show"), 2800);
+    }
+
+    function render(templates) {
+      const admitted = templates.filter((item) => item.admitted).length;
+      document.getElementById("summary").textContent =
+        `共 ${templates.length} 个模板，${admitted} 个已进入工具流`;
+      const list = document.getElementById("list");
+      if (!templates.length) {
+        list.innerHTML = '<p class="empty">还没有模板。</p>';
+        return;
+      }
+      list.innerHTML = templates.map((item) => {
+        const reason = item.blocked_reason
+          ? `<p class="warn">${esc(item.blocked_reason)}</p>` : "";
+        return `<article class="card">
+          <div>
+            <h2 class="name">${esc(item.label)}</h2>
+            <p class="meta">${esc(SOURCE[item.source] || item.source)} · <code>${esc(item.id)}</code></p>
+            ${reason}
+          </div>
+          <label class="switch">
+            <input type="checkbox" data-id="${esc(item.id)}"
+              ${item.enabled ? "checked" : ""} ${item.toggleable ? "" : "disabled"} />
+            可被使用
+          </label>
+        </article>`;
+      }).join("");
+    }
+
+    async function load() {
+      const response = await fetch("/api/collage/template-availability");
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || "加载失败");
+      render(data.templates || []);
+    }
+
+    document.getElementById("list").addEventListener("change", async (event) => {
+      const input = event.target;
+      if (!input.matches("input[type=checkbox][data-id]")) return;
+      const enabled = input.checked;
+      input.disabled = true;
+      try {
+        const response = await fetch(
+          "/api/collage/template-availability/" + encodeURIComponent(input.dataset.id),
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ enabled }),
+          },
+        );
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || "保存失败");
+        await load();
+      } catch (error) {
+        input.checked = !enabled;
+        toast(error.message);
+      } finally {
+        input.disabled = false;
+      }
+    });
+
+    load().catch((error) => {
+      document.getElementById("summary").textContent = error.message;
+    });
+  </script>
+</body>
+</html>

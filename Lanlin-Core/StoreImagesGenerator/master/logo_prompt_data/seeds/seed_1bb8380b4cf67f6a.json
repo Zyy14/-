@@ -1,0 +1,20 @@
+{
+  "id": "seed_1bb8380b4cf67f6a",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female silhouette in profile, holding a makeup brush near her lips. The silhouette should have a vibrant orange-to-yellow gradient glow outline, creating a luminous effect. The background should be a blurred bokeh of warm, glowing lights in shades of orange, red, and purple, evoking a glamorous and energetic atmosphere. The overall design should be clean and minimalist, focusing on the glowing outline and the elegant pose. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 2
+  },
+  "created_at": "2026-09-10T11:43:47.520693+00:00",
+  "updated_at": "2026-09-10T11:43:47.520693+00:00"
+}

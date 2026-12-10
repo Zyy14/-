@@ -1,0 +1,91 @@
+{
+  "_comment": "模特人像 prompt 模板。代码只按 key 拼接，改 prompt 不用改代码。占位符仅 {gender_word} {style_details} {theme_desc} {pose_line} {lighting} {composition_line} {position_line} {bg_block} {quality_lines} {negative_prompt} {output_line}；default_theme 额外支持 {product_name}。bullet 数组由代码补 '- ' 前缀。",
+
+  "male_page_index": 4,
+
+  "template": "Generate a realistic upper-body lifestyle portrait of a {gender_word} in a fresh summer style.\n\nSUBJECT STYLE & WARDROBE (Summer Theme):\n{style_details}\n\nSCENE & POSE:\n- {theme_desc}\n- {pose_line}\n- {lighting}\n- {composition_line}\n- {position_line}\n\n{bg_block}\n\nQUALITY:\n{quality_lines}\n\nNEGATIVE PROMPTS (Strictly avoid):\n- {negative_prompt}\n\n{output_line}",
+
+  "shared": {
+    "pose_line": "Relaxed, natural, and casual posture, not stiff, not rigid, not standing straight or in a formal corporate pose. Use a dynamic and lively pose, with head slightly tilted, holding a themed item (like a lipstick, a book, or a coffee cup) or gesturing naturally to make it look premium and active.",
+    "composition_line": "Waist-up composition, half-body shot (strictly cropped at the waist, showing only head, shoulders, chest, and arms), lean torso with no belly bulge; do NOT show hips, thighs, legs, or feet.",
+    "position_line": "The subject is positioned slightly left-of-center in the frame",
+    "quality": [
+      "Photorealistic commercial photography, high resolution, sharp focus, realistic skin texture with refined natural detail",
+      "Magazine-quality portrait finish: attractive, trustworthy, brand-safe lifestyle model aesthetic",
+      "NO illustration, NO anime, NO cartoon style",
+      "NO text, NO logos, NO watermarks anywhere"
+    ]
+  },
+
+  "gender": {
+    "female": {
+      "gender_word": "young adult woman (clearly adult, approximately 25–35 years old)",
+      "style_details": [
+        "Fit-and-curvy voluptuous hourglass figure: full prominent bust, very slim defined waist, lean toned arms and shoulders; strong bust-to-waist contrast — slender, athletic-curvy, NOT overweight, NOT chubby, NOT plus-size (clearly adult, high-fashion editorial).",
+        "Tailored fit, close-cut summer top: slim-fit short-sleeve tee, fitted camisole, or spaghetti-strap top; form-fitting fabric on a lean torso that sculpts a crisp three-dimensional upper-body silhouette and accentuates the chest without adding bulk.",
+        "Strikingly beautiful, photogenic face with a refined jawline: bright eyes, soft glam makeup, warm confident smile; radiant skin, luminous cheekbone highlights, clean catchlights.",
+        "Upright, graceful posture; fit healthy model physique; photorealistic premium beauty campaign look."
+      ],
+      "lighting": "Professional beauty photography lighting: large soft key from front-left, gentle fill, subtle rim light on cheekbones and lean upper-body contours; flattering dimension without widening the torso; natural catchlights (fully clothed, brand-safe).",
+      "negative": "stiff posing, formal corporate suits, jackets, heavy coats, winter clothing, vulgar poses, double images, blurry borders, background gradients, textures, underage appearance, child, teen, minor, nudity, topless, nipples visible, nsfw, pornographic, voyeuristic low angle, plastic doll face, uncanny skin, wardrobe malfunction, overweight, obese, chubby, plump body, thick waist, belly bulge, round puffy face, double chin, plus-size, heavy build, wide torso"
+    },
+    "male": {
+      "gender_word": "young adult man",
+      "style_details": [
+        "Healthy, fit, well-proportioned physique with broad shoulders, neat hairstyle, clean and approachable appearance.",
+        "Dressed in a fitted T-shirt, lightweight summer shirt, modest sleeveless top, or a casual tank top.",
+        "Overall look is stylish, summer-fresh, decent, natural, and not revealing (clean social-media lifestyle photo style)."
+      ],
+      "lighting": "Warm natural daylight, bright sunlit atmosphere, clean approachable look.",
+      "negative": "stiff posing, formal corporate suits, jackets, heavy coats, winter clothing, revealing clothing, vulgar poses, double images, blurry borders, background gradients, textures"
+    }
+  },
+
+  "themes": {
+    "beauty": {
+      "keywords": ["beauty", "makeup", "lip", "cosmetic", "唇膏", "彩妆", "美妆", "口红", "化妆"],
+      "prompt": "She is elegantly holding a sleek luxury lipstick near her face, wearing flawless glossy lip makeup and chic eye makeup, beauty editorial / high-fashion cosmetics advertisement style. Surround her with subtle beauty props: a compact, a brush."
+    },
+    "wardrobe": {
+      "keywords": ["closet", "wardrobe", "fashion", "styling", "clothing", "wear", "衣橱", "穿搭", "穿衣", "服装", "衣服"],
+      "prompt": "They are posing elegantly in a stylish outfit, showing off a fresh summer wardrobe look, high-fashion digital closet lifestyle editorial style, warm confident smile."
+    },
+    "journal": {
+      "keywords": ["journal", "diary", "notes", "productivity", "mood", "rain", "日记", "便签", "效率", "心情", "雨天"],
+      "prompt": "They are holding an elegant notebook/diary or writing with a premium pen, cozy personal journal lifestyle style, peaceful friendly smile."
+    },
+    "coffee": {
+      "keywords": ["coffee", "food", "cafe", "drink", "咖啡", "美食", "饮品", "饮料"],
+      "prompt": "They are holding a warm ceramic coffee cup or enjoying a warm brew, cozy cafe ritual lifestyle style, relaxed happy smile."
+    },
+    "desk": {
+      "keywords": ["desk", "comfort", "workspace", "ergonomics", "桌面", "办公", "习惯"],
+      "prompt": "They are sitting comfortably at a clean desk, neat ergonomic workspace setup, comfortable desk lifestyle style, clean approachable smile."
+    },
+    "photo": {
+      "keywords": ["photo", "camera", "video", "拍摄", "相机"],
+      "prompt": "They are holding a smartphone up to take a photo, casual-cool creative lifestyle style. The phone screen subtly glows."
+    }
+  },
+
+  "product_theme_map": {
+    "livia": "beauty",
+    "climo": "wardrobe",
+    "raina": "journal",
+    "pavi": "coffee",
+    "charo": "desk"
+  },
+
+  "default_theme": "They are using a smartphone showing the '{product_name}' app, modern tech-lifestyle editorial style, confident smile.",
+
+  "background": {
+    "white": {
+      "block": "BACKGROUND — ABSOLUTELY CRITICAL:\n- Pure solid WHITE background (RGB 255,255,255), completely flat and uniform\n- Absolutely NO gradients, NO shadows cast behind the subject, NO textures\n- The subject boundary must be RAZOR SHARP against the white background\n- NO soft glow, NO halo, NO anti-aliasing gray fringe around the subject edges\n- NO props or objects outside the person’s body\n- The white must be 100% solid to all four edges — no vignette, no fade\n\nEDGE QUALITY — CRITICAL FOR COMPOSITING:\n- The transition between subject and white background must be HARD and CLEAN\n- Absolutely NO semi-transparent gray pixels at the silhouette boundary\n- Hair edges should be defined and clean, not feathered or blurred into the background\n- Treat this like a product photo shot on a professional seamless white sweep",
+      "output": "OUTPUT: Single portrait on 100% pure white background with RAZOR-SHARP subject edges, optimized for compositing."
+    },
+    "transparent": {
+      "block": "BACKGROUND — ABSOLUTELY CRITICAL:\n- FULLY TRANSPARENT background (alpha channel, 100% transparent), NO background pixels at all\n- Absolutely NO backdrop, NO gradients, NO shadows cast behind the subject, NO textures, NO floor\n- Isolated subject only — a clean cutout of the person floating on full transparency\n- NO props or objects outside the person’s body\n- Transparency must reach all four edges with no halo, no matte color, no fringe\n\nEDGE QUALITY — CRITICAL FOR COMPOSITING:\n- The silhouette boundary must be a HARD, CLEAN cutout against transparency\n- Absolutely NO semi-transparent gray pixels and NO leftover background color at the boundary\n- Hair edges should be defined and clean, not feathered or blurred into a background\n- Treat this like a professionally masked PNG cutout for compositing",
+      "output": "OUTPUT: Single isolated portrait on a FULLY TRANSPARENT background (PNG with alpha), clean cutout edges, optimized for compositing."
+    }
+  }
+}

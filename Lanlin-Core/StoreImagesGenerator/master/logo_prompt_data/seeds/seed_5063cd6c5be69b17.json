@@ -1,0 +1,20 @@
+{
+  "id": "seed_5063cd6c5be69b17",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Paale', featuring a vibrant neon glow script typography. The letters are thick, rounded, and interconnected, flowing smoothly in a retro-futuristic style. The 'P' is capitalized, with the rest of the letters in lowercase. A small, stylized starburst or flower-like decorative element adorns the final 'e'. The main text is a bright neon pink, outlined with a subtle darker magenta or purple glow. The background is a dark, starry night sky with deep blue and purple hues, featuring a dynamic, diagonal neon pink light streak running behind the wordmark. The composition is energetic and playful, with the wordmark slightly angled upwards. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 36
+  },
+  "created_at": "2026-09-10T11:43:46.736109+00:00",
+  "updated_at": "2026-09-10T11:43:46.736109+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_caf867acd9e5a61e",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo for Strawberry Bliss, featuring a highly stylized, plump, and oversized strawberry. The strawberry should have a smooth, glossy, soft 3D appearance with subtle highlights and shadows, resembling a squishy or jelly-like texture. Its color should be a vibrant, warm red. The green calyx at the top should be simplified into two rounded, heart-like shapes. The strawberry is resting on a small, minimalist nightstand or dresser in a soft, creamy yellow, with a single drawer and a round knob. The background is a warm gradient from bright yellow at the top to a deeper orange-yellow at the bottom, with subtle, tiny white speckles. The overall style should be cheerful, sweet, and inviting. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 24
+  },
+  "created_at": "2026-09-10T11:43:48.283140+00:00",
+  "updated_at": "2026-09-10T11:43:48.283140+00:00"
+}

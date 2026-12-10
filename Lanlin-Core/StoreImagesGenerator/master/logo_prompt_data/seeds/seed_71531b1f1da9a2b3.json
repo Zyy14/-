@@ -1,0 +1,20 @@
+{
+  "id": "seed_71531b1f1da9a2b3",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Elen', featuring stylized, bubbly, and rounded script typography. The letters are thick and soft, with a subtle 3D effect created by multiple layers of shadow in vibrant orange and fuchsia. The main text is clean white. The background is a smooth horizontal gradient transitioning from bright orange on the left to energetic fuchsia on the right. Small, scattered circular and teardrop-shaped elements, along with subtle splashes, surround the wordmark, enhancing a playful and energetic vibe. The composition is dynamic and balanced. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 9
+  },
+  "created_at": "2026-09-10T11:43:46.726829+00:00",
+  "updated_at": "2026-09-10T11:43:46.726829+00:00"
+}

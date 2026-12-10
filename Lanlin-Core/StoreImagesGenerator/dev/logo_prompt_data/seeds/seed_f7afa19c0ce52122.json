@@ -1,0 +1,20 @@
+{
+  "id": "seed_f7afa19c0ce52122",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character. The character has long, flowing dark brown hair, golden hoop earrings, and a confident, alluring expression. She is wearing a white cropped t-shirt and pink high-waisted pants, posed in a seated, slightly turned position. The background consists of glowing, concentric circular and wavy shapes in vibrant pink, orange, and yellow, with scattered white starbursts, creating a dynamic and energetic aura. The overall design should have a gradient glow style, transitioning from pink to orange and yellow. The mood is energetic, playful, and warm. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 60
+  },
+  "created_at": "2026-09-10T11:43:47.537075+00:00",
+  "updated_at": "2026-09-10T11:43:47.537075+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_ea284e3e09887e4d",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a cute, smiling, white spherical character with large black eyes and pink blush, wearing a blue headband with a yellow star. The character has a dynamic, glowing blue and purple motion trail behind it. To its right, a small yellow flag on a black pole is visible. The background is a vibrant gradient from fuchsia pink to deep purple, with a subtle checkered pattern and glowing dots. Small yellow stars are scattered around. The style is soft 3D with bright, energetic colors and a playful mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 8
+  },
+  "created_at": "2026-09-10T11:43:49.031606+00:00",
+  "updated_at": "2026-09-10T11:43:49.031606+00:00"
+}

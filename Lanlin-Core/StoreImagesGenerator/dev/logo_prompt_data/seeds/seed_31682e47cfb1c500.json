@@ -1,0 +1,20 @@
+{
+  "id": "seed_31682e47cfb1c500",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Maro', featuring bold, rounded sans-serif letterforms with a playful and energetic aesthetic. The letters should have a soft yellow face with a subtle gradient, a vibrant pink 3D extrusion, and a deeper purple shadow. Small, four-pointed star-like sparkles should be strategically placed around the wordmark to add a touch of whimsy. The background should be a dynamic gradient of pink, purple, and blue with diagonal light streaks, creating a lively and cheerful mood. The composition should be clean, typography-focused, and centrally aligned, emphasizing the 3D depth and vibrant colors. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 26
+  },
+  "created_at": "2026-09-10T11:43:46.732403+00:00",
+  "updated_at": "2026-09-10T11:43:46.732403+00:00"
+}

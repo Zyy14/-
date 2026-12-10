@@ -1,0 +1,259 @@
+{
+  "id": "Template 13",
+  "label": "模板 13：（欢迎相册）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 5,
+  "source_draft": "de7da506-3da3-4c05-b9dc-7879a76650d6",
+  "preview_images": [
+    {
+      "path": "references/Template 13/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 13/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 13/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 13/evidence/page_3.png",
+      "label": "效果图 4"
+    },
+    {
+      "path": "references/Template 13/evidence/page_4.png",
+      "label": "效果图 5"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Use the supplied reference image as the modification source on a 1290×2796 portrait canvas. Add or revise only the foreground elements while keeping the original composition: there is no phone and no screen or screen-function region, so do not add one. Keep the large one-line title area across the upper edge at the same scale, alignment, and partial edge cropping, but replace the original wording with “STARGAZE” and retain the same bold rounded display treatment. Keep the lower centered two-line title area in the same position, size, spacing, and alignment, but replace its copy with “CAPTURE EVERY NIGHT” on line one and “AS A MEMORY” on line two. Keep the same woman in the same central-right region and upper-torso crop, inside the same tilted portrait-card placement and proportions. Change her styling to a midnight-navy satin jacket over an amber top, give her a small star map, and change her pose to an engaged upward-looking stargazing gesture. Keep the portrait card’s position, size, angle, and relationship to her, but redesign its frame styling for the new astronomy theme; it must continue to present this same woman rather than an unrelated subject. Keep the small lower-right decorative mark beside the lower title in the same location and scale, but replace it with a crescent-moon-and-star doodle. Replace the original blue branding with a deep plum, indigo, midnight teal, and warm amber palette. Do not describe or alter any background details in this instruction.",
+      "decor_prompt": "Create a pure chroma-green (#00FF00) overlay layer containing only the replaceable person and decorations; do not draw the phone, any screen, or any title text, and do not include a background. Keep the person in the same central-right region, with the same large upper-torso crop and comparable proportions inside the tilted portrait-card area. Use the same woman as the reference, but restyle her in a midnight-navy satin jacket over a warm amber top, with a small star map held near her chest and an engaged upward-looking stargazing pose. Preserve the tilted rectangular portrait card in the same location, scale, angle, and relationship to her: it must remain a card presenting this same woman and her new star-map prop; redesign its visible frame treatment with the new astronomy identity rather than replacing it with an unrelated card. Preserve the small decorative mark beside the lower title at the lower-right position and similar scale, but redraw it as a compact crescent-moon-and-star doodle in warm amber and teal. All non-subject areas of this overlay must remain pure green.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "You are an expert App Store visual art director. Edit reference.png into a completely redesigned 1290×2796 App Store visual.\n\n## 1. INPUT IMAGES\n\n1. reference.png — The sole reference for original composition, layout, proportions, and structural relationships.\n2. model.png — Optional character identity reference. Use only when provided and required by the screen-specific instructions.\n3. Product document — The sole authority for product context, visual identity, and creative direction.\n4. Screen-specific instructions — The authority for exact title copy, character styling, and any additional requirements for this individual screen.\n\n## 2. AUTOMATIC REFERENCE ANALYSIS\n\nBefore designing, inspect reference.png and identify its actual visual structure.\n\nDetermine:\n- Canvas proportions and overall composition.\n- Main visual regions and their boundaries.\n- Title position, hierarchy, alignment, and line arrangement.\n- Number, type, position, scale, and orientation of major subjects.\n- Character positions, cropping, and compositional roles.\n- Phone and device presence or absence.\n- Major decorative regions and spatial relationships.\n- Foreground, middle-ground, and background structure.\n\nAdapt to the actual reference. Do not assume that every template contains a person, phone, screen, card, or specific decorative element.\n\n## 3. COMPOSITION LOCK — PRESERVE STRUCTURE, NOT ARTWORK\n\nModify the reference image rather than inventing an unrelated composition.\n\nPreserve:\n- Original canvas proportions and vertical page height.\n- Major visual regions and their spatial relationships.\n- Title area and its position.\n- Main subjects and their approximate placement and scale.\n- Major structural alignment, cropping, angles, and visual hierarchy.\n- Overall compositional balance and recognizable layout.\n\nDo not add structural elements absent from the reference.\n\nDo not add phones, screens, people, or major objects unless explicitly requested.\n\nIMPORTANT:\n\nPreserve the composition, not the original visual artwork.\n\nDo not interpret decorative objects, background graphics, textures, stickers, cards, or illustrations as mandatory structural elements.\n\nTheir shapes, quantities, materials, positions, and visual forms may be redesigned, replaced, reduced, or removed when appropriate, while maintaining the original composition's overall balance.\n\n## 4. PRODUCT DOCUMENT = SOLE CREATIVE AUTHORITY\n\nUse the current Product document as the sole authority for determining the product's:\n\n- Category and positioning.\n- Core functionality and value proposition.\n- Target audience.\n- Brand identity and personality.\n- Emotional tone and intended user experience.\n- Relevant visual themes and creative opportunities.\n\nFirst understand the actual product, then independently develop its visual direction.\n\nTranslate product information into a cohesive visual identity.\n\nEvery creative decision must be relevant to the current product.\n\nDo not inherit unrelated themes, colors, imagery, materials, or decorative styles from reference.png, previous projects, or other product templates.\n\nDo not force a preset artistic style onto every product.\n\n## 5. COMPLETE BACKGROUND RECREATION — START FROM ZERO\n\nCompletely redesign the background according to the current Product document.\n\nThe original background is a composition reference only, never a visual design template.\n\nDo not preserve, imitate, recolor, extend, or rearrange its original background artwork, patterns, textures, graphic structures, or decorative arrangements.\n\nIndependently recreate:\n\n- **Color:** New brand-specific palette, color relationships, and color distribution.\n- **Texture:** New materials, surface treatments, and visual finishes.\n- **Graphics:** New shapes, patterns, illustrations, and graphic structures.\n- **Composition:** New background arrangements and spatial organization.\n- **Depth:** New foreground, middle-ground, and background relationships.\n- **Lighting:** New illumination, shadows, highlights, and light direction.\n- **Atmosphere:** A distinctive environment expressing the product's identity.\n\nThe background must have a genuinely different visual structure, not merely a recolored version of the original.\n\nCreate a fully developed background with intentional visual layers, depth, meaningful negative space,",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 13/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Using the reference image as the modification source, add only the foreground and content replacements while keeping the original composition. Do not add a phone because the reference contains none. Preserve the large central tilted photo area, its lower caption band, the one-line oversized title area across the top, and the two-line secondary copy area near the bottom, including their positions, sizes, line counts, alignments, and approximate proportions; replace all original wording with new desert travel-journal copy. Preserve the person's central-to-lower placement and crop, with the raised arm extending toward the upper right, but change the clothing, props, and action to an energetic desert explorer presenting a matching compact navigation device. Keep the small product decoration at the upper left of the photo area, the geometric frame accents around the photo, and the small lower-right accent in their original locations and relationships, but redraw them as coordinated desert-travel graphics in a coral, sand, amber, and turquoise palette. Do not describe or modify the background in this pass; do not render the full image here.",
+      "decor_prompt": "On a pure chroma-key green background, add only the replaceable person and foreground decorations in their original positions and proportions. Keep the same person occupying the central-to-lower area, with a similar head crop near the lower center and the arm still reaching into the upper-right area, but change the outfit to a lightweight sand-colored desert explorer jacket with a rust-red scarf, change the pose into an energetic presentation gesture, and give the person a small matching teal-and-orange compact travel navigation device in the raised hand. Keep the small product decoration at the upper left of the photo area, but replace the original camera with a stylized compact desert navigation device that matches the item in the person's hand. Keep the surrounding sparkles and small accent marks in the same locations, recolored in coral, amber, and turquoise. Preserve the angled frame accents around the central photo region and the small lower-right accent in the same relationships; redraw them as clean sand-colored travel-journal graphic marks. Do not add a background, phone, screen, title, or any text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "You are an expert App Store visual art director. Edit reference.png into a completely redesigned 1290×2796 App Store visual.\n\n## 1. INPUT IMAGES\n\n1. reference.png — The sole reference for original composition, layout, proportions, and structural relationships.\n2. model.png — Optional character identity reference. Use only when provided and required by the screen-specific instructions.\n3. Product document — The sole authority for product context, visual identity, and creative direction.\n4. Screen-specific instructions — The authority for exact title copy, character styling, and any additional requirements for this individual screen.\n\n## 2. AUTOMATIC REFERENCE ANALYSIS\n\nBefore designing, inspect reference.png and identify its actual visual structure.\n\nDetermine:\n- Canvas proportions and overall composition.\n- Main visual regions and their boundaries.\n- Title position, hierarchy, alignment, and line arrangement.\n- Number, type, position, scale, and orientation of major subjects.\n- Character positions, cropping, and compositional roles.\n- Phone and device presence or absence.\n- Major decorative regions and spatial relationships.\n- Foreground, middle-ground, and background structure.\n\nAdapt to the actual reference. Do not assume that every template contains a person, phone, screen, card, or specific decorative element.\n\n## 3. COMPOSITION LOCK — PRESERVE STRUCTURE, NOT ARTWORK\n\nModify the reference image rather than inventing an unrelated composition.\n\nPreserve:\n- Original canvas proportions and vertical page height.\n- Major visual regions and their spatial relationships.\n- Title area and its position.\n- Main subjects and their approximate placement and scale.\n- Major structural alignment, cropping, angles, and visual hierarchy.\n- Overall compositional balance and recognizable layout.\n\nDo not add structural elements absent from the reference.\n\nDo not add phones, screens, people, or major objects unless explicitly requested.\n\nIMPORTANT:\n\nPreserve the composition, not the original visual artwork.\n\nDo not interpret decorative objects, background graphics, textures, stickers, cards, or illustrations as mandatory structural elements.\n\nTheir shapes, quantities, materials, positions, and visual forms may be redesigned, replaced, reduced, or removed when appropriate, while maintaining the original composition's overall balance.\n\n## 4. PRODUCT DOCUMENT = SOLE CREATIVE AUTHORITY\n\nUse the current Product document as the sole authority for determining the product's:\n\n- Category and positioning.\n- Core functionality and value proposition.\n- Target audience.\n- Brand identity and personality.\n- Emotional tone and intended user experience.\n- Relevant visual themes and creative opportunities.\n\nFirst understand the actual product, then independently develop its visual direction.\n\nTranslate product information into a cohesive visual identity.\n\nEvery creative decision must be relevant to the current product.\n\nDo not inherit unrelated themes, colors, imagery, materials, or decorative styles from reference.png, previous projects, or other product templates.\n\nDo not force a preset artistic style onto every product.\n\n## 5. COMPLETE BACKGROUND RECREATION — START FROM ZERO\n\nCompletely redesign the background according to the current Product document.\n\nThe original background is a composition reference only, never a visual design template.\n\nDo not preserve, imitate, recolor, extend, or rearrange its original background artwork, patterns, textures, graphic structures, or decorative arrangements.\n\nIndependently recreate:\n\n- **Color:** New brand-specific palette, color relationships, and color distribution.\n- **Texture:** New materials, surface treatments, and visual finishes.\n- **Graphics:** New shapes, patterns, illustrations, and graphic structures.\n- **Composition:** New background arrangements and spatial organization.\n- **Depth:** New foreground, middle-ground, and background relationships.\n- **Lighting:** New illumination, shadows, highlights, and light direction.\n- **Atmosphere:** A distinctive environment expressing the product's identity.\n\nThe background must have a genuinely different visual structure, not merely a recolored version of the original.\n\nCreate a fully developed background with intentional visual layers, depth, meaningful negative space,",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 13/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Modify the reference image in a second foreground pass only; do not create or describe the background. Preserve the single oversized phone in the same centered upper-to-middle position, at the same scale and slight counterclockwise angle, extending slightly beyond the top edge. Preserve the screen’s functional region layout without copying its content: a slim top header, a larger heading/meta band, a wide horizontal action panel, a short section-label row, one dominant image card with a lower information panel, a narrow horizontal media strip, and a four-item bottom navigation row. Keep the large lower-page title area at the same position, size, two-line structure, spacing, and left alignment, but replace the wording with “Discover” on line one and “Every Flavor” on line two. Keep the same woman in the dominant image region with the same close-up crop, occupied area, and approximate proportion, but restyle her as a modern barista wearing a forest-green apron over an oat-colored shirt, holding a ceramic tasting cup near her shoulder and smelling it. Keep the small floating decoration immediately to the right of the phone in the same size and position, still pointing toward the upper-right side of the dominant image region, but redesign it as a burgundy coffee-bean badge above cream saucer-like concentric rings. Keep the thin accent outline attached to the same image region and path, but redraw it as a mint stitched line. Replace the original brand colors with espresso brown, oat cream, forest green, muted mint, and burgundy. Remove all original title wording and specific interface content. Maintain the original vertical proportions on a 1290×2796 canvas.",
+      "decor_prompt": "Use a solid pure chroma green (#00FF00) background and draw only the keyed person and decorative overlays from the reference layout. In the same dominant-image-area footprint, place the same woman at the same close-up scale and crop, restyled as a modern barista wearing a forest-green apron over an oat-colored shirt; she holds a small ceramic tasting cup near her shoulder and leans toward it as if smelling the coffee. Keep her entirely within the original person region and preserve her approximate head-and-shoulders proportion. At the exact small floating-decoration position immediately to the right of the phone area, replace the original marker-like graphic with a burgundy coffee-bean badge and cream saucer-like concentric rings, still visually pointing toward and highlighting the upper-right side of the same dominant image region. Replace the thin accent outline around that image region with a mint stitched-style line in the same position, size, and attachment path. Do not draw the background artwork, phone, screen, interface panels, title area, or any title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "You are an expert App Store visual art director. Edit reference.png into a completely redesigned 1290×2796 App Store visual.\n\n## 1. INPUT IMAGES\n\n1. reference.png — The sole reference for original composition, layout, proportions, and structural relationships.\n2. model.png — Optional character identity reference. Use only when provided and required by the screen-specific instructions.\n3. Product document — The sole authority for product context, visual identity, and creative direction.\n4. Screen-specific instructions — The authority for exact title copy, character styling, and any additional requirements for this individual screen.\n\n## 2. AUTOMATIC REFERENCE ANALYSIS\n\nBefore designing, inspect reference.png and identify its actual visual structure.\n\nDetermine:\n- Canvas proportions and overall composition.\n- Main visual regions and their boundaries.\n- Title position, hierarchy, alignment, and line arrangement.\n- Number, type, position, scale, and orientation of major subjects.\n- Character positions, cropping, and compositional roles.\n- Phone and device presence or absence.\n- Major decorative regions and spatial relationships.\n- Foreground, middle-ground, and background structure.\n\nAdapt to the actual reference. Do not assume that every template contains a person, phone, screen, card, or specific decorative element.\n\n## 3. COMPOSITION LOCK — PRESERVE STRUCTURE, NOT ARTWORK\n\nModify the reference image rather than inventing an unrelated composition.\n\nPreserve:\n- Original canvas proportions and vertical page height.\n- Major visual regions and their spatial relationships.\n- Title area and its position.\n- Main subjects and their approximate placement and scale.\n- Major structural alignment, cropping, angles, and visual hierarchy.\n- Overall compositional balance and recognizable layout.\n\nDo not add structural elements absent from the reference.\n\nDo not add phones, screens, people, or major objects unless explicitly requested.\n\nIMPORTANT:\n\nPreserve the composition, not the original visual artwork.\n\nDo not interpret decorative objects, background graphics, textures, stickers, cards, or illustrations as mandatory structural elements.\n\nTheir shapes, quantities, materials, positions, and visual forms may be redesigned, replaced, reduced, or removed when appropriate, while maintaining the original composition's overall balance.\n\n## 4. PRODUCT DOCUMENT = SOLE CREATIVE AUTHORITY\n\nUse the current Product document as the sole authority for determining the product's:\n\n- Category and positioning.\n- Core functionality and value proposition.\n- Target audience.\n- Brand identity and personality.\n- Emotional tone and intended user experience.\n- Relevant visual themes and creative opportunities.\n\nFirst understand the actual product, then independently develop its visual direction.\n\nTranslate product information into a cohesive visual identity.\n\nEvery creative decision must be relevant to the current product.\n\nDo not inherit unrelated themes, colors, imagery, materials, or decorative styles from reference.png, previous projects, or other product templates.\n\nDo not force a preset artistic style onto every product.\n\n## 5. COMPLETE BACKGROUND RECREATION — START FROM ZERO\n\nCompletely redesign the background according to the current Product document.\n\nThe original background is a composition reference only, never a visual design template.\n\nDo not preserve, imitate, recolor, extend, or rearrange its original background artwork, patterns, textures, graphic structures, or decorative arrangements.\n\nIndependently recreate:\n\n- **Color:** New brand-specific palette, color relationships, and color distribution.\n- **Texture:** New materials, surface treatments, and visual finishes.\n- **Graphics:** New shapes, patterns, illustrations, and graphic structures.\n- **Composition:** New background arrangements and spatial organization.\n- **Depth:** New foreground, middle-ground, and background relationships.\n- **Lighting:** New illumination, shadows, highlights, and light direction.\n- **Atmosphere:** A distinctive environment expressing the product's identity.\n\nThe background must have a genuinely different visual structure, not merely a recolored version of the original.\n\nCreate a fully developed background with intentional visual layers, depth, meaningful negative space,",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 13/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Edit the reference image rather than creating a new composition. Add or replace foreground elements only; do not describe or redesign the background. Keep the centered, nearly full-width upright phone in exactly the same position, size, slight angle, and bottom-edge crop. Preserve the screen architecture only: one large media area across the upper portion and a vertically stacked list of horizontal rounded sections below it, with the same spacing and overlap hierarchy; do not retain or describe the original interface content. Keep the title area at the top center with one large bold line and one smaller centered line beneath it, using the same footprint and alignment, but replace the copy with “TASTEBOOK” and “Save Every Bite As A Story.” Keep the same featured woman in the upper-middle-left pull-out portrait area, with the same large head-and-shoulders crop, scale, tilted frame, and overlap, but restyle her in a cream chef jacket and burgundy apron, smiling while presenting a small saffron cupcake. If she is echoed in the corresponding upper media area, it must remain the same woman and the same cupcake. Preserve every decorative element’s anchor, size, direction, and relationship: replace the small object attached near the upper-right edge with a crossed whisk and wooden spoon, replace the warm circular accents with saffron-yellow ingredient badges, and replace the tiny mid-lower travel marker and dotted route with a miniature piping bag and dotted icing trail pointing to the same corresponding list area. Use a new burgundy, saffron, cream, and sage brand palette. Keep the original vertical composition at 1290×2796.",
+      "decor_prompt": "Create a transparent-style foreground overlay on a perfectly uniform pure chroma green #00FF00 background, at 1290×2796. Include only the featured person and decorative elements; do not draw any background scene, phone, interface, screen content, or title text. Keep the same woman in the exact upper-middle-left portrait region, with the same large head-and-shoulders crop, approximate scale, tilted framing, and overlap footprint as the reference. Restyle her in a cream chef jacket and burgundy apron, smiling while presenting a small saffron cupcake; any repeated inset or emphasized depiction must show the same woman and the same cupcake. Retain the original decorative anchors, sizes, directions, and visual relationships, but transform their designs: place a small crossed whisk and wooden spoon at the original upper-right attachment point, use saffron-yellow ingredient badges at the original circular-accent positions, and place a miniature piping bag with a dotted icing trail at the original mid-lower route-marker position, still pointing toward the same corresponding lower area. Render the tilted portrait surround in cream with burgundy and sage accents. Keep all areas outside these isolated foreground elements pure green.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "You are an expert App Store visual art director. Edit reference.png into a completely redesigned 1290×2796 App Store visual.\n\n## 1. INPUT IMAGES\n\n1. reference.png — The sole reference for original composition, layout, proportions, and structural relationships.\n2. model.png — Optional character identity reference. Use only when provided and required by the screen-specific instructions.\n3. Product document — The sole authority for product context, visual identity, and creative direction.\n4. Screen-specific instructions — The authority for exact title copy, character styling, and any additional requirements for this individual screen.\n\n## 2. AUTOMATIC REFERENCE ANALYSIS\n\nBefore designing, inspect reference.png and identify its actual visual structure.\n\nDetermine:\n- Canvas proportions and overall composition.\n- Main visual regions and their boundaries.\n- Title position, hierarchy, alignment, and line arrangement.\n- Number, type, position, scale, and orientation of major subjects.\n- Character positions, cropping, and compositional roles.\n- Phone and device presence or absence.\n- Major decorative regions and spatial relationships.\n- Foreground, middle-ground, and background structure.\n\nAdapt to the actual reference. Do not assume that every template contains a person, phone, screen, card, or specific decorative element.\n\n## 3. COMPOSITION LOCK — PRESERVE STRUCTURE, NOT ARTWORK\n\nModify the reference image rather than inventing an unrelated composition.\n\nPreserve:\n- Original canvas proportions and vertical page height.\n- Major visual regions and their spatial relationships.\n- Title area and its position.\n- Main subjects and their approximate placement and scale.\n- Major structural alignment, cropping, angles, and visual hierarchy.\n- Overall compositional balance and recognizable layout.\n\nDo not add structural elements absent from the reference.\n\nDo not add phones, screens, people, or major objects unless explicitly requested.\n\nIMPORTANT:\n\nPreserve the composition, not the original visual artwork.\n\nDo not interpret decorative objects, background graphics, textures, stickers, cards, or illustrations as mandatory structural elements.\n\nTheir shapes, quantities, materials, positions, and visual forms may be redesigned, replaced, reduced, or removed when appropriate, while maintaining the original composition's overall balance.\n\n## 4. PRODUCT DOCUMENT = SOLE CREATIVE AUTHORITY\n\nUse the current Product document as the sole authority for determining the product's:\n\n- Category and positioning.\n- Core functionality and value proposition.\n- Target audience.\n- Brand identity and personality.\n- Emotional tone and intended user experience.\n- Relevant visual themes and creative opportunities.\n\nFirst understand the actual product, then independently develop its visual direction.\n\nTranslate product information into a cohesive visual identity.\n\nEvery creative decision must be relevant to the current product.\n\nDo not inherit unrelated themes, colors, imagery, materials, or decorative styles from reference.png, previous projects, or other product templates.\n\nDo not force a preset artistic style onto every product.\n\n## 5. COMPLETE BACKGROUND RECREATION — START FROM ZERO\n\nCompletely redesign the background according to the current Product document.\n\nThe original background is a composition reference only, never a visual design template.\n\nDo not preserve, imitate, recolor, extend, or rearrange its original background artwork, patterns, textures, graphic structures, or decorative arrangements.\n\nIndependently recreate:\n\n- **Color:** New brand-specific palette, color relationships, and color distribution.\n- **Texture:** New materials, surface treatments, and visual finishes.\n- **Graphics:** New shapes, patterns, illustrations, and graphic structures.\n- **Composition:** New background arrangements and spatial organization.\n- **Depth:** New foreground, middle-ground, and background relationships.\n- **Lighting:** New illumination, shadows, highlights, and light direction.\n- **Atmosphere:** A distinctive environment expressing the product's identity.\n\nThe background must have a genuinely different visual structure, not merely a recolored version of the original.\n\nCreate a fully developed background with intentional visual layers, depth, meaningful negative space,",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 13/evidence/page_3.png"
+    },
+    {
+      "index": 4,
+      "prompt": "Edit the reference image by replacing only its foreground content; do not describe or render the background. Preserve the large phone mockup in the upper center at exactly the same size, placement, and slight counterclockwise perspective tilt, extending from the top edge to roughly four-fifths of the 1290×2796 canvas. Keep the screen’s functional layout unchanged: one dominant large image region on top, a shallow information region immediately below it, and a lower rounded panel with four equal small cells arranged horizontally and one wider text row beneath them, plus the small control area at the upper-left. Do not reproduce the reference interface imagery or wording; keep these as replaceable screenshot regions. Preserve the person’s center-right region inside the large image area, including the same upper-body-to-waist crop, footprint, and approximate proportion, but restyle the same person in a warm-cream utility jacket with sage accents, holding and gently lifting a small potted seedling while looking toward it. Preserve the title block beneath the phone with one large centered line and two smaller centered lines at the same size and spacing; replace the copy with “HABIT BLOOM” / “Grow Better Habits” / “One Day at a Time.” Keep every decoration in its original position and relationship: replace the tiny top-center attachment with an apricot leaf-shaped clip, replace the slim backing layer visible behind the top and right edges with warm-cream stationery edged in sage, and replace the small cluster overlapping the lower-right phone corner with coordinated sprout and watering-can stickers. Use a new botanical brand palette of sage green, apricot, warm cream, and deep forest green. Add no new cards, arrows, people, or interface regions.",
+      "decor_prompt": "Produce a transparent-style foreground asset sheet on a solid pure chroma green background, using the 1290×2796 vertical composition. Include only the single replaceable person and the decorative elements from the reference, preserving their exact regions, scales, overlaps, and attachment relationships. Place the same person in the center-right footprint of the upper large-image area, with the same upper-body-to-waist crop and approximate proportion; restyle them in a warm-cream utility jacket with sage accents, holding a small potted seedling and gently raising it while looking toward it. At the phone’s implied top-center edge, place a tiny apricot leaf-shaped clip in the same size and attachment position as the original top decoration. Preserve the slim backing layer that peeks from the implied top and right edges, but redesign it as warm-cream stationery with a narrow sage edge. At the implied lower-right phone corner, place a small cluster of sprout and watering-can stickers in sage, apricot, cream, and deep forest, matching the original cluster’s size and overlap. Do not add a close-up card or arrow. Do not draw any background other than pure green, and do not draw the phone, screen interface, title block, or any text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "You are an expert App Store visual art director. Edit reference.png into a completely redesigned 1290×2796 App Store visual.\n\n## 1. INPUT IMAGES\n\n1. reference.png — The sole reference for original composition, layout, proportions, and structural relationships.\n2. model.png — Optional character identity reference. Use only when provided and required by the screen-specific instructions.\n3. Product document — The sole authority for product context, visual identity, and creative direction.\n4. Screen-specific instructions — The authority for exact title copy, character styling, and any additional requirements for this individual screen.\n\n## 2. AUTOMATIC REFERENCE ANALYSIS\n\nBefore designing, inspect reference.png and identify its actual visual structure.\n\nDetermine:\n- Canvas proportions and overall composition.\n- Main visual regions and their boundaries.\n- Title position, hierarchy, alignment, and line arrangement.\n- Number, type, position, scale, and orientation of major subjects.\n- Character positions, cropping, and compositional roles.\n- Phone and device presence or absence.\n- Major decorative regions and spatial relationships.\n- Foreground, middle-ground, and background structure.\n\nAdapt to the actual reference. Do not assume that every template contains a person, phone, screen, card, or specific decorative element.\n\n## 3. COMPOSITION LOCK — PRESERVE STRUCTURE, NOT ARTWORK\n\nModify the reference image rather than inventing an unrelated composition.\n\nPreserve:\n- Original canvas proportions and vertical page height.\n- Major visual regions and their spatial relationships.\n- Title area and its position.\n- Main subjects and their approximate placement and scale.\n- Major structural alignment, cropping, angles, and visual hierarchy.\n- Overall compositional balance and recognizable layout.\n\nDo not add structural elements absent from the reference.\n\nDo not add phones, screens, people, or major objects unless explicitly requested.\n\nIMPORTANT:\n\nPreserve the composition, not the original visual artwork.\n\nDo not interpret decorative objects, background graphics, textures, stickers, cards, or illustrations as mandatory structural elements.\n\nTheir shapes, quantities, materials, positions, and visual forms may be redesigned, replaced, reduced, or removed when appropriate, while maintaining the original composition's overall balance.\n\n## 4. PRODUCT DOCUMENT = SOLE CREATIVE AUTHORITY\n\nUse the current Product document as the sole authority for determining the product's:\n\n- Category and positioning.\n- Core functionality and value proposition.\n- Target audience.\n- Brand identity and personality.\n- Emotional tone and intended user experience.\n- Relevant visual themes and creative opportunities.\n\nFirst understand the actual product, then independently develop its visual direction.\n\nTranslate product information into a cohesive visual identity.\n\nEvery creative decision must be relevant to the current product.\n\nDo not inherit unrelated themes, colors, imagery, materials, or decorative styles from reference.png, previous projects, or other product templates.\n\nDo not force a preset artistic style onto every product.\n\n## 5. COMPLETE BACKGROUND RECREATION — START FROM ZERO\n\nCompletely redesign the background according to the current Product document.\n\nThe original background is a composition reference only, never a visual design template.\n\nDo not preserve, imitate, recolor, extend, or rearrange its original background artwork, patterns, textures, graphic structures, or decorative arrangements.\n\nIndependently recreate:\n\n- **Color:** New brand-specific palette, color relationships, and color distribution.\n- **Texture:** New materials, surface treatments, and visual finishes.\n- **Graphics:** New shapes, patterns, illustrations, and graphic structures.\n- **Composition:** New background arrangements and spatial organization.\n- **Depth:** New foreground, middle-ground, and background relationships.\n- **Lighting:** New illumination, shadows, highlights, and light direction.\n- **Atmosphere:** A distinctive environment expressing the product's identity.\n\nThe background must have a genuinely different visual structure, not merely a recolored version of the original.\n\nCreate a fully developed background with intentional visual layers, depth, meaningful negative space,",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 13/evidence/page_4.png"
+    }
+  ]
+}

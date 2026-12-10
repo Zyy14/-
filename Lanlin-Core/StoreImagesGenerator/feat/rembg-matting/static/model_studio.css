@@ -1,0 +1,67 @@
+.top-nav { display:flex; align-items:center; gap:16px; padding:14px 20px;
+  border-bottom:1px solid rgba(255,255,255,.12); }
+.top-nav .nav-link { color:#7db4ff; text-decoration:none; font-weight:600; }
+.top-nav .nav-title { font-size:18px; font-weight:700; }
+.banner-warn { background:#5b1d1d; color:#ffd9d9; padding:10px 20px; }
+.ms-main { max-width:1100px; margin:0 auto; padding:20px;
+  display:flex; flex-direction:column; gap:28px; }
+.ms-create input, .ms-create textarea { display:block; width:100%; margin:8px 0;
+  padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,.15);
+  background:rgba(255,255,255,.06); color:inherit; }
+.ms-thumbs { display:flex; flex-wrap:wrap; gap:8px; }
+.ms-thumbs img { width:72px; height:72px; object-fit:cover; border-radius:6px; }
+button { padding:10px 18px; border-radius:8px; border:none; cursor:pointer;
+  background:#3b6fd4; color:#fff; font-weight:600; }
+button:disabled { opacity:.45; cursor:not-allowed; }
+.ms-project-card { display:flex; align-items:center; gap:12px; padding:10px;
+  border:1px solid rgba(255,255,255,.12); border-radius:10px; margin:8px 0; }
+.ms-project-card .meta { flex:1; }
+/* 透明区棋盘格底衬 */
+.ms-gallery-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:12px; }
+.ms-gallery-grid img { width:100%; border-radius:8px; cursor:pointer;
+  background-image:
+    linear-gradient(45deg,#ccc 25%,transparent 25%),
+    linear-gradient(-45deg,#ccc 25%,transparent 25%),
+    linear-gradient(45deg,transparent 75%,#ccc 75%),
+    linear-gradient(-45deg,transparent 75%,#ccc 75%);
+  background-size:16px 16px;
+  background-position:0 0,0 8px,8px -8px,-8px 0; }
+.ms-backend-row { display:flex; align-items:center; gap:8px; margin:0 0 10px;
+  font-size:14px; color:#cdd6e0; }
+.ms-backend-row select { padding:6px 10px; border-radius:6px;
+  background:#1c2330; color:#e6edf3; border:1px solid #36404f; }
+.ms-progress { padding:10px; border-radius:8px; background:rgba(255,255,255,.06); }
+.ms-gallery-label { font-size:14px; font-weight:500; color:#9fb0c3; margin-left:6px; }
+.ms-gallery-empty { padding:14px; border-radius:8px; color:#9fb0c3;
+  background:rgba(255,255,255,.04); font-size:14px; }
+.ms-progress.ms-failed { background:rgba(220,53,69,.18); color:#ff6b6b; font-weight:600; }
+.ms-progress.ms-partial { background:rgba(255,193,7,.16); color:#ffce5a; font-weight:600; }
+.ms-lightbox { position:fixed; inset:0; background:rgba(0,0,0,.85);
+  align-items:center; justify-content:center; z-index:50; }
+.ms-lightbox:not([hidden]) { display:flex; }
+.ms-lightbox img { max-width:90vw; max-height:90vh; }
+
+/* 生成说明 */
+.ms-intro { padding:16px 18px; border:1px solid rgba(255,255,255,.12);
+  border-radius:12px; background:rgba(255,255,255,.04); }
+.ms-intro-list { margin:8px 0 4px; padding-left:20px; line-height:1.8;
+  color:#cdd6e0; font-size:14px; }
+.ms-intro-list b { color:#e6edf3; }
+.ms-base-editor { margin-top:12px; }
+.ms-base-editor summary { cursor:pointer; color:#7db4ff; font-weight:600;
+  font-size:14px; padding:6px 0; }
+.ms-base-editor textarea { display:block; width:100%; margin:8px 0;
+  padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,.15);
+  background:rgba(255,255,255,.06); color:inherit; font-family:monospace;
+  font-size:13px; line-height:1.5; resize:vertical; }
+.ms-base-editor #ms-base-instruction { display:block; width:100%; margin:8px 0;
+  padding:9px 10px; border-radius:8px; border:1px solid rgba(255,255,255,.15);
+  background:rgba(255,255,255,.06); color:inherit; font-size:13px; }
+.ms-hint { font-size:13px; color:#9fb0c3; margin:8px 0 0; }
+.ms-base-actions, .ms-theme-actions { display:flex; align-items:center;
+  gap:10px; flex-wrap:wrap; margin:6px 0; }
+.ms-btn-ghost { background:transparent; border:1px solid #3b6fd4; color:#9fc1ff; }
+.ms-btn-ghost:hover:not(:disabled) { background:rgba(59,111,212,.15); }
+.ms-inline-status { font-size:13px; color:#9fb0c3; }
+.ms-inline-status.ms-ok { color:#6fcf8f; }
+.ms-inline-status.ms-err { color:#ff6b6b; }

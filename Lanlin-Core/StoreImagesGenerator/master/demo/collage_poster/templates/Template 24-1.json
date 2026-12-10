@@ -1,0 +1,208 @@
+{
+  "id": "Template 24-1",
+  "label": "模版24：（  四横屏单色）衍生风格 2",
+  "engine": "designer_ai",
+  "toolflow_enabled": false,
+  "tiles": 4,
+  "source_draft": "3ca7624e-6f81-45eb-9307-bf8d69bc9cd1",
+  "preview_images": [
+    {
+      "path": "references/Template 24-1/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 24-1/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 24-1/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 24-1/evidence/page_3.png",
+      "label": "效果图 4"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Use the reference image as the modification target and add only the foreground layout. Preserve the three tall phones grouped across the upper half, with the left and right phones tilted outward and the center phone near upright, including their relative sizes, overlap, and cropping. Preserve the screen function areas inside them: each screen has one dominant vertical media area and a narrow lower control or metadata area. Preserve the single-line rounded title banner below the phones, with a circular portrait inset at its left end and the banner overlapping the lower phone area. Preserve the people inside the three phone media areas and in the rounded multi-card portrait grid below, including the partially cropped cards at the left and right edges. Preserve the decoration positions and relationships: speech-bubble stickers attached around the upper-left and upper-right phones, small accents above them, a sticker cluster overlapping the right side of the title banner and the lower phones, one sticker overlapping the upper-left corner of the first lower card, and one sticker overlapping the upper edge of the middle card in the next row. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Use a pure green background. Place the replaceable people only in the same areas as the reference: inside the large media regions of the three upper phone compositions and inside the rounded photo-card grid in the lower half, including the partially cropped outer cards. Keep the circular portrait inset at the left end of the title banner as a crop of the same replaceable person. Preserve the existing overlaps and crops without drawing phones, screens, or title text. Keep the decorations in the same positions and relationships: a speech-bubble sticker attached near the upper-left phone, another overlapping the upper-right phone, small circular accents resting on or above those bubbles, a sticker cluster overlapping the right side of the title-banner and lower-phone area, one large sticker overlapping the upper-left corner of the first lower card, and one small sticker overlapping the upper edge of the middle card in the next row. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit reference.png into a professionally refreshed App Store visual, 1290 × 2796 px.\n\n## 1. LAYOUT — STRICTLY PRESERVE\nUse reference.png as the layout template only.\n\nPreserve the original composition, all major element positions, phone count, phone frames, angles, sizes, overlaps, model placement, title areas, card positions and overall visual hierarchy.\n\nDo not create a new layout or move major elements.\n\nRedesign the visual details without changing the recognizable template structure.\n\n## 2. SCREENSHOTS — ABSOLUTE PRIORITY\n**The uploaded screenshots MUST replace the original phone screens. This is mandatory.**\n\n- Phone 1 from the left → screenshot-1.png\n- Phone 2 from the left → screenshot-2.png\n\nBefore placing the new screenshots, completely remove the original screen content from these two phones.\n\nUse the uploaded screenshots as exact image layers. Preserve every interface detail, including text, icons, images, colors, spacing and layout.\n\nDo NOT retain, reuse, reconstruct or reference any original interface content from reference.png inside these two phone screens.\n\nDo NOT generate a similar-looking interface. Do NOT redraw or redesign the screenshots.\n\nFit each screenshot into its corresponding existing screen, preserving its aspect ratio and avoiding distortion.\n\n**Only two uploaded screenshots are provided. Do not invent a third screenshot or create additional app interfaces.**\n\nIf reference.png contains additional phones without corresponding uploaded screenshots, leave those screens unchanged.\n\n## 3. MODEL — CLEAR, NATURAL HUMAN FACE\nReplace the original person with the woman from model.png.\n\nUse model.png as the facial identity reference only.\n\nPreserve her recognizable facial identity. Her face must be sharp, clear, realistic and naturally proportioned.\n\nStrictly maintain:\n- Two normal, clearly visible eyes\n- Natural eye alignment and facial symmetry\n- Realistic nose, lips, jawline and skin texture\n- Clear facial features without blurring or distortion\n- Natural adult head-to-body proportions\n\nNo alien-like faces, deformed features, duplicated facial parts, artificial facial structures, excessive smoothing or uncanny expressions.\n\nRestyle her clothing according to the product: a crisp white oversized T-shirt with a custom graphic print, standing naturally with her hands on her hips.\n\nKeep her approximately within the original person's visual area and scale.\n\n## 4. PRODUCT VISUAL DIRECTION\nUse the current Product document as the sole creative reference.\n\nDerive the palette, typography, graphic language, decorative elements, card styling and model details from the actual product identity.\n\nDo not inherit the old theme, colors, fonts or decorative artwork from reference.png.\n\n## 5. TYPOGRAPHY\nKeep the original text-block positions, approximate sizes and hierarchy, but visibly redesign the typography.\n\nUse distinctive, product-appropriate headline lettering, font weights, spacing and emphasis.\n\nKeep the supplied wording exactly. Do not invent or add copy.\n\nFinal text:\n- PROFESSIONAL PRINT DESIGN\n- FROM CONCEPT TO GARMENT\n\nReplace all original readable headlines and wording with the supplied copy. Do not retain old text.\n\n## 6. DECORATIVE ELEMENTS\nPreserve the general positions, quantity and occupied areas of the original decorative elements, but redesign their actual appearance.\n\nCreate fresh product-related graphic details, shapes, symbols, borders and accents.\n\nRefresh the cards and banners while preserving their original number, positions and arrangement.\n\nDo not mechanically reproduce the old decorative styling.\n\n## 7. BACKGROUND — PURE SOLID COLOR\nCompletely replace the original background with ONE uniform solid color derived from the Product document.\n\nNo gradients, textures, patterns, scenery, photographs or background illustrations.\n\nThe entire background must remain a single flat color.\n\n## 8. FINAL PRIORITIES\nPriority 1: Replace both phone screens with the exact uploaded screenshots.\n\nPriority 2: Preserve the model's facial identity with a clear, realistic and anatomically correct face.\n\nPriority 3: Preserve the original layout and recognizable composition.\n\nPriority 4: Redesign typography, decorations, cards and background according to the Product document.\n\nDo not merely recolor the reference image.\n\nNo invented app UI. No old screenshots inside the two target phones. No modified uploaded screenshots. No deformed faces. No extra copy. No Chinese characters.\n\nOutput: 1290 × 2796 px, portrait.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 24-1/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Use the provided reference image as the image being modified, not as inspiration for a new composition. Add only the missing foreground layout on a 1290×2796 vertical canvas and do not describe or redraw the background. Preserve two upright, front-facing phones with no visible rotation. Place the upper phone in the upper-left at approximately x=30–405 and y=320–1020, about 29% of the canvas width and 25% of its height. Place the lower phone in the lower-right at approximately x=850–1250 and y=1850–2550, about 31% of the width and 25% of the height. Keep the upper phone overlapping the left edge of the upper feature panel and the lower phone overlapping the right edge of the lower feature panel. Inside each phone, preserve the same screenshot subdivision: a narrow top header, two equal visual cards arranged side by side, a full-width information area below them, a full-width action bar near the bottom, and a narrow bottom navigation row. Keep the central title block centered between the two feature panels. Preserve a large two-line main headline with tight line spacing and centered alignment, followed by a much smaller centered single-line subtitle with a generous vertical gap. Preserve the single-line centered copy slot in each feature panel and the single-line copy slot inside each tilted badge. Keep the upper rounded feature panel extending from approximately x=380 to the right edge and y=365–1015, and the lower rounded feature panel extending from the left edge to approximately x=875 and y=1935–2550. Each panel retains a row of six overlapping circular head-and-shoulders portraits near its upper edge, a centered copy area below that row, and a large decorative graphic centered in the lower half with small surrounding accents. The same people repeat in both portrait rows in the same order and correspondence. Preserve the full-width checker-style decorative bands along the top and bottom edges, the tilted badge overlapping the lower-left of the upper phone and panel, the smaller tilted badge partly cropped by the left edge above the lower panel, the thin sweeping lines, and the bold radiating accents flanking the central headline. Keep all sizes, tilts, overlaps, crops, and attachment relationships unchanged. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create only the isolated people-and-decoration overlay from the reference composition on a pure chroma-key green background at 1290×2796. Keep a narrow two-row checker-style decorative band across the full top edge and a matching band across the full bottom edge. Keep a wide rounded feature panel in the upper-right from approximately x=380 to the right edge and y=365–1015, plus a second wide rounded feature panel in the lower-left from the left edge to approximately x=875 and y=1935–2550. Leave their copy areas blank. Preserve a horizontal row of six overlapping circular head-and-shoulders portraits near the upper edge of each panel: the upper row spans approximately x=450–1185, and the lower row spans approximately x=125–790. The same people repeat in both rows, with matching order and correspondence, and remain tightly cropped inside the circles. Keep one large centered decorative graphic in the lower half of each panel with small surrounding accent marks. Preserve the tilted rounded badge at approximately x=10–410 and y=965–1180, and the smaller tilted badge partly cropped by the left edge at approximately x=0–250 and y=1775–1950; leave both badges without text. Preserve the thin sweeping line near the upper panel’s lower-right side, the second sweep above the lower panel, and the bold radiating accent shapes on both sides of the central title area while leaving the title area empty. Keep all original sizes, tilts, overlaps, edge crops, and attachment relationships. Do not draw phones, phone screens, background artwork, or title text. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit reference.png into a professionally refreshed App Store visual, 1290 × 2796 px.\n\n## 1. LAYOUT — STRICTLY PRESERVE\nUse reference.png as the layout template only.\n\nPreserve the original composition, all major element positions, phone count, phone frames, angles, sizes, overlaps, model placement, title areas, card positions and overall visual hierarchy.\n\nDo not create a new layout or move major elements.\n\nRedesign the visual details without changing the recognizable template structure.\n\n## 2. SCREENSHOTS — ABSOLUTE PRIORITY\n**The uploaded screenshots MUST replace the original phone screens. This is mandatory.**\n\n- Phone 1 from the left → screenshot-1.png\n- Phone 2 from the left → screenshot-2.png\n\nBefore placing the new screenshots, completely remove the original screen content from these two phones.\n\nUse the uploaded screenshots as exact image layers. Preserve every interface detail, including text, icons, images, colors, spacing and layout.\n\nDo NOT retain, reuse, reconstruct or reference any original interface content from reference.png inside these two phone screens.\n\nDo NOT generate a similar-looking interface. Do NOT redraw or redesign the screenshots.\n\nFit each screenshot into its corresponding existing screen, preserving its aspect ratio and avoiding distortion.\n\n**Only two uploaded screenshots are provided. Do not invent a third screenshot or create additional app interfaces.**\n\nIf reference.png contains additional phones without corresponding uploaded screenshots, leave those screens unchanged.\n\n## 3. MODEL — CLEAR, NATURAL HUMAN FACE\nReplace the original person with the woman from model.png.\n\nUse model.png as the facial identity reference only.\n\nPreserve her recognizable facial identity. Her face must be sharp, clear, realistic and naturally proportioned.\n\nStrictly maintain:\n- Two normal, clearly visible eyes\n- Natural eye alignment and facial symmetry\n- Realistic nose, lips, jawline and skin texture\n- Clear facial features without blurring or distortion\n- Natural adult head-to-body proportions\n\nNo alien-like faces, deformed features, duplicated facial parts, artificial facial structures, excessive smoothing or uncanny expressions.\n\nRestyle her clothing according to the product: a crisp white oversized T-shirt with a custom graphic print, standing naturally with her hands on her hips.\n\nKeep her approximately within the original person's visual area and scale.\n\n## 4. PRODUCT VISUAL DIRECTION\nUse the current Product document as the sole creative reference.\n\nDerive the palette, typography, graphic language, decorative elements, card styling and model details from the actual product identity.\n\nDo not inherit the old theme, colors, fonts or decorative artwork from reference.png.\n\n## 5. TYPOGRAPHY\nKeep the original text-block positions, approximate sizes and hierarchy, but visibly redesign the typography.\n\nUse distinctive, product-appropriate headline lettering, font weights, spacing and emphasis.\n\nKeep the supplied wording exactly. Do not invent or add copy.\n\nFinal text:\n- PROFESSIONAL PRINT DESIGN\n- FROM CONCEPT TO GARMENT\n\nReplace all original readable headlines and wording with the supplied copy. Do not retain old text.\n\n## 6. DECORATIVE ELEMENTS\nPreserve the general positions, quantity and occupied areas of the original decorative elements, but redesign their actual appearance.\n\nCreate fresh product-related graphic details, shapes, symbols, borders and accents.\n\nRefresh the cards and banners while preserving their original number, positions and arrangement.\n\nDo not mechanically reproduce the old decorative styling.\n\n## 7. BACKGROUND — PURE SOLID COLOR\nCompletely replace the original background with ONE uniform solid color derived from the Product document.\n\nNo gradients, textures, patterns, scenery, photographs or background illustrations.\n\nThe entire background must remain a single flat color.\n\n## 8. FINAL PRIORITIES\nPriority 1: Replace both phone screens with the exact uploaded screenshots.\n\nPriority 2: Preserve the model's facial identity with a clear, realistic and anatomically correct face.\n\nPriority 3: Preserve the original layout and recognizable composition.\n\nPriority 4: Redesign typography, decorations, cards and background according to the Product document.\n\nDo not merely recolor the reference image.\n\nNo invented app UI. No old screenshots inside the two target phones. No modified uploaded screenshots. No deformed faces. No extra copy. No Chinese characters.\n\nOutput: 1290 × 2796 px, portrait.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 24-1/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Modify the provided reference image rather than creating a new composition, adding only the foreground layout on a 1290×2796 portrait canvas. Keep one upright, front-facing phone in the lower center, slightly right of the canvas midpoint. The phone occupies about 65% of the canvas width, starts at about 38% of the page height, has no rotation or perspective tilt, and extends below the bottom edge so its lower end remains cropped. Preserve the screen structure: a slim utility row at the top, a large primary content region below it, a centered portrait-oriented media area in the upper portion, a spacious open content area underneath, and a narrow navigation row along the bottom. Keep the main title in the upper-middle area above the phone, spanning about three quarters of the canvas width as one centered line with no interline gap. Keep two secondary one-line copy areas inside wide rounded tabs: one overlaps the phone's upper-left edge and extends leftward, and the other overlaps the phone's lower-right edge and reaches the right and bottom boundaries. There is no separate foreground person outside the phone screen; do not add one. Preserve the upper-center decoration cluster of two similarly sized rounded-square cards, with the clockwise-rotated right card overlapping the lower-right portion of the nearly upright left card in front and a smaller accent partially visible behind their upper overlap. Preserve the small angled accent group beside the right end of the main title, pointing inward toward the title. Keep every decoration's position, scale, tilt, overlap, attachment, and crop unchanged. Replace the title copy with the current product's copy. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create only the overlay layer on a pure green background at 1290×2796. There is no separate foreground person; do not add one. Preserve an upper-center cluster of two similarly sized rounded-square decoration cards: the left card is nearly upright with a slight counterclockwise tilt, the right card is rotated clockwise and overlaps the lower-right portion of the left card in front, and a smaller accent remains partly visible behind their upper overlap. Preserve the small angled accent group near the right side of the upper-middle title area, pointing inward toward that title position. Include two empty wide rounded tab shapes in their original overlay positions: one crossing the phone's upper-left boundary and extending left, and one crossing the phone's lower-right boundary and reaching the right and bottom edges. Do not include any text, phone, screen content, title lettering, or background artwork. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit reference.png into a professionally refreshed App Store visual, 1290 × 2796 px.\n\n## 1. LAYOUT — STRICTLY PRESERVE\nUse reference.png as the layout template only.\n\nPreserve the original composition, all major element positions, phone count, phone frames, angles, sizes, overlaps, model placement, title areas, card positions and overall visual hierarchy.\n\nDo not create a new layout or move major elements.\n\nRedesign the visual details without changing the recognizable template structure.\n\n## 2. SCREENSHOTS — ABSOLUTE PRIORITY\n**The uploaded screenshots MUST replace the original phone screens. This is mandatory.**\n\n- Phone 1 from the left → screenshot-1.png\n- Phone 2 from the left → screenshot-2.png\n\nBefore placing the new screenshots, completely remove the original screen content from these two phones.\n\nUse the uploaded screenshots as exact image layers. Preserve every interface detail, including text, icons, images, colors, spacing and layout.\n\nDo NOT retain, reuse, reconstruct or reference any original interface content from reference.png inside these two phone screens.\n\nDo NOT generate a similar-looking interface. Do NOT redraw or redesign the screenshots.\n\nFit each screenshot into its corresponding existing screen, preserving its aspect ratio and avoiding distortion.\n\n**Only two uploaded screenshots are provided. Do not invent a third screenshot or create additional app interfaces.**\n\nIf reference.png contains additional phones without corresponding uploaded screenshots, leave those screens unchanged.\n\n## 3. MODEL — CLEAR, NATURAL HUMAN FACE\nReplace the original person with the woman from model.png.\n\nUse model.png as the facial identity reference only.\n\nPreserve her recognizable facial identity. Her face must be sharp, clear, realistic and naturally proportioned.\n\nStrictly maintain:\n- Two normal, clearly visible eyes\n- Natural eye alignment and facial symmetry\n- Realistic nose, lips, jawline and skin texture\n- Clear facial features without blurring or distortion\n- Natural adult head-to-body proportions\n\nNo alien-like faces, deformed features, duplicated facial parts, artificial facial structures, excessive smoothing or uncanny expressions.\n\nRestyle her clothing according to the product: a crisp white oversized T-shirt with a custom graphic print, standing naturally with her hands on her hips.\n\nKeep her approximately within the original person's visual area and scale.\n\n## 4. PRODUCT VISUAL DIRECTION\nUse the current Product document as the sole creative reference.\n\nDerive the palette, typography, graphic language, decorative elements, card styling and model details from the actual product identity.\n\nDo not inherit the old theme, colors, fonts or decorative artwork from reference.png.\n\n## 5. TYPOGRAPHY\nKeep the original text-block positions, approximate sizes and hierarchy, but visibly redesign the typography.\n\nUse distinctive, product-appropriate headline lettering, font weights, spacing and emphasis.\n\nKeep the supplied wording exactly. Do not invent or add copy.\n\nFinal text:\n- PROFESSIONAL PRINT DESIGN\n- FROM CONCEPT TO GARMENT\n\nReplace all original readable headlines and wording with the supplied copy. Do not retain old text.\n\n## 6. DECORATIVE ELEMENTS\nPreserve the general positions, quantity and occupied areas of the original decorative elements, but redesign their actual appearance.\n\nCreate fresh product-related graphic details, shapes, symbols, borders and accents.\n\nRefresh the cards and banners while preserving their original number, positions and arrangement.\n\nDo not mechanically reproduce the old decorative styling.\n\n## 7. BACKGROUND — PURE SOLID COLOR\nCompletely replace the original background with ONE uniform solid color derived from the Product document.\n\nNo gradients, textures, patterns, scenery, photographs or background illustrations.\n\nThe entire background must remain a single flat color.\n\n## 8. FINAL PRIORITIES\nPriority 1: Replace both phone screens with the exact uploaded screenshots.\n\nPriority 2: Preserve the model's facial identity with a clear, realistic and anatomically correct face.\n\nPriority 3: Preserve the original layout and recognizable composition.\n\nPriority 4: Redesign typography, decorations, cards and background according to the Product document.\n\nDo not merely recolor the reference image.\n\nNo invented app UI. No old screenshots inside the two target phones. No modified uploaded screenshots. No deformed faces. No extra copy. No Chinese characters.\n\nOutput: 1290 × 2796 px, portrait.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 24-1/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Modify the reference image only by restoring its foreground layout. Keep two upright portrait phones with no rotation: one large phone in the upper-right, about 52% of the canvas width and fully visible with a narrow right margin, and one similarly sized phone in the lower-left beginning around 62% of the page height and cropped by the bottom edge. Preserve each screen's functional structure: a slim top header, a dominant large media area, a broad lower information area, and stacked action controls; only the upper part of the lower phone's interface remains visible. Keep a left-aligned upper-left title block with a large two-line heading and a smaller two-line subtitle, and a left-aligned lower-right title block with a large three-line heading and a smaller two-line subtitle. There is no standalone person outside the screen and decoration content; do not add one. Preserve four small vertical perforated-frame decoration cards: two stacked along the left side with opposite tilts, one between the phones near the center-right with a slight tilt and a small overlap on the lower phone's upper-right edge, and one at the lower-right edge with an opposite tilt and bottom crop. Replace the title copy with the current product's copy. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create a pure chroma-key green background and include only the overlay decorations from the reference composition. Preserve four small vertical rectangular decoration cards with perforated outer frames: two stacked down the left side in the upper half, each approximately one quarter of the canvas width and tilted in opposite directions; one near the center-right between the two phone locations, slightly tilted and positioned to overlap the upper-right edge of the lower phone location; and one near the lower-right corner, tilted in the opposite direction and cropped by the bottom edge. There is no standalone person overlay; do not add one. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not draw the background design, phones, screens, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit reference.png into a professionally refreshed App Store visual, 1290 × 2796 px.\n\n## 1. LAYOUT — STRICTLY PRESERVE\nUse reference.png as the layout template only.\n\nPreserve the original composition, all major element positions, phone count, phone frames, angles, sizes, overlaps, model placement, title areas, card positions and overall visual hierarchy.\n\nDo not create a new layout or move major elements.\n\nRedesign the visual details without changing the recognizable template structure.\n\n## 2. SCREENSHOTS — ABSOLUTE PRIORITY\n**The uploaded screenshots MUST replace the original phone screens. This is mandatory.**\n\n- Phone 1 from the left → screenshot-1.png\n- Phone 2 from the left → screenshot-2.png\n\nBefore placing the new screenshots, completely remove the original screen content from these two phones.\n\nUse the uploaded screenshots as exact image layers. Preserve every interface detail, including text, icons, images, colors, spacing and layout.\n\nDo NOT retain, reuse, reconstruct or reference any original interface content from reference.png inside these two phone screens.\n\nDo NOT generate a similar-looking interface. Do NOT redraw or redesign the screenshots.\n\nFit each screenshot into its corresponding existing screen, preserving its aspect ratio and avoiding distortion.\n\n**Only two uploaded screenshots are provided. Do not invent a third screenshot or create additional app interfaces.**\n\nIf reference.png contains additional phones without corresponding uploaded screenshots, leave those screens unchanged.\n\n## 3. MODEL — CLEAR, NATURAL HUMAN FACE\nReplace the original person with the woman from model.png.\n\nUse model.png as the facial identity reference only.\n\nPreserve her recognizable facial identity. Her face must be sharp, clear, realistic and naturally proportioned.\n\nStrictly maintain:\n- Two normal, clearly visible eyes\n- Natural eye alignment and facial symmetry\n- Realistic nose, lips, jawline and skin texture\n- Clear facial features without blurring or distortion\n- Natural adult head-to-body proportions\n\nNo alien-like faces, deformed features, duplicated facial parts, artificial facial structures, excessive smoothing or uncanny expressions.\n\nRestyle her clothing according to the product: a crisp white oversized T-shirt with a custom graphic print, standing naturally with her hands on her hips.\n\nKeep her approximately within the original person's visual area and scale.\n\n## 4. PRODUCT VISUAL DIRECTION\nUse the current Product document as the sole creative reference.\n\nDerive the palette, typography, graphic language, decorative elements, card styling and model details from the actual product identity.\n\nDo not inherit the old theme, colors, fonts or decorative artwork from reference.png.\n\n## 5. TYPOGRAPHY\nKeep the original text-block positions, approximate sizes and hierarchy, but visibly redesign the typography.\n\nUse distinctive, product-appropriate headline lettering, font weights, spacing and emphasis.\n\nKeep the supplied wording exactly. Do not invent or add copy.\n\nFinal text:\n- PROFESSIONAL PRINT DESIGN\n- FROM CONCEPT TO GARMENT\n\nReplace all original readable headlines and wording with the supplied copy. Do not retain old text.\n\n## 6. DECORATIVE ELEMENTS\nPreserve the general positions, quantity and occupied areas of the original decorative elements, but redesign their actual appearance.\n\nCreate fresh product-related graphic details, shapes, symbols, borders and accents.\n\nRefresh the cards and banners while preserving their original number, positions and arrangement.\n\nDo not mechanically reproduce the old decorative styling.\n\n## 7. BACKGROUND — PURE SOLID COLOR\nCompletely replace the original background with ONE uniform solid color derived from the Product document.\n\nNo gradients, textures, patterns, scenery, photographs or background illustrations.\n\nThe entire background must remain a single flat color.\n\n## 8. FINAL PRIORITIES\nPriority 1: Replace both phone screens with the exact uploaded screenshots.\n\nPriority 2: Preserve the model's facial identity with a clear, realistic and anatomically correct face.\n\nPriority 3: Preserve the original layout and recognizable composition.\n\nPriority 4: Redesign typography, decorations, cards and background according to the Product document.\n\nDo not merely recolor the reference image.\n\nNo invented app UI. No old screenshots inside the two target phones. No modified uploaded screenshots. No deformed faces. No extra copy. No Chinese characters.\n\nOutput: 1290 × 2796 px, portrait.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 24-1/evidence/page_3.png"
+    }
+  ]
+}

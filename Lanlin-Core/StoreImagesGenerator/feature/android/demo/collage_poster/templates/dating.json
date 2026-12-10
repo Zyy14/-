@@ -1,0 +1,422 @@
+{
+  "id": "dating",
+  "label": "Dating 粉渐变",
+  "toolflow_enabled": true,
+  "preview_images": [
+    {"path": "references/dating/preview/01.jpg", "label": "效果图 1"},
+    {"path": "references/dating/preview/02.jpg", "label": "效果图 2"},
+    {"path": "references/dating/preview/03.jpg", "label": "效果图 3"},
+    {"path": "references/dating/preview/04.jpg", "label": "效果图 4"}
+  ],
+  "steps": [
+    {
+      "id": "portrait",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "index": 0,
+        "distinct_group": "dating"
+      }
+    },
+    {
+      "id": "screen_model1",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "index": 1,
+        "distinct_group": "dating"
+      }
+    },
+    {
+      "id": "screen_model2",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "index": 2,
+        "distinct_group": "dating"
+      }
+    },
+    {
+      "id": "screen_model3",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "index": 3,
+        "distinct_group": "dating"
+      }
+    },
+    {
+      "id": "screen_model4",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "index": 4,
+        "distinct_group": "dating"
+      }
+    },
+    {
+      "id": "raw_shot1",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 0
+      }
+    },
+    {
+      "id": "raw_shot2",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 1
+      }
+    },
+    {
+      "id": "raw_shot3",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 2
+      }
+    },
+    {
+      "id": "raw_shot4",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 3
+      }
+    },
+    {
+      "id": "shot1",
+      "type": "replace_screen_photo",
+      "inputs": [
+        "raw_shot1",
+        "screen_model1"
+      ],
+      "params": {
+        "min_area_frac": 0.05,
+        "safe_top_frac": 0.08,
+        "corner_radius_frac": 0.04
+      }
+    },
+    {
+      "id": "shot2",
+      "type": "replace_screen_photo",
+      "inputs": [
+        "raw_shot2",
+        "screen_model2"
+      ],
+      "params": {
+        "min_area_frac": 0.05,
+        "safe_top_frac": 0.08,
+        "corner_radius_frac": 0.04
+      }
+    },
+    {
+      "id": "shot3",
+      "type": "replace_screen_photo",
+      "inputs": [
+        "raw_shot3",
+        "screen_model3"
+      ],
+      "params": {
+        "min_area_frac": 0.05,
+        "safe_top_frac": 0.08,
+        "corner_radius_frac": 0.04
+      }
+    },
+    {
+      "id": "shot4",
+      "type": "replace_screen_photo",
+      "inputs": [
+        "raw_shot4",
+        "screen_model4"
+      ],
+      "params": {
+        "min_area_frac": 0.05,
+        "safe_top_frac": 0.08,
+        "corner_radius_frac": 0.04
+      }
+    },
+    {
+      "id": "mk",
+      "type": "load_asset",
+      "params": {
+        "path": "phones/iphone_flat.png"
+      }
+    },
+    {
+      "id": "theme",
+      "type": "analyze_theme",
+      "inputs": [
+        "shot1",
+        "shot2",
+        "shot3",
+        "shot4"
+      ],
+      "params": {
+        "color_saturation": "high"
+      }
+    },
+    {
+      "id": "bg_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "portrait_bg",
+        "framing": "人物为画面主体，居中偏上，头顶留出干净上边距，占据画面中上部",
+        "pose": "阳光大笑、露齿灿笑，自信温暖、阳光向上的神态，姿态自然，可与场景互动",
+        "scene": "请依据App的主题与截图氛围，自行构思一个贴合的生活化场景，保持输入的同一位成年女性为唯一视觉主角，让她自然置身其中并与主题呼应（如正能量、成就、温暖日常等）；不得改为男性或多人群像，场景真实、有呼吸感，避免空洞纯色背景",
+        "relight": "依据App截图与描述的整体调性对人物与场景统一打光，光线明亮柔和、通透干净",
+        "gradient": "画面下方向高饱和主题主色 {primary_color} 与强调色 {accent_color} 自然过渡收束，允许留白平衡但不得使用低饱和莫兰迪色",
+        "whitespace": "顶部与底部留出干净区域，为后续叠手机与标题预留空间",
+        "style": "",
+        "exclude": "画面不含任何文字、UI控件与水印"
+      }
+    },
+    {
+      "id": "bg",
+      "type": "ai_image",
+      "inputs": [
+        "bg_prompt",
+        "portrait",
+        "shot1"
+      ],
+      "params": {
+        "size": "canvas"
+      }
+    },
+    {
+      "id": "hero",
+      "type": "place_phone",
+      "inputs": [
+        "bg",
+        "shot1",
+        "mk"
+      ],
+      "params": {
+        "mode": "ai",
+        "backend": "gemini",
+        "scale": 0.429,
+        "anchor": "bottom-left",
+        "rotate": -8.0,
+        "offset_x": 0.5
+      }
+    },
+    {
+      "id": "hero_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decorate",
+        "slogan_index": 0,
+        "instruction": "在上方留白处加一句标题文案；标题字体必须使用粗体、圆润、友好的展示无衬线字形，笔画完整实心、端点圆滑，避免纤细、窄体、尖锐或书法字体；在标题旁或左上角画一个主题母题小图标；在手机四周点缀少量与主题相关的小装饰（光点、飘浮小图形），疏密克制、不喧宾夺主，配色与气质与背景人物、场景自然呼应，像从氛围里自然生长出来而非硬贴。"
+      }
+    },
+    {
+      "id": "heroF",
+      "type": "ai_image",
+      "inputs": [
+        "hero_prompt",
+        "hero"
+      ]
+    },
+    {
+      "id": "sc_bg_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "clean_bg",
+        "prompt_hint": "以高饱和主题主色 {primary_color} 与强调色 {accent_color} 做一张干净的竖版渐变背景，允许浅色留白平衡，但色彩不得退成低饱和莫兰迪色；由浅到深自然过渡，顶部与底部留出大片干净留白，高级简约，不含任何人物、文字、UI控件与水印"
+      }
+    },
+    {
+      "id": "sc_bg",
+      "type": "ai_image",
+      "inputs": [
+        "sc_bg_prompt",
+        "shot2"
+      ],
+      "params": {
+        "size": "canvas"
+      }
+    },
+    {
+      "id": "sc2g",
+      "type": "resolve_layout",
+      "inputs": [
+        "shot2"
+      ],
+      "params": {
+        "layout_id": "centered_top_bleed"
+      }
+    },
+    {
+      "id": "sc2p",
+      "type": "place_phone",
+      "inputs": [
+        "sc_bg",
+        "shot2",
+        "sc2g"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "sc2",
+      "type": "gen_title",
+      "inputs": [
+        "sc2p",
+        "sc2g",
+        "theme"
+      ],
+      "params": {
+        "engine": "ai_artword",
+        "style_id": "chat_bubble_gradient",
+        "text_style_id": "big_first",
+        "slogan_index": 1
+      }
+    },
+    {
+      "id": "sc2_decor_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decorate_only"
+      }
+    },
+    {
+      "id": "sc2F",
+      "type": "ai_image",
+      "inputs": [
+        "sc2_decor_prompt",
+        "sc2"
+      ]
+    },
+    {
+      "id": "sc3g",
+      "type": "resolve_layout",
+      "inputs": [
+        "shot3"
+      ],
+      "params": {
+        "layout_id": "centered_top_bleed"
+      }
+    },
+    {
+      "id": "sc3p",
+      "type": "place_phone",
+      "inputs": [
+        "sc_bg",
+        "shot3",
+        "sc3g"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "sc3",
+      "type": "gen_title",
+      "inputs": [
+        "sc3p",
+        "sc3g",
+        "theme"
+      ],
+      "params": {
+        "engine": "ai_artword",
+        "style_id": "chat_bubble_gradient",
+        "text_style_id": "big_first",
+        "slogan_index": 2
+      }
+    },
+    {
+      "id": "sc3_decor_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decorate_only"
+      }
+    },
+    {
+      "id": "sc3F",
+      "type": "ai_image",
+      "inputs": [
+        "sc3_decor_prompt",
+        "sc3"
+      ]
+    },
+    {
+      "id": "sc4g",
+      "type": "resolve_layout",
+      "inputs": [
+        "shot4"
+      ],
+      "params": {
+        "layout_id": "centered_top_bleed"
+      }
+    },
+    {
+      "id": "sc4p",
+      "type": "place_phone",
+      "inputs": [
+        "sc_bg",
+        "shot4",
+        "sc4g"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "sc4",
+      "type": "gen_title",
+      "inputs": [
+        "sc4p",
+        "sc4g",
+        "theme"
+      ],
+      "params": {
+        "engine": "ai_artword",
+        "style_id": "chat_bubble_gradient",
+        "text_style_id": "big_first",
+        "slogan_index": 3
+      }
+    },
+    {
+      "id": "sc4_decor_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decorate_only"
+      }
+    },
+    {
+      "id": "sc4F",
+      "type": "ai_image",
+      "inputs": [
+        "sc4_decor_prompt",
+        "sc4"
+      ]
+    }
+  ],
+  "outputs": [
+    "heroF",
+    "sc2F",
+    "sc3F",
+    "sc4F"
+  ]
+}

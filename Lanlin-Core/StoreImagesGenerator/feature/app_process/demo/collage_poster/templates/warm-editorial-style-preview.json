@@ -1,0 +1,318 @@
+{
+  "id": "warm-editorial-style-preview",
+  "label": "Warm Editorial Quick Preview",
+  "tiles": 4,
+  "sample_project": {
+    "project_name": "Sample App",
+    "app_desc": "A visual mobile app that helps people discover, create, organize, and share useful content.",
+    "slogan": "Discover your next favorite feature",
+    "slogans": [
+      "A BETTER WAY TO EXPLORE",
+      "SEE WHAT YOU CAN DO",
+      "TURN IDEAS INTO RESULTS",
+      "ENJOY THE FINISHED EXPERIENCE"
+    ],
+    "screenshots": [
+      "screenshots/sontir_1.png",
+      "screenshots/sontir_2.png",
+      "screenshots/sontir_3.png",
+      "screenshots/sontir_4.png"
+    ],
+    "canvas": {
+      "w": 1290,
+      "h": 2796,
+      "tiles": 4
+    }
+  },
+  "steps": [
+    {
+      "id": "shot0",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 0
+      }
+    },
+    {
+      "id": "shot1",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 1
+      }
+    },
+    {
+      "id": "shot2",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 2
+      }
+    },
+    {
+      "id": "shot3",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 3
+      }
+    },
+    {
+      "id": "hero_style_reference",
+      "type": "load_asset",
+      "params": {
+        "path": "references/warm-editorial-style/02-hero-style-reference.png"
+      }
+    },
+    {
+      "id": "hero_composition_guide",
+      "type": "load_asset",
+      "params": {
+        "path": "references/warm-editorial-style/05-hero-greenscreen-composition-guide.png"
+      }
+    },
+    {
+      "id": "hero_title_style_reference",
+      "type": "load_asset",
+      "params": {
+        "path": "references/warm-editorial-style/04-hero-title-style-reference.png"
+      }
+    },
+    {
+      "id": "theme",
+      "type": "analyze_theme",
+      "inputs": [
+        "shot0",
+        "shot1",
+        "shot2",
+        "shot3"
+      ],
+      "params": {
+        "derive": {
+          "background_style": "Flat, low-material continuous App Store background language derived from the actual app.",
+          "hero_scene": "A phone-free scene that clearly explains the app's subject, value, and use context.",
+          "hero_collage_style": "A left-weighted editorial collage of organic image cutouts around a title-safe area.",
+          "feature_evidence": "The actual app capability, input, object, or result relationship most worth highlighting from the screenshots.",
+          "decoration_style": "Sparse, restrained transition marks and icon language that supports the app's feature story.",
+          "hero_story_scenes": "Four distinct, complementary theme scenes that together explain the app content. The large upper-left scene is a real human model in the app's use context; the other three scenes must not repeat that model or become portrait shots.",
+          "hero_art_direction": "Concrete art direction for the phone-free first tile: explain how the four required photographic theme windows should collectively introduce the app, their visual hierarchy, and the title-safe space."
+        }
+      }
+    },
+    {
+      "id": "bg_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "clean_bg",
+        "prompt_hint": "One continuous four-panel App Store screenshot background across the full horizontal canvas. Use a light base and broad, soft organic support shapes which flow seamlessly across all four panels, with no seams or dividers. Flat, understated material only: {background_style}. Use {primary_color} and {accent_color}. No people, phones, UI, or text."
+      }
+    },
+    {
+      "id": "bg",
+      "type": "ai_image",
+      "inputs": [
+        "bg_prompt",
+        "hero_style_reference"
+      ],
+      "params": {
+        "size": "canvas",
+        "backend": "gemini",
+        "temperature": 0.2
+      }
+    },
+    {
+      "id": "hero_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "title_decor_layer",
+        "slogan_index": 0,
+        "title_location": "位置 guide 中央的白色标题留白区",
+        "title_size_frac": 0.055,
+        "instruction": "The supplied composition guide is a strict geometry map. Replace exactly its four orange circular areas with four distinct photographic theme scenes; preserve their exact position, size, circular crop, and partial off-canvas cropping. The guide's hot-pink outlines are geometry only: never reproduce its orange, pink, or white colors. The large upper-left circle must feature one appealing, natural real human model in a clear app-relevant activity or environment; make this person the emotional entry point for the app, but do not show a phone, UI, or screenshot. The other three circles must show complementary app-relevant scenes, objects, inputs, or outcomes and must not repeat that model or become portrait shots. Generate the complete hero collage, including the supplied title, in this one LLM image; do not assemble or rely on later photo composition. Only create artwork for the first vertical tile. Follow this per-tile art direction: {hero_art_direction}. The four guide circles must together explain the app through {hero_story_scenes}. Give each photo window a thin dark outline and restrained shadow. Use the supplied title-style reference only for typography: set the supplied slogan in the theme title color, heavy rounded upright sans-serif, clean and readable, no italic, outline, shadow, capsule, panel, or secondary words. Keep the title wholly inside the guide's central white title-safe gap, arranged in no more than four compact lines. Decorate the remaining blank regions with 10 to 14 clearly visible but small, separated, theme-linked motifs, sparkles, organic doodles, or graphic traces; distribute them around multiple empty areas, with a little visual rhythm near the title and circle edges. They must remain subordinate to the title and photo windows and must never form a large filled shape, colored block, color field, panel, or background. This is a chroma-key foreground layer: every pixel outside the four circles, title, and decorations must be a flat, fully opaque pure green RGB(0,255,0) background, with no gradients, shadows, texture, or white regions, so it can be cleanly removed after generation. No extra photo window, poster background, cards, phone, app UI, screenshot fragments, or generated words."
+      }
+    },
+    {
+      "id": "hero_layer",
+      "type": "gen_layer",
+      "inputs": [
+        "hero_prompt",
+        "hero_composition_guide",
+        "hero_style_reference",
+        "hero_title_style_reference"
+      ],
+      "params": {
+        "out_size": [
+          1290,
+          2796
+        ],
+        "size": "1456x3152",
+        "backend": "gemini",
+        "temperature": 0.2,
+        "contain_anchor": "top",
+        "layer_scope": {
+          "kind": "tile",
+          "tile": 0
+        },
+        "keep_debug_layers": true,
+        "quality_gate": {
+          "references": [
+            "hero_composition_guide",
+            "hero_style_reference",
+            "hero_title_style_reference"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wide_hero",
+      "type": "overlay_layer",
+      "inputs": [
+        "bg",
+        "hero_layer"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "geom1",
+      "type": "resolve_layout",
+      "inputs": [
+        "shot0"
+      ],
+      "params": {
+        "layout_id": "centered_top_bleed",
+        "tile": 1
+      }
+    },
+    {
+      "id": "phone1",
+      "type": "place_phone",
+      "inputs": [
+        "wide_hero",
+        "shot0",
+        "geom1"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "geom2",
+      "type": "resolve_layout",
+      "inputs": [
+        "shot1"
+      ],
+      "params": {
+        "layout_id": "centered_top_bleed",
+        "tile": 2
+      }
+    },
+    {
+      "id": "phone2",
+      "type": "place_phone",
+      "inputs": [
+        "phone1",
+        "shot1",
+        "geom2"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "geom3",
+      "type": "resolve_layout",
+      "inputs": [
+        "shot2"
+      ],
+      "params": {
+        "layout_id": "centered_top_bleed",
+        "tile": 3
+      }
+    },
+    {
+      "id": "phone3",
+      "type": "place_phone",
+      "inputs": [
+        "phone2",
+        "shot2",
+        "geom3"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "title1",
+      "type": "gen_title",
+      "inputs": [
+        "phone3",
+        "geom1",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "block_caps",
+        "slogan_index": 1
+      }
+    },
+    {
+      "id": "title2",
+      "type": "gen_title",
+      "inputs": [
+        "title1",
+        "geom2",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "block_caps",
+        "slogan_index": 2
+      }
+    },
+    {
+      "id": "title3",
+      "type": "gen_title",
+      "inputs": [
+        "title2",
+        "geom3",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "block_caps",
+        "slogan_index": 3
+      }
+    },
+    {
+      "id": "tiles",
+      "type": "slice_tiles",
+      "inputs": [
+        "title3"
+      ]
+    }
+  ],
+  "outputs": [
+    "tiles"
+  ],
+  "debug_outputs": [
+    "bg",
+    "hero_layer",
+    "wide_hero",
+    "phone1",
+    "phone2",
+    "phone3",
+    "title3"
+  ]
+}

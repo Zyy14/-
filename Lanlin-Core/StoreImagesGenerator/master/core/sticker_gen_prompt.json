@@ -1,0 +1,12 @@
+{
+  "base": "A single, isolated {subject}, drawn as {style}. It is rendered as ONE self-contained motif (a concrete object, or an abstract / emotional idea given a single clear visual form), centered and filling about 70% of the frame. IMPORTANT: place the motif against a PERFECTLY UNIFORM, FLAT, PURE CHROMA-KEY GREEN background (solid bright green, hex #00B140 / RGB 0,177,64), evenly lit edge to edge, NO gradient, NO shadow on the background, NO green color spill or reflection on the motif itself. The motif must NOT contain any green color. Crisp razor-sharp edges around the motif for clean cut-out. No text, no letters, no extra props, only the single {subject}.",
+  "subjects": {
+    "lipstick": "a glossy lipstick / lip color bullet",
+    "coffee": "a cute coffee cup with a little steam",
+    "cloud": "a soft puffy cloud with a couple of raindrops",
+    "note": "a small note / diary paper card",
+    "hanger": "a clothing hanger",
+    "heart": "a glossy plump heart",
+    "star": "a glossy sparkle star"
+  }
+}

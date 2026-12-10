@@ -1,0 +1,20 @@
+{
+  "id": "seed_e9653aa760b0ab03",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo for PeachPop, featuring a stylized peach rendered in a soft 3D style. The peach should have a smooth, slightly glossy texture, transitioning from a warm yellow-orange at the top to a rich reddish-orange at the bottom. Include a small, vibrant green leaf and a dark brown stem at the top. The background should be a vibrant gradient from bright pink to a lighter, almost lavender pink, with a subtle white glow in the bottom left corner. Scatter four small, white, four-pointed star-like sparkles in the background to add a touch of whimsy and shine. The composition should be cheerful, playful, and energetic. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 9
+  },
+  "created_at": "2026-09-10T11:43:48.277582+00:00",
+  "updated_at": "2026-09-10T11:43:48.277582+00:00"
+}

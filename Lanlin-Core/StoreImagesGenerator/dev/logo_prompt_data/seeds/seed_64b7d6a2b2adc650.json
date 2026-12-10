@@ -1,0 +1,20 @@
+{
+  "id": "seed_64b7d6a2b2adc650",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character with long, flowing blonde hair, wearing an elegant off-the-shoulder lavender dress. She has delicate blue gemstone jewelry: a ring, earrings, and a necklace. The character is framed within a glowing circular border, set against a vibrant radial gradient background transitioning from fuchsia to warm orange, with subtle starbursts and glowing accents. The overall style is a luminous gradient glow, emphasizing beauty, elegance, and femininity. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 59
+  },
+  "created_at": "2026-09-10T11:43:47.536824+00:00",
+  "updated_at": "2026-09-10T11:43:47.536824+00:00"
+}

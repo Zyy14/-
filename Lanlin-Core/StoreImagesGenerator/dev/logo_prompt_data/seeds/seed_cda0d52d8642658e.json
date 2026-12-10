@@ -1,0 +1,20 @@
+{
+  "id": "seed_cda0d52d8642658e",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo for a brand, featuring a stylized female character. The character is a dark silhouette with a vibrant, multi-colored neon glow outlining her form, transitioning from warm oranges and reds on the right to cooler blues and purples on the left. She has long, flowing hair and is depicted in a three-quarter profile, looking downwards with an elegant and confident pose. The background is a smooth gradient from deep blue to purple and magenta, creating a dynamic and energetic mood. The overall design should evoke a sense of modern elegance, allure, and vibrant femininity, suitable for a fashion or beauty app. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 13
+  },
+  "created_at": "2026-09-10T11:43:47.523608+00:00",
+  "updated_at": "2026-09-10T11:43:47.523608+00:00"
+}

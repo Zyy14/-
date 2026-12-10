@@ -1,0 +1,20 @@
+{
+  "id": "seed_c9dc1601ea88c696",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Firo', featuring stylized, bold, and rounded lowercase typography. The letters should have flame-like extensions and accents, with the 'F' having a prominent upward-sweeping flame and the dot of the 'i' being a small flame. The wordmark should have a vibrant gradient fill from light pink/white to purple, with yellow/orange highlights, and be outlined with a thick, contrasting border. Include two small, four-pointed starbursts above the 'F'. The background should be a smooth gradient from warm yellow/orange on the top-left to cool pink/purple on the bottom-right, with a subtle halftone dot pattern. The composition should be dynamic, with the wordmark slightly angled upwards. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 11
+  },
+  "created_at": "2026-09-10T11:43:46.727417+00:00",
+  "updated_at": "2026-09-10T11:43:46.727417+00:00"
+}

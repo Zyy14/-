@@ -1,0 +1,122 @@
+{
+  "batch_id": "batch_da8c22a0bf51467ba514035010af9628",
+  "theme": "beauty",
+  "version": 3,
+  "analysis_id": null,
+  "seed_ids": [],
+  "dimensions": [
+    {
+      "id": "style_direction",
+      "name_zh": "总体艺术风格",
+      "options": [
+        {
+          "id": "opt-c41eab87",
+          "name_zh": "备选 1",
+          "prompt_fragment": "Glossy 3D Stylized CGI Mascot",
+          "enabled": true,
+          "sources": [
+            "manual_edit"
+          ]
+        }
+      ],
+      "sources": [
+        "published"
+      ]
+    },
+    {
+      "id": "text_effect",
+      "name_zh": "文字效果",
+      "prompt_fragment": "glossy gradient fill on letters, candy-like sheen, subtle highlight reflections",
+      "observation_zh": "",
+      "sources": [
+        "imported"
+      ],
+      "options": [
+        {
+          "id": "text_effect-default",
+          "name_zh": "原始表达",
+          "prompt_fragment": "glossy gradient fill on letters, candy-like sheen, subtle highlight reflections",
+          "enabled": true,
+          "sources": [
+            "imported"
+          ]
+        },
+        {
+          "id": "outline_stroke",
+          "name_zh": "描边勾勒",
+          "prompt_fragment": "thick colored outline stroke around letters, white inner fill, sticker-like definition",
+          "enabled": true,
+          "sources": [
+            "manual_edit"
+          ]
+        },
+        {
+          "id": "shadow_depth",
+          "name_zh": "阴影立体",
+          "prompt_fragment": "prominent drop shadow creating dimensional depth, layered shadow effect",
+          "enabled": true,
+          "sources": [
+            "manual_edit"
+          ]
+        },
+        {
+          "id": "metallic_shine",
+          "name_zh": "金属光泽",
+          "prompt_fragment": "metallic sheen on letter surfaces, reflective chrome or gold finish",
+          "enabled": true,
+          "sources": [
+            "manual_edit"
+          ]
+        },
+        {
+          "id": "glossy_gradient",
+          "name_zh": "光泽渐变",
+          "prompt_fragment": "glossy gradient fill on letters, candy-like sheen, subtle highlight reflections",
+          "enabled": true,
+          "sources": [
+            "manual_edit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "figure_style",
+      "name_zh": "人物风格",
+      "prompt_fragment": "anime-style portrait, large expressive eyes, stylized hair, soft shading",
+      "observation_zh": "",
+      "sources": [
+        "imported"
+      ],
+      "options": [
+        {
+          "id": "figure_style-default",
+          "name_zh": "原始表达",
+          "prompt_fragment": "anime-style portrait, large expressive eyes, stylized hair, soft shading",
+          "enabled": true,
+          "sources": [
+            "imported"
+          ]
+        },
+        {
+          "id": "silhouette_elegant",
+          "name_zh": "剪影优雅",
+          "prompt_fragment": "elegant silhouette figure, clean outline, minimal detail, sophisticated shape",
+          "enabled": true,
+          "sources": [
+            "manual_edit"
+          ]
+        },
+        {
+          "id": "anime_portrait",
+          "name_zh": "动漫肖像",
+          "prompt_fragment": "anime-style portrait, large expressive eyes, stylized hair, soft shading",
+          "enabled": true,
+          "sources": [
+            "manual_edit"
+          ]
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-09-17T10:28:34.666807+00:00"
+}

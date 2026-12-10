@@ -1,0 +1,191 @@
+"""slogan.py 纯函数单测：校验 / 首词 / 反馈拼装 / 动词台账。不触发真实 LLM。"""
+import json
+
+import pytest
+
+from core.feishu_import import slogan
+
+
+# ── validate_slogans ────────────────────────────────────────────────────────
+def _ok_slogan():
+    """构造一条满足 词数==3 且 字符数==16 的合规 slogan。"""
+    # "Capture daily moments" → 3 词，21 字符，不合字符数；逐个调到 16。
+    s = "Frame your stories"  # 3 词
+    # 调整到恰好 TARGET_CHARS 字符
+    assert len(s.split()) == slogan.WORDS_PER_SLOGAN
+    return s
+
+
+def test_validate_all_pass():
+    # 3 词、16 字符、首词不在禁用表
+    s = "Frame calm focus"  # 3 词
+    assert len(s) == 16 and len(s.split()) == 3
+    assert slogan.validate_slogans([s]) == []
+
+
+def test_validate_word_count_violation():
+    v = slogan.validate_slogans(["Only two words here now"])  # 5 词
+    assert any("单词" in x for x in v)
+
+
+def test_validate_char_count_violation():
+    # 3 词但字符数不是 16
+    s = "Go far now"  # 3 词，10 字符
+    assert len(s.split()) == 3 and len(s) != slogan.TARGET_CHARS
+    v = slogan.validate_slogans([s])
+    assert any("字符" in x for x in v)
+
+
+def test_validate_banned_first_word_from_global():
+    # 首词命中全局封杀表 BANNED_WORDS（"save"）
+    s = "Save your photos"  # 3 词
+    v = slogan.validate_slogans([s])
+    assert any("禁用" in x for x in v)
+
+
+def test_validate_banned_first_word_from_history():
+    # 首词命中历史台账注入的禁用词
+    s = "Frame calm focus"
+    v = slogan.validate_slogans([s], banned_first_words={"frame"})
+    assert any("禁用" in x for x in v)
+
+
+def test_validate_char_skipped_when_target_none(monkeypatch):
+    monkeypatch.setattr(slogan, "TARGET_CHARS", None)
+    s = "Discover quiet mornings"  # 3 词，任意字符数
+    v = slogan.validate_slogans([s])
+    # 不应有字符违规
+    assert not any("字符" in x for x in v)
+
+
+# ── first_verb ───────────────────────────────────────────────────────────────
+def test_first_verb_normalizes():
+    assert slogan.first_verb("Capture, the moment") == "capture"
+    assert slogan.first_verb("  Frame your day ") == "frame"
+    assert slogan.first_verb("") == ""
+    assert slogan.first_verb("   ") == ""
+
+
+# ── build_retry_feedback ─────────────────────────────────────────────────────
+def test_build_retry_feedback_joins():
+    fb = slogan.build_retry_feedback(["第2条17字符需16", "第3条用了 Save"])
+    assert "第2条17字符需16" in fb
+    assert "第3条用了 Save" in fb
+
+
+def test_build_retry_feedback_empty():
+    assert slogan.build_retry_feedback([]) == ""
+    assert slogan.build_retry_feedback(None) == ""
+
+
+# ── 动词台账读写 ──────────────────────────────────────────────────────────────
+def test_ledger_roundtrip(tmp_path, monkeypatch):
+    ledger = tmp_path / "_state" / "used_verbs.json"
+    monkeypatch.setattr(slogan, "VERBS_LEDGER", ledger)
+    # 起始为空（目录尚不存在）
+    assert slogan.load_used_verbs() == set()
+    slogan.append_used_verbs(["Frame", "capture"])
+    assert ledger.exists()
+    assert slogan.load_used_verbs() == {"frame", "capture"}
+    # 追加去重
+    slogan.append_used_verbs(["frame", "Discover"])
+    assert slogan.load_used_verbs() == {"frame", "capture", "discover"}
+
+
+def test_ledger_corrupt_falls_back(tmp_path, monkeypatch):
+    ledger = tmp_path / "used_verbs.json"
+    ledger.write_text("{ not valid json", encoding="utf-8")
+    monkeypatch.setattr(slogan, "VERBS_LEDGER", ledger)
+    assert slogan.load_used_verbs() == set()
+
+
+def test_ledger_wrong_type_falls_back(tmp_path, monkeypatch):
+    ledger = tmp_path / "used_verbs.json"
+    ledger.write_text(json.dumps({"a": 1}), encoding="utf-8")
+    monkeypatch.setattr(slogan, "VERBS_LEDGER", ledger)
+    assert slogan.load_used_verbs() == set()
+
+
+def test_append_empty_noop(tmp_path, monkeypatch):
+    ledger = tmp_path / "_state" / "used_verbs.json"
+    monkeypatch.setattr(slogan, "VERBS_LEDGER", ledger)
+    slogan.append_used_verbs([])
+    slogan.append_used_verbs(["", "  "])
+    assert not ledger.exists()
+
+
+# ── build_prompt（纯字符串组装，不调 LLM）───────────────────────────────────
+def test_build_prompt_contains_rules():
+    p = slogan.build_prompt("A focus timer app", 4, banned_first_words={"frame"})
+    assert "4" in p
+    assert str(slogan.WORDS_PER_SLOGAN) in p
+    assert "frame" in p  # 历史禁用词注入
+    # 叙事节奏：N=4 → 前2后2
+    assert "前 2 条" in p and "后 2 条" in p
+
+
+def test_build_prompt_odd_split():
+    p = slogan.build_prompt("desc", 5)
+    # N=5 → 前2后3
+    assert "前 2 条" in p and "后 3 条" in p
+
+
+# ── generate 容错（无真实 LLM）────────────────────────────────────────────────
+def test_generate_no_client_returns_placeholder(monkeypatch, tmp_path):
+    monkeypatch.setattr(slogan, "VERBS_LEDGER", tmp_path / "v.json")
+
+    import config
+    monkeypatch.setattr(config, "get_client", lambda: None)
+    out = slogan.generate("desc", [b"\x89PNG"], 4)
+    assert isinstance(out, list) and len(out) == 4
+    assert all(isinstance(x, str) for x in out)
+
+
+def test_generate_zero_n():
+    assert slogan.generate("desc", [], 0) == []
+
+
+def test_generate_client_exception_returns_placeholder(monkeypatch, tmp_path):
+    monkeypatch.setattr(slogan, "VERBS_LEDGER", tmp_path / "v.json")
+
+    import config
+
+    def _boom():
+        raise RuntimeError("no creds")
+
+    monkeypatch.setattr(config, "get_client", _boom)
+    out = slogan.generate("desc", [b"img"], 3)
+    assert out == ["", "", ""]
+
+
+def test_generate_retry_then_best_and_ledger(monkeypatch, tmp_path):
+    """模拟 LLM 始终返回不达标结果：重试耗尽取最接近一版，首动词落台账。"""
+    ledger = tmp_path / "_state" / "used_verbs.json"
+    monkeypatch.setattr(slogan, "VERBS_LEDGER", ledger)
+
+    import config
+
+    class _FakeResp:
+        def __init__(self, text):
+            self.text = text
+
+    calls = {"n": 0}
+
+    class _FakeModels:
+        def generate_content(self, **kw):
+            calls["n"] += 1
+            # 始终返回 3 词但字符数不对的 slogans（字符校验恒违规）
+            return _FakeResp(json.dumps(["Go far now", "Run real fast", "Aim very high"]))
+
+    class _FakeClient:
+        models = _FakeModels()
+
+    monkeypatch.setattr(config, "get_client", lambda: _FakeClient())
+
+    out = slogan.generate("desc", [b"a", b"b", b"c"], 3)
+    assert isinstance(out, list) and len(out) == 3
+    # 重试到上限
+    assert calls["n"] == slogan.MAX_RETRIES
+    # 首动词落入台账（go/run/aim 之类）
+    used = slogan.load_used_verbs()
+    assert "go" in used

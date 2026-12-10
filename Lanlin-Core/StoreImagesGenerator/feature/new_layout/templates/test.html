@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>单张出图测试</title>
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}" />
+  <style>
+    :root {
+      --bg: #0f1117; --panel: #1a1d27; --panel2: #232735; --line: #2e3344;
+      --text: #e6e8ef; --muted: #9aa0b4; --accent: #6c8cff; --accent2: #4b6bff;
+      --danger: #ff5d6c; --ok: #35c98a; --radius: 10px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Microsoft YaHei", sans-serif; font-size: 14px; line-height: 1.5;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 24px; border-bottom: 1px solid var(--line); background: var(--panel);
+    }
+    .topbar h1 { font-size: 18px; margin: 0; }
+    .topbar .sub { color: var(--muted); font-size: 12px; margin: 2px 0 0; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 24px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 20px; margin-bottom: 20px;
+    }
+    .card h2 { font-size: 15px; margin: 0 0 12px; }
+    .row { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; color: var(--muted); font-size: 12px; margin-bottom: 4px; }
+    .field code { color: var(--text); background: var(--panel2); padding: 2px 6px; border-radius: 4px; }
+    select {
+      background: var(--panel2); color: var(--text); border: 1px solid var(--line);
+      border-radius: 8px; padding: 8px 10px; font-size: 14px; min-width: 220px;
+    }
+    button {
+      background: var(--accent2); color: #fff; border: none; border-radius: 8px;
+      padding: 10px 18px; font-size: 14px; cursor: pointer;
+    }
+    button:disabled { opacity: .5; cursor: not-allowed; }
+    .thumb { max-width: 220px; border-radius: 8px; border: 1px solid var(--line); }
+    .result img { max-width: 100%; border-radius: 8px; border: 1px solid var(--line); }
+    .status { font-size: 13px; margin: 8px 0; }
+    .status.err { color: var(--danger); }
+    .status.ok { color: var(--ok); }
+    pre {
+      background: var(--panel2); border: 1px solid var(--line); border-radius: 8px;
+      padding: 12px; overflow: auto; font-size: 12px; color: var(--muted);
+      white-space: pre-wrap; word-break: break-word;
+    }
+    .muted { color: var(--muted); }
+    table.params { width: 100%; border-collapse: collapse; font-size: 13px; }
+    table.params th, table.params td {
+      text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    table.params th { color: var(--muted); font-weight: 500; font-size: 12px; }
+    table.params td.pk { color: var(--muted); white-space: nowrap; width: 96px; }
+    table.params td.pv { color: var(--text); word-break: break-word; }
+    table.params td.ps { white-space: nowrap; font-size: 12px; }
+    table.params tr:last-child td { border-bottom: none; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div>
+      <h1>单张出图测试</h1>
+      <p class="sub">写死素材，一键出一张图看效果 · <a href="/">返回首页</a></p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="card">
+      <h2>写死输入</h2>
+      <div class="row">
+        <div>
+          {% if screenshot_exists %}
+          <img class="thumb" src="/test_screenshot?t={{ range(1, 99999) | random }}" alt="测试截图" />
+          {% else %}
+          <p class="status err">截图不存在：<code>{{ screenshot_path }}</code></p>
+          {% endif %}
+        </div>
+        <div>
+          <div class="field">
+            <label>标题 title</label>
+            <code>{{ title }}</code>
+          </div>
+          <div class="field">
+            <label>截图路径</label>
+            <span class="muted">{{ screenshot_path }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>随机抽取来源</h2>
+      <p class="muted" style="margin-top:0;">同批量生成：每次点生成，下列维度各从池子里随机抽一个（单张、AI 背景）。命中值在生成后显示。</p>
+      <table class="params">
+        <thead>
+          <tr><th>维度</th><th>池子大小</th><th>候选（前几个）</th></tr>
+        </thead>
+        <tbody>
+          {% for p in pools %}
+          <tr>
+            <td class="pk">{{ p.label }}</td>
+            <td class="pv">{{ p.count }}</td>
+            <td class="ps muted">{{ p.sample }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card" id="picked-card" style="display:none;">
+      <h2>本次命中的随机参数</h2>
+      <table class="params">
+        <tbody id="picked-body"></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>模型（可选）</h2>
+      <div class="field">
+        <label>模型</label>
+        <select id="model">
+          {% for m in models %}
+          <option value="{{ m.id }}" {% if m.id == default_model %}selected{% endif %}>{{ m.label or m.id }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="field">
+        <label>人像策略级别 grade</label>
+        <select id="grade"></select>
+      </div>
+      <div class="field">
+        <label>
+          <input type="checkbox" id="breakout" />
+          突破式内嵌（半身冲出框顶）
+        </label>
+        <label style="margin-left:16px;">
+          <input type="checkbox" id="breakout_local" checked />
+          用本地图（跳过生图，只看版式）
+        </label>
+      </div>
+      <button id="gen-btn" {% if not screenshot_exists %}disabled{% endif %}>生成一张</button>
+      <p class="status" id="status"></p>
+    </div>
+
+    <div class="card result" id="result-card" style="display:none;">
+      <h2>结果</h2>
+      <div id="result"></div>
+      <details style="margin-top:12px;">
+        <summary class="muted" style="cursor:pointer;">查看 prompt / 原始返回</summary>
+        <pre id="raw"></pre>
+      </details>
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById('gen-btn');
+    const statusEl = document.getElementById('status');
+    const resultCard = document.getElementById('result-card');
+    const resultEl = document.getElementById('result');
+    const rawEl = document.getElementById('raw');
+    const pickedCard = document.getElementById('picked-card');
+    const pickedBody = document.getElementById('picked-body');
+
+    const PICKED_LABELS = {
+      layout_id: '布局 layout',
+      text_style_id: '文字样式 text_style',
+      font_id: '字体 font',
+      bg_prompt_id: '背景池 bg_prompt',
+    };
+
+    function setStatus(text, cls) {
+      statusEl.textContent = text;
+      statusEl.className = 'status' + (cls ? ' ' + cls : '');
+    }
+
+    // 拉取人像策略级别池填充下拉，缺省选 8 级（现状）。失败则给一个 8 级兜底项。
+    async function loadGrades() {
+      const sel = document.getElementById('grade');
+      let items = [];
+      try {
+        const r = await fetch('/api/grades');
+        const data = await r.json();
+        items = data.grades || [];
+      } catch {
+        items = [{ id: '8', label: '8级 — 每页外放（现状）' }];
+      }
+      sel.innerHTML = items
+        .map((it) => `<option value="${it.id}"${it.id === '8' ? ' selected' : ''}>${it.label}</option>`)
+        .join('');
+    }
+    loadGrades();
+
+    function renderPicked(picked) {
+      if (!picked) { pickedCard.style.display = 'none'; return; }
+      const rows = Object.keys(PICKED_LABELS).map((k) => {
+        const v = picked[k];
+        return '<tr><td class="pk">' + PICKED_LABELS[k] + '</td>'
+          + '<td class="pv">' + (v == null ? 'None' : v) + '</td></tr>';
+      });
+      pickedBody.innerHTML = rows.join('');
+      pickedCard.style.display = '';
+    }
+
+    async function poll(jobId) {
+      const r = await fetch('/api/test_job/' + jobId);
+      if (!r.ok) { setStatus('任务丢失', 'err'); btn.disabled = false; return; }
+      const job = await r.json();
+      if (job.picked) renderPicked(job.picked);
+      if (job.status === 'queued' || job.status === 'running') {
+        setStatus('生成中… (' + job.status + ')');
+        setTimeout(() => poll(jobId), 1500);
+        return;
+      }
+      btn.disabled = false;
+      if (job.status === 'done' && job.result && job.result.ok) {
+        setStatus('完成', 'ok');
+        const rel = job.result.rel_path;
+        resultCard.style.display = '';
+        resultEl.innerHTML = '<img src="/outputs/' + rel + '?t=' + Date.now() + '" alt="结果" />';
+        rawEl.textContent = (job.result.prompt || '') + '\n\n---\n' + JSON.stringify(job.result, null, 2);
+      } else {
+        setStatus('失败：' + (job.error || '未知错误'), 'err');
+        resultCard.style.display = '';
+        resultEl.innerHTML = '';
+        rawEl.textContent = JSON.stringify(job, null, 2);
+      }
+    }
+
+    btn.addEventListener('click', async () => {
+      btn.disabled = true;
+      resultCard.style.display = 'none';
+      pickedCard.style.display = 'none';
+      setStatus('提交中…');
+      const body = {
+        model: document.getElementById('model').value,
+        grade: document.getElementById('grade').value || null,
+        breakout: document.getElementById('breakout').checked,
+        breakout_local: document.getElementById('breakout_local').checked,
+      };
+      const r = await fetch('/api/test_generate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      });
+      const data = await r.json();
+      if (!r.ok || !data.job_id) {
+        setStatus('提交失败：' + (data.error || r.status), 'err');
+        btn.disabled = false;
+        return;
+      }
+      poll(data.job_id);
+    });
+  </script>
+</body>
+</html>

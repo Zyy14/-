@@ -1,0 +1,20 @@
+{
+  "id": "seed_c21beb34937dbce6",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female silhouette. The silhouette is black, depicted from the waist up, with long flowing hair and one hand gently touching her hair, the other raised near her head. She wears a camisole or bra that emits a bright, luminous, soft pink glow. The background is a vibrant fuchsia pink with a subtle radial gradient, creating an energetic and alluring atmosphere. The overall design should be clean, elegant, and feminine, emphasizing confidence and modern beauty. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 10
+  },
+  "created_at": "2026-09-10T11:43:47.522783+00:00",
+  "updated_at": "2026-09-10T11:43:47.522783+00:00"
+}

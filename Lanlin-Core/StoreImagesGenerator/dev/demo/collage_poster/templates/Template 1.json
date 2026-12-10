@@ -1,0 +1,147 @@
+{
+  "id": "Template 1",
+  "label": "模版1：（阶梯矩形绿）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 5,
+  "source_draft": "f8e60ead-291f-48b6-8de0-91ed1f32da53",
+  "preview_images": [
+    {
+      "path": "references/Template 1/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 1/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 1/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 1/evidence/page_3.png",
+      "label": "效果图 4"
+    },
+    {
+      "path": "references/Template 1/evidence/page_4.png",
+      "label": "效果图 5"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Vertical 1290x2796 app store promotional layout. Background: deep dark green radial gradient from #0B3B2F in the center to #062E24 and #021A14 at the edges, with soft diagonal spotlight beams, subtle particles, a central halftone dot texture, and a neon lime #B7FF00 glow rising from the bottom quarter. Main visual area: place a large cutout lifestyle model figure in the lower center, occupying about 45–50% of the canvas height and 55–65% of the canvas width, front-facing, polished editorial lighting, soft rim glow, slightly overlapping the bottom graphic area. Top 28–32%: arrange 3–4 stacked rounded rectangular UI cards, aligned near the upper center, each with white surfaces, soft shadows, small circular or rectangular media placeholders, generic rating/status rows, and no readable content. Midground decoration layer: scatter 3–5 small tilted rounded media thumbnail frames around the model, asymmetrically placed left and right, with white borders, glossy highlights, and drop shadows. Add 2 sticker-style label badges: one in the left-middle area and one diagonally on the right-middle area, both with thick outlines, high-contrast fill, playful tilt, and reserved blank space for later text overlay. Bottom 20–24%: reserve a large bold badge zone centered horizontally, using high-contrast ornamental framing elements and small generic symbol marks, with strong black-on-neon contrast and enough empty space for later headline text. Decorative layer: include a few small glossy 3D abstract accent elements near the card cluster and side areas, without recognizable specific objects, plus soft glow dots for energy. Overall composition should feel playful, bold, glossy, youthful, and energetic, with clear separation between foreground model, floating UI cards, sticker labels, and background texture.",
+      "decor_prompt": "",
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a vertical 1290x2796 background only, no people, no devices, no text. Use a deep dark green radial gradient, center color #0B3B2F fading to #062E24 and near-black #021A14 at the edges. Add soft diagonal spotlight beams from the upper left and upper right, subtle floating particles, and a dotted halftone texture concentrated in the central lower area. Add a vivid neon lime glow #B7FF00 rising from the bottom 22% with a smooth fog-like gradient transition. Keep the center readable with moderate contrast, glossy playful atmosphere, clean app-store promotional style.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 1/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Create a vertical App Store promotional composition at 1290x2796 using a bold, playful, high-contrast retro-modern graphic style.\n\n- Background: a deep forest-green to luminous chartreuse diagonal gradient, transitioning from #062719 and #0D3A20 in the upper-left and outer edges toward #9EEA19 and #CFFF45 in the lower-left and lower-center. Add subtle darker edge vignetting, sparse halftone dot textures, diagonal geometric bands, and restrained soft particle glows. Keep the upper-center area clean.\n- Top title zone: reserve the top 13–16% of the canvas for a centered headline overlay. Place it inside a wide rounded rectangular color block with approximately 86–90% canvas width, vivid neon-yellow fill, generous internal padding, and no competing elements nearby. The title treatment should use large, heavy, rounded sans-serif lettering in near-black with extremely high contrast.\n- Main visual area: place one large rounded device frame diagonally across the central composition, rotated approximately 15–22° counterclockwise, occupying about 82–90% of the canvas width and 72–80% of the canvas height. The device should be rendered as a clean, high-resolution product mockup with crisp edges, subtle depth, and a restrained soft shadow. Its display may contain an abstract app interface without identifiable subject matter or business-specific cues.\n- Layered content: beneath and partially overlapping the main device, arrange 3–5 secondary rounded UI or content panels in a cascading diagonal stack flowing from the center toward the lower-right edge. Vary their scale slightly, use white or warm off-white surfaces with dark text-like lines and generic image placeholders, and clip some panels at the bottom and right edges to create a continuous editorial collage.\n- Decorative layer: distribute 4–7 small abstract accent elements asymmetrically around the device, concentrated near the left-middle, upper-middle, and lower edges. Use simple geometric or linear forms, glossy 3D rendering, neon lime, yellow, white, and dark green accents, with no recognizable object identity.\n- Depth and overlap: make the central device the dominant foreground element, keep secondary panels slightly behind it, and allow selected geometric bands and accents to pass behind or peek around the collage. Use crisp masking, subtle shadows, and controlled highlights rather than photorealistic environmental lighting.\n- Bottom and side margins: preserve narrow irregular breathing spaces around the collage while allowing the main visual to extend close to the left, right, and bottom edges. Maintain a strong diagonal rhythm from upper-center toward lower-right.\n- Overall atmosphere: playful, energetic, bold, retro-modern, and high-contrast.",
+      "decor_prompt": "",
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a vertical 1290x2796 background only, with no text, no device, no interface, no people, and no foreground objects. Use a high-contrast diagonal gradient transitioning from deep forest green #062719 in the upper-left and outer edges to vivid chartreuse #CFFF45 and luminous lime #9EEA19 toward the lower-left and lower-center. Add a subtle darker green vignette around the perimeter, especially the upper-right edge. Introduce sparse halftone dot fields in the lower-left and mid-left areas, diagonal geometric bands in darker green and pale lime, and a few soft diffused light particles concentrated near the lower-left corner. Keep the center and upper-center relatively clean to support later compositing. Use a playful retro-modern poster aesthetic, crisp graphic separation, controlled glow, and smooth high-quality gradients.",
+      "lock_layout": false,
+      "title": {
+        "mode": "separate",
+        "text_source": "manual",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 1/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Exactly one smartphone device frame. Keep the large primary phone from reference.png: center-right, rotated about 10–15 degrees, occupying about 70–75% of the canvas height and 75–85% of the width, with realistic depth and a strong drop shadow. Fill only that screen with screenshot.png.\nreference.png also shows a second phone cropped along the left edge. Omit that phone completely. Do not draw any other phone, bezel, or device frame.\nLeave the top 12–15% clear for a title composited later. Decorations stay in the background layer and must not become another device.",
+      "decor_prompt": "",
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a vertical 1290x2796 abstract background only. Use a vibrant neon lime and yellow-green palette with a smooth gradient from #D7FF00 and #F2FF3A in the upper area to deep green #07150B and #0B2A16 near the bottom. Add high-contrast black abstract line patterns and diagonal stripe textures concentrated around the upper-right and mid-background, with a few curved graphic shapes crossing behind the center. Keep the top 15% visually cleaner for later text placement, but do not add any text. Add subtle soft glowing particles and bokeh-like light specks near the lower dark area. Style: bold, playful, modern, high-contrast, energetic. No phones, no people, no objects, no icons, no words.",
+      "lock_layout": true,
+      "title": {
+        "mode": "separate",
+        "text_source": "ai",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 1/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Vertical 1290×2796 App Store promotional layout. Background: deep dark green radial gradient, darker at the edges and slightly brighter toward the center, with a neon lime glow rising from the bottom; add subtle particle glow and side diagonal stripe textures for energy. Top 12–15%: reserve a clear centered title area using a wide rounded rectangular plaque, bright neon fill, high-contrast bold rounded headline style; keep this zone clean for later text replacement. Main visual area: place one upright device frame centered horizontally in the middle-lower 75% of the canvas, occupying about 70–75% of frame height and 75–80% of frame width; use a thick light outer border, rounded corners, and a strong soft drop shadow to separate it from the background. Inside the device, show a generic app UI screenshot placeholder with modular cards, image blocks, text rows, and button areas only, without implying any specific app category. Decorative layer: scatter 4–6 abstract glossy 3D decorative elements around the top-right, side edges, and lower corners; keep them partially cropped and asymmetrically placed, never covering the main UI. Add thin diagonal graphic stripes along one or both side edges behind the device. Maintain a bold, playful, modern, high-contrast mood with bright neon accents and clean foreground readability.",
+      "decor_prompt": "",
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a vertical 1290×2796 background only, no phone, no people, no text. Use a deep dark green base with a subtle radial gradient from #0B3A1A near the center to #03140A at the edges. Add a bright neon lime glow rising from the bottom using #C7FF00 and #B8FF2B, softly diffused. Include sparse tiny light particles and soft bokeh dots in pale green-white, mostly around the upper and lower edges. Add abstract diagonal stripe patterns along the left and right sides, thin high-contrast lines in #B7FF28 and #050505, partially faded into the background. Place a few blurred glossy abstract accent shapes near the corners, using #A56BFF, #F6FF00, and #FFFFFF, kept subtle and peripheral. Overall mood: bold, playful, modern, high-contrast, energetic.",
+      "lock_layout": false,
+      "title": {
+        "mode": "separate",
+        "text_source": "manual",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 1/evidence/page_3.png"
+    },
+    {
+      "index": 4,
+      "prompt": "Create a portrait 1290x2796 App Store promotional layout using a bold neon editorial style. Upper and middle area: place one upright white device frame centered horizontally, spanning approximately 82% of the canvas width and 75% of the canvas height, extending close to the top edge with a softly rounded lower corner treatment and minimal perspective distortion. Inside the device, show a generic high-fidelity mobile interface composed only of stacked rounded content cards, compact information modules, thumbnail modules, and abstract line-based visualization components; keep all interface content non-specific and replaceable. Device treatment: matte white shell, crisp black and white interface contrast, rounded internal panels, subtle edge definition, and a restrained soft shadow for separation. Surrounding background: use a vivid chartreuse-to-deep-green vertical gradient with dark green outer framing, high-contrast angular diagonal bands cropped along the far left and right edges, and sparse soft glowing particles concentrated around the lower third. Bottom area: reserve approximately 12% of the canvas for a centered title overlay, with a vivid fluorescent yellow-green rounded rectangle occupying about 80% of the canvas width and 9–10% of the canvas height; leave the wording unspecified for later compositing and style it with large bold rounded black display lettering plus one small playful abstract accent. Maintain strong vertical alignment, generous separation between the device and title block, sharp contrast, and a bold modern playful premium atmosphere.",
+      "decor_prompt": "",
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a portrait 1290x2796 abstract background only, with no devices, people, text, logos, or foreground objects. Use a high-contrast vertical gradient: luminous fluorescent chartreuse #C8FF00 across the upper central region, gradually transitioning through deep green #0B542C into near-black forest green #06351F toward the lower portion and outer edges. Add angular diagonal stripe motifs in #0A1710 and #B9F500 along the far left and right edges, partially cropped by the canvas boundaries. Include subtle radial lime light blooms, a soft dark vignette, sparse out-of-focus circular glow particles concentrated in the lower third, and a restrained fine-grain texture. Keep the center mostly clean and readable for later compositing, with a modern energetic premium editorial atmosphere.",
+      "lock_layout": false,
+      "title": {
+        "mode": "separate",
+        "text_source": "manual",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 1/evidence/page_4.png"
+    }
+  ]
+}

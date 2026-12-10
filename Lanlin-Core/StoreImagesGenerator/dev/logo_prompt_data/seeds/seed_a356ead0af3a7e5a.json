@@ -1,0 +1,20 @@
+{
+  "id": "seed_a356ead0af3a7e5a",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo for BananaCool, featuring a stylized, anthropomorphic banana. The banana is bright yellow with a friendly, open-mouthed expression and wears reflective, rainbow-colored sunglasses. Its peel is partially open, revealing a vibrant pink and yellow gradient. The design should have a soft 3D render style with smooth gradients and subtle highlights. The background is a gradient from bright turquoise to a deeper blue. Include dashed white lines forming an oval around the banana and four white star-like sparkles to enhance the playful and energetic feel. The composition is centered, dynamic, and clean. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 22
+  },
+  "created_at": "2026-09-10T11:43:48.282042+00:00",
+  "updated_at": "2026-09-10T11:43:48.282042+00:00"
+}

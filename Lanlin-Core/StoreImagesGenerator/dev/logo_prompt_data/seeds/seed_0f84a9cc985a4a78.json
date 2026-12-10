@@ -1,0 +1,20 @@
+{
+  "id": "seed_0f84a9cc985a4a78",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character in a seated pose, with long, flowing hair and an elegant profile. The character should be rendered with a vibrant neon-like glow outlining her form, wearing a chic, form-fitting dress and high heels. She is seated on a textured, glowing cloud-like formation. The background features a dynamic gradient from vibrant fuchsia on the right to warm orange on the left, with subtle sparkling star elements. The overall design should emphasize a gradient glow style, creating an energetic, glamorous, and captivating mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 23
+  },
+  "created_at": "2026-09-10T11:43:47.526424+00:00",
+  "updated_at": "2026-09-10T11:43:47.526424+00:00"
+}

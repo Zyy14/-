@@ -1,0 +1,20 @@
+{
+  "id": "seed_637fea1ff131d983",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo featuring an anthropomorphic banana. The banana is bright yellow with soft 3D rendering, giving it a plump and glossy appearance. It wears stylish, iridescent sunglasses with frames that gradient from blue to pink, and reflective lenses showing a rainbow gradient. A small, happy, open-mouthed smile is visible beneath the sunglasses. The background is a smooth gradient transitioning from a vibrant blue-purple to a warm pink-orange. Several white, four-pointed star-shaped sparkles are scattered around the banana. The overall style is playful and cheerful. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 7
+  },
+  "created_at": "2026-09-10T11:43:48.276902+00:00",
+  "updated_at": "2026-09-10T11:43:48.276902+00:00"
+}

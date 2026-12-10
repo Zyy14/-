@@ -1,0 +1,20 @@
+{
+  "id": "seed_bd7e8a835aad03b7",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo for Strawberry Glow, featuring a stylized strawberry in a vibrant neon glow style. The strawberry body should be a bright, glowing red, outlined with a strong red neon light. The seeds should be small, oval shapes in a lighter orange-yellow. The stem and three leaves should be a brilliant, glowing neon green, also outlined with a strong green neon light. The entire design should be set against a solid black background to maximize the neon effect. Include subtle, curved dash and dot elements in neon red around the strawberry to suggest vibrancy and energy. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 8
+  },
+  "created_at": "2026-09-10T11:43:48.277239+00:00",
+  "updated_at": "2026-09-10T11:43:48.277239+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_a649b3c212a4cc97",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female silhouette. The character has short, chic hair and a confident, alluring pose, with one hand near her shoulder and the other on her hip, wearing a form-fitting garment. The silhouette is black, outlined with a vibrant, glowing neon line that transitions from bright yellow to fuchsia pink. The background is a smooth gradient from warm orange at the top to a rich magenta at the bottom right, with subtle, soft-focus bokeh lights. Include subtle sparkle effects around the character's head and hands. The overall aesthetic is energetic, glamorous, and modern. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 6
+  },
+  "created_at": "2026-09-10T11:43:47.521839+00:00",
+  "updated_at": "2026-09-10T11:43:47.521839+00:00"
+}

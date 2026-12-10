@@ -1,0 +1,13 @@
+{
+  "id": "big_first_crisp",
+  "label": "超大首单词（清晰副标）",
+  "font_id": "MontserratAlternates-BoldItalic",
+  "main_size_frac": 0.16,
+  "sub_size_frac": 0.10,
+  "main_stroke_frac": 0.08,
+  "sub_stroke_frac": 0.08,
+  "line_gap_frac": 0.10,
+  "shadow_alpha": 72,
+  "shadow_blur": 0,
+  "shadow_offsets": [[0, 2]]
+}

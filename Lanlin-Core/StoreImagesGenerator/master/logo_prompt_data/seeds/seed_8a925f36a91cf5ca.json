@@ -1,0 +1,20 @@
+{
+  "id": "seed_8a925f36a91cf5ca",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo, featuring a stylized, soft 3D rendered peach. The peach should have a prominent cleft and a single bright green leaf at the top. The color of the peach should transition from a warm orange at the bottom to a soft pinkish-red at the top, with subtle glossy highlights. The background should be a vibrant coral red with lighter pinkish-red areas, incorporating subtle sparkling elements and faint grid patterns. The overall mood should be playful, vital, and sweet. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 4
+  },
+  "created_at": "2026-09-10T11:43:48.275842+00:00",
+  "updated_at": "2026-09-10T11:43:48.275842+00:00"
+}

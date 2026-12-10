@@ -1,0 +1,268 @@
+{
+  "id": "Template 18",
+  "label": "模板 18：（晶格极简黄）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 5,
+  "source_draft": "d53f28ca-7e91-4c36-9679-45acca8b933b",
+  "preview_images": [
+    {
+      "path": "references/Template 18/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 18/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 18/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 18/evidence/page_3.png",
+      "label": "效果图 4"
+    },
+    {
+      "path": "references/Template 18/evidence/page_4.png",
+      "label": "效果图 5"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Using the reference image as the edit source, preserve the foreground layout: no phone; keep the upper photo region and lower diagonal feature region divided as shown. Preserve the small top-left title banner and the large lower centered title area, including their size, alignment, and line counts, but replace all wording with new pottery-themed copy. Keep the same woman in the same upper region, crop, and approximate scale, restyled as a ceramic artist in a teal apron, working with clay. Keep the small tilted photo cards in their original positions, sizes, and angles, depicting pottery-making moments and ceramic pieces connected to her activity. Change the decorative imagery and brand colors to coral, teal, and warm white. Do not change the background in this pass.",
+      "decor_prompt": "Pure chroma green background (#00FF00) for easy keying. Add the same woman in the same upper photo region, crop, and approximate scale as the reference, but restyle her as a contemporary ceramic artist in a teal work apron over a simple light shirt, with clay on her hands and an engaged pottery-making pose. Keep the small tilted photo cards at the same lower-area positions, sizes, and angles; depict pottery-making moments and ceramic pieces that correspond to her activity. Preserve each card's role as a small activity highlight related to this same woman and pottery theme. Use coral, teal, and warm white accents. Do not add a phone, screen, background scene, or any title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit reference.png into a completely redesigned 1290×2796 App Store visual.\n\n### 1. REFERENCE = LAYOUT ONLY\nUse reference.png only as a guide for the original composition and layout structure.\n\nPreserve the overall page proportions, major element positions, approximate sizes, spacing, alignment, cropping, angles, overlaps and visual hierarchy.\n\nDo not reproduce the original visual styling or template artwork. Do not add or remove major layout elements.\n\n### 2. PRODUCT DOCUMENT = CREATIVE DIRECTION\nRead the current Product document and derive the visual identity from its actual product positioning, features, audience and usage scenarios.\n\nCreate a completely new visual direction based on the current product. Automatically determine the appropriate colors, background, materials, lighting, atmosphere, imagery, props and decorative elements.\n\nDo not reuse or inherit visual themes, colors, objects, textures or styling from the original template or previous generations. Do not simply recolor the original artwork.\n\n### 3. REDESIGN ALL VISUAL ELEMENTS\nRecreate the entire background and all visual elements, including device mockups, frames, cards, decorative objects, people, clothing, props, materials, lighting and shadows.\n\nPreserve each element's original composition role and approximate spatial placement, but redesign its appearance to fit the current product.\n\n**Device mockups:** If devices exist in the reference, preserve their placement, scale, angle and perspective, but completely redesign their outer appearance, frame, bezel, edges, materials, buttons, details, reflections and shadows. Do not reuse the original device design.\n\n**People and imagery:** Redesign their styling, clothing, poses, props and visual content according to the current Product document. If model.png is provided, use it only to preserve facial identity.\n\n### 4. SCREENSHOT = EXACT APP UI\nIf screenshot.png is provided, use it as the sole source of the app interface.\n\nPlace it accurately inside the redesigned device screen. Preserve the original UI content, proportions and layout exactly. Never redraw, reinterpret, restyle or distort the screenshot.\n\nIf the reference contains no device, do not add one.\n\n### 5. TITLE AND TEXT\nGenerate or replace the headline according to the current task and Product document.\n\nPreserve the reference title area's position, dimensions, alignment, line count, scale and visual hierarchy. Redesign its typography and styling to match the new visual direction.\n\nDo not retain unrelated original wording or invent additional promotional text. Keep required text only where the task specifies it.\n\n### 6. STRICT SOURCE PRIORITY\n- Reference image: layout and composition only.\n- Product document: complete creative and visual direction.\n- screenshot.png: exact app interface.\n- model.png: facial identity only.\n- Explicit title copy: exact wording.\n\nIgnore unrelated content and conflicting styling from the original template or previous generations.\n\n### FINAL RESULT\nCreate a visually new App Store design, not a lightly modified version of the original.\n\nKeep the original composition recognizable while completely redesigning the background, device mockups and all visual styling. Every visual element must belong to the current product's identity. Preserve the real app UI without modification.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 18/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Using the reference image as the edit target, preserve the phone's lower-center position, size, and angle; preserve the screen's functional-region divisions and arrangement, with a large image above compact content regions, without describing the existing interface content; preserve the top title area's position, size, line count, and alignment; preserve the person's upper-left region, crop, and approximate scale; and preserve each decorative element's position, size, and relationship to the person or phone. Replace the title wording, change the person's clothing, props, and action, redraw the decorative objects in new forms and brand colors, and change the brand palette. Do not change or describe the background.",
+      "decor_prompt": "On a pure green background, recreate only the person and decorative overlays from the reference in their same regions, approximate scale, crop, placement, and relationships. Keep the person in the upper-left area, but change their outfit, props, and action. Redraw the existing geometric accent shapes in new forms and brand colors, keeping their placement and size. Where an accent or detail singles out the person or an object they hold, keep that correspondence: the same person remains, and the featured object changes to its equivalent for the new product. Do not include the background, phone, screen, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit reference.png into a completely redesigned 1290×2796 App Store visual.\n\n### 1. REFERENCE = LAYOUT ONLY\nUse reference.png only as a guide for the original composition and layout structure.\n\nPreserve the overall page proportions, major element positions, approximate sizes, spacing, alignment, cropping, angles, overlaps and visual hierarchy.\n\nDo not reproduce the original visual styling or template artwork. Do not add or remove major layout elements.\n\n### 2. PRODUCT DOCUMENT = CREATIVE DIRECTION\nRead the current Product document and derive the visual identity from its actual product positioning, features, audience and usage scenarios.\n\nCreate a completely new visual direction based on the current product. Automatically determine the appropriate colors, background, materials, lighting, atmosphere, imagery, props and decorative elements.\n\nDo not reuse or inherit visual themes, colors, objects, textures or styling from the original template or previous generations. Do not simply recolor the original artwork.\n\n### 3. REDESIGN ALL VISUAL ELEMENTS\nRecreate the entire background and all visual elements, including device mockups, frames, cards, decorative objects, people, clothing, props, materials, lighting and shadows.\n\nPreserve each element's original composition role and approximate spatial placement, but redesign its appearance to fit the current product.\n\n**Device mockups:** If devices exist in the reference, preserve their placement, scale, angle and perspective, but completely redesign their outer appearance, frame, bezel, edges, materials, buttons, details, reflections and shadows. Do not reuse the original device design.\n\n**People and imagery:** Redesign their styling, clothing, poses, props and visual content according to the current Product document. If model.png is provided, use it only to preserve facial identity.\n\n### 4. SCREENSHOT = EXACT APP UI\nIf screenshot.png is provided, use it as the sole source of the app interface.\n\nPlace it accurately inside the redesigned device screen. Preserve the original UI content, proportions and layout exactly. Never redraw, reinterpret, restyle or distort the screenshot.\n\nIf the reference contains no device, do not add one.\n\n### 5. TITLE AND TEXT\nGenerate or replace the headline according to the current task and Product document.\n\nPreserve the reference title area's position, dimensions, alignment, line count, scale and visual hierarchy. Redesign its typography and styling to match the new visual direction.\n\nDo not retain unrelated original wording or invent additional promotional text. Keep required text only where the task specifies it.\n\n### 6. STRICT SOURCE PRIORITY\n- Reference image: layout and composition only.\n- Product document: complete creative and visual direction.\n- screenshot.png: exact app interface.\n- model.png: facial identity only.\n- Explicit title copy: exact wording.\n\nIgnore unrelated content and conflicting styling from the original template or previous generations.\n\n### FINAL RESULT\nCreate a visually new App Store design, not a lightly modified version of the original.\n\nKeep the original composition recognizable while completely redesigning the background, device mockups and all visual styling. Every visual element must belong to the current product's identity. Preserve the real app UI without modification.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 18/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Using the reference image as the edit target, preserve the phone's position, size, and angle; preserve the screen's functional regions and their arrangement: a full-screen main image area, an upper profile and information strip, and compact bottom navigation controls. Preserve the title area's position, size, two-line layout, and centered alignment, replacing its original wording with new copy. Preserve the person's central-right location, crop, and approximate scale. Preserve the left-side small activity illustration and both circular portrait callouts near the phone's upper-left and lower-left, including their placement, size, and correspondence to the person and activity. Change the person's clothing, props, and action, redraw the decorative imagery for a new theme, and use new brand colors. Keep the same person in the main figure and portrait callouts; make the callouts match that person and the new theme. Do not describe or retain the current screen contents. Do not describe how to draw the background.",
+      "decor_prompt": "Create a pure green background for a compositing layer. Include only the replaceable person and decorative imagery from the reference: keep the person in the same central-right screen area, crop, and approximate scale, but change their clothing, props, and action to fit the new theme. Keep the small activity illustration along the left side and the two circular portrait callouts attached near the upper-left and lower-left of the phone at their original positions and sizes, but redraw them in the new theme and brand colors. Keep the person the same individual across the main figure and portrait callouts; make the callout portraits correspond to that person and the new activity. Do not include a background scene, phone, screen, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit reference.png into a completely redesigned 1290×2796 App Store visual.\n\n### 1. REFERENCE = LAYOUT ONLY\nUse reference.png only as a guide for the original composition and layout structure.\n\nPreserve the overall page proportions, major element positions, approximate sizes, spacing, alignment, cropping, angles, overlaps and visual hierarchy.\n\nDo not reproduce the original visual styling or template artwork. Do not add or remove major layout elements.\n\n### 2. PRODUCT DOCUMENT = CREATIVE DIRECTION\nRead the current Product document and derive the visual identity from its actual product positioning, features, audience and usage scenarios.\n\nCreate a completely new visual direction based on the current product. Automatically determine the appropriate colors, background, materials, lighting, atmosphere, imagery, props and decorative elements.\n\nDo not reuse or inherit visual themes, colors, objects, textures or styling from the original template or previous generations. Do not simply recolor the original artwork.\n\n### 3. REDESIGN ALL VISUAL ELEMENTS\nRecreate the entire background and all visual elements, including device mockups, frames, cards, decorative objects, people, clothing, props, materials, lighting and shadows.\n\nPreserve each element's original composition role and approximate spatial placement, but redesign its appearance to fit the current product.\n\n**Device mockups:** If devices exist in the reference, preserve their placement, scale, angle and perspective, but completely redesign their outer appearance, frame, bezel, edges, materials, buttons, details, reflections and shadows. Do not reuse the original device design.\n\n**People and imagery:** Redesign their styling, clothing, poses, props and visual content according to the current Product document. If model.png is provided, use it only to preserve facial identity.\n\n### 4. SCREENSHOT = EXACT APP UI\nIf screenshot.png is provided, use it as the sole source of the app interface.\n\nPlace it accurately inside the redesigned device screen. Preserve the original UI content, proportions and layout exactly. Never redraw, reinterpret, restyle or distort the screenshot.\n\nIf the reference contains no device, do not add one.\n\n### 5. TITLE AND TEXT\nGenerate or replace the headline according to the current task and Product document.\n\nPreserve the reference title area's position, dimensions, alignment, line count, scale and visual hierarchy. Redesign its typography and styling to match the new visual direction.\n\nDo not retain unrelated original wording or invent additional promotional text. Keep required text only where the task specifies it.\n\n### 6. STRICT SOURCE PRIORITY\n- Reference image: layout and composition only.\n- Product document: complete creative and visual direction.\n- screenshot.png: exact app interface.\n- model.png: facial identity only.\n- Explicit title copy: exact wording.\n\nIgnore unrelated content and conflicting styling from the original template or previous generations.\n\n### FINAL RESULT\nCreate a visually new App Store design, not a lightly modified version of the original.\n\nKeep the original composition recognizable while completely redesigning the background, device mockups and all visual styling. Every visual element must belong to the current product's identity. Preserve the real app UI without modification.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 18/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Using the reference image as the edit target, add or revise only the foreground. Keep the phone's position, size, and angle unchanged. Preserve the screen's functional regions and their arrangement: the same two-column layout and divisions, with content left replaceable by the user's screenshots. Keep the title area in the same position, size, two-line structure, and centered alignment, but replace the original wording with “Find Your Next Ascent”. Keep the woman in the same lower-right region, crop, and approximate scale, changing her outfit to a technical teal climbing jacket, adding a chalk bag, and changing her pose to reach upward. Preserve the decorative square pattern's placement and scale while changing it to ice-white and teal climbing-inspired marks. Keep the small tilted outlined close-up card beside the woman in the same position and size, showing the climbing shoe she is wearing so the card remains tied to her gear. Change the brand colors to glacier teal, deep evergreen, and cool white. Do not describe or alter the background.",
+      "decor_prompt": "Create only the person and decorative overlays on a pure green background. Keep the person in the lower-right region with the same crop and approximate scale as in the reference: the same woman, now wearing a technical teal climbing jacket and chalk bag, reaching upward in a climbing pose. Keep the small tilted, light-outlined close-up card beside her in the same position and size, showing a close-up of the climbing shoe she is wearing; it must correspond to this person and her climbing gear. Recreate the small square decorative pattern in its existing placement and scale using crisp ice-white and teal climbing-inspired geometric marks. Do not include a background, phone, screen, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit reference.png into a completely redesigned 1290×2796 App Store visual.\n\n### 1. REFERENCE = LAYOUT ONLY\nUse reference.png only as a guide for the original composition and layout structure.\n\nPreserve the overall page proportions, major element positions, approximate sizes, spacing, alignment, cropping, angles, overlaps and visual hierarchy.\n\nDo not reproduce the original visual styling or template artwork. Do not add or remove major layout elements.\n\n### 2. PRODUCT DOCUMENT = CREATIVE DIRECTION\nRead the current Product document and derive the visual identity from its actual product positioning, features, audience and usage scenarios.\n\nCreate a completely new visual direction based on the current product. Automatically determine the appropriate colors, background, materials, lighting, atmosphere, imagery, props and decorative elements.\n\nDo not reuse or inherit visual themes, colors, objects, textures or styling from the original template or previous generations. Do not simply recolor the original artwork.\n\n### 3. REDESIGN ALL VISUAL ELEMENTS\nRecreate the entire background and all visual elements, including device mockups, frames, cards, decorative objects, people, clothing, props, materials, lighting and shadows.\n\nPreserve each element's original composition role and approximate spatial placement, but redesign its appearance to fit the current product.\n\n**Device mockups:** If devices exist in the reference, preserve their placement, scale, angle and perspective, but completely redesign their outer appearance, frame, bezel, edges, materials, buttons, details, reflections and shadows. Do not reuse the original device design.\n\n**People and imagery:** Redesign their styling, clothing, poses, props and visual content according to the current Product document. If model.png is provided, use it only to preserve facial identity.\n\n### 4. SCREENSHOT = EXACT APP UI\nIf screenshot.png is provided, use it as the sole source of the app interface.\n\nPlace it accurately inside the redesigned device screen. Preserve the original UI content, proportions and layout exactly. Never redraw, reinterpret, restyle or distort the screenshot.\n\nIf the reference contains no device, do not add one.\n\n### 5. TITLE AND TEXT\nGenerate or replace the headline according to the current task and Product document.\n\nPreserve the reference title area's position, dimensions, alignment, line count, scale and visual hierarchy. Redesign its typography and styling to match the new visual direction.\n\nDo not retain unrelated original wording or invent additional promotional text. Keep required text only where the task specifies it.\n\n### 6. STRICT SOURCE PRIORITY\n- Reference image: layout and composition only.\n- Product document: complete creative and visual direction.\n- screenshot.png: exact app interface.\n- model.png: facial identity only.\n- Explicit title copy: exact wording.\n\nIgnore unrelated content and conflicting styling from the original template or previous generations.\n\n### FINAL RESULT\nCreate a visually new App Store design, not a lightly modified version of the original.\n\nKeep the original composition recognizable while completely redesigning the background, device mockups and all visual styling. Every visual element must belong to the current product's identity. Preserve the real app UI without modification.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "manual",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 18/evidence/page_3.png"
+    },
+    {
+      "index": 4,
+      "prompt": "Using the reference image as the edit target, add or revise only the foreground while preserving the existing composition: keep the single large smartphone in the same central, slightly right-of-center position, size, and counterclockwise tilt. Preserve only the screen's functional regions and arrangement: the upper navigation/header area, broad image area near the top, stacked conversation/list regions through the middle, and large image area near the bottom; leave these ready for the user's own screenshots rather than retaining specific interface content. Keep the two-line title block centered near the bottom at the same size and alignment, replacing the original wording with “Ride” on the first line and “About Cycling” on the second. Keep the small illustrated person in the lower-left area at the same approximate scale and crop, and preserve the rounded detail card overlapping the phone's left-middle edge and the curved pointer/arrow linking it to the person. Change the person into a cyclist with new clothing, gear, and pose. Change the card to a close-up of that same cyclist's bicycle, with the pointer still identifying the matching bike detail; do not turn it into an unrelated object. Change the foreground decoration artwork and brand colors to mint, teal, and coral. Do not describe or alter the background in this pass.",
+      "decor_prompt": "On a pure chroma-green background, create only the replaceable foreground person and decorations in the same regions, approximate sizes, crops, and relationships as the reference: a small illustrated cyclist in the lower-left area, a rounded inset detail card overlapping the left-middle edge of the phone area, and the curved pointer/arrow connecting the cyclist to that card. Keep the cyclist as the same person represented in both places; change their outfit, helmet, cycling gear, and action. Make the inset card a close-up of that same cyclist's bicycle, with matching bike details, and make the pointer clearly indicate this corresponding bike detail. Redraw all decorative shapes in mint, teal, and coral. Do not add a background scene, phone, screen, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit reference.png into a completely redesigned 1290×2796 App Store visual.\n\n### 1. REFERENCE = LAYOUT ONLY\nUse reference.png only as a guide for the original composition and layout structure.\n\nPreserve the overall page proportions, major element positions, approximate sizes, spacing, alignment, cropping, angles, overlaps and visual hierarchy.\n\nDo not reproduce the original visual styling or template artwork. Do not add or remove major layout elements.\n\n### 2. PRODUCT DOCUMENT = CREATIVE DIRECTION\nRead the current Product document and derive the visual identity from its actual product positioning, features, audience and usage scenarios.\n\nCreate a completely new visual direction based on the current product. Automatically determine the appropriate colors, background, materials, lighting, atmosphere, imagery, props and decorative elements.\n\nDo not reuse or inherit visual themes, colors, objects, textures or styling from the original template or previous generations. Do not simply recolor the original artwork.\n\n### 3. REDESIGN ALL VISUAL ELEMENTS\nRecreate the entire background and all visual elements, including device mockups, frames, cards, decorative objects, people, clothing, props, materials, lighting and shadows.\n\nPreserve each element's original composition role and approximate spatial placement, but redesign its appearance to fit the current product.\n\n**Device mockups:** If devices exist in the reference, preserve their placement, scale, angle and perspective, but completely redesign their outer appearance, frame, bezel, edges, materials, buttons, details, reflections and shadows. Do not reuse the original device design.\n\n**People and imagery:** Redesign their styling, clothing, poses, props and visual content according to the current Product document. If model.png is provided, use it only to preserve facial identity.\n\n### 4. SCREENSHOT = EXACT APP UI\nIf screenshot.png is provided, use it as the sole source of the app interface.\n\nPlace it accurately inside the redesigned device screen. Preserve the original UI content, proportions and layout exactly. Never redraw, reinterpret, restyle or distort the screenshot.\n\nIf the reference contains no device, do not add one.\n\n### 5. TITLE AND TEXT\nGenerate or replace the headline according to the current task and Product document.\n\nPreserve the reference title area's position, dimensions, alignment, line count, scale and visual hierarchy. Redesign its typography and styling to match the new visual direction.\n\nDo not retain unrelated original wording or invent additional promotional text. Keep required text only where the task specifies it.\n\n### 6. STRICT SOURCE PRIORITY\n- Reference image: layout and composition only.\n- Product document: complete creative and visual direction.\n- screenshot.png: exact app interface.\n- model.png: facial identity only.\n- Explicit title copy: exact wording.\n\nIgnore unrelated content and conflicting styling from the original template or previous generations.\n\n### FINAL RESULT\nCreate a visually new App Store design, not a lightly modified version of the original.\n\nKeep the original composition recognizable while completely redesigning the background, device mockups and all visual styling. Every visual element must belong to the current product's identity. Preserve the real app UI without modification.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 18/evidence/page_4.png"
+    }
+  ]
+}

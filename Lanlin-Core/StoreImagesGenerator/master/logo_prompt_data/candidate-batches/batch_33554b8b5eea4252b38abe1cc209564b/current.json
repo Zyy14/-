@@ -1,0 +1,310 @@
+{
+  "batch_id": "batch_33554b8b5eea4252b38abe1cc209564b",
+  "theme": "word",
+  "version": 1,
+  "analysis_id": null,
+  "seed_ids": [],
+  "dimensions": [
+    {
+      "id": "style_direction",
+      "name_zh": "风格方向",
+      "prompt_fragment": "smooth gradient fill, vibrant color transitions, polished modern look",
+      "observation_zh": "整体视觉风格和渲染方式",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "gradient_fill",
+          "name_zh": "渐变填充",
+          "prompt_fragment": "smooth gradient fill, vibrant color transitions, polished modern look",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "extrude_3d",
+          "name_zh": "3D 挤出",
+          "prompt_fragment": "bold 3D extruded letters with glossy highlights and dimensional depth",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "neon_glow",
+          "name_zh": "霓虹发光",
+          "prompt_fragment": "luminous neon glow outline, electric bright edges against a darker background",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "flat_solid",
+          "name_zh": "扁平纯色",
+          "prompt_fragment": "clean flat solid color fill, minimal shading, graphic simplicity",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "sticker_pop",
+          "name_zh": "贴纸鼓包",
+          "prompt_fragment": "thick layered outline, subtle drop shadow, peel-off sticker effect, bold colorful",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "color_palette",
+      "name_zh": "色彩方案",
+      "prompt_fragment": "vibrant pastel candy colors, soft pinks, blues, purples, glossy highlight overlays",
+      "observation_zh": "主色调、配色倾向和色彩情绪",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "candy_pastel",
+          "name_zh": "糖果粉彩",
+          "prompt_fragment": "vibrant pastel candy colors, soft pinks, blues, purples, glossy highlight overlays",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "neon_vivid",
+          "name_zh": "霓虹鲜艳",
+          "prompt_fragment": "vibrant neon saturated colors, electric pinks, cyans, high contrast energy",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "warm_sunset",
+          "name_zh": "暖调夕阳",
+          "prompt_fragment": "warm orange to pink gradient palette, golden highlights, inviting warmth",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "cool_ocean",
+          "name_zh": "冷调海洋",
+          "prompt_fragment": "cool blue to teal palette, fresh aqua tones, calm and modern feel",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "monochrome_bold",
+          "name_zh": "单色大胆",
+          "prompt_fragment": "single dominant color with black and white accents, bold contrast, graphic impact",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "background_style",
+      "name_zh": "背景风格",
+      "prompt_fragment": "soft gradient background, smooth color transition, dreamy atmosphere",
+      "observation_zh": "背景的处理方式、颜色和氛围",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "gradient_soft",
+          "name_zh": "柔和渐变",
+          "prompt_fragment": "soft gradient background, smooth color transition, dreamy atmosphere",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "solid_vibrant",
+          "name_zh": "纯色鲜明",
+          "prompt_fragment": "solid vibrant single-color background, clean and bold, high contrast with foreground",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "cosmic_dark",
+          "name_zh": "宇宙深空",
+          "prompt_fragment": "deep purple-blue cosmic background with scattered stars and subtle nebula glow",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "radial_burst",
+          "name_zh": "放射光芒",
+          "prompt_fragment": "radial light burst background, energetic rays emanating from center, dynamic feel",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "decorative_elements",
+      "name_zh": "装饰点缀",
+      "prompt_fragment": "scattered small sparkling stars, four-pointed starbursts, glowing dots",
+      "observation_zh": "散落的装饰元素，如星星、气泡、线条等",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "sparkle_stars",
+          "name_zh": "星星闪烁",
+          "prompt_fragment": "scattered small sparkling stars, four-pointed starbursts, glowing dots",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "bubbles_bokeh",
+          "name_zh": "气泡光斑",
+          "prompt_fragment": "floating glossy bubbles, soft bokeh light circles, dreamy particles",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "confetti",
+          "name_zh": "彩色纸屑",
+          "prompt_fragment": "colorful confetti dots, geometric shapes, festive scattered elements",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "minimal_clean",
+          "name_zh": "极简干净",
+          "prompt_fragment": "minimal decorations, clean negative space, no scattered elements",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text_form",
+      "name_zh": "文字造型",
+      "prompt_fragment": "rounded bubbly plump letterforms, soft inflated balloon-like shapes, playful and friendly",
+      "observation_zh": "字母的形态、粗细和基本字形",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "bubble_rounded",
+          "name_zh": "泡泡圆润",
+          "prompt_fragment": "rounded bubbly plump letterforms, soft inflated balloon-like shapes, playful and friendly",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "bold_geometric",
+          "name_zh": "粗体几何",
+          "prompt_fragment": "bold geometric sans-serif letterforms, clean edges, strong modern presence",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "script_flowing",
+          "name_zh": "手写流畅",
+          "prompt_fragment": "flowing script letterforms, connected cursive style, elegant and dynamic movement",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "chunky_slab",
+          "name_zh": "厚重板式",
+          "prompt_fragment": "chunky thick slab letterforms, heavy weight, impactful and grounded presence",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text_effect",
+      "name_zh": "文字效果",
+      "prompt_fragment": "glossy gradient fill on letters, candy-like sheen, subtle highlight reflections",
+      "observation_zh": "应用在文字上的视觉效果和处理",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "glossy_gradient",
+          "name_zh": "光泽渐变",
+          "prompt_fragment": "glossy gradient fill on letters, candy-like sheen, subtle highlight reflections",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "outline_stroke",
+          "name_zh": "描边勾勒",
+          "prompt_fragment": "thick colored outline stroke around letters, white inner fill, sticker-like definition",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "shadow_depth",
+          "name_zh": "阴影立体",
+          "prompt_fragment": "prominent drop shadow creating dimensional depth, layered shadow effect",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "metallic_shine",
+          "name_zh": "金属光泽",
+          "prompt_fragment": "metallic sheen on letter surfaces, reflective chrome or gold finish",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-09-18T06:41:47.827226+00:00"
+}

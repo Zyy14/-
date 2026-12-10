@@ -1,0 +1,20 @@
+{
+  "id": "seed_414c2cf314e0dcf8",
+  "name": "logo_prompts_word",
+  "prompt": "A modern and playful wordmark logo for 'Raet', featuring bold, rounded, and slightly inflated white letters with a deep purple 3D extrusion effect. The 't' character is adorned with two sparkling golden stars. The background is a vibrant pink, subtly transitioning to a slightly darker shade, with scattered small, abstract geometric shapes (triangles, circles, spirals) in lighter pink. The bottom of the logo is framed by soft, white, cloud-like shapes. The overall composition is dynamic, with the wordmark angled slightly upwards. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 40
+  },
+  "created_at": "2026-09-10T11:43:46.737593+00:00",
+  "updated_at": "2026-09-10T11:43:46.737593+00:00"
+}

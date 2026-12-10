@@ -1,0 +1,20 @@
+{
+  "id": "seed_14c55619aec17b03",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo for a creative application, featuring a cheerful, round, yellow character with a happy expression, rosy cheeks, and large, friendly eyes. The character wears a purple beret and holds a paintbrush with a light blue tip. The background is a vibrant, gradient blue with soft, wavy, cloud-like shapes in shades of blue and purple, adorned with small, scattered colorful spheres and subtle star-like glints. The overall style is soft 3D, with smooth, rounded edges and a slightly puffy appearance for all elements. The color palette is bright, playful, and inviting, emphasizing joy and creativity. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 6
+  },
+  "created_at": "2026-09-10T11:43:49.031068+00:00",
+  "updated_at": "2026-09-10T11:43:49.031068+00:00"
+}

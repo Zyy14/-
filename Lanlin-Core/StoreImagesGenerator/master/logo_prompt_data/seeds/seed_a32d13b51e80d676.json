@@ -1,0 +1,20 @@
+{
+  "id": "seed_a32d13b51e80d676",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for Moya, featuring stylized, bold, and rounded letterforms with a playful, bubbly aesthetic. The letters 'Moya' should have a vibrant gradient fill, transitioning smoothly from bright yellow on the left to a lively turquoise on the right. Each letter should be outlined with a thick, dark stroke for strong contrast. Incorporate small, liquid-like splatters or droplets around the 'M' and above the 'a' to enhance the energetic and fresh feel. The background should be a smooth, diagonal gradient from a vivid magenta in the top left to a bright cyan in the bottom right. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 32
+  },
+  "created_at": "2026-09-10T11:43:46.734321+00:00",
+  "updated_at": "2026-09-10T11:43:46.734321+00:00"
+}

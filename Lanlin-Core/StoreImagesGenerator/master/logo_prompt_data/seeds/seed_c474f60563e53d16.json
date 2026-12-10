@@ -1,0 +1,20 @@
+{
+  "id": "seed_c474f60563e53d16",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo featuring a stylized, glossy eggplant. The eggplant should have a smooth, rounded, slightly curved form, rendered in a vibrant deep purple with subtle gradients and prominent white highlights to suggest a soft 3D effect and a light source from the top-left. It should have a bright green stem and a small, stylized leaf. A thick, clean black outline should encase the entire eggplant. The background is a rich, textured purple with a subtle, repeating square pattern, creating depth without distracting from the main subject. The overall aesthetic is clean, playful, and visually appealing. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 21
+  },
+  "created_at": "2026-09-10T11:43:48.281237+00:00",
+  "updated_at": "2026-09-10T11:43:48.281237+00:00"
+}

@@ -1,0 +1,322 @@
+{
+  "01-bg-magenta-dark-contrast": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T00:37:23",
+    "finished_at": "2026-07-21T01:41:10",
+    "last_log": "plans/bg-diversity/logs/01-bg-magenta-dark-contrast.1784565443.log",
+    "last_error": null,
+    "done_steps": []
+  },
+  "02-bg-pink-even-sparkle": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T01:41:10",
+    "finished_at": "2026-07-21T01:49:28",
+    "last_log": "plans/bg-diversity/logs/02-bg-pink-even-sparkle.1784569271.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "03-bg-10": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T01:49:28",
+    "finished_at": "2026-07-21T01:58:38",
+    "last_log": "plans/bg-diversity/logs/03-bg-10.1784569768.log",
+    "last_error": null,
+    "done_steps": []
+  },
+  "04-bg-11": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T01:58:38",
+    "finished_at": "2026-07-21T02:02:18",
+    "last_log": "plans/bg-diversity/logs/04-bg-11.1784570318.log",
+    "last_error": null,
+    "done_steps": []
+  },
+  "05-bg-13": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T02:02:19",
+    "finished_at": "2026-07-21T02:09:57",
+    "last_log": "plans/bg-diversity/logs/05-bg-13.1784570539.log",
+    "last_error": null,
+    "done_steps": []
+  },
+  "06-bg-15": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T02:09:57",
+    "finished_at": "2026-07-21T02:15:08",
+    "last_log": "plans/bg-diversity/logs/06-bg-15.1784570998.log",
+    "last_error": null,
+    "done_steps": [
+      2,
+      3
+    ]
+  },
+  "07-bg-16": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T02:15:08",
+    "finished_at": "2026-07-21T02:21:20",
+    "last_log": "plans/bg-diversity/logs/07-bg-16.1784571308.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "08-bg-17": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T02:21:21",
+    "finished_at": "2026-07-21T02:29:19",
+    "last_log": "plans/bg-diversity/logs/08-bg-17.1784571681.log",
+    "last_error": null,
+    "done_steps": []
+  },
+  "09-bg-18": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T02:29:19",
+    "finished_at": "2026-07-21T02:37:19",
+    "last_log": "plans/bg-diversity/logs/09-bg-18.1784572159.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "10-bg-19": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T02:37:19",
+    "finished_at": "2026-07-21T02:44:34",
+    "last_log": "plans/bg-diversity/logs/10-bg-19.1784572639.log",
+    "last_error": null,
+    "done_steps": [
+      6
+    ]
+  },
+  "11-bg-2": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T02:44:34",
+    "finished_at": "2026-07-21T02:54:54",
+    "last_log": "plans/bg-diversity/logs/11-bg-2.1784573074.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "12-bg-20": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T02:54:55",
+    "finished_at": "2026-07-21T03:02:28",
+    "last_log": "plans/bg-diversity/logs/12-bg-20.1784573695.log",
+    "last_error": null,
+    "done_steps": []
+  },
+  "13-bg-21": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T03:02:28",
+    "finished_at": "2026-07-21T03:11:59",
+    "last_log": "plans/bg-diversity/logs/13-bg-21.1784574149.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ]
+  },
+  "14-bg-22": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T03:11:59",
+    "finished_at": "2026-07-21T03:22:54",
+    "last_log": "plans/bg-diversity/logs/14-bg-22.1784574720.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ]
+  },
+  "15-bg-222": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T03:22:54",
+    "finished_at": "2026-07-21T03:29:45",
+    "last_log": "plans/bg-diversity/logs/15-bg-222.1784575374.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "16-bg-23": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T03:29:45",
+    "finished_at": "2026-07-21T03:39:20",
+    "last_log": "plans/bg-diversity/logs/16-bg-23.1784575786.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "17-bg-24": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T03:39:21",
+    "finished_at": "2026-07-21T03:45:49",
+    "last_log": "plans/bg-diversity/logs/17-bg-24.1784576361.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "18-bg-26": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T03:45:49",
+    "finished_at": "2026-07-21T03:55:22",
+    "last_log": "plans/bg-diversity/logs/18-bg-26.1784576750.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ]
+  },
+  "19-bg-27": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T03:55:23",
+    "finished_at": "2026-07-21T04:06:51",
+    "last_log": "plans/bg-diversity/logs/19-bg-27.1784577323.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ]
+  },
+  "20-bg-29": {
+    "status": "done",
+    "attempts": 4,
+    "started_at": "2026-07-21T10:30:36",
+    "finished_at": "2026-07-21T10:41:07",
+    "last_log": "plans/bg-diversity/logs/20-bg-29.1784601036.log",
+    "last_error": "claude 退出码非 0（1）\nFailed to authenticate. API Error: 403 预扣费额度失败, 用户剩余额度: ＄0.226790, 需要预扣费额度: ＄0.878480 (request id: 202607202012115820170038268d9d6yFtU9MJd)",
+    "done_steps": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "21-bg-3": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T10:41:07",
+    "finished_at": "2026-07-21T10:52:14",
+    "last_log": "plans/bg-diversity/logs/21-bg-3.1784601667.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "22-bg-30": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T10:52:14",
+    "finished_at": "2026-07-21T11:14:01",
+    "last_log": "plans/bg-diversity/logs/22-bg-30.1784602334.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "23-bg-4": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T11:14:01",
+    "finished_at": "2026-07-21T11:23:29",
+    "last_log": "plans/bg-diversity/logs/23-bg-4.1784603642.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "24-bg-8": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T11:23:29",
+    "finished_at": "2026-07-21T11:39:42",
+    "last_log": "plans/bg-diversity/logs/24-bg-8.1784604209.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "25-bg-9": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-07-21T11:39:43",
+    "finished_at": "2026-07-21T12:09:31",
+    "last_log": "plans/bg-diversity/logs/25-bg-9.1784605183.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      2,
+      5,
+      6
+    ]
+  }
+}

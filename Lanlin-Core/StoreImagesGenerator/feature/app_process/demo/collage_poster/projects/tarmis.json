@@ -1,0 +1,23 @@
+{
+  "id": "Tarmis",
+  "label": "Tarmis(公路旅行打包app)",
+  "project_name": "Tarmis",
+  "app_desc": "Tarmis 是一款面向商务旅客的公路旅行打包清单日记。它解决反复出现的痛点：忘带必需品、过度打包、出发前不清楚行李总重量。用户可建立可复用的行程打包清单，条目含名称、分类、重量与是否已装；可以为物品拍照作视觉参考，并录制语音备忘作为打包提醒。应用按分类与行程汇总重量，灵魂功能 Load Check 分析必备旅行品类的库存覆盖度，让用户一眼看清还缺什么。",
+  "slogan": "Surmount my peak",
+  "slogans": [
+    "Surmount my peak",
+    "Disburden my way",
+    "Quantitate a bag",
+    "Federate my trip"
+  ],
+  "screenshots": [
+    "screenshots/tarmis_1.png",
+    "screenshots/tarmis_2.png",
+    "screenshots/tarmis_3.png",
+    "screenshots/tarmis_4.png"
+  ],
+  "canvas": {
+    "w": 1290,
+    "h": 2796
+  }
+}

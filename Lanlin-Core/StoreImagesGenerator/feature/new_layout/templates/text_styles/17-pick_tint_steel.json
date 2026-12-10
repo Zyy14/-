@@ -1,0 +1,14 @@
+{
+  "id": "pick_tint_steel",
+  "label": "白蓝渐变斜体深描边",
+  "emphasis_n": 2,
+  "italic_shear": 0.2,
+  "main_size_frac": 0.15,
+  "main_stroke_frac": 0.045,
+  "main_stroke_rgba": [40, 40, 55, 255],
+  "main_fill_gradient": [[255, 255, 255], [225, 232, 245]],
+  "shadow_alpha": 120,
+  "shadow_blur": 7,
+  "block_rotate_deg": -4.0,
+  "enabled": false
+}

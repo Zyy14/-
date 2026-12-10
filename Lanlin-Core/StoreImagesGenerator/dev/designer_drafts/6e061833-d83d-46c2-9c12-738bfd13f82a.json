@@ -1,0 +1,339 @@
+{
+  "id": "6e061833-d83d-46c2-9c12-738bfd13f82a",
+  "name": "测试1",
+  "version": 57,
+  "created_at": "2026-09-22T07:56:33.392610+00:00",
+  "updated_at": "2026-11-11T06:26:34.844331+00:00",
+  "updated_by": "",
+  "status": "published",
+  "split_points": [
+    0,
+    227,
+    454,
+    681,
+    908,
+    1136
+  ],
+  "analysis_config": "default",
+  "pages": [
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#F51F7A",
+            "#F84492",
+            "#D81767",
+            "#FFB1C6",
+            "#FFF7FA",
+            "#FFE36A",
+            "#24202A"
+          ],
+          "decorations": [
+            "soft translucent geometric overlays",
+            "subtle diagonal light streaks",
+            "rounded image panels",
+            "layered paper-like shapes",
+            "light drop shadows",
+            "high-contrast text shadow accents"
+          ],
+          "layout_structure": "Vertical full-bleed promotional composition without a device frame. A bright abstract background supports a compact header lockup at the top, a large multi-line headline in the upper-middle and center, overlapping portrait photography on the right side, and a staggered strip of rounded rectangular image panels along the bottom edge.",
+          "mood": [
+            "energetic",
+            "optimistic",
+            "youthful",
+            "friendly",
+            "bold"
+          ],
+          "person_present": true,
+          "person_role": "Decorative lifestyle imagery that adds human presence and visual energy around the headline, with overlapping portrait cutouts and a lower image strip.",
+          "person_style": "Casual lifestyle portrait photography with natural expressions, varied close-up and half-body crops, softly lit and polished for a modern consumer-facing composition.",
+          "phone_position": "No phone or device frame is present. The lower section contains several rounded rectangular image panels, partially cropped by the bottom and side edges, occupying roughly the lower 20% of the canvas.",
+          "title_position": "A small header lockup is centered within the top 15% of the canvas. The primary headline occupies the central vertical area from approximately 28% to 68% height, aligned mostly left-of-center and stacked across three lines.",
+          "title_style": "Primary headline uses oversized bold italic sans-serif lettering in a light color, with a warm contrasting offset shadow or outline for dimensionality. The small header lockup is compact, clean, and high-contrast.",
+          "visual_hierarchy": "Background first: saturated pink abstract field with soft tonal layers. Foreground: oversized stacked headline with strong contrast. Midground: overlapping portrait photographs positioned mainly on the right and partially behind the headline. Lower foreground: rounded image panels arranged in a staggered horizontal strip with white borders and soft shadows."
+        },
+        "bg_prompt": "Create a 1290x2796 vertical background only, with no text, people, devices, icons, logos, or recognizable objects. Use a saturated contemporary pink palette: dominant hot pink #F51F7A, brighter pink #F84492, deeper magenta #D81767, and pale pink #FFB1C6. Build a smooth diagonal gradient flowing from brighter pink in the upper-left toward deeper magenta in the lower-right, layered with large soft translucent abstract shapes, subtle tonal wave bands, faint diagonal light streaks, and delicate paper-like surface texture. Keep the center area visually rich but low-detail enough for strong foreground typography, and keep the top region slightly calmer for a compact overlay. Use soft diffused lighting, gentle tonal variation, crisp clean edges on the abstract shapes, and an energetic optimistic modern editorial mood. Do not include any business, industry, or thematic imagery.",
+        "initial_prompt": "Create a 1290x2796 vertical App Store composition as a reusable, content-neutral promotional layout. Use a full-bleed saturated pink abstract background with a smooth diagonal gradient from brighter pink in the upper-left to deeper magenta in the lower-right, layered with soft translucent geometric overlays, subtle wave bands, faint diagonal light streaks, and light paper-like texture.\n\nTop 0-15%: reserve a clean centered header zone for a small brand or product lockup to be composited later. Keep this area high-contrast and relatively uncluttered.\n\nUpper-middle to center, approximately 28-68% of the canvas: reserve the primary visual area for a large three-line headline overlay. Use oversized bold italic sans-serif typography, light lettering, and a warm contrasting offset shadow or outline. Keep the text block left-of-center with generous line spacing and strong readability.\n\nRight side of the central area: place 3-4 overlapping lifestyle portrait photo cutouts, occupying approximately 35-45% of the canvas width and 22-30% of the canvas height. Use varied close-up and half-body crops, natural expressions, polished casual styling, soft realistic lighting, and layered depth. Allow the portraits to sit partially behind and beside the headline without obscuring its reading area.\n\nLower 18-22%: create a staggered horizontal strip of 3-4 rounded rectangular image panels with white borders, soft shadows, and varied partial edge crops. Let the panels extend beyond the left, right, and bottom canvas edges to create an energetic collage effect. Keep the panel contents generic and replaceable, with no identifiable product or business context.\n\nMaintain a bold, energetic, optimistic, youthful, and friendly visual tone. Use clear foreground-background separation, asymmetrical balance, rounded framing, bright contrast, and restrained decorative layering. Do not include a phone, device frame, recognizable objects, brand names, app-specific imagery, business scenarios, or fixed copy."
+      },
+      "config": {
+        "bg_prompt": "Create a 1290x2796 vertical background only, with no text, people, devices, icons, logos, or recognizable objects. Use a saturated contemporary pink palette: dominant hot pink #F51F7A, brighter pink #F84492, deeper magenta #D81767, and pale pink #FFB1C6. Build a smooth diagonal gradient flowing from brighter pink in the upper-left toward deeper magenta in the lower-right, layered with large soft translucent abstract shapes, subtle tonal wave bands, faint diagonal light streaks, and delicate paper-like surface texture. Keep the center area visually rich but low-detail enough for strong foreground typography, and keep the top region slightly calmer for a compact overlay. Use soft diffused lighting, gentle tonal variation, crisp clean edges on the abstract shapes, and an energetic optimistic modern editorial mood. Do not include any business, industry, or thematic imagery.",
+        "has_model": true,
+        "has_screenshot": false,
+        "model_gender": "female",
+        "prompt": "Create a 1290x2796 vertical App Store composition as a reusable, content-neutral promotional layout. Use a full-bleed saturated pink abstract background with a smooth diagonal gradient from brighter pink in the upper-left to deeper magenta in the lower-right, layered with soft translucent geometric overlays, subtle wave bands, faint diagonal light streaks, and light paper-like texture.\n\nTop 0-15%: reserve a clean centered header zone for a small brand or product lockup to be composited later. Keep this area high-contrast and relatively uncluttered.\n\nUpper-middle to center, approximately 28-68% of the canvas: reserve the primary visual area for a large three-line headline overlay. Use oversized bold italic sans-serif typography, light lettering, and a warm contrasting offset shadow or outline. Keep the text block left-of-center with generous line spacing and strong readability.\n\nRight side of the central area: place 3-4 overlapping lifestyle portrait photo cutouts, occupying approximately 35-45% of the canvas width and 22-30% of the canvas height. Use varied close-up and half-body crops, natural expressions, polished casual styling, soft realistic lighting, and layered depth. Allow the portraits to sit partially behind and beside the headline without obscuring its reading area.\n\nLower 18-22%: create a staggered horizontal strip of 3-4 rounded rectangular image panels with white borders, soft shadows, and varied partial edge crops. Let the panels extend beyond the left, right, and bottom canvas edges to create an energetic collage effect. Keep the panel contents generic and replaceable, with no identifiable product or business context.\n\nMaintain a bold, energetic, optimistic, youthful, and friendly visual tone. Use clear foreground-background separation, asymmetrical balance, rounded framing, bright contrast, and restrained decorative layering. Do not include a phone, device frame, recognizable objects, brand names, app-specific imagery, business scenarios, or fixed copy.",
+        "screenshot": "",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "ai_mimic_reference",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/generated_0.png",
+      "generated_image": "generated_0.png",
+      "index": 0,
+      "intermediate_url": null,
+      "ref_image": "ref_p0.png",
+      "ref_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p0.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — A screenshot of MY app, provided only for understanding MY app's visual identity, color scheme and content theme. reference.png has no phone/device frame in this layout, so do NOT add one — keep the illustrative, visual-driven composition.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: A young woman wearing a cozy cream knit sweater smiles warmly while tying a satin ribbon onto a beautifully wrapped gift box.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA clean, high-resolution 1290x2796 vertical App Store screenshot background dedicated to thoughtful gift planning. The background features a smooth diagonal gradient flowing from soft lilac (#D5CDE8) and warm lavender in the upper-left down to an elegant, deep royal purple (#6E56DA) in the lower-right. Translucent floating festive accents and delicate celebratory shapes are layered throughout: smooth matte ribbon swirls, subtle embossed gift box silhouettes, gentle floating confetti sparkles, tiny anniversary calendar day markers, heart-shaped note outlines, and soft tag-string curves drifting with crisp, clean vector contours. Subtle diagonal light rays wash across delicate textured craft-paper layers, adding warmth and emotional keepsake vibes. The central area remains soft, airy, and low-contrast to ensure high readability for foreground UI and typography, while the top region stays calm and uncluttered for headline placement. The overall aesthetic is heartwarming, modern, celebratory, and premium editorial, with soft diffused studio lighting and zero text, phones, or realistic human figures.\n\n\n## Title copy for MY app\nEyebrow: Thoughtful Gift Planning\nName: Giftee\nHeadline:\nEvery\nGift\nRemembered\n\n\n## CRITICAL rules\n\n- Create original visual elements that represent MY app's theme and features.\n- Do NOT insert a phone frame — the reference style is illustration-driven.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#F58BB7",
+            "#FFB3CF",
+            "#E95791",
+            "#FFFFFF",
+            "#2B2630",
+            "#32A878",
+            "#DDF4E8"
+          ],
+          "decorations": [
+            "soft flowing contour lines",
+            "low-contrast abstract tonal shapes",
+            "small circular dot pattern along the bottom edge",
+            "rounded accent bar beneath the title",
+            "small glossy badge-like decorative graphic near the lower edge",
+            "subtle white edge highlights"
+          ],
+          "layout_structure": "Portrait App Store composition with a large diagonal device stack as the dominant visual, a lifestyle human figure layered across the lower-left and center foreground, title space in the upper-left, and a narrow decorative footer zone.",
+          "mood": [
+            "playful",
+            "fresh",
+            "friendly",
+            "energetic",
+            "polished"
+          ],
+          "person_present": true,
+          "person_role": "Lifestyle human figure used as a foreground focal layer, adding warmth, scale, and visual depth around the device composition.",
+          "person_style": "Casual lifestyle portrait styling with natural hair, soft daylight, and relaxed editorial posing.",
+          "phone_position": "The primary device occupies approximately 72% of the frame height and 80% of the width, running diagonally from the lower-left toward the upper-right. A secondary device is partially visible behind it in the upper-right, creating a layered perspective.",
+          "title_position": "Upper-left quadrant, occupying approximately the top 16% of the frame with clear margin from the edges.",
+          "title_style": "Large bold italic sans-serif lettering in white with a dark plum outline and soft shadow, paired with a horizontal rounded pink accent bar beneath the text.",
+          "visual_hierarchy": "Foreground: oversized angled device frame, lifestyle human figure, and a small decorative badge-like graphic near the bottom. Midground: partially overlapping secondary device frame and interface screenshot surfaces. Background: bright pink tonal field with flowing abstract contour lines, soft translucent shapes, and a subtle dotted footer pattern."
+        },
+        "bg_prompt": "Create a 1290x2796 portrait background with a vivid pink editorial aesthetic. Use a smooth vertical-to-diagonal gradient transitioning from light warm pink #FFB3CF in the upper-left and center to saturated rose pink #E95791 toward the lower-right and outer edges, with gentle pale pink highlights around the center. Add very subtle flowing contour-line textures and translucent abstract tonal shapes, low contrast and softly blended into the background. Include a restrained row of small pale circular dots along the bottom 5% of the canvas. Keep the entire background clean, bright, energetic, and polished, with no objects, devices, people, text, symbols, or foreground elements.",
+        "initial_prompt": "Create a 1290x2796 portrait App Store composition using a bright, playful, polished visual system.\n\n- Background: full-frame warm pink gradient, transitioning from light pink in the upper-left and center to deeper rose pink toward the lower-right and outer edges; add subtle flowing contour-line texture, translucent abstract tonal shapes, and a restrained dotted pattern along the bottom edge.\n- Primary visual area: one large device frame occupying approximately 72% of the canvas height and 80% of the width, positioned diagonally from the lower-left toward the upper-right with a slight perspective tilt; use realistic glass, slim bezels, soft reflections, and a controlled drop shadow. The display should contain a generic app interface screenshot with no identifiable subject matter or business context.\n- Secondary visual layer: a partially visible device frame behind the primary device in the upper-right quadrant, occupying approximately 28% of the canvas height; crop it by the right and top edges and give it slightly reduced contrast to establish depth.\n- Human layer: one casual lifestyle human figure placed across the lower-left and center foreground, occupying approximately 42% of the frame width and 30% of the frame height; use a natural editorial portrait treatment, soft daylight, realistic skin and hair detail, and partial lower-body cropping. Allow the figure to overlap the primary device slightly without obscuring the main interface area.\n- Decorative layer: distribute 4–6 small abstract decorative accents asymmetrically around the device edges, using glossy rounded forms, soft white highlights, and restrained green-and-white contrast accents. Keep them secondary to the device and human figure.\n- Lower edge: reserve the bottom 5% for a subtle dotted decorative strip and a compact badge-like accent near the lower-center/right area.\n- Title area: reserve the upper-left 16% of the canvas as clear negative space for later title compositing; use large bold italic sans-serif typography in white with a dark plum outline, soft shadow, and a rounded pink accent bar beneath it.\n- Lighting and finish: bright diffused illumination, gentle layered shadows, clean high-resolution commercial rendering, crisp subject separation, and a friendly energetic premium mood. Avoid identifiable brands, readable copy, specific objects, or business-specific visual cues."
+      },
+      "config": {
+        "bg_prompt": "Create a 1290x2796 portrait background with a vivid pink editorial aesthetic. Use a smooth vertical-to-diagonal gradient transitioning from light warm pink #FFB3CF in the upper-left and center to saturated rose pink #E95791 toward the lower-right and outer edges, with gentle pale pink highlights around the center. Add very subtle flowing contour-line textures and translucent abstract tonal shapes, low contrast and softly blended into the background. Include a restrained row of small pale circular dots along the bottom 5% of the canvas. Keep the entire background clean, bright, energetic, and polished, with no objects, devices, people, text, symbols, or foreground elements.",
+        "decorate_mode": "overlay",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "centered_top_overflow_tilt_left",
+        "model_gender": "female",
+        "prompt": "Create a 1290x2796 portrait App Store composition using a bright, playful, polished visual system.\n\n- Background: full-frame warm pink gradient, transitioning from light pink in the upper-left and center to deeper rose pink toward the lower-right and outer edges; add subtle flowing contour-line texture, translucent abstract tonal shapes, and a restrained dotted pattern along the bottom edge.\n- Primary visual area: one large device frame occupying approximately 72% of the canvas height and 80% of the width, positioned diagonally from the lower-left toward the upper-right with a slight perspective tilt; use realistic glass, slim bezels, soft reflections, and a controlled drop shadow. The display should contain a generic app interface screenshot with no identifiable subject matter or business context.\n- Secondary visual layer: a partially visible device frame behind the primary device in the upper-right quadrant, occupying approximately 28% of the canvas height; crop it by the right and top edges and give it slightly reduced contrast to establish depth.\n- Human layer: one casual lifestyle human figure placed across the lower-left and center foreground, occupying approximately 42% of the frame width and 30% of the frame height; use a natural editorial portrait treatment, soft daylight, realistic skin and hair detail, and partial lower-body cropping. Allow the figure to overlap the primary device slightly without obscuring the main interface area.\n- Decorative layer: distribute 4–6 small abstract decorative accents asymmetrically around the device edges, using glossy rounded forms, soft white highlights, and restrained green-and-white contrast accents. Keep them secondary to the device and human figure.\n- Lower edge: reserve the bottom 5% for a subtle dotted decorative strip and a compact badge-like accent near the lower-center/right area.\n- Title area: reserve the upper-left 16% of the canvas as clear negative space for later title compositing; use large bold italic sans-serif typography in white with a dark plum outline, soft shadow, and a rounded pink accent bar beneath it.\n- Lighting and finish: bright diffused illumination, gentle layered shadows, clean high-resolution commercial rendering, crisp subject separation, and a friendly energetic premium mood. Avoid identifiable brands, readable copy, specific objects, or business-specific visual cues.",
+        "render_mode": "layout_decorate",
+        "screenshot": "screenshot_p1.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_style": "retro_yellow_ribbon",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/generated_1.png",
+      "generated_image": "generated_1.png",
+      "index": 1,
+      "intermediate_image": "intermediate_1.png",
+      "intermediate_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/intermediate_1.png",
+      "ref_image": "ref_p1.png",
+      "ref_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p1.png",
+      "sent_prompt": "Create a decoration layer for an App Store screenshot (1290×2796).\nImage 1 is the page so far, with the device already in place. Use it only to see where the device sits and which areas are empty.\nImage 2 shows how dense and graphic the decorations should be. Do not copy its specific objects, and do not copy the phone in either image.\nThe output background must be a flat pure green (RGB 0,255,0), with no gradient, texture, scenery, or shadow on the green.\nDo not draw a phone, smartphone, device frame, bezel, screen, or app UI.\nDo not draw a poster, a full scene, or any text.\nOnly small decorative stickers that come from this product theme: 一、产品概述\n═══════════════════════════════════\n1. 产品名称与概念\n产品名称：Giftee\nGiftee 是一款围绕人与重要时刻打造的礼物规划应用。它将送礼对象、纪念日、灵感、准备事项与温暖回忆集中在一起，帮助用户从容完成每一次送礼，让心意不被遗忘，也让送礼过程成为值得珍藏的生活记录。\n2. 目标用户\n3. 核心价值\nGiftee 不只是记录送礼清单，而是把人物关系、重要场合、礼物灵感、送礼安排和温暖回忆连接成一套清晰体验。用户可以及时记下想法、提前准备、比较不同选择，并在送出后留下纪念，使每份礼物都更有条理、更贴合对方，也更有情感意义。\n二、App Store 商店信息（英文）\n═══════════════════════════════════\nApp Name\nGiftee\nSubtitle\nThoughtful Gift Planning\nDescription\nGiftee keeps important people, occasions, and gift ideas together on your iPhone. Plan thoughtful surprises, compare choices, and preserve memories after each gift is given.\nKeywords\ngift planner,birthday,anniversary,reminder,ideas,recipient,occasion,notes,keepsake.\nPlace the stickers in the empty areas around the device shown in image 1. Keep green visible around each sticker. Do not use green inside the stickers.\nImage 3 is the woman's face. Use this woman only in the way this page's layout describes. Follow that layout for which side, how large, how cropped, and whether the person covers the device. Do not default to a corner, and do not turn the person into a card unless the layout asks for a card. Keep her face. Restyle outfit, props and activity to: A young woman wearing a cozy cream knit sweater smiles warmly while tying a satin ribbon onto a beautifully wrapped gift box.. Do not copy a man. Do not draw an extra phone with this person.\nThis page's layout:\nCreate a 1290x2796 portrait App Store composition using a bright, playful, polished visual system.\n\n- Background: full-frame warm pink gradient, transitioning from light pink in the upper-left and center to deeper rose pink toward the lower-right and outer edges; add subtle flowing contour-line texture, translucent abstract tonal shapes, and a restrained dotted pattern along the bottom edge.\n- Primary visual area: one large device frame occupying approximately 72% of the canvas height and 80% of the width, positioned diagonally from the lower-left toward the upper-right with a slight perspective tilt; use realistic glass, slim bezels, soft reflections, and a controlled drop shadow. The display should contain a generic app interface screenshot with no identifiable subject matter or business context.\n- Secondary visual layer: a partially visible device frame behind the primary device in the upper-right quadrant, occupying approximately 28% of the canvas height; crop it by the right and top edges and give it slightly reduced contrast to establish depth.\n- Human layer: one casual lifestyle human figure placed across the lower-left and center foreground, occupying approximately 42% of the frame width and 30% of the frame height; use a natural editorial portrait treatment, soft daylight, realistic skin and hair detail, and partial lower-body cropping. Allow the figure to overlap the primary device slightly without obscuring the main interface area.\n- Decorative layer: distribute 4–6 small abstract decorative accents asymmetrically around the device edges, using glossy rounded forms, soft white highlights, and restrained green-and-white contrast accents. Keep them secondary to the device and human figure.\n- Lower edge: reserve the bottom 5% for a subtle dotted decorative strip and a compact badge-like accent near the lower-center/right area.\n- Title area: reserve the upper-left 16% of the canvas as clear negative space for later title compositing; use large bold italic sans-serif typography in white with a dark plum outline, soft shadow, and a rounded pink accent bar beneath it.\n- Lighting and finish: bright diffused illumination, gentle layered shadows, clean high-resolution commercial rendering, crisp subject separation, and a friendly energetic premium mood. Avoid identifiable brands, readable copy, specific objects, or business-specific visual cues.\nEverything except the decorations is pure green RGB 0,255,0."
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#F7B7D1",
+            "#F58DB8",
+            "#E95D98",
+            "#F7F0F2",
+            "#5D1856",
+            "#1F6F5A"
+          ],
+          "decorations": [
+            "soft diagonal color bands",
+            "subtle halftone dot texture",
+            "small translucent geometric accents",
+            "glossy rounded geometric emblem",
+            "thin edge highlights"
+          ],
+          "layout_structure": "Portrait composition with one oversized tilted device as the dominant visual, layered over a bright decorative background; a clear lower title zone is reserved beneath the device.",
+          "mood": [
+            "playful",
+            "fashionable",
+            "energetic",
+            "youthful",
+            "polished"
+          ],
+          "person_present": true,
+          "person_role": "Human portrait imagery embedded within the device display, functioning as secondary visual content rather than a separate foreground model.",
+          "person_style": "Casual lifestyle portrait with natural styling and soft editorial lighting.",
+          "phone_position": "A large smartphone frame is centered slightly left, rotated approximately 8–12° counterclockwise, extending close to the top and side edges and occupying roughly 88% of the canvas height and 88–95% of the canvas width.",
+          "title_position": "Lower center, within the bottom 18–22% of the canvas, aligned as a compact two-line block with generous surrounding clearance.",
+          "title_style": "Large bold italic sans-serif lettering with a light fill, dark plum outline or shadow, and a vivid pink outer accent for strong separation from the background.",
+          "visual_hierarchy": "Foreground: oversized angled device frame with layered screen content and a secondary human portrait visible inside the screen. Midground: sparse translucent geometric accents and a small glossy emblem near the upper edge. Background: bright pink field with diagonal tonal bands, soft highlights, and fine dot texture. Lower area: reserved title space with minimal decoration for readability."
+        },
+        "bg_prompt": "Create a vertical 1290x2796 background only for a polished mobile app store screenshot composition. Use a vivid pink and blush palette: base #F58DB8 and #F7B7D1, with subtle accents of #E95D98 and near-white #F7F0F2. Build a smooth diagonal tonal transition running from the upper left toward the lower right, using broad soft-edged bands rather than hard geometric panels. Add a very subtle halftone dot texture concentrated around the lower half, with low opacity and fine scale. Include sparse translucent angular accent shapes near the lower-left and side edges, kept low contrast so the center remains open for a large foreground element. Add gentle glossy light streaks and soft diffuse highlights for a clean premium finish. Keep the central and upper-middle areas visually calm, with no devices, people, text, logos, symbols, or business-related imagery.",
+        "initial_prompt": "Create a portrait App Store composition at 1290x2796 with a playful, fashionable, energetic, youthful, polished visual direction.\n\n- Main visual area: one oversized smartphone device frame, centered slightly left and rotated approximately 8–12° counterclockwise, occupying about 88% of the canvas height and 88–95% of the canvas width; allow the frame to approach or slightly crop against the upper and side edges.\n- Device treatment: clean modern hardware rendering with rounded corners, subtle metallic edge detail, layered screen depth, soft reflections, and a controlled drop shadow separating it from the background. The device display should contain a generic app interface screenshot without specifying its subject matter or contents.\n- Embedded human element: a natural lifestyle portrait may appear inside the device display as secondary screen content, contained within the screen boundaries and treated with soft editorial lighting; it should not become a separate foreground figure.\n- Upper area: preserve a small amount of open space around the top edge of the device, with one small glossy rounded geometric emblem placed near the upper-right region as a secondary accent.\n- Decorative layer: add 4–7 sparse translucent geometric accents around the device, concentrated near the lower-left and outer side edges; use flat and semi-transparent pink forms with soft highlights, avoiding identifiable object shapes.\n- Background: bright blush-pink foundation with a diagonal tonal transition from upper-left to lower-right, broad soft-edged color bands, subtle fine halftone dots, and restrained glossy highlights; use #F58DB8, #F7B7D1, #E95D98, and #F7F0F2 with deep plum #5D1856 for contrast accents.\n- Lower title zone: reserve the bottom 18–22% of the canvas as clear space for a later two-line title overlay; keep the area uncluttered and maintain strong contrast against the background.\n- Title treatment placeholder: plan for large bold italic sans-serif typography in the lower center, with a light fill, dark plum outline or shadow, and a vivid pink outer accent; do not render any readable text in the generated artwork.\n- Maintain clear separation between the device, decorative layer, and title zone, with no overlapping elements that reduce legibility."
+      },
+      "config": {
+        "bg_prompt": "Create a vertical 1290x2796 background only for a polished mobile app store screenshot composition. Use a vivid pink and blush palette: base #F58DB8 and #F7B7D1, with subtle accents of #E95D98 and near-white #F7F0F2. Build a smooth diagonal tonal transition running from the upper left toward the lower right, using broad soft-edged bands rather than hard geometric panels. Add a very subtle halftone dot texture concentrated around the lower half, with low opacity and fine scale. Include sparse translucent angular accent shapes near the lower-left and side edges, kept low contrast so the center remains open for a large foreground element. Add gentle glossy light streaks and soft diffuse highlights for a clean premium finish. Keep the central and upper-middle areas visually calm, with no devices, people, text, logos, symbols, or business-related imagery.",
+        "decorate_mode": "overlay",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "centered_bottom_overflow_tilt_left",
+        "model_gender": "female",
+        "prompt": "Create a portrait App Store composition at 1290x2796 with a playful, fashionable, energetic, youthful, polished visual direction.\n\n- Main visual area: one oversized smartphone device frame, centered slightly left and rotated approximately 8–12° counterclockwise, occupying about 88% of the canvas height and 88–95% of the canvas width; allow the frame to approach or slightly crop against the upper and side edges.\n- Device treatment: clean modern hardware rendering with rounded corners, subtle metallic edge detail, layered screen depth, soft reflections, and a controlled drop shadow separating it from the background. The device display should contain a generic app interface screenshot without specifying its subject matter or contents.\n- Embedded human element: a natural lifestyle portrait may appear inside the device display as secondary screen content, contained within the screen boundaries and treated with soft editorial lighting; it should not become a separate foreground figure.\n- Upper area: preserve a small amount of open space around the top edge of the device, with one small glossy rounded geometric emblem placed near the upper-right region as a secondary accent.\n- Decorative layer: add 4–7 sparse translucent geometric accents around the device, concentrated near the lower-left and outer side edges; use flat and semi-transparent pink forms with soft highlights, avoiding identifiable object shapes.\n- Background: bright blush-pink foundation with a diagonal tonal transition from upper-left to lower-right, broad soft-edged color bands, subtle fine halftone dots, and restrained glossy highlights; use #F58DB8, #F7B7D1, #E95D98, and #F7F0F2 with deep plum #5D1856 for contrast accents.\n- Lower title zone: reserve the bottom 18–22% of the canvas as clear space for a later two-line title overlay; keep the area uncluttered and maintain strong contrast against the background.\n- Title treatment placeholder: plan for large bold italic sans-serif typography in the lower center, with a light fill, dark plum outline or shadow, and a vivid pink outer accent; do not render any readable text in the generated artwork.\n- Maintain clear separation between the device, decorative layer, and title zone, with no overlapping elements that reduce legibility.",
+        "render_mode": "layout_decorate",
+        "screenshot": "screenshot_p2.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_style": "retro_yellow_ribbon",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/generated_2.png",
+      "generated_image": "generated_2.png",
+      "index": 2,
+      "intermediate_image": "intermediate_2.png",
+      "intermediate_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/intermediate_2.png",
+      "ref_image": "ref_p2.png",
+      "ref_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p2.png",
+      "sent_prompt": "Create a decoration layer for an App Store screenshot (1290×2796).\nImage 1 is the page so far, with the device already in place. Use it only to see where the device sits and which areas are empty.\nImage 2 shows how dense and graphic the decorations should be. Do not copy its specific objects, and do not copy the phone in either image.\nThe output background must be a flat pure green (RGB 0,255,0), with no gradient, texture, scenery, or shadow on the green.\nDo not draw a phone, smartphone, device frame, bezel, screen, or app UI.\nDo not draw a poster, a full scene, or any text.\nOnly small decorative stickers that come from this product theme: 一、产品概述\n═══════════════════════════════════\n1. 产品名称与概念\n产品名称：Giftee\nGiftee 是一款围绕人与重要时刻打造的礼物规划应用。它将送礼对象、纪念日、灵感、准备事项与温暖回忆集中在一起，帮助用户从容完成每一次送礼，让心意不被遗忘，也让送礼过程成为值得珍藏的生活记录。\n2. 目标用户\n3. 核心价值\nGiftee 不只是记录送礼清单，而是把人物关系、重要场合、礼物灵感、送礼安排和温暖回忆连接成一套清晰体验。用户可以及时记下想法、提前准备、比较不同选择，并在送出后留下纪念，使每份礼物都更有条理、更贴合对方，也更有情感意义。\n二、App Store 商店信息（英文）\n═══════════════════════════════════\nApp Name\nGiftee\nSubtitle\nThoughtful Gift Planning\nDescription\nGiftee keeps important people, occasions, and gift ideas together on your iPhone. Plan thoughtful surprises, compare choices, and preserve memories after each gift is given.\nKeywords\ngift planner,birthday,anniversary,reminder,ideas,recipient,occasion,notes,keepsake.\nPlace the stickers in the empty areas around the device shown in image 1. Keep green visible around each sticker. Do not use green inside the stickers.\nImage 3 is the woman's face. Use this woman only in the way this page's layout describes. Follow that layout for which side, how large, how cropped, and whether the person covers the device. Do not default to a corner, and do not turn the person into a card unless the layout asks for a card. Keep her face. Restyle outfit, props and activity to: A young woman wearing a cozy cream knit sweater smiles warmly while tying a satin ribbon onto a beautifully wrapped gift box.. Do not copy a man. Do not draw an extra phone with this person.\nThis page's layout:\nCreate a portrait App Store composition at 1290x2796 with a playful, fashionable, energetic, youthful, polished visual direction.\n\n- Main visual area: one oversized smartphone device frame, centered slightly left and rotated approximately 8–12° counterclockwise, occupying about 88% of the canvas height and 88–95% of the canvas width; allow the frame to approach or slightly crop against the upper and side edges.\n- Device treatment: clean modern hardware rendering with rounded corners, subtle metallic edge detail, layered screen depth, soft reflections, and a controlled drop shadow separating it from the background. The device display should contain a generic app interface screenshot without specifying its subject matter or contents.\n- Embedded human element: a natural lifestyle portrait may appear inside the device display as secondary screen content, contained within the screen boundaries and treated with soft editorial lighting; it should not become a separate foreground figure.\n- Upper area: preserve a small amount of open space around the top edge of the device, with one small glossy rounded geometric emblem placed near the upper-right region as a secondary accent.\n- Decorative layer: add 4–7 sparse translucent geometric accents around the device, concentrated near the lower-left and outer side edges; use flat and semi-transparent pink forms with soft highlights, avoiding identifiable object shapes.\n- Background: bright blush-pink foundation with a diagonal tonal transition from upper-left to lower-right, broad soft-edged color bands, subtle fine halftone dots, and restrained glossy highlights; use #F58DB8, #F7B7D1, #E95D98, and #F7F0F2 with deep plum #5D1856 for contrast accents.\n- Lower title zone: reserve the bottom 18–22% of the canvas as clear space for a later two-line title overlay; keep the area uncluttered and maintain strong contrast against the background.\n- Title treatment placeholder: plan for large bold italic sans-serif typography in the lower center, with a light fill, dark plum outline or shadow, and a vivid pink outer accent; do not render any readable text in the generated artwork.\n- Maintain clear separation between the device, decorative layer, and title zone, with no overlapping elements that reduce legibility.\nEverything except the decorations is pure green RGB 0,255,0."
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#F58DB5",
+            "#F7A8C4",
+            "#E96E9F",
+            "#6E2B62",
+            "#FFF5F8"
+          ],
+          "decorations": [
+            "soft abstract geometric shapes",
+            "semi-transparent tonal blocks",
+            "small scattered dots",
+            "subtle edge accents",
+            "gentle glow highlights"
+          ],
+          "layout_structure": "Portrait App Store screenshot composition with a large smartphone frame centered slightly low, bold title area in the upper-left, and a soft decorative background surrounding the device.",
+          "mood": [
+            "playful",
+            "friendly",
+            "modern",
+            "bright",
+            "approachable"
+          ],
+          "person_present": false,
+          "person_role": "",
+          "person_style": "",
+          "phone_position": "Large smartphone frame centered horizontally and placed in the lower portion, occupying approximately 88% of the canvas width and 78% of the canvas height; the bottom edge is cropped by the frame.",
+          "title_position": "Upper-left corner, occupying roughly the top 16% of the canvas with clear margin from the edges.",
+          "title_style": "Large bold italic display lettering with a light fill, dark purple outline, subtle offset shadow, and strong contrast against the background.",
+          "visual_hierarchy": "Foreground: large device frame with a clean, high-contrast interface screenshot. Midground: sparse abstract decorative shapes and small accent marks positioned around the device edges. Background: bright pink tonal field with soft gradients, low-contrast texture, and gentle ornamental patterning."
+        },
+        "bg_prompt": "Create a portrait background for a 1290x2796 App Store composition. Use a bright soft pink base with a smooth vertical and radial blend from #F7A8C4 and #F58DB5 in the upper and central areas toward #E96E9F near selected outer edges. Add very subtle semi-transparent tonal geometric blocks, sparse small circular dot patterns, faint linear accents, and soft diffused glow highlights. Keep the center-lower area visually calm and low contrast so a large foreground device can be composited clearly. Preserve a clean open area in the upper-left for headline typography. Use a polished, playful, modern editorial finish with no objects, no text, no people, no devices, and no business-specific imagery.",
+        "initial_prompt": "Create a 1290x2796 portrait App Store visual template with a playful, friendly, modern, bright, and approachable tone.\n\n- Main visual area: a large realistic smartphone device frame centered horizontally and positioned in the lower portion of the canvas, occupying approximately 88% of the frame width and 78% of the frame height. Allow the bottom edge to extend beyond and be cropped by the canvas. Use a slim contemporary device bezel, slightly rounded corners, realistic glass reflections, and a soft grounded drop shadow. The device contains a generic app interface screenshot without specifying its subject matter, content, or business category.\n- Title area: reserve the upper-left 16% of the canvas for later headline compositing. Keep this region readable and uncluttered, with generous padding from the top and left edges.\n- Title treatment: use large bold italic display typography with a light fill, dark purple outline, subtle offset shadow, and high contrast against the pink background. The exact wording will be added later.\n- Background: use a bright pink base with a smooth vertical and radial gradient, transitioning between #F7A8C4, #F58DB5, and #E96E9F. Add low-contrast tonal variation and a soft polished glow.\n- Decorative layer: distribute approximately 6–10 small abstract geometric accents and subtle edge details asymmetrically around the device, especially near the upper-right and side margins. Use semi-transparent pink tonal blocks, soft linear shapes, small dot patterns, and gentle glow highlights. Keep decorations secondary to the device and avoid identifiable objects or symbols.\n- Depth and compositing: place the device clearly in the foreground, decorative accents in the midground, and the gradient texture in the background. Maintain strong separation between the foreground device and the surrounding background while preserving generous negative space around the title area."
+      },
+      "config": {
+        "bg_prompt": "Create a portrait background for a 1290x2796 App Store composition. Use a bright soft pink base with a smooth vertical and radial blend from #F7A8C4 and #F58DB5 in the upper and central areas toward #E96E9F near selected outer edges. Add very subtle semi-transparent tonal geometric blocks, sparse small circular dot patterns, faint linear accents, and soft diffused glow highlights. Keep the center-lower area visually calm and low contrast so a large foreground device can be composited clearly. Preserve a clean open area in the upper-left for headline typography. Use a polished, playful, modern editorial finish with no objects, no text, no people, no devices, and no business-specific imagery.",
+        "frame_style_id": "auto",
+        "has_model": false,
+        "has_screenshot": true,
+        "layout_id": "centered_top_overflow_tilt_left",
+        "model_gender": "female",
+        "prompt": "Create a 1290x2796 portrait App Store visual template with a playful, friendly, modern, bright, and approachable tone.\n\n- Main visual area: a large realistic smartphone device frame centered horizontally and positioned in the lower portion of the canvas, occupying approximately 88% of the frame width and 78% of the frame height. Allow the bottom edge to extend beyond and be cropped by the canvas. Use a slim contemporary device bezel, slightly rounded corners, realistic glass reflections, and a soft grounded drop shadow. The device contains a generic app interface screenshot without specifying its subject matter, content, or business category.\n- Title area: reserve the upper-left 16% of the canvas for later headline compositing. Keep this region readable and uncluttered, with generous padding from the top and left edges.\n- Title treatment: use large bold italic display typography with a light fill, dark purple outline, subtle offset shadow, and high contrast against the pink background. The exact wording will be added later.\n- Background: use a bright pink base with a smooth vertical and radial gradient, transitioning between #F7A8C4, #F58DB5, and #E96E9F. Add low-contrast tonal variation and a soft polished glow.\n- Decorative layer: distribute approximately 6–10 small abstract geometric accents and subtle edge details asymmetrically around the device, especially near the upper-right and side margins. Use semi-transparent pink tonal blocks, soft linear shapes, small dot patterns, and gentle glow highlights. Keep decorations secondary to the device and avoid identifiable objects or symbols.\n- Depth and compositing: place the device clearly in the foreground, decorative accents in the midground, and the gradient texture in the background. Maintain strong separation between the foreground device and the surrounding background while preserving generous negative space around the title area.",
+        "render_mode": "layout_decorate",
+        "screenshot": "screenshot_p3.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_style": "retro_yellow_ribbon",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/generated_3.png",
+      "generated_image": "generated_3.png",
+      "index": 3,
+      "intermediate_image": "intermediate_3.png",
+      "intermediate_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/intermediate_3.png",
+      "ref_image": "ref_p3.png",
+      "ref_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p3.png",
+      "sent_prompt": "You are editing image 1 into the final App Store screenshot (1290×2796).\nImage 1 already has the correct background and the device frame filled with the real app screenshot.\nKeep image 1's background: same colors, gradient, and texture. Do not replace it with image 2's background or scenery.\nImage 2 only shows how dense and graphic the decorations are. Do not copy its specific objects, icons, cans, stars, or badges.\nInvent new small decorations that come from this product theme: 一、产品概述\n═══════════════════════════════════\n1. 产品名称与概念\n产品名称：Giftee\nGiftee 是一款围绕人与重要时刻打造的礼物规划应用。它将送礼对象、纪念日、灵感、准备事项与温暖回忆集中在一起，帮助用户从容完成每一次送礼，让心意不被遗忘，也让送礼过程成为值得珍藏的生活记录。\n2. 目标用户\n3. 核心价值\nGiftee 不只是记录送礼清单，而是把人物关系、重要场合、礼物灵感、送礼安排和温暖回忆连接成一套清晰体验。用户可以及时记下想法、提前准备、比较不同选择，并在送出后留下纪念，使每份礼物都更有条理、更贴合对方，也更有情感意义。\n二、App Store 商店信息（英文）\n═══════════════════════════════════\nApp Name\nGiftee\nSubtitle\nThoughtful Gift Planning\nDescription\nGiftee keeps important people, occasions, and gift ideas together on your iPhone. Plan thoughtful surprises, compare choices, and preserve memories after each gift is given.\nKeywords\ngift planner,birthday,anniversary,reminder,ideas,recipient,occasion,notes,keepsake.\nAdd those motifs around the device. Do not copy headlines, app UI, or the overall layout from image 2.\nDo not add any text or title.\nDo not redraw the app UI inside the device. The screen content in image 1 is already correct.\nDo not add a person. If a reference contains a person, ignore that person.\nThis page's layout:\nCreate a 1290x2796 portrait App Store visual template with a playful, friendly, modern, bright, and approachable tone.\n\n- Main visual area: a large realistic smartphone device frame centered horizontally and positioned in the lower portion of the canvas, occupying approximately 88% of the frame width and 78% of the frame height. Allow the bottom edge to extend beyond and be cropped by the canvas. Use a slim contemporary device bezel, slightly rounded corners, realistic glass reflections, and a soft grounded drop shadow. The device contains a generic app interface screenshot without specifying its subject matter, content, or business category.\n- Title area: reserve the upper-left 16% of the canvas for later headline compositing. Keep this region readable and uncluttered, with generous padding from the top and left edges.\n- Title treatment: use large bold italic display typography with a light fill, dark purple outline, subtle offset shadow, and high contrast against the pink background. The exact wording will be added later.\n- Background: use a bright pink base with a smooth vertical and radial gradient, transitioning between #F7A8C4, #F58DB5, and #E96E9F. Add low-contrast tonal variation and a soft polished glow.\n- Decorative layer: distribute approximately 6–10 small abstract geometric accents and subtle edge details asymmetrically around the device, especially near the upper-right and side margins. Use semi-transparent pink tonal blocks, soft linear shapes, small dot patterns, and gentle glow highlights. Keep decorations secondary to the device and avoid identifiable objects or symbols.\n- Depth and compositing: place the device clearly in the foreground, decorative accents in the midground, and the gradient texture in the background. Maintain strong separation between the foreground device and the surrounding background while preserving generous negative space around the title area.\nOutput a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796)."
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#F7D6E4",
+            "#F2A9C9",
+            "#E83E91",
+            "#C52E74",
+            "#FFF7F4",
+            "#24212D"
+          ],
+          "decorations": [
+            "soft halftone dot texture",
+            "large abstract geometric accent",
+            "rounded color bar",
+            "subtle paper-like grain"
+          ],
+          "layout_structure": "Portrait App Store screenshot composition with a large device frame centered horizontally and anchored toward the lower portion of the canvas; a compact headline zone occupies the upper-left area; decorative accents are concentrated around the title and upper-right background.",
+          "mood": [
+            "playful",
+            "friendly",
+            "bright",
+            "modern"
+          ],
+          "person_present": false,
+          "person_role": "",
+          "person_style": "",
+          "phone_position": "Large smartphone frame centered horizontally, beginning around the upper-middle section and extending beyond the bottom edge; approximately 88–94% of the canvas width and 73–78% of the canvas height is visible.",
+          "title_position": "Upper-left corner, occupying approximately the top 17% of the canvas width and height, with a secondary rounded accent bar directly beneath or behind the lower title line.",
+          "title_style": "Large bold italic display lettering with a light fill, dark plum outline, and pink offset shadow or accent treatment; high contrast against the pale background.",
+          "visual_hierarchy": "Foreground: oversized smartphone frame with a visible app screenshot and strong dark outline. Midground: headline lettering and a rounded saturated color accent. Background: pale pink field with a regular halftone dot pattern, faint texture, and one oversized abstract geometric accent in the upper-right area."
+        },
+        "bg_prompt": "Create a portrait background at 1290x2796 with a soft pale blush-pink base #F7D6E4. Add a subtle halftone dot pattern using slightly darker pink #F2A9C9, with the dots denser near the upper and side regions and fading softly toward the center. Include a gentle paper-like grain and very subtle tonal variation, keeping the surface clean and bright. Place one oversized abstract geometric accent in saturated pink #E83E91 near the upper-right edge, partially cropped by the canvas boundary. Add a low, rounded horizontal color block in medium pink #E05A9C near the upper-left title area, leaving the central and lower-middle regions visually quiet for foreground composition. Use soft diffuse lighting, crisp flat graphic edges, and a playful modern editorial poster atmosphere. No device, interface, text, person, object illustration, logo, or thematic imagery.",
+        "initial_prompt": "Create a 1290x2796 portrait App Store layout using a playful, bright, modern editorial poster style. Reserve the top 17% of the canvas as a clear title area, with the upper-left portion left open for large display typography to be composited later; allow a rounded saturated color accent beneath or behind the title zone without introducing any readable text. Main visual area: place one oversized smartphone device frame centered horizontally, beginning around 20–23% from the top and extending to the bottom edge, with approximately 88–94% canvas width and 73–78% visible height; crop the lower part naturally at the bottom boundary. The device should have a clean rounded-rectangle silhouette, a thin dark outer contour, a pale frame, realistic glass reflections, and a restrained soft drop shadow. Inside the device, show a generic app interface screenshot only as abstract UI structure: neutral panels, text-like line blocks, image-like rectangular placeholders, navigation regions, and controls, with no readable words, logos, brands, or identifiable business context. Background: pale blush pink #F7D6E4 with a subtle darker-pink halftone dot texture, light paper grain, and clean flat graphic treatment. Upper-right background: one oversized abstract geometric accent in saturated pink, partially cropped by the canvas edge. Add a low rounded horizontal color block near the upper-left title region. Keep the central area behind the device uncluttered, maintain strong separation between the title and device, and use soft shadows with crisp graphic edges. Overall mood: playful, friendly, bright, modern."
+      },
+      "config": {
+        "bg_prompt": "Create a portrait background at 1290x2796 with a soft pale blush-pink base #F7D6E4. Add a subtle halftone dot pattern using slightly darker pink #F2A9C9, with the dots denser near the upper and side regions and fading softly toward the center. Include a gentle paper-like grain and very subtle tonal variation, keeping the surface clean and bright. Place one oversized abstract geometric accent in saturated pink #E83E91 near the upper-right edge, partially cropped by the canvas boundary. Add a low, rounded horizontal color block in medium pink #E05A9C near the upper-left title area, leaving the central and lower-middle regions visually quiet for foreground composition. Use soft diffuse lighting, crisp flat graphic edges, and a playful modern editorial poster atmosphere. No device, interface, text, person, object illustration, logo, or thematic imagery.",
+        "frame_style_id": "auto",
+        "has_model": false,
+        "has_screenshot": true,
+        "layout_id": "centered_top_tilt_left",
+        "model_gender": "female",
+        "prompt": "Create a 1290x2796 portrait App Store layout using a playful, bright, modern editorial poster style. Reserve the top 17% of the canvas as a clear title area, with the upper-left portion left open for large display typography to be composited later; allow a rounded saturated color accent beneath or behind the title zone without introducing any readable text. Main visual area: place one oversized smartphone device frame centered horizontally, beginning around 20–23% from the top and extending to the bottom edge, with approximately 88–94% canvas width and 73–78% visible height; crop the lower part naturally at the bottom boundary. The device should have a clean rounded-rectangle silhouette, a thin dark outer contour, a pale frame, realistic glass reflections, and a restrained soft drop shadow. Inside the device, show a generic app interface screenshot only as abstract UI structure: neutral panels, text-like line blocks, image-like rectangular placeholders, navigation regions, and controls, with no readable words, logos, brands, or identifiable business context. Background: pale blush pink #F7D6E4 with a subtle darker-pink halftone dot texture, light paper grain, and clean flat graphic treatment. Upper-right background: one oversized abstract geometric accent in saturated pink, partially cropped by the canvas edge. Add a low rounded horizontal color block near the upper-left title region. Keep the central area behind the device uncluttered, maintain strong separation between the title and device, and use soft shadows with crisp graphic edges. Overall mood: playful, friendly, bright, modern.",
+        "render_mode": "layout_decorate",
+        "screenshot": "screenshot_p4.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/generated_4.png",
+      "generated_image": "generated_4.png",
+      "index": 4,
+      "intermediate_image": "intermediate_4.png",
+      "intermediate_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/intermediate_4.png",
+      "ref_image": "ref_p4.png",
+      "ref_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p4.png",
+      "sent_prompt": "You are editing image 1 into the final App Store screenshot (1290×2796).\nImage 1 already has the correct background and the device frame filled with the real app screenshot.\nKeep image 1's background: same colors, gradient, and texture. Do not replace it with image 2's background or scenery.\nImage 2 only shows how dense and graphic the decorations are. Do not copy its specific objects, icons, cans, stars, or badges.\nInvent new small decorations that come from this product theme: 一、产品概述\n═══════════════════════════════════\n1. 产品名称与概念\n产品名称：Giftee\nGiftee 是一款围绕人与重要时刻打造的礼物规划应用。它将送礼对象、纪念日、灵感、准备事项与温暖回忆集中在一起，帮助用户从容完成每一次送礼，让心意不被遗忘，也让送礼过程成为值得珍藏的生活记录。\n2. 目标用户\n3. 核心价值\nGiftee 不只是记录送礼清单，而是把人物关系、重要场合、礼物灵感、送礼安排和温暖回忆连接成一套清晰体验。用户可以及时记下想法、提前准备、比较不同选择，并在送出后留下纪念，使每份礼物都更有条理、更贴合对方，也更有情感意义。\n二、App Store 商店信息（英文）\n═══════════════════════════════════\nApp Name\nGiftee\nSubtitle\nThoughtful Gift Planning\nDescription\nGiftee keeps important people, occasions, and gift ideas together on your iPhone. Plan thoughtful surprises, compare choices, and preserve memories after each gift is given.\nKeywords\ngift planner,birthday,anniversary,reminder,ideas,recipient,occasion,notes,keepsake.\nAdd those motifs around the device. Do not copy headlines, app UI, or the overall layout from image 2.\nDo not add any text or title.\nDo not redraw the app UI inside the device. The screen content in image 1 is already correct.\nDo not add a person. If a reference contains a person, ignore that person.\nThis page's layout:\nCreate a 1290x2796 portrait App Store layout using a playful, bright, modern editorial poster style. Reserve the top 17% of the canvas as a clear title area, with the upper-left portion left open for large display typography to be composited later; allow a rounded saturated color accent beneath or behind the title zone without introducing any readable text. Main visual area: place one oversized smartphone device frame centered horizontally, beginning around 20–23% from the top and extending to the bottom edge, with approximately 88–94% canvas width and 73–78% visible height; crop the lower part naturally at the bottom boundary. The device should have a clean rounded-rectangle silhouette, a thin dark outer contour, a pale frame, realistic glass reflections, and a restrained soft drop shadow. Inside the device, show a generic app interface screenshot only as abstract UI structure: neutral panels, text-like line blocks, image-like rectangular placeholders, navigation regions, and controls, with no readable words, logos, brands, or identifiable business context. Background: pale blush pink #F7D6E4 with a subtle darker-pink halftone dot texture, light paper grain, and clean flat graphic treatment. Upper-right background: one oversized abstract geometric accent in saturated pink, partially cropped by the canvas edge. Add a low rounded horizontal color block near the upper-left title region. Keep the central area behind the device uncluttered, maintain strong separation between the title and device, and use soft shadows with crisp graphic edges. Overall mood: playful, friendly, bright, modern.\nOutput a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796)."
+    }
+  ],
+  "published_as": "Template 2",
+  "product_doc": "一、产品概述\n═══════════════════════════════════\n1. 产品名称与概念\n产品名称：Giftee\nGiftee 是一款围绕人与重要时刻打造的礼物规划应用。它将送礼对象、纪念日、灵感、准备事项与温暖回忆集中在一起，帮助用户从容完成每一次送礼，让心意不被遗忘，也让送礼过程成为值得珍藏的生活记录。\n2. 目标用户\n3. 核心价值\nGiftee 不只是记录送礼清单，而是把人物关系、重要场合、礼物灵感、送礼安排和温暖回忆连接成一套清晰体验。用户可以及时记下想法、提前准备、比较不同选择，并在送出后留下纪念，使每份礼物都更有条理、更贴合对方，也更有情感意义。\n二、App Store 商店信息（英文）\n═══════════════════════════════════\nApp Name\nGiftee\nSubtitle\nThoughtful Gift Planning\nDescription\nGiftee keeps important people, occasions, and gift ideas together on your iPhone. Plan thoughtful surprises, compare choices, and preserve memories after each gift is given.\nKeywords\ngift planner,birthday,anniversary,reminder,ideas,recipient,occasion,notes,keepsake",
+  "product_doc_url": "https://uag96dwdynp.feishu.cn/docx/THnZdVKSGoQqNnxCx9Vc8Dugnth?from=from_copylink",
+  "original_image": "20260922-155610.jpeg"
+}

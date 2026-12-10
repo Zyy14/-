@@ -1,0 +1,20 @@
+{
+  "id": "seed_888be797f1c84601",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Riva', featuring thick, rounded, and slightly cursive-like sans-serif typography. The letters are rendered with a vibrant neon pink and purple glow, creating a luminous outline effect. The dot over the 'i' is a perfect circle, and the 'a' has two small, stylized spark elements above it. The wordmark rests on a dark, sparkling surface with pink and purple glitter, reflecting the neon light. The background is a gradient of deep purples and blues, with ethereal, swirling light trails in matching neon pink and purple, framing the text. The overall aesthetic is energetic, playful, and futuristic. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 43
+  },
+  "created_at": "2026-09-10T11:43:46.738377+00:00",
+  "updated_at": "2026-09-10T11:43:46.738377+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_5996e6f6ba950093",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Moxi', featuring bold, rounded, sans-serif letterforms with a playful, slightly italicized style. The letters are white with a thick, vibrant light blue outline, creating a 3D extruded effect. The wordmark is centrally placed within a circular frame composed of two concentric rings, one light blue and one purple. The background is a deep purple to blue radial gradient, resembling a cosmic sky with subtle grid lines and scattered white stars. The overall design should be energetic, futuristic, and clean. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 33
+  },
+  "created_at": "2026-09-10T11:43:46.734607+00:00",
+  "updated_at": "2026-09-10T11:43:46.734607+00:00"
+}

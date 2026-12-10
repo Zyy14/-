@@ -1,0 +1,23 @@
+{
+  "id": "amethx-20260811-144507",
+  "label": "Amethx",
+  "project_name": "Amethx",
+  "app_desc": "methx 是一款面向注重生活仪式感的女性用户的专业参数调控工作台，核心围绕 amethx 月相能量与专注仪式展开。用户在主控台（Console）通过拨盘和滑块实时调节呼吸节奏、仪式时长、聚焦意图等参数，系统即时计算出 align-or-rest 光能裁定与晚间舒缓评分，所有结果在拖拽过程中实时呈现于 preview-first 工作流中——保存仅为可选确认步骤。应用内置建议引擎（suggestion engine），在至少三次完成的 sessions 之后，自动分析历史数据并推荐下一次参数调整方案，辅以最佳运行鬼影叠加对比与最优区间指示条。Insights 标签页提供趋势折线图、双次运行并排对比与异常徽标，将原始数据转化为可操作的洞察。Presets 标签页允许载入内置或自定义模板，一键复用成功参数组合，同时支持水晶情绪雷达预览图与可分享成就卡片的本地生成。设置标签页涵盖参数域上下界配置、消耗型金币内购商店、隐私政策与服务条款。所有数据完全本地存储于 iPhone，不联网、不注册，保障用户隐私。金币可用于解锁高级分析报告导出与 PDF 摘要卡生成。",
+  "slogan": "Channel zen flow",
+  "slogans": [
+    "Channel zen flow",
+    "Anchor your soul",
+    "Tune ritual pace",
+    "Decode mind data"
+  ],
+  "screenshots": [
+    "screenshots/20260811-144450_58f9_src_1.png",
+    "screenshots/20260811-144450_5981_src_2.png",
+    "screenshots/20260811-144450_cd94_src_3.png",
+    "screenshots/20260811-144450_665e_src_4.png"
+  ],
+  "canvas": {
+    "w": 1290,
+    "h": 2796
+  }
+}

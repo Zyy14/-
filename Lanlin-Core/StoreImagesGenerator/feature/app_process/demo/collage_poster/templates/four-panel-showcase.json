@@ -1,0 +1,431 @@
+{
+  "id": "four-panel-showcase",
+  "label": "四联展示宽画布",
+  "toolflow_enabled": true,
+  "preview_images": [
+    {"path": "references/four-panel-showcase/preview/01.jpg", "label": "效果图 1"},
+    {"path": "references/four-panel-showcase/preview/02.jpg", "label": "效果图 2"},
+    {"path": "references/four-panel-showcase/preview/03.jpg", "label": "效果图 3"},
+    {"path": "references/four-panel-showcase/preview/04.jpg", "label": "效果图 4"}
+  ],
+  "_doc": [
+    "宽画布分格出图（tiles=4）：整套只构一幅 4×1290=5160 宽的底图，最后 slice_tiles 切成 4 张上架图。",
+    "编排是「一幅宽图上依次叠元素」：bg(整幅) → 栏1 生活照层(full-frame ai_image + 顶部淡出) → 栏0/2/3 各贴手机 → 4 句标题 → wide_final → 栏1 底部叠麦穗徽章(gen_badge→overlay_layer) → tiles(切片)。",
+    "叠放纪律：装饰层 → 手机 → 标题 → 徽章。标题一律排在全部手机与装饰之后，故文字永不被机身盖住。徽章排在最后叠在栏1(第二张)底部。无印章、无按钮贴纸（按用户要求删除）。",
+    "栏0 手机走内联布局 tilt_angles=[15.0]（左倾 15°）+ phone_h_shift=0.14（右移、机身向栏1延伸）；栏1 生活照走 ai_image(size=1456x3152 合法档) → crop_screenshot(cover 到 1290×2796) → edge_fade(四周淡出：顶 35%、底 22%、左右各 12%，硬矩形边界溶进背景)；栏2/3 手机走命名布局。",
+    "栏1 无手机，但 gen_title 强制要 geom.headline_center，故 g1 仍走 resolve_layout 只取 headline_center。",
+    "四栏四句标题文案由各 gen_title 的 params.slogan_index (0~3) 从项目 slogans 数组按序取；项目未配 slogans 时回落全局 slogan。",
+    "四张截图加载后先各自挑选不同的女性模特执行 replace_screen_photo；主题分析、背景参考、生活照与手机合成都只消费换人后的 screen1~screen4。",
+    "生活照融合：edge_fade 让照片上/下/左/右四边 alpha 渐变透明（四边取最小值合成，角落一并淡出、不留直角），全幅照片的硬矩形边界整体溶进渐变底图，不再像贴上去的一块（对应用户「和背景融入、消除生硬边缘」的要求）。",
+    "徽章：gen_badge 读 references/badge/wheat_laurel.png + theme 出 600×380 麦穗徽章层（出图 prompt 末尾追加纯绿幕硬约束，徽章以外铺纯绿→_chroma_key_green 抠成透明；抠绿后垫半透明暗色圆角底板 backdrop=true 令文字在杂底照片上可读），overlay_layer 以 anchor=bottom-left + offset=[1915,-140] 摆到栏1(tile 索引1)：右边距 tile1 右界(2580) 留 5% 宽度(1290*5%≈65px) margin、距整幅底边约 5%(≈140px) 处；因构图全在 slice_tiles 前的整幅宽画布上，徽章 step 必须排在 slice_tiles 之前。"
+  ],
+  "tiles": 4,
+  "steps": [
+    {
+      "id": "shot1",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 0
+      }
+    },
+    {
+      "id": "shot2",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 1
+      }
+    },
+    {
+      "id": "shot3",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 2
+      }
+    },
+    {
+      "id": "shot4",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 3
+      }
+    },
+    {
+      "id": "screen_model1",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "distinct_group": "four-panel-showcase-screen-models",
+        "index": 0
+      }
+    },
+    {
+      "id": "screen_model2",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "distinct_group": "four-panel-showcase-screen-models",
+        "index": 1
+      }
+    },
+    {
+      "id": "screen_model3",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "distinct_group": "four-panel-showcase-screen-models",
+        "index": 2
+      }
+    },
+    {
+      "id": "screen_model4",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "distinct_group": "four-panel-showcase-screen-models",
+        "index": 3
+      }
+    },
+    {
+      "id": "screen1",
+      "type": "replace_screen_photo",
+      "inputs": ["shot1", "screen_model1"],
+      "params": {"min_area_frac": 0.05, "safe_top_frac": 0.08, "corner_radius_frac": 0.04}
+    },
+    {
+      "id": "screen2",
+      "type": "replace_screen_photo",
+      "inputs": ["shot2", "screen_model2"],
+      "params": {"min_area_frac": 0.05, "safe_top_frac": 0.08, "corner_radius_frac": 0.04}
+    },
+    {
+      "id": "screen3",
+      "type": "replace_screen_photo",
+      "inputs": ["shot3", "screen_model3"],
+      "params": {"min_area_frac": 0.05, "safe_top_frac": 0.08, "corner_radius_frac": 0.04}
+    },
+    {
+      "id": "screen4",
+      "type": "replace_screen_photo",
+      "inputs": ["shot4", "screen_model4"],
+      "params": {"min_area_frac": 0.05, "safe_top_frac": 0.08, "corner_radius_frac": 0.04}
+    },
+    {
+      "id": "wheat",
+      "type": "load_asset",
+      "params": {
+        "path": "references/badge/wheat_laurel.png"
+      }
+    },
+    {
+      "id": "theme",
+      "type": "analyze_theme",
+      "inputs": [
+        "screen1",
+        "screen2",
+        "screen3",
+        "screen4"
+      ],
+      "params": {
+        "color_saturation": "high",
+        "derive": {
+          "bg_prompt": "为这款 App 的四联上架图背景写一段可直接用于生图的中文视觉描述：必须以高饱和、鲜活、生动的主题色为主，颜色明快有能量，避免灰、米白、莫兰迪或低饱和配色；结合 App 真实品类选择连续渐变、细小图案或几何点缀的具体视觉语言。只描述背景的色彩、材质、光线与装饰节奏，不要出现人物、手机、UI、文字、水印、分栏、边框或拼接缝。"
+        }
+      }
+    },
+    {
+      "id": "bg_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "clean_bg",
+        "include_app_desc": true,
+        "prompt_hint": "画一张**横向宽幅全景**的干净背景（很宽、很矮的横构图，宽约为高的两倍）。主题背景方案：{bg_prompt}。以高饱和主题主色 {primary_color} 与高饱和强调色 {accent_color} 为取色锚点，并参考随后提供的全部 App 截图。色彩沿**水平方向**由左到右自然过渡形成鲜明色块分区，但整幅画面从最左到最右必须是连续不断的一整块，绝对不要分成几块/几栏/几幅拼在一起，不要出现任何竖向分割线、边框、画框、拼接缝。上半部与下半部各留出大片干净留白，简约高级、有呼吸感。"
+      }
+    },
+    {
+      "id": "bg",
+      "type": "ai_image",
+      "inputs": [
+        "bg_prompt",
+        "screen1",
+        "screen2",
+        "screen3",
+        "screen4"
+      ],
+      "params": {
+        "size": "canvas"
+      }
+    },
+    {
+      "id": "lifestyle_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "clean_bg",
+        "prompt_hint": "画一张 1290×2796 的竖版生活场景照片，主题与 App 主题高度相关（如食谱类 App 出厨房备菜场景或餐桌聚餐场景、宠物类 App 出主人与宠物互动场景、健身类 App 出运动训练场景等，具体题材依据主题母题自动派生）。一位成年女性是唯一视觉主角，在环境中自然活动；不得以男性主角、多人群像或手部特写替代她。照片要真实、温馨、生活化，构图自然，上下各留一些空白供标题使用。不要画手机、UI 界面、卡片，也不要写标题文字。"
+      }
+    },
+    {
+      "id": "lifestyle",
+      "type": "ai_image",
+      "inputs": [
+        "lifestyle_prompt",
+        "screen2"
+      ],
+      "params": {
+        "size": "1456x3152"
+      }
+    },
+    {
+      "id": "lifestyle_layer",
+      "type": "crop_screenshot",
+      "inputs": [
+        "lifestyle"
+      ],
+      "params": {
+        "target_size": [
+          1290,
+          2796
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "lifestyle_faded",
+      "type": "edge_fade",
+      "inputs": [
+        "lifestyle_layer"
+      ],
+      "params": {
+        "top": 0.35,
+        "bottom": 0.22,
+        "left": 0.12,
+        "right": 0.12
+      }
+    },
+    {
+      "id": "bg_with_lifestyle",
+      "type": "overlay_layer",
+      "inputs": [
+        "bg",
+        "lifestyle_faded"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          1290,
+          0
+        ]
+      }
+    },
+    {
+      "id": "g0",
+      "type": "resolve_layout",
+      "inputs": [
+        "screen1"
+      ],
+      "params": {
+        "layout": {
+          "phone_anchor": "top",
+          "phone_top_frac": 0.24,
+          "phone_height_frac": 0.8,
+          "phone_overflow": true,
+          "phone_h_shift": 0.14,
+          "tilt_angles": [
+            15.0
+          ],
+          "title_center": [
+            0.42,
+            0.11
+          ]
+        },
+        "tile": 0
+      }
+    },
+    {
+      "id": "g1",
+      "type": "resolve_layout",
+      "inputs": [
+        "screen2"
+      ],
+      "params": {
+        "layout_id": "centered_top",
+        "tile": 1
+      }
+    },
+    {
+      "id": "g2",
+      "type": "resolve_layout",
+      "inputs": [
+        "screen3"
+      ],
+      "params": {
+        "layout_id": "centered_top",
+        "tile": 2
+      }
+    },
+    {
+      "id": "g3",
+      "type": "resolve_layout",
+      "inputs": [
+        "screen4"
+      ],
+      "params": {
+        "layout_id": "centered_top_text_bottom",
+        "tile": 3
+      }
+    },
+    {
+      "id": "p0",
+      "type": "place_phone",
+      "inputs": [
+        "bg_with_lifestyle",
+        "screen1",
+        "g0"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "p2",
+      "type": "place_phone",
+      "inputs": [
+        "p0",
+        "screen3",
+        "g2"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "p3",
+      "type": "place_phone",
+      "inputs": [
+        "p2",
+        "screen4",
+        "g3"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "t0",
+      "type": "gen_title",
+      "inputs": [
+        "p3",
+        "g0",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "block_caps",
+        "color_mode": "fixed_white",
+        "slogan_index": 0
+      }
+    },
+    {
+      "id": "t1",
+      "type": "gen_title",
+      "inputs": [
+        "t0",
+        "g1",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "block_caps",
+        "color_mode": "fixed_white",
+        "slogan_index": 1
+      }
+    },
+    {
+      "id": "t2",
+      "type": "gen_title",
+      "inputs": [
+        "t1",
+        "g2",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "block_caps",
+        "color_mode": "fixed_white",
+        "slogan_index": 2
+      }
+    },
+    {
+      "id": "wide_final",
+      "type": "gen_title",
+      "inputs": [
+        "t2",
+        "g3",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "block_caps",
+        "color_mode": "fixed_white",
+        "slogan_index": 3
+      }
+    },
+    {
+      "id": "badge",
+      "type": "gen_badge",
+      "inputs": [
+        "wheat",
+        "theme"
+      ],
+      "params": {
+        "out_size": [
+          600,
+          380
+        ],
+        "backdrop": true
+      }
+    },
+    {
+      "id": "wide_badged",
+      "type": "overlay_layer",
+      "inputs": [
+        "wide_final",
+        "badge"
+      ],
+      "params": {
+        "anchor": "bottom-left",
+        "offset": [
+          1915,
+          -140
+        ]
+      }
+    },
+    {
+      "id": "tiles",
+      "type": "slice_tiles",
+      "inputs": [
+        "wide_badged"
+      ]
+    }
+  ],
+  "outputs": [
+    "tiles"
+  ],
+  "debug_outputs": [
+    "bg",
+    "lifestyle",
+    "lifestyle_faded",
+    "bg_with_lifestyle",
+    "badge",
+    "wide_badged"
+  ]
+}

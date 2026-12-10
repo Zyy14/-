@@ -1,0 +1,93 @@
+{
+  "logo-01-runtime-config": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-08-11T23:47:36",
+    "finished_at": "2026-08-11T23:57:13",
+    "last_log": "plans/logo-integration/logs/01-runtime-config.1786463256.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      2,
+      3
+    ]
+  },
+  "logo-02-bridge-contract": {
+    "status": "done",
+    "attempts": 1,
+    "started_at": "2026-08-12T00:31:32",
+    "finished_at": "2026-08-12T00:34:02",
+    "last_log": "plans/logo-integration/logs/02-bridge-contract.1786465892.log",
+    "last_error": "未检测到完成标记 ===PLAN_DONE===\n\n**3. `tests/test_logo_bridge.py`** (new, 13 tests, hermetic — mock generator, no model, no feishu, ~1s): success, logo-stage failure, splash-stage failure, invalid schema (5 variants), duplicate `(project_id,variant)`, duplicate app names, no-overwrite, event/manifest format, and a no-feishu AST check.\n\n**4. Docs** — bridge usage section in `docs/logo-workflow-guide.md`, code-map entries in `docs/code-map.md`.\n\nVerified: bridge tests green, old `logo_workflow.py --help` / `batch --help` intact, subprocess smoke test returns exit 2 + structured result on bad input, no whitespace errors.\n\nOne thing to flag: `mode=\"llm\"` genuinely calls the LLM (it's the only prompt source and doesn't degrade), so bridge callers wanting fully offline runs should use `mode=\"direct\"` or `img2img`. The tests use `direct` and stub the LLM.",
+    "done_steps": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "logo-03-job-backend": {
+    "status": "done",
+    "attempts": 4,
+    "started_at": "2026-08-12T00:45:12",
+    "finished_at": "2026-08-12T01:07:32",
+    "last_log": "plans/logo-integration/logs/03-logo-job-backend.1786466712.log",
+    "last_error": "claude 退出码非 0（1）\nFailed to authenticate. API Error: 403 预扣费额度失败, 用户剩余额度: ＄0.587266, 需要预扣费额度: ＄0.799970 (request id: 202608111643442634094218268d9d60738YaA7)",
+    "done_steps": []
+  },
+  "logo-04-project-storage": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-08-12T01:07:32",
+    "finished_at": "2026-08-12T01:19:40",
+    "last_log": "plans/logo-integration/logs/04-project-storage.1786468052.log",
+    "last_error": null,
+    "done_steps": []
+  },
+  "logo-05-logo-api": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-08-12T01:19:41",
+    "finished_at": "2026-08-12T01:39:16",
+    "last_log": "plans/logo-integration/logs/05-logo-api.1786468781.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "logo-06-logo-tab-frontend": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-08-12T01:39:16",
+    "finished_at": "2026-08-12T01:55:19",
+    "last_log": "plans/logo-integration/logs/06-logo-tab-frontend.1786469956.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "logo-07-package-download": {
+    "status": "done",
+    "attempts": 0,
+    "started_at": "2026-08-12T01:55:19",
+    "finished_at": "2026-08-12T02:13:55",
+    "last_log": "plans/logo-integration/logs/07-package-download.1786470919.log",
+    "last_error": null,
+    "done_steps": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  }
+}

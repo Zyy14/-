@@ -1,0 +1,20 @@
+{
+  "id": "seed_3f7de8366458e057",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Sovo', featuring stylized, rounded, bubble-like typography with a soft, pillowy appearance. The letters should have a thick dark purple outline, followed by a thinner light pink outline, and a gradient fill transitioning from light pink to a lighter, almost white pink. The letters should slightly overlap. The background should be a vibrant, holographic-like gradient shifting from bright orange to yellow, pink, purple, and teal. Include small white sparkle graphics and subtle curved lines around the text to enhance the playful and energetic feel. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 52
+  },
+  "created_at": "2026-09-10T11:43:46.741322+00:00",
+  "updated_at": "2026-09-10T11:43:46.741322+00:00"
+}

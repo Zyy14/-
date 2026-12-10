@@ -1,0 +1,20 @@
+{
+  "id": "seed_b5a042cac50801b4",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Vloa', featuring stylized, thick, rounded, and playful typography. The letters are a gradient from light yellow to vibrant yellow-orange, with a prominent glossy black outline, creating a 3D, bubble-like effect. Surrounding the wordmark are dynamic splashes and swirls in bright green, blue, and orange, along with small, glossy spheres and sparkling stars. The background is a smooth gradient from bright yellow at the top to a vibrant lime green at the bottom. The overall design should be energetic, cheerful, and lively, with a cartoonish yet polished aesthetic. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 57
+  },
+  "created_at": "2026-09-10T11:43:46.742717+00:00",
+  "updated_at": "2026-09-10T11:43:46.742717+00:00"
+}

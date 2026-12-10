@@ -1,0 +1,20 @@
+{
+  "id": "seed_805c87321b2359c0",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a plump, soft 3D, five-pointed star with rounded edges. The star is bright yellow with a subtle gradient and strong white highlights, giving it a glossy, squishy appearance. It has a cute, winking expression with large, dark brown eyes, one winking, and a wide, open mouth with a red interior and pink blush on its cheeks. A thin, glowing, light pink/white ring orbits the star. The background is a vibrant, cheerful pink with a subtle halftone dot pattern. Scattered around the main star are a few smaller, sparkling stars in light green and light blue. The overall style is playful, friendly, and energetic. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 4
+  },
+  "created_at": "2026-09-10T11:43:49.030498+00:00",
+  "updated_at": "2026-09-10T11:43:49.030498+00:00"
+}

@@ -1,0 +1,360 @@
+{
+  "id": "15574951-a66b-4225-806f-fa6a043afbe7",
+  "name": "宽页测试",
+  "version": 18,
+  "created_at": "2026-12-10T04:19:52.992463+00:00",
+  "updated_at": "2026-12-10T06:36:43.095339+00:00",
+  "updated_by": "",
+  "status": "analyzed",
+  "split_points": [
+    0,
+    289,
+    579,
+    868,
+    1158,
+    1448
+  ],
+  "analysis_config": "default",
+  "pages": [
+    {
+      "analysis": {
+        "ai_prompt": "Modify the reference image on a vertical 1290×2796 canvas while preserving the original composition. Keep the large smartphone in the lower center-right, at the same scale, slight counterclockwise tilt, and near-full-height placement with its lower end close to the bottom edge. Preserve the phone screen zones: a narrow top header/navigation area, a large featured-image area beneath it, and a lower content area arranged as a multi-column thumbnail list/grid with small controls. Keep the upper full-width portrait block with the person occupying most of the upper half, shown as a close-up head-and-upper-torso crop with the face slightly right of center and the body cropped by the frame. Keep the small portrait card overlapping the lower-left side of the phone at the same size, angle, and overlap; it remains a crop of the same person shown in the upper portrait. Preserve the two title blocks: a large single-line slanted title near the upper-left of the portrait block, and a centered lower title block near the top of the rounded panel with one large line and one smaller subtitle line directly beneath it, both centered with tight vertical spacing. Keep the decorative marks in a vertical arrangement along the right side of the lower rounded panel, with the largest mark near the upper-right and smaller marks below, plus the existing small accent details around the lower composition. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "analysis": {
+          "person_present": true,
+          "phone_position": "right"
+        },
+        "bg_prompt": "Use the reference image's background structure on a vertical 1290×2796 canvas: a full-bleed vertical outer field with a narrow margin around the upper full-width media block, and a large rounded-rectangle panel inset in the lower section with visible outer margins. Preserve the open whitespace around the lower panel contents and the spacing between the upper block and lower panel. Keep the same overall vertical proportions and layered inset-panel structure. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors.",
+        "decor_prompt": "Create a pure green-screen layer only for the foreground person and decorative elements. Place the person in the same upper full-width portrait region with the same close-up head-and-upper-torso crop, face placement, and edge cropping. Keep a matching portrait card of the same person in the same lower-left position, size, angle, and overlap over the smartphone. Preserve the decorative marks as a vertical group along the right side of the lower rounded panel, with the largest near the upper-right and smaller marks below, plus the existing small accent details around the lower composition. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a background, smartphone, screen, or title text.",
+        "initial_prompt": "Using the reference image as the modification source, add only the foreground layout while keeping the smartphone in the lower center-right at the same size, slight counterclockwise angle, and near-full-height placement; keep its screen divided into a narrow top header area, a large featured-image area, and a lower multi-column thumbnail list/grid area. Keep the upper full-width portrait region with the person occupying most of the upper half in a close-up head-and-upper-torso crop, and keep the small portrait card of the same person overlapping the lower-left side of the phone at the same size, angle, and position. Keep the large single-line slanted title near the upper-left of the portrait region. Keep the lower centered title block near the top of the rounded panel with one large line and one smaller subtitle line beneath it. Keep the decorative marks vertically arranged along the right side of the lower panel, with the largest near the upper-right and smaller marks below, including their existing overlap and attachment relationships. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors."
+      },
+      "analysis_for": "",
+      "config": {
+        "ai_prompt": "Modify the reference image on a vertical 1290×2796 canvas while preserving the original composition. Keep the large smartphone in the lower center-right, at the same scale, slight counterclockwise tilt, and near-full-height placement with its lower end close to the bottom edge. Preserve the phone screen zones: a narrow top header/navigation area, a large featured-image area beneath it, and a lower content area arranged as a multi-column thumbnail list/grid with small controls. Keep the upper full-width portrait block with the person occupying most of the upper half, shown as a close-up head-and-upper-torso crop with the face slightly right of center and the body cropped by the frame. Keep the small portrait card overlapping the lower-left side of the phone at the same size, angle, and overlap; it remains a crop of the same person shown in the upper portrait. Preserve the two title blocks: a large single-line slanted title near the upper-left of the portrait block, and a centered lower title block near the top of the rounded panel with one large line and one smaller subtitle line directly beneath it, both centered with tight vertical spacing. Keep the decorative marks in a vertical arrangement along the right side of the lower rounded panel, with the largest mark near the upper-right and smaller marks below, plus the existing small accent details around the lower composition. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "bg_prompt": "Use the reference image's background structure on a vertical 1290×2796 canvas: a full-bleed vertical outer field with a narrow margin around the upper full-width media block, and a large rounded-rectangle panel inset in the lower section with visible outer margins. Preserve the open whitespace around the lower panel contents and the spacing between the upper block and lower panel. Keep the same overall vertical proportions and layered inset-panel structure. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors.",
+        "decor_prompt": "Create a pure green-screen layer only for the foreground person and decorative elements. Place the person in the same upper full-width portrait region with the same close-up head-and-upper-torso crop, face placement, and edge cropping. Keep a matching portrait card of the same person in the same lower-left position, size, angle, and overlap over the smartphone. Preserve the decorative marks as a vertical group along the right side of the lower rounded panel, with the largest near the upper-right and smaller marks below, plus the existing small accent details around the lower composition. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a background, smartphone, screen, or title text.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "models": [
+          {
+            "gender": "female"
+          }
+        ],
+        "prompt": "Using the reference image as the modification source, add only the foreground layout while keeping the smartphone in the lower center-right at the same size, slight counterclockwise angle, and near-full-height placement; keep its screen divided into a narrow top header area, a large featured-image area, and a lower multi-column thumbnail list/grid area. Keep the upper full-width portrait region with the person occupying most of the upper half in a close-up head-and-upper-torso crop, and keep the small portrait card of the same person overlapping the lower-left side of the phone at the same size, angle, and position. Keep the large single-line slanted title near the upper-left of the portrait region. Keep the lower centered title block near the top of the rounded panel with one large line and one smaller subtitle line beneath it. Keep the decorative marks vertically arranged along the right side of the lower panel, with the largest near the upper-right and smaller marks below, including their existing overlap and attachment relationships. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p0.png",
+        "slogan": "",
+        "slogan_mode": "manual",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": null,
+      "generated_image": null,
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 0,
+      "intermediate_url": null,
+      "ref_image": "ref_p0.png",
+      "ref_url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/ref_p0.png"
+    },
+    {
+      "analysis": {
+        "ai_prompt": "Modify the reference image on a 1290×2796 portrait canvas while preserving the original vertical proportions. Keep the tall smartphone in the lower-center area at its current large size, slight angle, and bottom crop. Preserve the phone screen layout: a large image area at the top, two side-by-side controls beneath it, a crop and option row below, three side-by-side cards beneath that, and a rounded text panel at the bottom. Preserve the two title areas: a large two-line block in the upper-left with tight line spacing and left alignment, plus a large single-line block across the middle-lower area with centered alignment and overlap with the person and phone. Keep the person in the upper-right area at the same scale and crop, with the upper body extending toward the middle and overlapping the lower title area; keep the held object in the same relationship to the person. Keep the large tilted decoration in the upper-left behind the upper title, along with the smaller accent decorations clustered around the title areas and beside the person, preserving their current sizes, overlaps, and directions. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "analysis": {
+          "person_present": true,
+          "phone_position": "lower center"
+        },
+        "bg_prompt": "Create only the background layer of the reference image as a full-bleed portrait canvas with no outer margins, preserving the original 1290×2796 vertical proportions. Keep the soft full-page tonal transition and the subtle low-contrast texture distributed across the entire background, with open negative space behind the foreground layout. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors.",
+        "decor_prompt": "Create a pure green-screen overlay containing only the foreground person and decorations. Keep the person in the upper-right area at the same scale and crop, extending from the top edge toward the middle and overlapping the lower title area; keep the held object in the same relationship to the person. Keep the large decoration in the upper-left, tilted and positioned behind the upper title area, together with the smaller accent decorations around the title areas and beside the person, preserving their sizes, overlaps, and directions. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a phone, screen, or title text.",
+        "initial_prompt": "Using the reference image as the modification target, add only the foreground layout while preserving the tall smartphone in the lower-center area at its current size, slight angle, and bottom crop. Preserve the phone screen regions: a large image area at the top, two side-by-side controls below it, a crop and option row, three side-by-side cards, and a rounded text panel at the bottom. Preserve the upper-left two-line title block with tight line spacing and left alignment, and the middle-lower single-line title block with centered alignment and overlap with the person and phone. Keep the person in the upper-right area at the same scale and crop, extending toward the middle and overlapping the lower title area, with the held object kept in the same relationship to the person. Keep the large tilted decoration in the upper-left behind the upper title, plus the smaller accent decorations around the title areas and beside the person, preserving their current sizes, overlaps, and directions. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not describe or modify the background in this layer."
+      },
+      "analysis_for": "",
+      "config": {
+        "ai_prompt": "Modify the reference image on a 1290×2796 portrait canvas while preserving the original vertical proportions. Keep the tall smartphone in the lower-center area at its current large size, slight angle, and bottom crop. Preserve the phone screen layout: a large image area at the top, two side-by-side controls beneath it, a crop and option row below, three side-by-side cards beneath that, and a rounded text panel at the bottom. Preserve the two title areas: a large two-line block in the upper-left with tight line spacing and left alignment, plus a large single-line block across the middle-lower area with centered alignment and overlap with the person and phone. Keep the person in the upper-right area at the same scale and crop, with the upper body extending toward the middle and overlapping the lower title area; keep the held object in the same relationship to the person. Keep the large tilted decoration in the upper-left behind the upper title, along with the smaller accent decorations clustered around the title areas and beside the person, preserving their current sizes, overlaps, and directions. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "bg_prompt": "Create only the background layer of the reference image as a full-bleed portrait canvas with no outer margins, preserving the original 1290×2796 vertical proportions. Keep the soft full-page tonal transition and the subtle low-contrast texture distributed across the entire background, with open negative space behind the foreground layout. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors.",
+        "decor_prompt": "Create a pure green-screen overlay containing only the foreground person and decorations. Keep the person in the upper-right area at the same scale and crop, extending from the top edge toward the middle and overlapping the lower title area; keep the held object in the same relationship to the person. Keep the large decoration in the upper-left, tilted and positioned behind the upper title area, together with the smaller accent decorations around the title areas and beside the person, preserving their sizes, overlaps, and directions. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a phone, screen, or title text.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "models": [
+          {
+            "gender": "female"
+          }
+        ],
+        "prompt": "Using the reference image as the modification target, add only the foreground layout while preserving the tall smartphone in the lower-center area at its current size, slight angle, and bottom crop. Preserve the phone screen regions: a large image area at the top, two side-by-side controls below it, a crop and option row, three side-by-side cards, and a rounded text panel at the bottom. Preserve the upper-left two-line title block with tight line spacing and left alignment, and the middle-lower single-line title block with centered alignment and overlap with the person and phone. Keep the person in the upper-right area at the same scale and crop, extending toward the middle and overlapping the lower title area, with the held object kept in the same relationship to the person. Keep the large tilted decoration in the upper-left behind the upper title, plus the smaller accent decorations around the title areas and beside the person, preserving their current sizes, overlaps, and directions. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not describe or modify the background in this layer.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p1.png",
+        "slogan": "",
+        "slogan_mode": "manual",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": null,
+      "generated_image": null,
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 1,
+      "intermediate_url": null,
+      "ref_image": "ref_p1.png",
+      "ref_url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/ref_p1.png"
+    },
+    {
+      "analysis": {
+        "ai_prompt": "Modify the provided reference image, preserving the original vertical composition on a 1290×2796 canvas. Keep the phone centered, upright, front-facing, with its tall rounded-rectangle proportions and approximate size unchanged. Keep the screen structure unchanged: a top header area, one large image area beneath it, a horizontal two-button row, a crop-control section, a row of three small option cards, stacked text/content blocks, and a bottom navigation bar. Keep the large title below the phone as two centered lines with very large type, tight line spacing, and centered alignment. Keep the people in the surrounding collage tiles: cropped portraits occupy the upper-left and upper-right tiles, the vertical tile columns on both sides of the phone, and the shallow strip below the phone; each person remains cropped by the tile boundaries and the phone stays in front of the surrounding collage. Keep the small decorative badge in the lower-right collage area above the title, and keep the outlined decorative shapes flanking and slightly overlapping the left and right ends of the title. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "analysis": {
+          "person_present": true,
+          "phone_position": "center"
+        },
+        "bg_prompt": "Create only the background layer from the reference image. Preserve a full-bleed vertical collage structure: dense rectangular image tiles fill the upper area and both side columns around the central foreground region, while a shallow tile strip runs beneath the phone and transitions into a broad, smooth open gradient field in the lower portion for the title. Keep the surrounding tile arrangement, the open lower title area, and the overall vertical proportions unchanged. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors. Do not add a phone, screen, person, title, or decorations.",
+        "decor_prompt": "Create a pure green-screen overlay containing only the foreground people and decorations. Preserve the people as cropped figures inside the upper-left and upper-right tiles, the stacked tile regions along both sides of the phone, and the shallow bottom strip; keep their approximate scale, tile-boundary cropping, and placement around the centered phone. Preserve the small rounded badge in the lower-right collage area above the title, and preserve the small outlined decorative shapes flanking and slightly overlapping the left and right ends of the two-line title. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a background, phone, screen, or title text.",
+        "initial_prompt": "Use the reference image as the modification source and add only the foreground layout. Keep the centered upright phone with its tall rounded-rectangle size and proportions unchanged. Keep the screen divided into a top header, one large image area, a two-button row, a crop-control section, three small option cards in one row, stacked text/content blocks, and a bottom navigation bar. Keep the title below the phone as two very large centered lines with tight line spacing. Keep the cropped people in the upper corner tiles, both side columns, and the shallow bottom strip, with the phone in front of them. Keep the small badge in the lower-right collage area above the title, and keep the outlined decorations flanking and slightly overlapping the title ends. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not describe or generate the background in this layer."
+      },
+      "analysis_for": "",
+      "config": {
+        "ai_prompt": "Modify the provided reference image, preserving the original vertical composition on a 1290×2796 canvas. Keep the phone centered, upright, front-facing, with its tall rounded-rectangle proportions and approximate size unchanged. Keep the screen structure unchanged: a top header area, one large image area beneath it, a horizontal two-button row, a crop-control section, a row of three small option cards, stacked text/content blocks, and a bottom navigation bar. Keep the large title below the phone as two centered lines with very large type, tight line spacing, and centered alignment. Keep the people in the surrounding collage tiles: cropped portraits occupy the upper-left and upper-right tiles, the vertical tile columns on both sides of the phone, and the shallow strip below the phone; each person remains cropped by the tile boundaries and the phone stays in front of the surrounding collage. Keep the small decorative badge in the lower-right collage area above the title, and keep the outlined decorative shapes flanking and slightly overlapping the left and right ends of the title. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "bg_prompt": "Create only the background layer from the reference image. Preserve a full-bleed vertical collage structure: dense rectangular image tiles fill the upper area and both side columns around the central foreground region, while a shallow tile strip runs beneath the phone and transitions into a broad, smooth open gradient field in the lower portion for the title. Keep the surrounding tile arrangement, the open lower title area, and the overall vertical proportions unchanged. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors. Do not add a phone, screen, person, title, or decorations.",
+        "decor_prompt": "Create a pure green-screen overlay containing only the foreground people and decorations. Preserve the people as cropped figures inside the upper-left and upper-right tiles, the stacked tile regions along both sides of the phone, and the shallow bottom strip; keep their approximate scale, tile-boundary cropping, and placement around the centered phone. Preserve the small rounded badge in the lower-right collage area above the title, and preserve the small outlined decorative shapes flanking and slightly overlapping the left and right ends of the two-line title. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a background, phone, screen, or title text.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "models": [
+          {
+            "gender": "female"
+          }
+        ],
+        "prompt": "Use the reference image as the modification source and add only the foreground layout. Keep the centered upright phone with its tall rounded-rectangle size and proportions unchanged. Keep the screen divided into a top header, one large image area, a two-button row, a crop-control section, three small option cards in one row, stacked text/content blocks, and a bottom navigation bar. Keep the title below the phone as two very large centered lines with tight line spacing. Keep the cropped people in the upper corner tiles, both side columns, and the shallow bottom strip, with the phone in front of them. Keep the small badge in the lower-right collage area above the title, and keep the outlined decorations flanking and slightly overlapping the title ends. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not describe or generate the background in this layer.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p2.png",
+        "slogan": "",
+        "slogan_mode": "manual",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": null,
+      "generated_image": null,
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 2,
+      "intermediate_url": null,
+      "ref_image": "ref_p2.png",
+      "ref_url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/ref_p2.png"
+    },
+    {
+      "analysis": {
+        "ai_prompt": "Create one 1290×2796 App Store screenshot panel, the left half of a two-panel continuous composition. Use the exact layered layout described: one large tilted smartphone dominates the panel, while the left edge of a second foreground smartphone enters from the right seam and continues into the neighboring panel; it is one continuous device, not a duplicate. Keep the foreground phone above the dominant left phone. Place a compact ornamental headline lockup near the upper-left, with generous open background around it. The dominant phone displays a product discovery/community interface with a bold promotional module near the top, category controls, a two-column visual feed, and a bottom navigation bar. Product imagery may include people, but each person must remain a single image rather than being duplicated at the seam. Replace the background theme, headline copy, brand colors, people and their styling, interface content, imagery, and decorative motifs with the current product’s corresponding assets. The background must be the same uninterrupted background layer as panel 2, aligned perfectly across the right seam. Preserve strong black device outlines, a pale outer rim, oversized cropped devices, slight perspective, energetic overlap, and high-contrast commercial App Store styling.",
+        "analysis": {
+          "person_present": true,
+          "phone_position": "left"
+        },
+        "bg_prompt": "For a 1290×2796 left panel, create the left section of one seamless background layer shared with the adjacent right panel. Use the current product’s corresponding background theme and brand colors. Maintain a brighter, airier upper field and a more saturated lower field, with a subtle repeating geometric or branded micro-pattern spread continuously across the canvas. The pattern scale, phase, gradient, lighting, and texture must continue exactly into panel 2 at the right edge; do not create a separate panel background, border, divider, or seam.",
+        "decor_prompt": "Add a compact decorative headline or brand lockup in the upper-left area, approximately within the top 10% of the panel. Use thick dimensional display lettering surrounded by small sparkles, curved orbital strokes, and product-relevant accent symbols. Replace the title wording, typography treatment, decorative content, and colors with the current product’s corresponding English headline and brand system. Keep all decoration clear of the dominant phone and ensure any background ornamentation belongs to the same continuous decorative system used in panel 2.",
+        "initial_prompt": "Design a 1290×2796 App Store screenshot as panel 1 of 2. A large smartphone fills most of the page, rotated slightly clockwise and extending from around the upper-middle area beyond the bottom edge. Its screen center sits in the left side of this panel. Show a dense product interface with a top identity area, a large feature card, filter pills, image-based content cards, and bottom navigation. Near the upper-left, place a small dimensional headline lockup. At the right seam, show only the entering left portion of a much larger foreground phone whose screen center belongs to panel 2; this is the same phone continuing across the seam and must not be rendered as another device. The seamless shared background continues into panel 2. Replace all product-dependent content—background theme, headline, people, interface imagery, decorative motifs, and brand colors—with the current product’s corresponding assets."
+      },
+      "analysis_for": "p3-p4",
+      "config": {
+        "ai_prompt": "Create one 1290×2796 App Store screenshot panel, the left half of a two-panel continuous composition. Use the exact layered layout described: one large tilted smartphone dominates the panel, while the left edge of a second foreground smartphone enters from the right seam and continues into the neighboring panel; it is one continuous device, not a duplicate. Keep the foreground phone above the dominant left phone. Place a compact ornamental headline lockup near the upper-left, with generous open background around it. The dominant phone displays a product discovery/community interface with a bold promotional module near the top, category controls, a two-column visual feed, and a bottom navigation bar. Product imagery may include people, but each person must remain a single image rather than being duplicated at the seam. Replace the background theme, headline copy, brand colors, people and their styling, interface content, imagery, and decorative motifs with the current product’s corresponding assets. The background must be the same uninterrupted background layer as panel 2, aligned perfectly across the right seam. Preserve strong black device outlines, a pale outer rim, oversized cropped devices, slight perspective, energetic overlap, and high-contrast commercial App Store styling.",
+        "bg_prompt": "For a 1290×2796 left panel, create the left section of one seamless background layer shared with the adjacent right panel. Use the current product’s corresponding background theme and brand colors. Maintain a brighter, airier upper field and a more saturated lower field, with a subtle repeating geometric or branded micro-pattern spread continuously across the canvas. The pattern scale, phase, gradient, lighting, and texture must continue exactly into panel 2 at the right edge; do not create a separate panel background, border, divider, or seam.",
+        "decor_prompt": "Add a compact decorative headline or brand lockup in the upper-left area, approximately within the top 10% of the panel. Use thick dimensional display lettering surrounded by small sparkles, curved orbital strokes, and product-relevant accent symbols. Replace the title wording, typography treatment, decorative content, and colors with the current product’s corresponding English headline and brand system. Keep all decoration clear of the dominant phone and ensure any background ornamentation belongs to the same continuous decorative system used in panel 2.",
+        "frame_style_id": "auto",
+        "has_model": false,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "models": [],
+        "prompt": "Design a 1290×2796 App Store screenshot as panel 1 of 2. A large smartphone fills most of the page, rotated slightly clockwise and extending from around the upper-middle area beyond the bottom edge. Its screen center sits in the left side of this panel. Show a dense product interface with a top identity area, a large feature card, filter pills, image-based content cards, and bottom navigation. Near the upper-left, place a small dimensional headline lockup. At the right seam, show only the entering left portion of a much larger foreground phone whose screen center belongs to panel 2; this is the same phone continuing across the seam and must not be rendered as another device. The seamless shared background continues into panel 2. Replace all product-dependent content—background theme, headline, people, interface imagery, decorative motifs, and brand colors—with the current product’s corresponding assets.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p3.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0,
+        "screenshot_count": 3,
+        "title_mode": "ai_integrated"
+      },
+      "gen_url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/generated_3.png?t=1796884358994",
+      "generated_image": null,
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 3,
+      "intermediate_url": null,
+      "ref_image": "ref_p3.png",
+      "ref_url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/ref_p3.png",
+      "spread": {
+        "count": 2,
+        "id": "p3-p4",
+        "index": 0,
+        "ref": "spread_p3-p4.png"
+      },
+      "spread_url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/spread_p3-p4.png",
+      "generation_scene": {
+        "mode_label": "整图 AI · 一次出图",
+        "flow": [
+          {
+            "title": "准备",
+            "text": "整图 Prompt 原文进入。标题按这一页的来源准备好。"
+          },
+          {
+            "title": "一次出图",
+            "text": "参考图、前 3 张截图和每一名模特与整图 Prompt 一起交给模型。产品文档附在文案末尾。"
+          },
+          {
+            "title": "标题",
+            "text": "每一条标题写进出图文案，由模型直接画上。整页选 AI 时每条都另写；手填时第 1 条用填写的字，后面的空条由 AI 写。"
+          }
+        ],
+        "ref": {
+          "url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/spread_p3-p4.png",
+          "name": "合并参考图"
+        },
+        "images": [
+          {
+            "name": "参考图",
+            "detail": "本页参考图",
+            "url": ""
+          },
+          {
+            "name": "截图 1",
+            "file": "screenshot_p0.png",
+            "detail": "从传入列表第 1 张取 screenshot_p0.png",
+            "url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/screenshot_p0.png"
+          },
+          {
+            "name": "截图 2",
+            "file": "screenshot_p1.png",
+            "detail": "从传入列表第 2 张取 screenshot_p1.png",
+            "url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/screenshot_p1.png"
+          },
+          {
+            "name": "截图 3",
+            "file": "screenshot_p2.png",
+            "detail": "从传入列表第 3 张取 screenshot_p2.png",
+            "url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/screenshot_p2.png"
+          },
+          {
+            "name": "截图内模特",
+            "detail": "另换一名女模特，不占上面的名单",
+            "url": ""
+          },
+          {
+            "name": "标题 1",
+            "detail": "由 AI 写 · 画进图里",
+            "url": ""
+          }
+        ],
+        "prompts": [
+          {
+            "tag": "产品文档",
+            "where": "系统步骤",
+            "text": "Palure 是面向猫狗照护者的 iPhone 喂食日志。它把当天喂了什么、喂了几份、宠物对食物的反应归到各自的档案中。积累几天后，用户可以比较食物偏好，打开某一天的记餐详情，也可以把一段喂食经历存成一张插画卡片。\n面向谁及解决什么问题\n照护者想知道今天已经喂了几份，也想回看这几天宠物更喜欢哪些食物。Palure 将记录份量和标记反应放在同一条食物栏中，再把分散在每天的观察整理成可以比较的图表。对同时照护多只猫狗的人，每只宠物的记录、时间线和分析都可分别查看。\n主要页面与功能\nToday · 当天喂食。选中宠物后，在食物栏点一次「+1」就记一份，页面同步更新当天的累计份量。可用 Loved、Okay、Disliked 标记当天该食物最近一笔的反应，也可撤销刚添加的一份。常见食物包含干粮、湿粮、零食、化毛膏和加餐。\nTastes · 食物偏好与喂食时间线。按宠物查看近 7 天、近 30 天或全部记录。份量柱条展示各类食物的喂食次数分布，点选柱条可看该类别的份量与占比。偏好榜综合每次记录的三档反应，显示评分、接受度和各档次数，并突出最喜欢和相对不喜欢的食物。喂食时间线按日期分组，可打开指定记录或删除误记。\nMeal Note · 单条记录的照片与语音。从时间线进入一笔记录，可拍摄餐照或从相册选图，也可录制和回放简短语音。照片和语音随该餐保存，回看时能对应到当时的食物和反应。\nPantry · 宠物档案与食物分类。可新增及编辑多个猫狗档案，为每只宠物选择名称、种类和插画头像。食物可按实际喂食习惯新增分类，编辑名称、说明与插画。归档自定义分类后，既有记录仍保留当时的食物名称。Pantry 也提供示例宠物和喂食记录清理入口。\nTasting Cards 与 Bowlmarks\nTasting Card 将所选宠物在指定时间范围内的喂食记录汇成一张插画卡片，显示份量、最喜欢的食物，以及 Loved、Okay 和 Disliked 的次数。用户可以先查看摘要，再花费 8 个 Bowlmarks 将卡片保存到卡片相册，之后随时翻看。\nBowlmark Store 显示余额与可购买的 Bowlmark 包。购买由 App Store 处理，完成后，所购 Bowlmarks 计入余额。余额不足时，可以从卡片页面前往商店补充 Bowlmarks，再返回确认保存。\n典型使用流程\nApp Store Description\nWhat did your cat eat today? Which foods does your dog enjoy most? Palure is a feeding journal for cats and dogs that helps you keep track of meals and spot your pet’s preferences over time.\nLog a portion with a tap and mark the reaction as Loved, Okay, or Disliked. Give each pet a profile and organize the foods you serve, from everyday meals to treats and toppers.\nCompare the last 7 days, the last 30 days, or your full feeding history. See which foods you serve most often and how your pet responds to each one. Open any meal from the timeline to attach a photo or record a voice note about that feeding.\nCreate an illustrated Tasting Card for a period you choose, with your pet’s favorite food, total portions, and reaction counts. Save it to your card album using Bowlmarks. Optional Bowlmark packs are available through in-app purchase.\nKeywords\ncat,dog,feeding,meal,journal,tracker,food,portion,log,appetite,picky eater,pet care,mealtime,diary",
+            "note": "附在出图文案末尾。整图 Prompt 有字时背景不再改写",
+            "used": true
+          },
+          {
+            "tag": "整图 Prompt",
+            "where": "不变项和变化项",
+            "text": "Create one 1290×2796 App Store screenshot panel, the left half of a two-panel continuous composition. Use the exact layered layout described: one large tilted smartphone dominates the panel, while the left edge of a second foreground smartphone enters from the right seam and continues into the neighboring panel; it is one continuous device, not a duplicate. Keep the foreground phone above the dominant left phone. Place a compact ornamental headline lockup near the upper-left, with generous open background around it. The dominant phone displays a product discovery/community interface with a bold promotional module near the top, category controls, a two-column visual feed, and a bottom navigation bar. Product imagery may include people, but each person must remain a single image rather than being duplicated at the seam. Replace the background theme, headline copy, brand colors, people and their styling, interface content, imagery, and decorative motifs with the current product’s corresponding assets. The background must be the same uninterrupted background layer as panel 2, aligned perfectly across the right seam. Preserve strong black device outlines, a pale outer rim, oversized cropped devices, slight perspective, energetic overlap, and high-contrast commercial App Store styling.",
+            "note": "原文进入",
+            "used": true
+          },
+          {
+            "tag": "背景 Prompt",
+            "where": "不进入整图",
+            "text": "For a 1290×2796 left panel, create the left section of one seamless background layer shared with the adjacent right panel. Use the current product’s corresponding background theme and brand colors. Maintain a brighter, airier upper field and a more saturated lower field, with a subtle repeating geometric or branded micro-pattern spread continuously across the canvas. The pattern scale, phase, gradient, lighting, and texture must continue exactly into panel 2 at the right edge; do not create a separate panel background, border, divider, or seam.",
+            "note": "留给布局贴图的背景步",
+            "used": false
+          },
+          {
+            "tag": "页面生成 Prompt",
+            "where": "不进入整图",
+            "text": "Design a 1290×2796 App Store screenshot as panel 1 of 2. A large smartphone fills most of the page, rotated slightly clockwise and extending from around the upper-middle area beyond the bottom edge. Its screen center sits in the left side of this panel. Show a dense product interface with a top identity area, a large feature card, filter pills, image-based content cards, and bottom navigation. Near the upper-left, place a small dimensional headline lockup. At the right seam, show only the entering left portion of a much larger foreground phone whose screen center belongs to panel 2; this is the same phone continuing across the seam and must not be rendered as another device. The seamless shared background continues into panel 2. Replace all product-dependent content—background theme, headline, people, interface imagery, decorative motifs, and brand colors—with the current product’s corresponding assets.",
+            "note": "留给改中间图",
+            "used": false
+          }
+        ],
+        "title_note": "标题 1画进图里。",
+        "final_prompt": "You are editing reference.png into 2 side-by-side App Store screenshots.\nOutput one image, 2580×2796.\nIt will be cut into 2 equal vertical slices of 1290×2796, left to right.\nPatterns, stickers, and phones may cross the cuts.\nDo not draw a divider, gutter, border, or fold.\n\nThe background is one continuous background layer across every panel.\nEach panel's own direction decides that panel's content and palette.\nA pattern, gradient, or object that crosses a cut in reference.png stays one object.\nDo not start a second background at a cut.\n\n## Input images\n1. reference.png — one wide layout reference. Panel k is the slice from 0/2 to the next equal division, left to right.\n2. panel-1-screenshot-1.png — screenshot for panel 1, device 1 from the left inside that panel only.\n3. panel-2-screenshot-1.png — screenshot for panel 2, device 1 from the left inside that panel only.\n4. woman — model for a main person whose face center is in panel 2 only.\n\nCount devices from the left inside each panel. If a phone crosses a cut, fill its screen with the screenshot of the panel that contains the screen center.\nMatch each model only to a main person whose face center is in that model's panel.\n\n## Panel 1\nThe following describes panel 1 only. Canvas, frame, center, and any 1290×2796 size in this section mean this panel, not the full wide image.\nCreate one 1290×2796 App Store screenshot panel, the left half of a two-panel continuous composition. Use the exact layered layout described: one large tilted smartphone dominates the panel, while the left edge of a second foreground smartphone enters from the right seam and continues into the neighboring panel; it is one continuous device, not a duplicate. Keep the foreground phone above the dominant left phone. Place a compact ornamental headline lockup near the upper-left, with generous open background around it. The dominant phone displays a product discovery/community interface with a bold promotional module near the top, category controls, a two-column visual feed, and a bottom navigation bar. Product imagery may include people, but each person must remain a single image rather than being duplicated at the seam. Replace the background theme, headline copy, brand colors, people and their styling, interface content, imagery, and decorative motifs with the current product’s corresponding assets. The background must be the same uninterrupted background layer as panel 2, aligned perfectly across the right seam. Preserve strong black device outlines, a pale outer rim, oversized cropped devices, slight perspective, energetic overlap, and high-contrast commercial App Store styling.\nTitle copy for this panel only, replacing any old title words: \"主标题「Taste」\".\n\n## Panel 2\nThe following describes panel 2 only. Canvas, frame, center, and any 1290×2796 size in this section mean this panel, not the full wide image.\nCreate one 1290×2796 App Store screenshot panel, the right half of a two-panel continuous composition. Continue the same uninterrupted background layer from panel 1. The main foreground smartphone enters from the left seam as the same single device visible in panel 1; do not restart or duplicate it. Its screen center falls on the left side of this panel, and it occupies most of the height, with a slight counterclockwise perspective and its lower edge extending close to the bottom. Display a detail-page interface featuring a large portrait-oriented hero image, compact metadata beneath it, a bold content heading, supporting copy, and an interaction field near the bottom. Behind it, place a second tall smartphone toward the upper-right, partially cropped by the top and right edges, showing a profile-style interface with avatar, statistics, stacked list sections, a lower image card, and bottom navigation. Preserve the front-to-back overlap: the large foreground phone must obscure the central portion of the rear phone. Add a decorative headline lockup near the lower-right without covering the foreground device. Replace the background theme, headline copy, brand colors, people and their styling, interface content, imagery, and decorative motifs with the current product’s corresponding assets. Keep all people shown inside the phones coherent and unduplicated across the seam.\nDo not paint any title text in this panel. The title is composited later.\n\nOutput exactly one 2580×2796 image. Do not output a single 1290×2796 portrait.",
+        "execution": {
+          "status": "done",
+          "elapsed_sec": 82.9,
+          "title_note": "",
+          "model_used": "",
+          "error": ""
+        }
+      },
+      "sent_prompt": "You are editing reference.png into 2 side-by-side App Store screenshots.\nOutput one image, 2580×2796.\nIt will be cut into 2 equal vertical slices of 1290×2796, left to right.\nPatterns, stickers, and phones may cross the cuts.\nDo not draw a divider, gutter, border, or fold.\n\nThe background is one continuous background layer across every panel.\nEach panel's own direction decides that panel's content and palette.\nA pattern, gradient, or object that crosses a cut in reference.png stays one object.\nDo not start a second background at a cut.\n\n## Input images\n1. reference.png — one wide layout reference. Panel k is the slice from 0/2 to the next equal division, left to right.\n2. panel-1-screenshot-1.png — screenshot for panel 1, device 1 from the left inside that panel only.\n3. panel-2-screenshot-1.png — screenshot for panel 2, device 1 from the left inside that panel only.\n4. woman — model for a main person whose face center is in panel 2 only.\n\nCount devices from the left inside each panel. If a phone crosses a cut, fill its screen with the screenshot of the panel that contains the screen center.\nMatch each model only to a main person whose face center is in that model's panel.\n\n## Panel 1\nThe following describes panel 1 only. Canvas, frame, center, and any 1290×2796 size in this section mean this panel, not the full wide image.\nCreate one 1290×2796 App Store screenshot panel, the left half of a two-panel continuous composition. Use the exact layered layout described: one large tilted smartphone dominates the panel, while the left edge of a second foreground smartphone enters from the right seam and continues into the neighboring panel; it is one continuous device, not a duplicate. Keep the foreground phone above the dominant left phone. Place a compact ornamental headline lockup near the upper-left, with generous open background around it. The dominant phone displays a product discovery/community interface with a bold promotional module near the top, category controls, a two-column visual feed, and a bottom navigation bar. Product imagery may include people, but each person must remain a single image rather than being duplicated at the seam. Replace the background theme, headline copy, brand colors, people and their styling, interface content, imagery, and decorative motifs with the current product’s corresponding assets. The background must be the same uninterrupted background layer as panel 2, aligned perfectly across the right seam. Preserve strong black device outlines, a pale outer rim, oversized cropped devices, slight perspective, energetic overlap, and high-contrast commercial App Store styling.\nTitle copy for this panel only, replacing any old title words: \"主标题「Taste」\".\n\n## Panel 2\nThe following describes panel 2 only. Canvas, frame, center, and any 1290×2796 size in this section mean this panel, not the full wide image.\nCreate one 1290×2796 App Store screenshot panel, the right half of a two-panel continuous composition. Continue the same uninterrupted background layer from panel 1. The main foreground smartphone enters from the left seam as the same single device visible in panel 1; do not restart or duplicate it. Its screen center falls on the left side of this panel, and it occupies most of the height, with a slight counterclockwise perspective and its lower edge extending close to the bottom. Display a detail-page interface featuring a large portrait-oriented hero image, compact metadata beneath it, a bold content heading, supporting copy, and an interaction field near the bottom. Behind it, place a second tall smartphone toward the upper-right, partially cropped by the top and right edges, showing a profile-style interface with avatar, statistics, stacked list sections, a lower image card, and bottom navigation. Preserve the front-to-back overlap: the large foreground phone must obscure the central portion of the rear phone. Add a decorative headline lockup near the lower-right without covering the foreground device. Replace the background theme, headline copy, brand colors, people and their styling, interface content, imagery, and decorative motifs with the current product’s corresponding assets. Keep all people shown inside the phones coherent and unduplicated across the seam.\nDo not paint any title text in this panel. The title is composited later.\n\nOutput exactly one 2580×2796 image. Do not output a single 1290×2796 portrait.",
+      "elapsed_sec": 82.9
+    },
+    {
+      "analysis": {
+        "ai_prompt": "Create one 1290×2796 App Store screenshot panel, the right half of a two-panel continuous composition. Continue the same uninterrupted background layer from panel 1. The main foreground smartphone enters from the left seam as the same single device visible in panel 1; do not restart or duplicate it. Its screen center falls on the left side of this panel, and it occupies most of the height, with a slight counterclockwise perspective and its lower edge extending close to the bottom. Display a detail-page interface featuring a large portrait-oriented hero image, compact metadata beneath it, a bold content heading, supporting copy, and an interaction field near the bottom. Behind it, place a second tall smartphone toward the upper-right, partially cropped by the top and right edges, showing a profile-style interface with avatar, statistics, stacked list sections, a lower image card, and bottom navigation. Preserve the front-to-back overlap: the large foreground phone must obscure the central portion of the rear phone. Add a decorative headline lockup near the lower-right without covering the foreground device. Replace the background theme, headline copy, brand colors, people and their styling, interface content, imagery, and decorative motifs with the current product’s corresponding assets. Keep all people shown inside the phones coherent and unduplicated across the seam.",
+        "analysis": {
+          "person_present": true,
+          "phone_position": "left"
+        },
+        "bg_prompt": "For a 1290×2796 right panel, continue exactly the same background layer used in panel 1. Use the current product’s corresponding background theme and brand colors. Match the neighboring panel’s gradient, repeating micro-pattern, scale, alignment, texture, and lighting at the left seam, with a lighter upper region transitioning toward a more saturated lower region. This must read as one continuous wide background beneath both panels, with no divider, border, reset, or visible seam.",
+        "decor_prompt": "Place a compact dimensional headline or brand lockup near the lower-right corner, roughly within the bottom 12% of the panel. Use bold display lettering framed by small sparkles, curved orbital lines, and product-relevant accent symbols, visually related to the upper-left lockup in panel 1. Replace its title wording, typography treatment, symbols, decorative content, and colors with the current product’s corresponding English headline and brand system. Keep it behind or clear of the main foreground phone and make the decorative system feel continuous with the neighboring panel.",
+        "initial_prompt": "Design a 1290×2796 App Store screenshot as panel 2 of 2. Continue the oversized foreground smartphone from panel 1 across the left seam as one single device. Its screen center is on the left side of this panel. Show a content-detail screen dominated by a large lifestyle hero image containing the current product’s corresponding person, followed by creator metadata, a bold title, short description, and a comment or action area. Behind this phone, position another oversized phone in the upper-right, tilted slightly clockwise and cropped by the top and right edges; show a profile dashboard with an avatar header, counts, stacked menu rows, a thumbnail card, and bottom navigation. Add a dimensional decorative headline lockup at the lower-right. The background is the exact same continuous layer as panel 1. Replace every product-dependent element—background theme, title copy, people and wardrobe, visual content, ornaments, and brand colors—with the current product’s corresponding assets."
+      },
+      "analysis_for": "p3-p4",
+      "config": {
+        "ai_prompt": "Create one 1290×2796 App Store screenshot panel, the right half of a two-panel continuous composition. Continue the same uninterrupted background layer from panel 1. The main foreground smartphone enters from the left seam as the same single device visible in panel 1; do not restart or duplicate it. Its screen center falls on the left side of this panel, and it occupies most of the height, with a slight counterclockwise perspective and its lower edge extending close to the bottom. Display a detail-page interface featuring a large portrait-oriented hero image, compact metadata beneath it, a bold content heading, supporting copy, and an interaction field near the bottom. Behind it, place a second tall smartphone toward the upper-right, partially cropped by the top and right edges, showing a profile-style interface with avatar, statistics, stacked list sections, a lower image card, and bottom navigation. Preserve the front-to-back overlap: the large foreground phone must obscure the central portion of the rear phone. Add a decorative headline lockup near the lower-right without covering the foreground device. Replace the background theme, headline copy, brand colors, people and their styling, interface content, imagery, and decorative motifs with the current product’s corresponding assets. Keep all people shown inside the phones coherent and unduplicated across the seam.",
+        "bg_prompt": "For a 1290×2796 right panel, continue exactly the same background layer used in panel 1. Use the current product’s corresponding background theme and brand colors. Match the neighboring panel’s gradient, repeating micro-pattern, scale, alignment, texture, and lighting at the left seam, with a lighter upper region transitioning toward a more saturated lower region. This must read as one continuous wide background beneath both panels, with no divider, border, reset, or visible seam.",
+        "decor_prompt": "Place a compact dimensional headline or brand lockup near the lower-right corner, roughly within the bottom 12% of the panel. Use bold display lettering framed by small sparkles, curved orbital lines, and product-relevant accent symbols, visually related to the upper-left lockup in panel 1. Replace its title wording, typography treatment, symbols, decorative content, and colors with the current product’s corresponding English headline and brand system. Keep it behind or clear of the main foreground phone and make the decorative system feel continuous with the neighboring panel.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "models": [
+          {
+            "gender": "female"
+          }
+        ],
+        "prompt": "Design a 1290×2796 App Store screenshot as panel 2 of 2. Continue the oversized foreground smartphone from panel 1 across the left seam as one single device. Its screen center is on the left side of this panel. Show a content-detail screen dominated by a large lifestyle hero image containing the current product’s corresponding person, followed by creator metadata, a bold title, short description, and a comment or action area. Behind this phone, position another oversized phone in the upper-right, tilted slightly clockwise and cropped by the top and right edges; show a profile dashboard with an avatar header, counts, stacked menu rows, a thumbnail card, and bottom navigation. Add a dimensional decorative headline lockup at the lower-right. The background is the exact same continuous layer as panel 1. Replace every product-dependent element—background theme, title copy, people and wardrobe, visual content, ornaments, and brand colors—with the current product’s corresponding assets.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p4.png",
+        "slogan": "",
+        "slogan_mode": "manual",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/generated_4.png?t=1796884358994",
+      "generated_image": null,
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 4,
+      "intermediate_url": null,
+      "ref_image": "ref_p4.png",
+      "ref_url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/ref_p4.png",
+      "spread": {
+        "count": 2,
+        "id": "p3-p4",
+        "index": 1,
+        "ref": "spread_p3-p4.png"
+      },
+      "spread_url": "/api/designer/assets/15574951-a66b-4225-806f-fa6a043afbe7/spread_p3-p4.png",
+      "sent_prompt": "You are editing reference.png into 2 side-by-side App Store screenshots.\nOutput one image, 2580×2796.\nIt will be cut into 2 equal vertical slices of 1290×2796, left to right.\nPatterns, stickers, and phones may cross the cuts.\nDo not draw a divider, gutter, border, or fold.\n\nThe background is one continuous background layer across every panel.\nEach panel's own direction decides that panel's content and palette.\nA pattern, gradient, or object that crosses a cut in reference.png stays one object.\nDo not start a second background at a cut.\n\n## Input images\n1. reference.png — one wide layout reference. Panel k is the slice from 0/2 to the next equal division, left to right.\n2. panel-1-screenshot-1.png — screenshot for panel 1, device 1 from the left inside that panel only.\n3. panel-2-screenshot-1.png — screenshot for panel 2, device 1 from the left inside that panel only.\n4. woman — model for a main person whose face center is in panel 2 only.\n\nCount devices from the left inside each panel. If a phone crosses a cut, fill its screen with the screenshot of the panel that contains the screen center.\nMatch each model only to a main person whose face center is in that model's panel.\n\n## Panel 1\nThe following describes panel 1 only. Canvas, frame, center, and any 1290×2796 size in this section mean this panel, not the full wide image.\nCreate one 1290×2796 App Store screenshot panel, the left half of a two-panel continuous composition. Use the exact layered layout described: one large tilted smartphone dominates the panel, while the left edge of a second foreground smartphone enters from the right seam and continues into the neighboring panel; it is one continuous device, not a duplicate. Keep the foreground phone above the dominant left phone. Place a compact ornamental headline lockup near the upper-left, with generous open background around it. The dominant phone displays a product discovery/community interface with a bold promotional module near the top, category controls, a two-column visual feed, and a bottom navigation bar. Product imagery may include people, but each person must remain a single image rather than being duplicated at the seam. Replace the background theme, headline copy, brand colors, people and their styling, interface content, imagery, and decorative motifs with the current product’s corresponding assets. The background must be the same uninterrupted background layer as panel 2, aligned perfectly across the right seam. Preserve strong black device outlines, a pale outer rim, oversized cropped devices, slight perspective, energetic overlap, and high-contrast commercial App Store styling.\nTitle copy for this panel only, replacing any old title words: \"主标题「Taste」\".\n\n## Panel 2\nThe following describes panel 2 only. Canvas, frame, center, and any 1290×2796 size in this section mean this panel, not the full wide image.\nCreate one 1290×2796 App Store screenshot panel, the right half of a two-panel continuous composition. Continue the same uninterrupted background layer from panel 1. The main foreground smartphone enters from the left seam as the same single device visible in panel 1; do not restart or duplicate it. Its screen center falls on the left side of this panel, and it occupies most of the height, with a slight counterclockwise perspective and its lower edge extending close to the bottom. Display a detail-page interface featuring a large portrait-oriented hero image, compact metadata beneath it, a bold content heading, supporting copy, and an interaction field near the bottom. Behind it, place a second tall smartphone toward the upper-right, partially cropped by the top and right edges, showing a profile-style interface with avatar, statistics, stacked list sections, a lower image card, and bottom navigation. Preserve the front-to-back overlap: the large foreground phone must obscure the central portion of the rear phone. Add a decorative headline lockup near the lower-right without covering the foreground device. Replace the background theme, headline copy, brand colors, people and their styling, interface content, imagery, and decorative motifs with the current product’s corresponding assets. Keep all people shown inside the phones coherent and unduplicated across the seam.\nDo not paint any title text in this panel. The title is composited later.\n\nOutput exactly one 2580×2796 image. Do not output a single 1290×2796 portrait.",
+      "elapsed_sec": 82.9
+    }
+  ],
+  "published_as": null,
+  "product_doc": "Palure 是面向猫狗照护者的 iPhone 喂食日志。它把当天喂了什么、喂了几份、宠物对食物的反应归到各自的档案中。积累几天后，用户可以比较食物偏好，打开某一天的记餐详情，也可以把一段喂食经历存成一张插画卡片。\n面向谁及解决什么问题\n照护者想知道今天已经喂了几份，也想回看这几天宠物更喜欢哪些食物。Palure 将记录份量和标记反应放在同一条食物栏中，再把分散在每天的观察整理成可以比较的图表。对同时照护多只猫狗的人，每只宠物的记录、时间线和分析都可分别查看。\n主要页面与功能\nToday · 当天喂食。选中宠物后，在食物栏点一次「+1」就记一份，页面同步更新当天的累计份量。可用 Loved、Okay、Disliked 标记当天该食物最近一笔的反应，也可撤销刚添加的一份。常见食物包含干粮、湿粮、零食、化毛膏和加餐。\nTastes · 食物偏好与喂食时间线。按宠物查看近 7 天、近 30 天或全部记录。份量柱条展示各类食物的喂食次数分布，点选柱条可看该类别的份量与占比。偏好榜综合每次记录的三档反应，显示评分、接受度和各档次数，并突出最喜欢和相对不喜欢的食物。喂食时间线按日期分组，可打开指定记录或删除误记。\nMeal Note · 单条记录的照片与语音。从时间线进入一笔记录，可拍摄餐照或从相册选图，也可录制和回放简短语音。照片和语音随该餐保存，回看时能对应到当时的食物和反应。\nPantry · 宠物档案与食物分类。可新增及编辑多个猫狗档案，为每只宠物选择名称、种类和插画头像。食物可按实际喂食习惯新增分类，编辑名称、说明与插画。归档自定义分类后，既有记录仍保留当时的食物名称。Pantry 也提供示例宠物和喂食记录清理入口。\nTasting Cards 与 Bowlmarks\nTasting Card 将所选宠物在指定时间范围内的喂食记录汇成一张插画卡片，显示份量、最喜欢的食物，以及 Loved、Okay 和 Disliked 的次数。用户可以先查看摘要，再花费 8 个 Bowlmarks 将卡片保存到卡片相册，之后随时翻看。\nBowlmark Store 显示余额与可购买的 Bowlmark 包。购买由 App Store 处理，完成后，所购 Bowlmarks 计入余额。余额不足时，可以从卡片页面前往商店补充 Bowlmarks，再返回确认保存。\n典型使用流程\nApp Store Description\nWhat did your cat eat today? Which foods does your dog enjoy most? Palure is a feeding journal for cats and dogs that helps you keep track of meals and spot your pet’s preferences over time.\nLog a portion with a tap and mark the reaction as Loved, Okay, or Disliked. Give each pet a profile and organize the foods you serve, from everyday meals to treats and toppers.\nCompare the last 7 days, the last 30 days, or your full feeding history. See which foods you serve most often and how your pet responds to each one. Open any meal from the timeline to attach a photo or record a voice note about that feeding.\nCreate an illustrated Tasting Card for a period you choose, with your pet’s favorite food, total portions, and reaction counts. Save it to your card album using Bowlmarks. Optional Bowlmark packs are available through in-app purchase.\nKeywords\ncat,dog,feeding,meal,journal,tracker,food,portion,log,appetite,picky eater,pet care,mealtime,diary",
+  "product_doc_url": "https://uag96dwdynp.feishu.cn/wiki/BbLMwt7uhiWGnikROn1cJmdrnHh?from=from_copylink",
+  "original_image": "20261210-121917.jpeg"
+}

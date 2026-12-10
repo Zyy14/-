@@ -1,0 +1,23 @@
+{
+  "template_id": "pink-journal",
+  "decisions": [
+    {
+      "id": "tile-3-object-topology",
+      "status": "active",
+      "decision": "图4是同一台手机的两个可见片段：手机从下边缘出血并从上边缘继续出现；逻辑对象数量为1，visible fragment数量为2，标题位于中间。不是两张截图、两台手机或两个独立面板。",
+      "updated_at": "2026-08-12"
+    },
+    {
+      "id": "background-generation-boundary",
+      "status": "active",
+      "decision": "背景和主题视觉内容优先由AI生成，不要求像素级复刻；PIL只固定安全区、密度分布、连续性、布局、裁切、遮挡和出血等骨架。",
+      "updated_at": "2026-08-12"
+    },
+    {
+      "id": "creative-generation-boundary",
+      "status": "active",
+      "decision": "除真实截图、标题来源和固定构图骨架外，人物、卡片视觉、装饰、材质和背景尽量由AI按当前App主题重译。",
+      "updated_at": "2026-08-12"
+    }
+  ]
+}

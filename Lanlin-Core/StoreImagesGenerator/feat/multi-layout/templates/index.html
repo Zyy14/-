@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App 商店图生成器</title>
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v={{ asset_version }}" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🎨</span>
+      <div>
+        <h1>App 商店图生成器</h1>
+        <p class="sub">上传 4 张原始截图，一键生成吸睛商店图</p>
+      </div>
+    </div>
+    <div class="meta">
+      <label class="model-select">
+        <span>模型</span>
+        <select id="model-select">
+          {% for m in models %}
+          <option value="{{ m.id }}" {% if m.id == default_model %}selected{% endif %}>{{ m.label }}</option>
+          {% endfor %}
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <!-- 顶部 Tab -->
+  <nav class="tabs">
+    <button class="tab" data-tab="upload">📤 上传生成</button>
+    <button class="tab active" data-tab="examples">🗂 示例素材</button>
+  </nav>
+
+  <main class="layout">
+    <!-- 左侧：项目/产品列表 -->
+    <aside class="sidebar">
+      <!-- 上传模式：项目列表 -->
+      <div id="side-upload" class="hidden">
+        <div class="side-head">
+          <h2>我的项目</h2>
+          <div class="side-head-actions">
+            <button id="batch-import-open" class="ghost-btn small" type="button">📦 批量导入</button>
+            <button id="new-project" class="ghost-btn small">+ 新建</button>
+          </div>
+        </div>
+        <div class="multi-bar">
+          <label class="multi-toggle">
+            <input type="checkbox" id="multi-mode-toggle" />
+            <span>多选</span>
+          </label>
+          <div id="multi-actions" class="multi-actions hidden">
+            <button id="batch-select-all" type="button" class="ghost-btn small">全选</button>
+            <button id="batch-select-none" type="button" class="ghost-btn small">反选</button>
+          </div>
+        </div>
+        <ul class="product-list" id="project-list"></ul>
+        <button id="batch-generate-btn" type="button" class="primary hidden" disabled>🚀 批量生成选中 (0)</button>
+      </div>
+      <!-- 示例模式：内置产品 -->
+      <div id="side-examples">
+        <h2>示例产品 ({{ products|length }})</h2>
+        <ul class="product-list">
+          {% for p in products %}
+          <li class="product-item" data-id="{{ p.id }}">
+            <div class="product-name">{{ p.name.split('--')[0].strip() }}</div>
+            <div class="product-type">{{ p.type }} · {{ p.pages|length }} 页 · {{ p.screenshots|length }} 张素材</div>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 右侧主区 -->
+    <section class="content">
+      <!-- 上传/编辑表单 -->
+      <div id="upload-panel" class="upload-panel hidden">
+        <div class="detail-head">
+          <h2 id="up-title">新建项目</h2>
+        </div>
+        <div class="form-row">
+          <label>项目名称
+            <input type="text" id="proj-name" placeholder="例如：Livia 美妆 App" />
+          </label>
+        </div>
+
+        <p class="hint">上传客户提供的 4 张原始 App 截图。建议图1-3 用女性模特、图4 用男性模特。每张可选填一句英文标题（首词会被高亮）。</p>
+
+        <div class="slots" id="slots"></div>
+
+        <div class="controls" style="margin-top:18px">
+          <label>布局
+            <select class="layout-select" data-panel="upload"></select>
+          </label>
+          <label>背景来源
+            <select class="bg-source-select" data-panel="upload">
+              <option value="ai" selected>AI 生成</option>
+              <option value="upload">本地上传</option>
+            </select>
+          </label>
+          <label>背景色系
+            <select class="color-family-select" data-panel="upload">
+              <option value="auto">自动（多方案时每行一套色）</option>
+              <option value="red">红色系</option>
+              <option value="orange">橙色系</option>
+              <option value="pink">粉色系</option>
+              <option value="purple">紫色系</option>
+              <option value="blue_purple">蓝紫色系</option>
+              <option value="pink_yellow">粉黄色系</option>
+              <option value="black">黑色系</option>
+            </select>
+          </label>
+          <label>方案数
+            <select id="variants">
+              <option value="1" selected>1 份</option>
+              <option value="2">2 份</option>
+              <option value="3">3 份</option>
+            </select>
+          </label>
+          <button id="gen-btn" class="primary">🚀 生成商店图</button>
+          <button id="compare-btn" class="secondary" title="用全部模型并发各出一套，方便对比">⚖️ 模型对比生成</button>
+        </div>
+        <p class="hint" id="bg-upload-hint" style="display:none">本地背景：可在上方每张截图槽位单独上传该页背景；下方为整项目兜底背景（按页优先）。</p>
+        <label id="bg-global-label" style="display:none">整项目兜底背景
+          <input type="file" id="bg-global-input" accept="image/png,image/jpeg,image/webp" />
+        </label>
+        <details class="model-global-advanced" style="margin-top:12px">
+          <summary>高级：全局人物图（兜底）</summary>
+          <p class="hint">为没有单独上传人物图的页提供兜底人物图；优先级：该页人物图 → 全局人物图 → 系统自动挑。透明 PNG 直接贴角落不抠图。</p>
+          <label>全局人物图
+            <input type="file" id="model-global-input" accept="image/png,image/jpeg,image/webp" />
+          </label>
+        </details>
+      </div>
+
+      <!-- 示例素材只读展示 -->
+      <div id="examples-panel">
+        <div id="ex-empty" class="empty-state"><p>👈 从左侧选择一个示例产品</p></div>
+        <div id="ex-detail" class="hidden">
+          <div class="detail-head">
+            <h2 id="ex-detail-title"></h2>
+            <div class="controls">
+              <label>布局
+                <select class="layout-select" data-panel="example"></select>
+              </label>
+              <label>背景来源
+                <select class="bg-source-select" data-panel="example">
+                  <option value="ai" selected>AI 生成</option>
+                  <option value="upload">本地上传</option>
+                </select>
+              </label>
+              <label>背景色系
+                <select class="color-family-select" data-panel="example">
+                  <option value="auto">自动（多方案时每行一套色）</option>
+                  <option value="red">红色系</option>
+                  <option value="orange">橙色系</option>
+                  <option value="pink">粉色系</option>
+                  <option value="purple">紫色系</option>
+                  <option value="blue_purple">蓝紫色系</option>
+                  <option value="pink_yellow">粉黄色系</option>
+                  <option value="black">黑色系</option>
+                </select>
+              </label>
+              <label>方案数
+                <select id="ex-variants">
+                  <option value="1" selected>1 份</option>
+                  <option value="2">2 份</option>
+                  <option value="3">3 份</option>
+                </select>
+              </label>
+              <button id="ex-gen-btn" class="primary">🚀 生成商店图</button>
+              <button id="ex-compare-btn" class="secondary" title="用全部模型并发各出一套，方便对比">⚖️ 模型对比生成</button>
+            </div>
+          </div>
+          <h3 class="section-title">页面文案与素材</h3>
+          <div id="ex-pages" class="pages-grid"></div>
+        </div>
+      </div>
+
+      <!-- 批量任务状态条：只显示在跑什么 / 进度，不显示结果图 -->
+      <div id="batch-status" class="batch-status hidden">
+        <div class="batch-status-head">
+          <strong id="batch-status-title">批量生成</strong>
+          <button id="batch-status-close" class="ghost-btn small" type="button" title="收起">✕</button>
+        </div>
+        <div id="batch-status-body"></div>
+      </div>
+
+      <!-- 进度 -->
+      <div class="progress-wrap hidden" id="progress-wrap">
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        <span id="progress-text">准备中…</span>
+      </div>
+
+            <!-- 结果 -->
+      <div class="results-head" id="results-head" style="display:none">
+        <h3 class="section-title" id="results-title">生成结果（已保存）</h3>
+      </div>
+      <div id="results"></div>
+
+      <!-- 模型对比结果 -->
+      <div id="compare-wrap" class="hidden">
+        <div class="results-head" style="display:flex">
+          <h3 class="section-title">模型对比结果</h3>
+          <div class="results-actions">
+            <button id="compare-clear-btn" class="ghost-btn">🗑 关闭对比</button>
+          </div>
+        </div>
+        <div id="compare-results"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 批量导入弹窗 -->
+  <div id="batch-modal" class="batch-modal-overlay hidden">
+    <div class="batch-modal-box">
+      <div class="batch-modal-head">
+        <h2>📦 批量导入</h2>
+        <button id="batch-modal-close" class="ghost-btn small" type="button" title="关闭">✕</button>
+      </div>
+      <ol class="batch-steps">
+        <li>选一个母文件夹（其下每个子文件夹 = 一个 App 项目，子文件夹名 = 项目名）。</li>
+        <li>粘贴各 App 文案（格式见下方占位），点「解析预览」核对匹配。</li>
+        <li>确认无误后「导入项目」，导入的项目会出现在左侧「我的项目」列表。</li>
+      </ol>
+
+      <label class="batch-field">
+        <span>母文件夹</span>
+        <input id="batch-folder-input" type="file" webkitdirectory directory multiple>
+      </label>
+
+      <label class="batch-field">
+        <span>文案（可粘贴多个 App）</span>
+        <textarea id="batch-titles-text" rows="8"
+          placeholder="AppName&#10;图1：第一张文案&#10;图2：第二张文案&#10;图3：第三张文案&#10;图4：第四张文案&#10;&#10;AnotherApp&#10;图1：..."></textarea>
+      </label>
+
+      <div class="batch-field">
+        <button id="batch-preview-btn" type="button">解析预览</button>
+        <button id="batch-import-btn" type="button" disabled>导入项目</button>
+      </div>
+
+      <table id="batch-preview-table" class="batch-preview" style="display:none">
+        <thead>
+          <tr><th>App / 项目名</th><th>截图数</th><th>配到文案</th><th>含背景</th></tr>
+        </thead>
+        <tbody id="batch-preview-body"></tbody>
+      </table>
+
+      <ul id="batch-warnings" class="batch-warnings"></ul>
+    </div>
+  </div>
+
+  <!-- 大图预览 -->
+  <div id="lightbox" class="lightbox hidden">
+    <span class="close">&times;</span>
+    <button id="lb-prev" class="lb-nav lb-prev" type="button" aria-label="上一张">&#8249;</button>
+    <img id="lightbox-img" src="" alt="预览" />
+    <button id="lb-next" class="lb-nav lb-next" type="button" aria-label="下一张">&#8250;</button>
+  </div>
+
+  <script>
+    window.PRODUCTS = {{ products|tojson }};
+    window.MODELS = {{ models|tojson }};
+  </script>
+  <script src="{{ url_for('static', filename='app.js') }}?v={{ asset_version }}"></script>
+</body>
+</html>

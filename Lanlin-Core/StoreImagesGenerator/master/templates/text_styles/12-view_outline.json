@@ -1,0 +1,17 @@
+{
+  "id": "view_outline",
+  "label": "白描边左倾",
+  "emphasis_n": 1,
+  "main_size_frac": 0.155,
+  "main_stroke_frac": 0.05,
+  "main_stroke_rgba": [20, 20, 20, 255],
+  "main_fill_gradient": [[255, 255, 255], [255, 255, 255]],
+  "shadow_alpha": 90,
+  "shadow_blur": 6,
+  "sub_size_frac": 0.058,
+  "sub_color_rgb": [255, 255, 255],
+  "sub_stroke_rgba": [40, 40, 40, 255],
+  "sub_stroke_frac": 0.045,
+  "block_rotate_deg": 6.0,
+  "enabled": false
+}

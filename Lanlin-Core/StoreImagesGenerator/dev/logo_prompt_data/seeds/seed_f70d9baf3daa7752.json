@@ -1,0 +1,20 @@
+{
+  "id": "seed_f70d9baf3daa7752",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Loori', featuring highly stylized, playful, and rounded bubble-like letterforms. Each letter should have a vibrant pink gradient fill, a prominent glossy white outline, and a soft, inflated appearance. Incorporate subtle sparkle elements: a bright starburst on the 'L' and 'i', and scattered small white dots. The dot of the 'i' should be a perfectly round pink bubble. The background is a smooth vertical gradient transitioning from a deep indigo at the top to a rich magenta-purple at the bottom. The overall design should be energetic, whimsical, and convey a friendly, lighthearted brand personality. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 24
+  },
+  "created_at": "2026-09-10T11:43:46.731037+00:00",
+  "updated_at": "2026-09-10T11:43:46.731037+00:00"
+}

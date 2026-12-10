@@ -1,0 +1,20 @@
+{
+  "id": "seed_7791b44fd06a9d80",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo featuring a stylized, abstract fruit shape, resembling a peach or fig, with a prominent central cleft. The fruit should have a glossy, liquid-like appearance with a smooth gradient from light peach to vibrant magenta. It is outlined with a thick, glowing white neon line. Two small, white, splash-like elements are positioned to the upper left of the fruit, suggesting freshness. The background is a dark, deep purple with a subtle halftone dot pattern in bright magenta. A wavy, bright magenta ribbon separates the main icon from the bottom. The overall design should be energetic, playful, and modern, with a strong neon glow effect. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 20
+  },
+  "created_at": "2026-09-10T11:43:48.280917+00:00",
+  "updated_at": "2026-09-10T11:43:48.280917+00:00"
+}

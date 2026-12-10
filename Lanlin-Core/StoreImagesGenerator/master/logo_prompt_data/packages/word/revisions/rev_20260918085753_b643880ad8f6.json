@@ -1,0 +1,1247 @@
+{
+  "revision_id": "rev_20260918085753_b643880ad8f6",
+  "theme": "word",
+  "package": {
+    "theme": "word",
+    "base_prompt": "Create a polished app logo.",
+    "dimensions": [
+      {
+        "id": "style-direction",
+        "name_zh": "一、整体风格方向",
+        "options": [
+          {
+            "id": "style-direction-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1. Candy Pop:playful candy-inspired lettering with sweet rounded forms, vibrant colors, glossy surfaces and cheerful decorative accents",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-dad9d97a",
+            "name_zh": "2. Y2K Glossy",
+            "prompt_fragment": "playful Y2K-inspired lettering with glossy plastic surfaces, vibrant gradients, exaggerated curves and shiny reflective highlights",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1cb4f35f",
+            "name_zh": "3. Puffy Cute",
+            "prompt_fragment": "soft inflated lettering with rounded bubbly forms, plush volume, gentle highlights and an adorable playful personality",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9843fa4b",
+            "name_zh": "4. Neon Pop",
+            "prompt_fragment": "bold playful lettering surrounded by luminous neon edges, vivid electric colors and energetic glowing accents",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e8f50745",
+            "name_zh": "5. Dreamy Fantasy",
+            "prompt_fragment": "dreamy decorative lettering with soft gradients, glowing highlights, floating sparkles and magical atmospheric details",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-71f69980",
+            "name_zh": "6. Retro Pop",
+            "prompt_fragment": "bold retro display lettering with exaggerated curves, playful proportions, vibrant vintage-inspired colors and graphic outlines",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-8be14a98",
+            "name_zh": "7. Liquid Pop",
+            "prompt_fragment": "fluid organic lettering with melting curves, flowing shapes, glossy surfaces and colorful liquid-like transitions",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a50b9227",
+            "name_zh": "8. Sticker Pop",
+            "prompt_fragment": "bold custom lettering with thick sticker-like outlines, playful shapes, vivid colors and compact graphic composition",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letterform-structure",
+        "name_zh": "二、字形骨架",
+        "options": [
+          {
+            "id": "letterform-structure-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1.Rounded Chunky：rounded chunky display letters with thick soft curves, compact proportions and a friendly oversized appearance",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-eecbcc44",
+            "name_zh": "2.Bubble",
+            "prompt_fragment": "large bubbly letters with inflated rounded shapes, soft curves and playful cartoon-like volume",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-befef4d1",
+            "name_zh": "3.Puffy",
+            "prompt_fragment": "soft inflated letters that feel plush, cushion-like and gently rounded around every corner",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a313cff6",
+            "name_zh": "4.Chunky Display",
+            "prompt_fragment": "heavy oversized display lettering with strong silhouettes, thick strokes and compact visual weight",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-8d6e3f0c",
+            "name_zh": "5.Playful Script",
+            "prompt_fragment": "bold playful script lettering with exaggerated loops, flowing connections and expressive rounded strokes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-5c20addf",
+            "name_zh": "6.Soft Serif",
+            "prompt_fragment": "rounded expressive serif lettering with softened terminals, playful proportions and a polished decorative appearance",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-820ac450",
+            "name_zh": "7.Liquid Lettering",
+            "prompt_fragment": "organic fluid letters with flowing contours, melted edges and continuously connected shapes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c932d893",
+            "name_zh": "8.Geometric Rounded",
+            "prompt_fragment": "bold geometric letters softened with rounded corners, clean proportions and playful visual simplicity",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-deformation",
+        "name_zh": "三、字母变形",
+        "options": [
+          {
+            "id": "letter-deformation-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1.Stretched Letters:selectively stretched letterforms with elongated curves and exaggerated horizontal or vertical proportions",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-affaa91a",
+            "name_zh": "2.Inflated Letters",
+            "prompt_fragment": "letters expanded into soft inflated forms with rounded bulges and oversized curves",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c3cb3f0d",
+            "name_zh": "3.Wavy Letters",
+            "prompt_fragment": "letters shaped with playful waves and flowing bends while keeping the word clearly recognizable",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1ae9d191",
+            "name_zh": "4.Melting Letters",
+            "prompt_fragment": "soft melting letter edges with subtle drips and organic downward curves",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-38bc711a",
+            "name_zh": "5.Connected Letters",
+            "prompt_fragment": "letters organically connected through shared strokes and smooth flowing transitions",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9a9649ef",
+            "name_zh": "6.Overlapping Letters",
+            "prompt_fragment": "slightly overlapping letterforms creating a compact layered wordmark with playful depth",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7470bfaf",
+            "name_zh": "7.Extended Terminals",
+            "prompt_fragment": "exaggerated extended letter terminals that sweep outward into playful decorative curves",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f43823d6",
+            "name_zh": "8.Uneven Letter Scale",
+            "prompt_fragment": "slightly varied letter sizes creating a playful handcrafted rhythm while maintaining overall word unity",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-bbf9a6b4",
+            "name_zh": "9.Bouncy Letterforms",
+            "prompt_fragment": "individual letters subtly bouncing at different heights to create an energetic playful rhythm",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-arrangement",
+        "name_zh": "四、字母排列",
+        "options": [
+          {
+            "id": "letter-arrangement-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1.Straight Baseline:clean horizontal letter arrangement with a stable centered baseline and balanced spacing",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-f9a751f2",
+            "name_zh": "2.Rising Arc",
+            "prompt_fragment": "letters gently following an upward curved baseline, creating an optimistic energetic movement",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-4505bb7e",
+            "name_zh": "3.Soft Wave",
+            "prompt_fragment": "letters arranged along a smooth playful wave with subtle vertical movement",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-92e1d98b",
+            "name_zh": "4.Bouncy Rhythm",
+            "prompt_fragment": "letters positioned at slightly varied heights and angles to create a playful bouncing rhythm",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-32dca28f",
+            "name_zh": "5.Compact Overlap",
+            "prompt_fragment": "closely packed letters with subtle overlaps creating a dense cohesive wordmark",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-fb780649",
+            "name_zh": "6.Expanding Ends",
+            "prompt_fragment": "letters gradually spreading outward from a compact center to create a playful sense of expansion",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "letter-weight",
+        "name_zh": "五、字体重量",
+        "options": [
+          {
+            "id": "letter-weight-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1.Medium Bold:confident medium-heavy strokes with enough weight to create a clear strong wordmark",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-d5dafe38",
+            "name_zh": "2.Bold",
+            "prompt_fragment": "bold thick lettering with strong visual presence and clearly defined rounded silhouettes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-32952790",
+            "name_zh": "3.Extra Bold",
+            "prompt_fragment": "extra-heavy oversized strokes creating a powerful compact wordmark with maximum visual weight",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-16c618f4",
+            "name_zh": "4.Soft Heavy",
+            "prompt_fragment": "heavy rounded strokes with soft inflated edges, avoiding sharp corners and rigid geometry",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "outline-structure",
+        "name_zh": "六、描边结构",
+        "options": [
+          {
+            "id": "outline-structure-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1.White Sticker Outline:thick clean white outer outline creating a playful sticker-like border around the entire wordmark",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-11a3fbc7",
+            "name_zh": "2.Dark Contrast Outline",
+            "prompt_fragment": "bold dark outer outline creating strong separation between the colorful lettering and background",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-311fcf4d",
+            "name_zh": "3.Double Outline",
+            "prompt_fragment": "two-layer outline structure combining a bright inner border with a darker outer contour",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-4417a738",
+            "name_zh": "4.Triple Outline",
+            "prompt_fragment": "multi-layered outlines with contrasting colors that create depth and a playful graphic edge",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-75757d63",
+            "name_zh": "5.Glow Outline",
+            "prompt_fragment": "luminous neon glow outline with bright edges softly radiating around the letters",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-fee57f50",
+            "name_zh": "6.Offset Outline",
+            "prompt_fragment": "slightly offset outer contour creating a playful dimensional sticker-print effect",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dimensional-structure",
+        "name_zh": "七、立体结构",
+        "options": [
+          {
+            "id": "dimensional-structure-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1.Flat Graphic:clean flat graphic lettering with crisp shapes, minimal depth and strong color contrast",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-50a059a4",
+            "name_zh": "2.Soft 3D",
+            "prompt_fragment": "soft three-dimensional lettering with rounded volume, gentle shading and subtle depth",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2b5b2646",
+            "name_zh": "3.Inflated 3D",
+            "prompt_fragment": "fully inflated three-dimensional letters with soft bulging volume and rounded reflective surfaces",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f1a96725",
+            "name_zh": "4.Extruded 3D",
+            "prompt_fragment": "bold extruded lettering with visible dimensional depth extending behind the front face",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-92ab2c91",
+            "name_zh": "5.Floating 3D",
+            "prompt_fragment": "rounded lettering appearing to float above the background with soft dimensional shadows",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "material",
+        "name_zh": "八、材质质感",
+        "options": [
+          {
+            "id": "material-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1.Glossy Candy：smooth glossy candy-like surface with bright reflective highlights and saturated playful colors",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-c611d070",
+            "name_zh": "2.Jelly",
+            "prompt_fragment": "translucent jelly-like surface with soft internal glow, rounded volume and juicy reflective highlights",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-4c4e4645",
+            "name_zh": "3.Gummy",
+            "prompt_fragment": "soft gummy-candy material with thick rounded volume, translucent edges and juicy highlights",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c4cd55d3",
+            "name_zh": "4.Glossy Plastic",
+            "prompt_fragment": "polished colorful plastic surface with smooth reflections and clean rounded volume",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f5ce278f",
+            "name_zh": "5.Chrome",
+            "prompt_fragment": "highly reflective chrome-like surface with sharp metallic reflections and futuristic dimensional depth",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9c01df0c",
+            "name_zh": "6.Iridescent",
+            "prompt_fragment": "iridescent surface shifting subtly between pink, purple, blue and cyan depending on the light",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c1aef6da",
+            "name_zh": "7.Frosted",
+            "prompt_fragment": "soft frosted surface with diffused highlights and a smooth velvety finish",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-82471d02",
+            "name_zh": "8.Creamy",
+            "prompt_fragment": "soft creamy surface with smooth rounded edges, subtle highlights and dessert-like visual softness",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-388e705a",
+            "name_zh": "9.Icing",
+            "prompt_fragment": "thick decorative icing texture with smooth glossy curves and sweet handcrafted dessert details",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c338bfa2",
+            "name_zh": "10.Pearl",
+            "prompt_fragment": "soft pearlescent surface with subtle luminous reflections and elegant color shifts",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "surface-texture",
+        "name_zh": "九、表面纹理",
+        "options": [
+          {
+            "id": "surface-texture-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1.Smooth:perfectly smooth polished surface with clean uninterrupted color transitions(光滑：高度平滑抛光的表面，颜色过渡干净连续)",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-5d98bc57",
+            "name_zh": "2.Glitter",
+            "prompt_fragment": "fine scattered glitter particles embedded across the surface for a sparkling playful finish(闪粉：表面散布细小闪粉粒子，形成闪耀活泼效果。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f1d2bc67",
+            "name_zh": "3.Micro Sparkle",
+            "prompt_fragment": "tiny concentrated reflective sparkles appearing selectively across the letter surface(细闪：在文字表面局部出现微小集中的反射闪光。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f022a6b0",
+            "name_zh": "4.Bubble Texture",
+            "prompt_fragment": "small rounded bubble details subtly embedded into the glossy surface（气泡纹：细小圆润气泡融入高光表面。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-05787b48",
+            "name_zh": "5.Liquid Ripple",
+            "prompt_fragment": "subtle liquid ripple patterns flowing across the letter surface（液体波纹：细腻液体波纹在字母表面流动。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "color-palette",
+        "name_zh": "十、色彩方案",
+        "options": [
+          {
+            "id": "color-palette-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1.Candy Pink：bright sweet candy pink with a glossy playful finish（糖果粉：明亮甜美的糖果粉，带活泼高光感。）",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-97a58842",
+            "name_zh": "2.Bubblegum Pink",
+            "prompt_fragment": "vivid bubblegum pink with cheerful youthful energy（泡泡糖粉：鲜艳泡泡糖粉，年轻、欢快。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a0d125df",
+            "name_zh": "3.Lavender Purple",
+            "prompt_fragment": "soft dreamy lavender purple with a delicate pastel glow（薰衣草紫：柔和梦幻的薰衣草紫，带细腻马卡龙光感。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6cc9047d",
+            "name_zh": "4.Electric Purple",
+            "prompt_fragment": "high-saturation electric purple with a vivid futuristic glow（电光紫：高饱和电光紫，具有鲜明未来发光感。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ffd151f0",
+            "name_zh": "5.Sky Blue",
+            "prompt_fragment": "bright playful sky blue with a clean airy appearance（天空蓝：明亮活泼的天空蓝，干净轻盈。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e2056778",
+            "name_zh": "6.Electric Blue",
+            "prompt_fragment": "intense luminous blue with a vivid energetic digital appearance（电光蓝：强烈明亮的蓝色，具有数字科技般的能量感。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6a9cb5d2",
+            "name_zh": "7.Peach Orange",
+            "prompt_fragment": "warm juicy peach-orange with a cheerful candy-like appearance （蜜桃橙：温暖多汁的蜜桃橙，带糖果般的欢快感。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ee59d13a",
+            "name_zh": "8.Lemon Yellow",
+            "prompt_fragment": "bright juicy lemon yellow with a fresh energetic appearance （柠檬黄：明亮鲜活的柠檬黄。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d9541cf6",
+            "name_zh": "9.Lime Green",
+            "prompt_fragment": "vivid lime green with playful neon energy and youthful freshness（青柠绿：鲜艳青柠绿，具有年轻、活泼的霓虹能量。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-daabb4d1",
+            "name_zh": "10.Coral Red",
+            "prompt_fragment": "warm vibrant coral red with a playful glossy finish（珊瑚红：温暖鲜艳的珊瑚红，搭配活泼高光质感。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "color-combination",
+        "name_zh": "十一、配色关系",
+        "options": [
+          {
+            "id": "color-combination-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1. Pink + Purple：sweet pink and dreamy purple blended together in a vibrant playful color relationship（粉 + 紫：甜美粉色与梦幻紫色形成鲜艳活泼的组合。）",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-458095b6",
+            "name_zh": "2.Pink + Blue",
+            "prompt_fragment": "bright candy pink paired with fresh sky blue for a youthful energetic contrast（粉 + 蓝：糖果粉搭配天空蓝，年轻且有活力。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-cba9883f",
+            "name_zh": "3.Purple + Blue",
+            "prompt_fragment": "electric purple transitioning into vivid blue with a futuristic dreamy atmosphere（紫 + 蓝：电光紫向鲜艳蓝色过渡，形成未来梦幻氛围。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3eae4738",
+            "name_zh": "4.Pink + Orange",
+            "prompt_fragment": "warm candy pink combined with juicy orange for a cheerful high-energy palette（粉 + 橙：糖果粉和鲜橙组合，充满欢快能量。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-56f3b8ce",
+            "name_zh": "5.Orange + Yellow",
+            "prompt_fragment": "sunny orange and bright yellow creating a warm playful candy-like palette（橙 + 黄：阳光橙搭配明亮黄色，形成温暖糖果色。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-398b54b4",
+            "name_zh": "6.Rainbow",
+            "prompt_fragment": "multiple vibrant colors smoothly transitioning across the lettering in a playful rainbow spectrum（彩虹：多种鲜艳颜色在文字中平滑过渡，形成活泼彩虹光谱。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gradient",
+        "name_zh": "十二、渐变方式",
+        "options": [
+          {
+            "id": "gradient-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1.Soft Gradient:smooth low-contrast color transition with gentle blended tones and polished visual softness（柔和渐变：低对比度平滑颜色过渡，整体柔和精致。）",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-c348aecf",
+            "name_zh": "2.Vibrant Gradient",
+            "prompt_fragment": "high-saturation color transitions with vivid energetic changes across the lettering(鲜艳渐变：高饱和颜色在文字中产生明显而有活力的变化。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-587db58f",
+            "name_zh": "3. Pink-to-Purple",
+            "prompt_fragment": "smooth transition from bright pink into rich dreamy purple across the letterforms(粉到紫：从明亮粉色平滑过渡到梦幻浓紫。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1b770e05",
+            "name_zh": "4. Multi-Color Gradient",
+            "prompt_fragment": "multiple saturated colors flowing continuously through the lettering without harsh breaks(多色渐变：多种高饱和颜色连续流动，不产生生硬断层。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-89f527e3",
+            "name_zh": "5. Iridescent Gradient",
+            "prompt_fragment": "shifting rainbow-like gradient with subtle pink, purple, blue and cyan reflections(幻彩渐变：粉、紫、蓝、青之间产生彩虹般细腻变化。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "highlight",
+        "name_zh": "十三、高光",
+        "options": [
+          {
+            "id": "highlight-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1. Glossy Highlight：bright smooth reflective highlights following the curved surfaces of the letters（高光反射：明亮平滑的反射光沿字母曲面分布。）",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-30c48965",
+            "name_zh": "2. Sharp Highlight",
+            "prompt_fragment": "small crisp white reflective streaks placed selectively on the glossy letter surfaces（锐利高光：在高光字面上局部加入清晰白色反光线。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a7cb1810",
+            "name_zh": "3. Soft Highlight",
+            "prompt_fragment": "diffused soft highlights creating a gentle polished glow without harsh reflections（柔和高光：扩散柔和的高光，让表面精致但不过于锐利。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f8327eb6",
+            "name_zh": "4. Rim Highlight",
+            "prompt_fragment": "bright edge highlights tracing the outer curves of the letters to emphasize their dimensional shape（边缘高光：沿字母外轮廓产生明亮边缘光，强化立体形态。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2719260a",
+            "name_zh": "5. Sparkling Highlight",
+            "prompt_fragment": "tiny star-like reflective highlights scattered selectively across glossy surfaces（闪耀高光：在高光表面局部散布星星般的小型反光。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shadow-glow",
+        "name_zh": "十四、阴影与发光",
+        "options": [
+          {
+            "id": "shadow-glow-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1. soft blurred shadow slightly offset behind the lettering for subtle depth（柔和投影：文字后方轻微偏移柔和模糊阴影，增加空间深度。）",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-11eadc65",
+            "name_zh": "2. Deep Shadow",
+            "prompt_fragment": "stronger dimensional shadow beneath the lettering creating a bold lifted appearance(深阴影：文字下方更明显的立体阴影，让 Logo 有抬起的感觉。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1e916574",
+            "name_zh": "3. Colored Shadow",
+            "prompt_fragment": "vibrant colored shadow offset behind the letters to create a playful graphic echo(彩色阴影：文字后方加入鲜艳偏移色影，形成趣味视觉回声。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-63f70654",
+            "name_zh": "4.Neon Glow",
+            "prompt_fragment": "luminous neon glow outline, electric bright edges softly radiating against a darker background(霓虹发光：发光霓虹轮廓，电光般明亮的边缘向外柔和扩散，尤其适合深色背景。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-15c61454",
+            "name_zh": "5. Soft Aura",
+            "prompt_fragment": "gentle atmospheric glow surrounding the wordmark like a soft luminous halo(柔和光晕：文字周围形成柔和发光光环。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "decorative-elements",
+        "name_zh": "十五、周边装饰",
+        "options": [
+          {
+            "id": "decorative-elements-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1. Sparkles：small bright sparkles scattered around the wordmark to create a magical polished finish（闪光：文字周围散布小型明亮闪光，增加梦幻精致感。）",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-115b1afb",
+            "name_zh": "2. Starbursts",
+            "prompt_fragment": "four-point and multi-point starbursts placed selectively around the lettering（星芒：文字周围局部加入四角或多角放射星芒。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c7c5951f",
+            "name_zh": "3. Hearts",
+            "prompt_fragment": "tiny playful hearts used as secondary decorative accents around the wordmark（爱心：作为辅助装饰的小型趣味爱心。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6eaf860c",
+            "name_zh": "4. Bubbles",
+            "prompt_fragment": "small glossy bubbles floating around the lettering with soft reflective highlights（气泡：文字周围漂浮小型高光气泡。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-091e6740",
+            "name_zh": "5. Clouds",
+            "prompt_fragment": "soft rounded cloud shapes placed subtly behind or beneath the wordmark（云朵：柔软圆润的云朵，轻微出现在文字后方或下方。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1721d647",
+            "name_zh": "6. Stars",
+            "prompt_fragment": "small five-point stars and tiny celestial particles scattered around the composition（星星：小型五角星和星尘散布在构图周围。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c9295b09",
+            "name_zh": "7.Ribbons",
+            "prompt_fragment": "thin flowing ribbons curling around the wordmark without obscuring the letters（彩带：细长流动彩带环绕文字，但不遮挡字母。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9c27a9e5",
+            "name_zh": "8. Swirls",
+            "prompt_fragment": "playful curved swirls extending from or surrounding the lettering（旋涡：从文字延伸或环绕文字的趣味弧形线条。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3623d742",
+            "name_zh": "9. Flowers",
+            "prompt_fragment": "tiny simplified flowers used as colorful playful accents around the wordmark（小花：简化的小花作为彩色趣味装饰。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ef3bf38d",
+            "name_zh": "10. Lightning",
+            "prompt_fragment": "small stylized lightning bolts adding energetic graphic accents around the letters（闪电：小型图形化闪电，为 Logo 增加能量感。）",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "decoration-behavior",
+        "name_zh": "十六、装饰摆放位置",
+        "options": [
+          {
+            "id": "decoration-behavior-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1. Scattered:small decorative elements loosely scattered around the wordmark with varied spacing(随机散落：装饰元素自然散落在文字周围，间距有所变化。)",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-712b28a4",
+            "name_zh": "2. Orbiting",
+            "prompt_fragment": "decorative elements loosely orbiting around the wordmark in a soft circular arrangement(环绕：装饰元素以柔和圆形轨迹围绕 Logo。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-af42a13b",
+            "name_zh": "3. Corner Accents",
+            "prompt_fragment": "small decorative details concentrated near the corners while keeping the central wordmark clear(角落装饰：装饰集中在角落，中间文字保持清晰。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e4014fba",
+            "name_zh": "4. Side Accents",
+            "prompt_fragment": "small decorative elements positioned mainly on the left and right sides of the wordmark(两侧装饰：装饰主要集中在文字左右两侧。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-362a6ee9",
+            "name_zh": "5. Top Accents",
+            "prompt_fragment": "sparkles and small decorative elements floating above the wordmark(顶部装饰：闪光和小装饰漂浮在 Logo 上方。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-8d372d13",
+            "name_zh": "6. Letter Integrated",
+            "prompt_fragment": "tiny decorative details subtly integrated between or around individual letters(字母融合：小装饰自然嵌入字母之间或字母周围。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "background",
+        "name_zh": "十七、背景风格",
+        "options": [
+          {
+            "id": "background-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1. Pink Dreamy Gradient:soft pink gradient background with glowing light transitions and subtle dreamy particles(粉色梦幻渐变：柔和粉色渐变背景，带发光色彩过渡和少量梦幻粒子。)",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-61257ac4",
+            "name_zh": "2. Purple Cosmic",
+            "prompt_fragment": "deep purple cosmic background with tiny stars, glowing particles and soft atmospheric light(紫色星空：深紫宇宙背景，搭配细小星星、发光粒子和柔和氛围光。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3d8a4651",
+            "name_zh": "3. Blue Fantasy",
+            "prompt_fragment": "vibrant blue and purple gradient background with luminous haze and floating sparkles(蓝色梦幻：鲜艳蓝紫渐变，带发光雾气和漂浮闪光。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-cdc1b2bf",
+            "name_zh": "4. Orange Sunset",
+            "prompt_fragment": "warm orange, pink and yellow gradient background with soft radiant light(橙色夕阳：橙、粉、黄组成的温暖渐变背景，带柔和放射光。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-cf9c79dc",
+            "name_zh": "5. Neon Dark",
+            "prompt_fragment": "dark saturated background with luminous gradients, neon edges and glowing particles(深色霓虹：深色高饱和背景，搭配发光渐变、霓虹边缘和光粒子。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-23bc2145",
+            "name_zh": "6. Soft Pastel",
+            "prompt_fragment": "bright pastel background with smooth color transitions and gentle low-contrast lighting(柔和马卡龙：明亮马卡龙背景，平滑颜色过渡和低对比度柔光。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-232d2c40",
+            "name_zh": "7. Liquid Gradient",
+            "prompt_fragment": "abstract flowing color shapes with smooth liquid-like transitions behind the wordmark(液态渐变：抽象流动色块在文字后方形成液态般的颜色过渡。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7cdf74d9",
+            "name_zh": "8. Grid Pop",
+            "prompt_fragment": "playful colorful grid background with subtle perspective and Y2K-inspired graphic energy(网格波普：彩色趣味网格背景，轻微透视和 Y2K 图形能量。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9495e436",
+            "name_zh": "9. Rainbow Glow",
+            "prompt_fragment": "soft rainbow gradient atmosphere with luminous color transitions and dreamy glowing particles(彩虹光晕：柔和彩虹渐变氛围，带发光颜色过渡和梦幻粒子。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "background-detail-density",
+        "name_zh": "十八、背景细节密度",
+        "options": [
+          {
+            "id": "background-detail-density-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "1. Minimal:clean background with very few decorative particles and strong focus on the wordmark(低密度：背景非常干净，仅有极少粒子，突出 Logo。)",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-93bb971a",
+            "name_zh": "2. Light",
+            "prompt_fragment": "soft gradient background with a small number of subtle sparkles and atmospheric details(轻量：柔和渐变，少量闪光和氛围细节。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-777681f6",
+            "name_zh": "3. Medium",
+            "prompt_fragment": "balanced combination of gradients, particles, glow and small decorative elements(中等：渐变、粒子、光晕和小装饰保持平衡。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-959d4f4a",
+            "name_zh": "4. Rich",
+            "prompt_fragment": "rich layered background with multiple gradients, glowing particles, sparkles and subtle graphic elements(丰富：多层渐变、发光粒子、闪光和图形细节共同构成背景。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-09c3dec4",
+            "name_zh": "5. Maximal",
+            "prompt_fragment": "highly decorative layered background filled with colorful light, sparkles, particles, abstract shapes and atmospheric effects while keeping the wordmark dominant(高密度：大量彩色光线、闪光、粒子、抽象形状和氛围效果组成丰富背景，但仍保持文字 Logo 为主体。)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "format",
+        "name_zh": "十九：格式",
+        "options": [
+          {
+            "id": "format-default",
+            "name_zh": "默认表达",
+            "prompt_fragment": "1:1, 1024 × 1024 px, fully opaque background, no transparency, no transparent layers.",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "negative_constraints": "Sharp square corners, no rounded corners, no rounded-rectangle app-icon frame, no circular crop.",
+    "template": [
+      "product_context",
+      "base_prompt",
+      "dimensions",
+      "rules",
+      "logo_requirement",
+      "negative_constraints"
+    ],
+    "candidate_batch_id": "batch_b0491669109a4d5e9b6e2b55c98cdc31",
+    "candidate_version": 225
+  },
+  "package_hash": "9469042795aeb5d4a8aee8ebb5ba3cc2422c3a083b2a4ad838b47b8b2601284d",
+  "publisher": "李竹叶",
+  "change_note": "全新文字Logo-1.0版本",
+  "published_at": "2026-09-18T08:57:53.665121+00:00"
+}

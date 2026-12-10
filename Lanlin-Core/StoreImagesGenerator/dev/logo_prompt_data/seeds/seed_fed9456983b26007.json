@@ -1,0 +1,20 @@
+{
+  "id": "seed_fed9456983b26007",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a cute, soft 3D, blob-like character with a glossy, slightly translucent aqua-teal body. The character has three small, rounded protrusions on its head. Its face is white with large, expressive black eyes, blue irises, and white highlights. It has a wide, open mouth with a red interior and small white teeth, and a playful wink on its right eye. The character is in a dynamic, floating pose, slightly tilted. The background is a vibrant gradient transitioning from blue to purple, pink, and orange. Small, colorful spheres (yellow, light blue, pink) and sparkling star shapes are scattered around the character. The overall style is cheerful, playful, and energetic. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 23
+  },
+  "created_at": "2026-09-10T11:43:49.036215+00:00",
+  "updated_at": "2026-09-10T11:43:49.036215+00:00"
+}

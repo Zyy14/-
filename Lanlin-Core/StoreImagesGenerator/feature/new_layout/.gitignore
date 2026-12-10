@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Environment variables
+.env
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+
+# Outputs & uploads (generated at runtime)
+outputs/
+uploads/
+
+# Scratch / temp
+scratch/
+
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json
+
+# Superpowers brainstorm scratch
+.superpowers/
+
+# Reference screenshots (visual baseline, not source)
+StoreImages/
+
+# Plan runner state & logs (generated at runtime)
+plans/.state.json
+plans/logs/
+
+# 模特工坊运行时存储
+model_uploads/
+model_outputs/
+
+# 飞书导入运行期台账（导入去重 / slogan 动词台账，不入 git）
+core/feishu_import/_state/

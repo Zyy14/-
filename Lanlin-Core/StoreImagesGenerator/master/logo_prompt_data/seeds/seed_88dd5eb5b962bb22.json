@@ -1,0 +1,20 @@
+{
+  "id": "seed_88dd5eb5b962bb22",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a cute, plump, and friendly blue penguin character. The penguin has a white belly and face, large black eyes with one winking, rosy cheeks, and a small orange beak. It wears a vibrant pink bow tie and has outstretched flippers, conveying a welcoming pose. A soft pink speech bubble with the word 'hi' in rounded white text is positioned above its head. The background is a smooth gradient from deep purple to bright magenta, adorned with scattered white stars and small dots. The overall style is soft 3D with a glossy finish, creating a cheerful and inviting mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 21
+  },
+  "created_at": "2026-09-10T11:43:49.035601+00:00",
+  "updated_at": "2026-09-10T11:43:49.035601+00:00"
+}

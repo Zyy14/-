@@ -1,0 +1,20 @@
+{
+  "id": "seed_20d645383f544ec9",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character in a relaxed, seated pose. She has a high ponytail and is wearing athletic wear, rendered as a dark silhouette with a vibrant neon pink outline. The character is surrounded by abstract, glowing pink shapes and sparkling starbursts on a dark fuchsia background. The overall design should have a retro-futuristic, gradient glow aesthetic, emphasizing energetic and playful femininity. The color palette should be dominated by vibrant fuchsia and darker pinks, with bright white accents for the glow and stars. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 25
+  },
+  "created_at": "2026-09-10T11:43:47.526950+00:00",
+  "updated_at": "2026-09-10T11:43:47.526950+00:00"
+}

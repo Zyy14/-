@@ -1,0 +1,20 @@
+{
+  "id": "seed_fe1b8f4347a9f29d",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo featuring a stylized peach, creatively shaped like a heart. The peach should be a vibrant orange, with subtle yellow-orange highlights on the left and deeper orange-red tones on the bottom right, giving it a soft, inviting glow. Include two small, bright green leaves and a short brown stem at the top. A prominent white highlight should be visible on the right side of the peach to suggest a gentle light source. The background should be a smooth, energetic gradient transitioning from a warm orange-yellow at the bottom to a bright pink and then a deep purple at the top. The design should be in a clean, flat vector style with bold outlines, conveying a playful, sweet, and friendly brand character. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 23
+  },
+  "created_at": "2026-09-10T11:43:48.282839+00:00",
+  "updated_at": "2026-09-10T11:43:48.282839+00:00"
+}

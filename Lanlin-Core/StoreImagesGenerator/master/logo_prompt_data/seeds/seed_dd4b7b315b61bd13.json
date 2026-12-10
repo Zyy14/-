@@ -1,0 +1,20 @@
+{
+  "id": "seed_dd4b7b315b61bd13",
+  "name": "logo_prompts_word",
+  "prompt": "A modern and playful wordmark logo for 'JioHi'. The 'Jio' part features chunky, rounded, white sans-serif letterforms. The 'o' in 'Jio' is stylized as a friendly, white, frog-like character with small blue eyes and an open mouth. The 'i' in 'Jio' is a simple white dot. The 'Hi' part is enclosed in a vibrant magenta speech bubble, with 'Hi' written in bold, rounded white sans-serif text. The background is a smooth gradient transitioning from deep purple on the left to bright cyan on the right. The design should be clean, friendly, and energetic. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 19
+  },
+  "created_at": "2026-09-10T11:43:46.729731+00:00",
+  "updated_at": "2026-09-10T11:43:46.729731+00:00"
+}

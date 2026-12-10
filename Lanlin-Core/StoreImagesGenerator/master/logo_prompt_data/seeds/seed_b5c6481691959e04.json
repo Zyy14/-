@@ -1,0 +1,20 @@
+{
+  "id": "seed_b5c6481691959e04",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a cute, friendly, translucent blue blob-like character, similar to a jellyfish or sea creature, rendered in a soft 3D style. The character has large, dark, expressive eyes with white highlights, pink blush on its cheeks, and an open, smiling mouth. It wears a white and purple striped sailor hat with a yellow pom-pom. Two small, blue, arm-like appendages extend from its sides. A small yellow star and three white dash-like elements float around it, suggesting sparkle. The background is a vibrant purple. The overall aesthetic is cheerful, playful, and inviting. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 17
+  },
+  "created_at": "2026-09-10T11:43:49.034390+00:00",
+  "updated_at": "2026-09-10T11:43:49.034390+00:00"
+}

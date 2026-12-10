@@ -1,0 +1,1098 @@
+{
+  "id": "arched-window",
+  "label": "拱窗五格",
+  "toolflow_enabled": false,
+  "preview_images": [
+    {
+      "path": "references/arched-window/evidence/overview.png",
+      "label": "整体效果"
+    }
+  ],
+  "_doc": [
+    "宽画布 5 格切图模板（tiles=5）。范式：单格 bg + stitch_tiles 硬拼 → 4 台手机（tile1 仰视 ai / tile2·3·4 composite）",
+    "→ 徽记 → 五格复用衬线装饰标题层 → 【逐格装饰回路】→ slice_tiles。",
+    "",
+    "关键事实：",
+    "  1. bg 那步 ai_image 的 size 必须写死 \"1456x3152\"（不可 \"canvas\"，否则读 full_w=6450 糊底）。",
+    "  2. stitch_tiles 引用同一张 bg 五次拼成 6450×2796 整幅。",
+    "  3. tile1 手机走 place_phone(ai, gemini, temperature:0.2) 保留仰视透视。",
+    "  4. tile0 hero + tile1 三级标题走 title_decor_layer → gen_layer(单格) → overlay_layer(按列 offset 贴回)。",
+    "  5. tile0 徽记走 gen_badge（内部 LLM 自选 No.1/Trusted by 型文案）。",
+    "  6. 【逐格装饰回路】手机/徽记/标题全贴齐后（wide_final），对每格 i：",
+    "     slice_tiles(wide_final, index=i) 裁出单格 1290×2796 →",
+    "     overlay_foreground(该格, decor_layer prompt, size=\"1456x3152\") 让 AI 看着真格在留白处补装饰（相框/情境照/小相片/挂绳等）→",
+    "     overlay_layer(running, 装饰格, offset=[i*1290,0]) 贴回原位。crop 恒取自 pristine 的 wide_final，贴回链累加。",
+    "     这样装饰大小/位置天然贴合单格、AI 还能避开已贴的手机与标题——取代旧的整幅自由出图 bgdecor/fgdecor（位置不可控）。",
+    "",
+    "唯一 ai_image 仅打底（bg 那步）；此后全走图层/前景路线（place_phone / gen_badge / gen_title / overlay_foreground）。",
+    "各格装饰内容由 decor{i}_prompt 的 instruction 决定，是本模板的主要调参旋钮。"
+  ],
+  "tiles": 5,
+  "steps": [
+    {
+      "id": "shot1",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 0
+      }
+    },
+    {
+      "id": "shot2",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 1
+      }
+    },
+    {
+      "id": "shot3",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 2
+      }
+    },
+    {
+      "id": "shot4",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 3
+      }
+    },
+    {
+      "id": "model1",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "distinct_group": "arched-window-people",
+        "index": 0
+      }
+    },
+    {
+      "id": "model2",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "distinct_group": "arched-window-people",
+        "index": 1
+      }
+    },
+    {
+      "id": "model3",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "distinct_group": "arched-window-people",
+        "index": 2
+      }
+    },
+    {
+      "id": "model4",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "distinct_group": "arched-window-people",
+        "index": 3
+      }
+    },
+    {
+      "id": "screen1",
+      "type": "replace_screen_photo",
+      "inputs": [
+        "shot1",
+        "model1"
+      ],
+      "params": {
+        "safe_top_frac": 0.1,
+        "min_area_frac": 0.03
+      }
+    },
+    {
+      "id": "screen2",
+      "type": "replace_screen_photo",
+      "inputs": [
+        "shot2",
+        "model2"
+      ],
+      "params": {
+        "safe_top_frac": 0.1,
+        "min_area_frac": 0.03
+      }
+    },
+    {
+      "id": "screen3",
+      "type": "replace_screen_photo",
+      "inputs": [
+        "shot3",
+        "model3"
+      ],
+      "params": {
+        "safe_top_frac": 0.1,
+        "min_area_frac": 0.03
+      }
+    },
+    {
+      "id": "screen4",
+      "type": "replace_screen_photo",
+      "inputs": [
+        "shot4",
+        "model4"
+      ],
+      "params": {
+        "safe_top_frac": 0.1,
+        "min_area_frac": 0.03
+      }
+    },
+    {
+      "id": "ref_worm",
+      "type": "load_asset",
+      "params": {
+        "path": "references/arched-window/phone-worm.png"
+      }
+    },
+    {
+      "id": "ref_title2",
+      "type": "load_asset",
+      "params": {
+        "path": "references/arched-window/title2-schema.png"
+      }
+    },
+    {
+      "id": "ref_title0",
+      "type": "load_asset",
+      "params": {
+        "path": "references/arched-window/title0-schema.png"
+      }
+    },
+    {
+      "id": "wheat",
+      "type": "load_asset",
+      "params": {
+        "path": "references/badge/wheat_laurel.png"
+      }
+    },
+    {
+      "id": "theme",
+      "type": "analyze_theme",
+      "inputs": [
+        "screen1",
+        "screen2",
+        "screen3",
+        "screen4"
+      ],
+      "params": {
+        "derive": {
+          "social_background_palette": "给背景专用的 4 色 HEX 调色板，按 base / primary / warm accent / cool accent 的顺序写清楚。base 必须是具有清晰蓝、青、绿、珊瑚、粉或紫色相的浅亮颜色，饱和度约 25–45%，用于覆盖画面至少 60%；base 严禁使用米白、象牙白、奶油色、灰白、沙色、棕色或接近白色。其余三色须明快、友好、适合照片分享与兴趣社群，并与 App 品牌色协调。",
+          "background_style": "整幅底图的平面社交海报底纹（是一张设计出来的背景，不是实景照片、不要景深、不要聚焦主体）：严格使用 social_background_palette，base 色覆盖画面至少 60%，其余三色形成清晰但不刺眼的色彩层次。画面第一眼必须是明快、友好、有连接感的照片社区或兴趣社群，而不是米白商务手册。可以有细腻纸感，但色彩层次、轻量照片社区节奏和互动感必须先于材质；主体和标题区域仍保持足够对比与可读性。绝不要出现真实人物、文字、手机或 UI。",
+          "background_prompt": "为这套五格 App 上架图生成一张明快、有连接与分享氛围的竖版社交展示背景，并明确写出和使用 social_background_palette 的全部 4 个 HEX 色值。第一种 base 色必须覆盖画面至少 75%，让背景主体呈现清晰可见的蓝、青、绿、珊瑚、粉或紫色相；禁止以米白、象牙白、奶油色、灰白、沙色、棕色或接近白色作为主背景，即使 App 截图本身采用这些中性色也不得沿用。恢复轻盈、精致的上下收边结构：顶部约 7–8% 只放一对细横向规则线，并在两线之间加入一条小型、重复节奏明确的主题母题饰带；底部约 6–8% 只放与顶部呼应的双细线、窄色线和少量小母题，不得使用棋盘格、大色块横条或深色实心底座。画面 10–27% 的标题区继续使用干净 base 色。左右两侧从顶部到底部必须完全没有装饰，不得出现连接线、圆环、节点、路线、边框、母题或从边缘探入的图形；中央主体区也只保留干净 base 色。社交感由明快的 4 色调色板和上下母题的轻快节奏表达，不依赖侧边装饰。不要生成真实人物、手机、App UI、logo、大面积容器、密集散点或遮挡主体的装饰。",
+          "copy_language": "English only。所有 AI 生成的标题、徽章、标签与功能短语只能使用自然、清晰的英文；不得出现中文或中英混排。",
+          "decoration_style": "点缀这套海报的装饰母题群：紧贴该品类的一组小物件/图形母题（区别于icon_motif单个图标，这里是可错落铺陈的一群），可用作四角与留白处的点缀",
+          "frame_style": "包裹情境照的相框/容器造型：呼应该品类质感的框型（材质/形状/边饰），用来裹一张情境照",
+          "hero_frame_style": "图1主情境照外的装饰性窗口/容器：根据 App 的视觉世界、icon_motif 与 vibe_words 设计一个轻盈、现代、近 1:1 的主题窗口或相框。它必须有清晰的开口与细边线，但不得厚重、不得使用深色大木框、不得像门框，也不得遮挡标题；换品类时形状与材质要自然改变。",
+          "scene_integration_style": "描述人物情境图如何融入这套上架图的背景系统：根据 icon_motif、vibe_words、primary_color 与 accent_color，给出人物图的主题容器/开口形状、与顶部横带或边缘装饰的衔接方式、前后景点缀和色彩呼应。人物图必须像背景世界的一部分，而非独立贴上的矩形照片；容器要轻盈、可读、不遮挡标题或手机。不得写死具体品类物件，换主题后自然变化。",
+          "photo_subject": "情境照的题材内容：这款App典型使用场景下，以同一位成年女性为唯一视觉主角的真实生活照（她在该品类场景里正在做什么，如烘焙App=一位女性在烤面包/售卖面包，健身App=一位女性在运动）；不得以男性或多人群像替代主角；真实摄影质感、无文字无UI"
+        }
+      }
+    },
+    {
+      "id": "bg_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "clean_bg",
+        "prompt_hint": "背景专用调色板为：{social_background_palette}。{background_prompt}。五格共用同一套社交视觉语言与 4 色调色板；base 色必须铺满至少 75% 画面，包括标题安全区与中央主体区。顶部和底部只允许轻量双细线与小型重复母题，左右边缘和中央区域必须完全干净。不得生成棋盘格顶部、粗色块横条、深色实心底座或任何左右侧装饰。背景不得退化为通篇米白、象牙白、奶油色、灰白或沙色。不要出现真实人物、手机、UI、可读文字或 logo。"
+      }
+    },
+    {
+      "id": "bg",
+      "type": "ai_image",
+      "inputs": [
+        "bg_prompt"
+      ],
+      "params": {
+        "size": "1456x3152",
+        "quality_gate": {
+          "threshold": 84,
+          "max_attempts": 3,
+          "strategy": "stop_on_threshold",
+          "instruction": "Evaluate only the background. It must read immediately as a bright, friendly social-community visual system rather than a neutral business or luxury travel brochure. A visibly chromatic light base must cover most of the canvas while title and phone zones remain readable.",
+          "dimensions": [
+            {
+              "id": "social_color_energy",
+              "weight": 0.55,
+              "min_score": 86,
+              "requirements": [
+                "a clearly chromatic light blue, cyan, green, coral, pink, or violet base covers at least 60 percent of the canvas",
+                "at least two additional coordinated accent colors are clearly visible",
+                "the palette feels friendly, connective, and suitable for a photo-sharing or interest community"
+              ],
+              "failure_conditions": [
+                "cream, ivory, beige, off-white, gray-white, sand, or brown is the dominant canvas color",
+                "the image reads as a business report, luxury brochure, or formal travel stationery",
+                "color appears only in thin borders while most of the canvas remains neutral"
+              ]
+            },
+            {
+              "id": "background_usability",
+              "weight": 0.45,
+              "min_score": 82,
+              "requirements": [
+                "title and central phone zones remain low-density and readable",
+                "the left and right sides are completely free of decoration",
+                "the top and bottom use only thin rules and small repeating motifs, without heavy color bars",
+                "no people, phones, UI, readable text, or logos"
+              ],
+              "failure_conditions": [
+                "any decorative line, ring, node, route, motif, or border appears along the left or right sides",
+                "the top becomes a checkerboard or thick color-block band, or the bottom becomes a dark solid base",
+                "large decorations occupy or clutter the title or phone zones",
+                "the background contains people, devices, UI, readable text, or logos"
+              ]
+            }
+          ],
+          "hard_fail_rules": [
+            "neutral cream, ivory, beige, off-white, gray-white, sand, or brown covers more than half of the canvas",
+            "the main canvas remains nearly white with color limited to thin edge decoration",
+            "people, phones, App UI, readable text, or logos appear",
+            "any decoration runs down the left or right side of the canvas",
+            "a checkerboard or thick block band appears at the top, or a dark solid base occupies the bottom"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wide_bg",
+      "type": "stitch_tiles",
+      "inputs": [
+        "bg",
+        "bg",
+        "bg",
+        "bg",
+        "bg"
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "resolve_layout",
+      "inputs": [
+        "screen2"
+      ],
+      "params": {
+        "layout_id": "centered_top_text_bottom",
+        "tile": 2
+      }
+    },
+    {
+      "id": "g3",
+      "type": "resolve_layout",
+      "inputs": [
+        "screen3"
+      ],
+      "params": {
+        "layout_id": "centered_top",
+        "tile": 3
+      }
+    },
+    {
+      "id": "g4",
+      "type": "resolve_layout",
+      "inputs": [
+        "screen4"
+      ],
+      "params": {
+        "layout_id": "centered_top_text_bottom",
+        "tile": 4
+      }
+    },
+    {
+      "id": "p2",
+      "type": "place_phone",
+      "inputs": [
+        "wide_bg",
+        "screen2",
+        "g2"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "p3",
+      "type": "place_phone",
+      "inputs": [
+        "p2",
+        "screen3",
+        "g3"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "p4",
+      "type": "place_phone",
+      "inputs": [
+        "p3",
+        "screen4",
+        "g4"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "badge",
+      "type": "gen_badge",
+      "inputs": [
+        "wheat",
+        "theme"
+      ],
+      "params": {
+        "out_size": [
+          600,
+          480
+        ],
+        "backdrop": false,
+        "remove_light_background": true,
+        "fit_mode": "alpha_contain",
+        "keep_debug_layers": true,
+        "quality_gate": {
+          "threshold": 88,
+          "max_attempts": 3,
+          "strategy": "stop_on_threshold",
+          "instruction": "Only the laurel branches and badge lettering may be opaque. The entire area around and between them must be truly transparent, with no white or light-colored rectangle.",
+          "rubric": [
+            "complete readable badge lettering",
+            "complete laurel branches",
+            "transparent exterior and transparent negative space",
+            "no backing rectangle, card, panel, or solid canvas"
+          ],
+          "hard_fail_rules": [
+            "any white, cream, or light-colored rectangular background remains behind the badge",
+            "the badge or either laurel branch is cropped",
+            "badge text is unreadable"
+          ]
+        }
+      }
+    },
+    {
+      "id": "withbadge",
+      "type": "overlay_layer",
+      "inputs": [
+        "p4",
+        "badge"
+      ],
+      "params": {
+        "anchor": "bottom-left",
+        "offset": [
+          65,
+          -246
+        ]
+      }
+    },
+    {
+      "id": "title2_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "title_decor_layer",
+        "ref_role": "schema",
+        "slogan_index": 1,
+        "title_size_frac": 0.42,
+        "instruction": "这是一张横向宽扁的标题条画布。照参考示意图的版式，排一个社会证明型三级强调标题：正中一个表示规模的大数字（如 50K+ 用户、4.9 评分）字号最大，其上、其右各一句较小的短词短语（呼应主题的赞誉语，由你按主题自拟英文文案，不要照抄参考图里的字）；数字只写纯数字与 K/M/+/★ 这类规模符号，绝不要在用户量后面加百分号 %。社会证明标题若放在色块卡片上，卡片底色与文字必须高对比（浅底配深字或深底配亮字），保证数字与说明文字清晰可读。标题上下可加主题色虚线、旁边点一枚呼应 icon_motif 的小图标；字色/字体呼应主题。严格遵循 {copy_language}。标题组充满整张宽扁画布、四周只留少量纯绿边距，其余空白处保持纯绿、不要画任何东西。"
+      }
+    },
+    {
+      "id": "title2_layer",
+      "type": "gen_layer",
+      "inputs": [
+        "title2_prompt",
+        "ref_title2"
+      ],
+      "params": {
+        "out_size": [
+          1290,
+          399
+        ],
+        "layer_scope": {
+          "kind": "span",
+          "tiles": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "withtitle2",
+      "type": "overlay_layer",
+      "inputs": [
+        "withbadge",
+        "title2_layer"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          1290,
+          200
+        ]
+      }
+    },
+    {
+      "id": "title0_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "title_decor_layer",
+        "ref_role": "schema",
+        "slogan_index": 0,
+        "title_size_frac": 0.38,
+        "instruction": "这是一张横向宽扁的标题条画布。只能排出外部传入的 slogan，不得新增、改写或重复任何单词。可将同一句 slogan 分成两行：上行常规字号、下行斜体强调其中的关键词，但合起来仍必须逐字等于原 slogan。配一枚呼应 icon_motif 的小图标与上下细虚线；字色/字体呼应主题。严格遵循 {copy_language}。标题组充满整张宽扁画布、四周只留少量纯绿边距，其余空白处保持纯绿、不要画任何东西。"
+      }
+    },
+    {
+      "id": "title0_layer",
+      "type": "gen_layer",
+      "inputs": [
+        "title0_prompt",
+        "ref_title0"
+      ],
+      "params": {
+        "out_size": [
+          1290,
+          519
+        ],
+        "layer_scope": {
+          "kind": "span",
+          "tiles": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "withtitle0",
+      "type": "overlay_layer",
+      "inputs": [
+        "withtitle2",
+        "title0_layer"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          0,
+          200
+        ]
+      }
+    },
+    {
+      "id": "scene1_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "semantic_foreground",
+        "content": "生成一张以 {photo_subject} 为题材方向的单张真实摄影情境照，放在轻盈的主题拱形窗口内。输入参考图中的本地女性模特是唯一人物身份参考：必须保持她可辨认的脸部特征、发型、年龄感、肤色与整体身份，不得换成另一张脸，不得新增第二个人物。必须真实绘制该模特和完整场景；即使 photo_subject 提到手机，也必须忽略该道具，让人物双手自然整理行李或扶住行李箱，画面中不得出现任何手机或电子设备。窗口内部不得为空白或透明；只允许一个主情境画面，不生成 App UI、文字或额外小照片。窗口造型、边缘和少量前景元素依照 {scene_integration_style}，保持近 1:1、主体居中。拱窗顶部拱边、左右边必须完整可见，人物头部、双手、行李和关键场景元素不得在生成层内部被截断；底部允许由后续手机前景自然覆盖，不能把手机覆盖误判为生成层失败。整个前景组必须完整收在画面 y=620–1650 的中部区域，顶部至少保留 620 像素纯绿给标题，绝不能进入标题区域；窗口以外全部保持纯绿。"
+      }
+    },
+    {
+      "id": "crop_s1",
+      "type": "slice_tiles",
+      "inputs": [
+        "withtitle0"
+      ],
+      "params": {
+        "index": 1
+      }
+    },
+    {
+      "id": "scene1",
+      "type": "gen_layer",
+      "inputs": [
+        "scene1_prompt",
+        "crop_s1",
+        "model2"
+      ],
+      "params": {
+        "size": "1456x3152",
+        "out_size": [
+          1290,
+          2796
+        ],
+        "layer_scope": {
+          "kind": "tile",
+          "tile": 1
+        },
+        "contain_anchor": "center",
+        "content_bounds": [
+          195,
+          620,
+          1095,
+          1650
+        ],
+        "keep_debug_layers": true,
+        "quality_gate": {
+          "threshold": 80,
+          "max_attempts": 3,
+          "strategy": "stop_on_threshold",
+          "instruction": "The arched photo's top and side borders, principal person, vehicle, luggage, and key scene must remain fully visible inside x=195-1095, y=620-1650. The top title band must stay transparent. The later phone layer may naturally cover the lower edge; reject only content that is already cropped inside this generated scene layer.",
+          "references": [
+            "crop_s1",
+            "model2"
+          ],
+          "rubric": [
+            "complete principal person and scene",
+            "principal person preserves the supplied local model identity",
+            "complete arched window border",
+            "lower scene remains complete before the phone overlap",
+            "top title band remains completely clear",
+            "no cropped vehicle, luggage, head, hands, or feet",
+            "no phone, App UI, or readable text"
+          ],
+          "hard_fail_rules": [
+            "principal person or window border touches or exits an image edge",
+            "any scene content enters the top 620 pixels reserved for the title",
+            "principal person identity differs from the supplied local model",
+            "principal subject, vehicle, or luggage is visibly cropped",
+            "missing scene photo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "withscene1",
+      "type": "overlay_layer",
+      "inputs": [
+        "withtitle0",
+        "scene1"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          1290,
+          0
+        ]
+      }
+    },
+    {
+      "id": "p1",
+      "type": "place_phone",
+      "inputs": [
+        "withscene1",
+        "screen1",
+        "ref_worm"
+      ],
+      "params": {
+        "mode": "ai",
+        "backend": "gemini",
+        "model": "gemini-3.1-flash-image",
+        "temperature": 0.2,
+        "generation_size": "2048x2048",
+        "target_size": [
+          1180,
+          1180
+        ],
+        "keep_debug_layers": true,
+        "anchor": "bottom-left",
+        "offset_x": 0.3,
+        "offset_y": 0
+      }
+    },
+    {
+      "id": "withtitle2_top",
+      "type": "overlay_layer",
+      "inputs": [
+        "p1",
+        "title2_layer"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          1290,
+          200
+        ]
+      }
+    },
+    {
+      "id": "t2_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "title_decor_layer",
+        "ref_role": "schema",
+        "slogan_index": 2,
+        "title_size_frac": 0.22,
+        "instruction": "这是一张横向宽扁的底部标题条画布。只能清晰排出外部传入的 slogan，最多两行；严禁新增任何单词、标语或功能文案。文字组必须在整张标题条画布内水平和垂直居中，不能贴近任一边缘。使用单一粗细适中的主题字体；关键词可用 accent_color，但文字主体必须为高对比深色。输出中唯一允许的非绿色像素就是 slogan 的文字笔画；文字之外全部必须是纯绿以便抠成透明。不要采用主题 icon_motif，严禁星形、星光、指南针、叶片、花环、圆点、线条及任何其他图形；严禁承托带、背景色块、白底、米色底、卡片、胶囊、面板、插画、贴纸、渐变、描边或阴影。严格遵循 {copy_language}。"
+      }
+    },
+    {
+      "id": "t2_layer",
+      "type": "gen_layer",
+      "inputs": [
+        "t2_prompt"
+      ],
+      "params": {
+        "out_size": [
+          1290,
+          519
+        ],
+        "layer_scope": {
+          "kind": "span",
+          "tiles": [
+            2,
+            2
+          ]
+        },
+        "quality_gate": {
+          "threshold": 84,
+          "max_attempts": 3,
+          "strategy": "stop_on_threshold",
+          "instruction": "Only the supplied slogan text may remain. Its exterior must be transparent after green removal, with no backing shape or panel.",
+          "rubric": [
+            "complete readable slogan",
+            "transparent exterior around every letter",
+            "no white, cream, beige, or colored background rectangle",
+            "no card, capsule, banner, panel, icon, or extra text"
+          ],
+          "hard_fail_rules": [
+            "any visible backing rectangle, band, card, capsule, banner, or panel surrounds the title",
+            "slogan is cropped, changed, repeated, or unreadable"
+          ]
+        }
+      }
+    },
+    {
+      "id": "t2",
+      "type": "overlay_layer",
+      "inputs": [
+        "withtitle2_top",
+        "t2_layer"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          2580,
+          2285
+        ]
+      }
+    },
+    {
+      "id": "t3_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "title_decor_layer",
+        "ref_role": "schema",
+        "slogan_index": 3,
+        "title_size_frac": 0.22,
+        "instruction": "这是一张横向宽扁的顶部标题条画布。只能清晰排出外部传入的 slogan，最多两行；严禁新增任何单词、标语或功能文案。文字组必须在整张标题条画布内水平和垂直居中，不能贴近任一边缘。使用单一粗细适中的主题字体；关键词可用 accent_color，但文字主体必须为高对比深色。不要图标、虚线、插画、贴纸、渐变、描边、阴影、食物、面包、烹饪元素或其他装饰。严格遵循 {copy_language}；标题以外保持纯绿。"
+      }
+    },
+    {
+      "id": "t3_layer",
+      "type": "gen_layer",
+      "inputs": [
+        "t3_prompt"
+      ],
+      "params": {
+        "out_size": [
+          1290,
+          519
+        ],
+        "layer_scope": {
+          "kind": "span",
+          "tiles": [
+            3,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "t3",
+      "type": "overlay_layer",
+      "inputs": [
+        "t2",
+        "t3_layer"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          3870,
+          0
+        ]
+      }
+    },
+    {
+      "id": "title4_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "title_decor_layer",
+        "ref_role": "schema",
+        "slogan_index": 4,
+        "title_size_frac": 0.22,
+        "instruction": "这是一张横向宽扁的底部标题条画布。只能清晰排出外部传入的 slogan，最多两行；严禁新增任何单词、标语或功能文案。文字组必须在整张标题条画布内水平和垂直居中，不能贴近任一边缘。使用单一粗细适中的主题字体；关键词可用 accent_color，但文字主体必须为高对比深色。输出中唯一允许的非绿色像素就是 slogan 的文字笔画；文字之外全部必须是纯绿以便抠成透明。不要采用主题 icon_motif，严禁星形、星光、指南针、叶片、花环、圆点、线条及任何其他图形；严禁承托带、背景色块、白底、米色底、卡片、胶囊、面板、插画、贴纸、渐变、描边或阴影。严格遵循 {copy_language}。"
+      }
+    },
+    {
+      "id": "title4_layer",
+      "type": "gen_layer",
+      "inputs": [
+        "title4_prompt"
+      ],
+      "params": {
+        "out_size": [
+          1290,
+          519
+        ],
+        "layer_scope": {
+          "kind": "span",
+          "tiles": [
+            4,
+            4
+          ]
+        },
+        "quality_gate": {
+          "threshold": 84,
+          "max_attempts": 3,
+          "strategy": "stop_on_threshold",
+          "instruction": "Only the supplied slogan text may remain. Its exterior must be transparent after green removal, with no backing shape or panel.",
+          "rubric": [
+            "complete readable slogan",
+            "transparent exterior around every letter",
+            "no white, cream, beige, or colored background rectangle",
+            "no card, capsule, banner, panel, icon, or extra text"
+          ],
+          "hard_fail_rules": [
+            "any visible backing rectangle, band, card, capsule, banner, or panel surrounds the title",
+            "slogan is cropped, changed, repeated, or unreadable"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wide_final",
+      "type": "overlay_layer",
+      "inputs": [
+        "t3",
+        "title4_layer"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          5160,
+          2285
+        ]
+      }
+    },
+    {
+      "id": "decor0_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "semantic_foreground",
+        "content": "生成一张以 {photo_subject} 为题材方向的真实摄影主情境照。输入参考图中的本地女性模特是唯一人物身份参考：中央主图必须保持她可辨认的脸部特征、发型、年龄感、肤色与整体身份，不得换成另一张脸，不得新增第二个人物。即使 photo_subject 提到手机，也必须忽略该道具，让人物双手自然整理行李或扶住行李箱；中央主图和两张小图中都不得出现任何手机或电子设备。明确绘制该模特和完整场景，并放入 {hero_frame_style} 描述的轻盈主题窗口。主情境照必须占据构图中心、接近 1:1，窗口内部不得为空白或透明。沿主图左右边缘附带 2 张明显更小、构图不同的主题情境照片；两张小照片只能继续呈现同一位指定模特，不得引入其他人物，并且不得遮挡主角。整个照片组要明显放大并向下延伸，完整占据标题下方到徽章上方的主要空间；照片组下缘必须到达 y=2050 附近，和下方徽章形成紧凑连续的纵向节奏，不得在照片组与徽章之间留下大块空白。所有照片与边缘装饰作为一个完整前景组，组外全部保持纯绿。不得生成 App UI、徽章或任何文字。"
+      }
+    },
+    {
+      "id": "crop0",
+      "type": "slice_tiles",
+      "inputs": [
+        "wide_final"
+      ],
+      "params": {
+        "index": 0
+      }
+    },
+    {
+      "id": "decor0",
+      "type": "gen_layer",
+      "inputs": [
+        "decor0_prompt",
+        "crop0",
+        "model1"
+      ],
+      "params": {
+        "size": "1456x3152",
+        "out_size": [
+          1290,
+          2796
+        ],
+        "layer_scope": {
+          "kind": "tile",
+          "tile": 0
+        },
+        "contain_anchor": "center",
+        "content_bounds": [
+          40,
+          650,
+          1250,
+          2050
+        ],
+        "keep_debug_layers": true,
+        "quality_gate": {
+          "threshold": 80,
+          "max_attempts": 3,
+          "strategy": "stop_on_threshold",
+          "instruction": "The complete hero photo group must fill the middle region from y=650 to approximately y=2050: one dominant framed scene plus exactly two smaller supporting photos, all with intact borders. Its bottom edge must reach at least y=1950 so the photo group forms a compact vertical stack with the badge instead of leaving an empty lower half.",
+          "references": [
+            "crop0",
+            "model1"
+          ],
+          "rubric": [
+            "complete dominant person and central scene",
+            "dominant person preserves the supplied local model identity",
+            "complete central frame and both supporting photos",
+            "all photo borders remain inside the layer",
+            "photo group reaches the lower-middle region and leaves only a small intentional gap above the badge",
+            "no phone, App UI, badge, or readable text"
+          ],
+          "hard_fail_rules": [
+            "principal person, central frame, or support photo touches or exits an image edge",
+            "dominant person identity differs from the supplied local model",
+            "principal subject, vehicle, or photo border is visibly cropped",
+            "photo-group opaque bounds end above y=1900 or leave a large empty band before the badge",
+            "missing central scene photo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wide0",
+      "type": "overlay_layer",
+      "inputs": [
+        "wide_final",
+        "decor0"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "decor1_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decor_layer",
+        "instruction": "参考图是格1已排好版的成图（顶部有社会证明标题、中上部有一张大幅情境照、下半部有一台仰视手机）。【避让区：顶部标题、中上部大情境照、下半部手机所在区域全部必须保持纯绿、绝不画任何东西。】只在一处最小的零碎留白处点缀 1 张不超过 100×100 像素的 {photo_subject} 小情境照；不要星芒、线条、点阵、符号、贴纸或其他装饰。装饰绝不遮挡已有的标题、大情境照与手机。"
+      }
+    },
+    {
+      "id": "crop1",
+      "type": "slice_tiles",
+      "inputs": [
+        "wide_final"
+      ],
+      "params": {
+        "index": 1
+      }
+    },
+    {
+      "id": "decor1",
+      "type": "slice_tiles",
+      "inputs": [
+        "wide0"
+      ],
+      "params": {
+        "index": 1
+      }
+    },
+    {
+      "id": "wide1",
+      "type": "overlay_layer",
+      "inputs": [
+        "wide0",
+        "decor1"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          1290,
+          0
+        ]
+      }
+    },
+    {
+      "id": "decor2",
+      "type": "slice_tiles",
+      "inputs": [
+        "wide1"
+      ],
+      "params": {
+        "index": 2
+      }
+    },
+    {
+      "id": "wide2",
+      "type": "overlay_layer",
+      "inputs": [
+        "wide1",
+        "decor2"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          2580,
+          0
+        ]
+      }
+    },
+    {
+      "id": "decor3_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decor_layer",
+        "instruction": "参考图是这一格已排好版的成图（已有一台手机与标题）。整张输出必须保持纯绿色背景，不绘制任何图标、星芒、线条、点阵、符号、贴纸或其他装饰。"
+      }
+    },
+    {
+      "id": "crop3",
+      "type": "slice_tiles",
+      "inputs": [
+        "wide_final"
+      ],
+      "params": {
+        "index": 3
+      }
+    },
+    {
+      "id": "decor3",
+      "type": "slice_tiles",
+      "inputs": [
+        "wide2"
+      ],
+      "params": {
+        "index": 3
+      }
+    },
+    {
+      "id": "wide3",
+      "type": "overlay_layer",
+      "inputs": [
+        "wide2",
+        "decor3"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          3870,
+          0
+        ]
+      }
+    },
+    {
+      "id": "decor4_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decor_layer",
+        "instruction": "参考图是这一格已排好版的成图（已有一台手机与标题）。整张输出必须保持纯绿色背景，不绘制任何图标、星芒、线条、点阵、符号、贴纸或其他装饰。"
+      }
+    },
+    {
+      "id": "crop4",
+      "type": "slice_tiles",
+      "inputs": [
+        "wide_final"
+      ],
+      "params": {
+        "index": 4
+      }
+    },
+    {
+      "id": "decor4",
+      "type": "slice_tiles",
+      "inputs": [
+        "wide3"
+      ],
+      "params": {
+        "index": 4
+      }
+    },
+    {
+      "id": "wide4",
+      "type": "overlay_layer",
+      "inputs": [
+        "wide3",
+        "decor4"
+      ],
+      "params": {
+        "anchor": "top-left",
+        "offset": [
+          5160,
+          0
+        ]
+      }
+    },
+    {
+      "id": "tiles",
+      "type": "slice_tiles",
+      "inputs": [
+        "wide4"
+      ]
+    }
+  ],
+  "outputs": [
+    "tiles"
+  ],
+  "debug_outputs": [
+    "model1",
+    "model2",
+    "model3",
+    "model4",
+    "screen1",
+    "screen2",
+    "screen3",
+    "screen4",
+    "bg",
+    "wide_bg",
+    "p1",
+    "p4",
+    "badge",
+    "title2_layer",
+    "withtitle2",
+    "title0_layer",
+    "withtitle0",
+    "t2_layer",
+    "t3_layer",
+    "title4_layer",
+    "scene1",
+    "withscene1",
+    "wide_final",
+    "crop0",
+    "decor0",
+    "wide0",
+    "decor2",
+    "wide4"
+  ]
+}

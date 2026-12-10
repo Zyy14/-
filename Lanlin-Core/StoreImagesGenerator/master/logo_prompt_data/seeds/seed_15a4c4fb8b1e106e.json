@@ -1,0 +1,20 @@
+{
+  "id": "seed_15a4c4fb8b1e106e",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a cute, plump, white, blob-like character, similar to a snowman but without traditional features. The character is wearing a bright yellow knitted beanie and a flowing purple scarf, captured in a joyful, dynamic, jumping pose with bent limbs and a wide, happy smile with rosy cheeks. The background is a vibrant gradient transitioning from a warm, sunny orange at the top to a cheerful pink at the bottom, with soft light rays emanating from the top. Small, glowing white dots and yellow star shapes are scattered around the character. The overall style is soft 3D rendering with smooth textures and gentle highlights, conveying a sense of warmth, playfulness, and happiness. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 15
+  },
+  "created_at": "2026-09-10T11:43:49.033737+00:00",
+  "updated_at": "2026-09-10T11:43:49.033737+00:00"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "244a7f12-c2e4-495a-8afc-2952e05011fb",
+  "name": "截图映射",
+  "version": 3,
+  "created_at": "2026-11-06T04:36:38.981386+00:00",
+  "updated_at": "2026-11-06T04:36:39.052283+00:00",
+  "updated_by": "",
+  "status": "created",
+  "split_points": [],
+  "analysis_config": "default",
+  "pages": [
+    {
+      "index": 0,
+      "config": {
+        "prompt": "one page",
+        "bg_prompt": "one page",
+        "has_screenshot": false,
+        "has_model": false,
+        "screenshot": "",
+        "slogan": ""
+      },
+      "ref_image": "ref_p0.png",
+      "generated_image": "generated_0.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n\n## Targeted edits to make\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\none page\n\n\n## CRITICAL rules\n\n- Create original visual elements that represent MY app's theme and features.\n- Do NOT insert a phone frame — the reference style is illustration-driven.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Do NOT include any text/title — title will be composited later.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n",
+      "elapsed_sec": 0.1
+    }
+  ],
+  "published_as": null,
+  "product_doc": "",
+  "product_doc_url": ""
+}

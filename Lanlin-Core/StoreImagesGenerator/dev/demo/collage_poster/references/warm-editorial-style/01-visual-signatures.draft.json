@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "template_id": "warm-editorial-style",
+  "reference_images": ["/Users/hql/Downloads/图片/新模板/模板7/切片.png"],
+  "background": {
+    "fixed_structure": {
+      "continuity": "one warm off-white field with dark chocolate organic support masses continuing across all four tiles",
+      "safe_zones": [{"scene_id":"tile-0","bbox_norm":[0.05,0.42,0.42,0.20]},{"scene_id":"tile-1","bbox_norm":[0.08,0.03,0.84,0.14]},{"scene_id":"tile-2","bbox_norm":[0.08,0.03,0.84,0.14]},{"scene_id":"tile-3","bbox_norm":[0.08,0.03,0.84,0.14]}],
+      "density_map": "light editorial field, with large dark support shapes concentrated behind phones and near lower/cross-tile edges",
+      "contrast_role": "dark masses support white title text and black-framed phones while warm white keeps the collage airy"
+    },
+    "creative_direction": ["preserve warm editorial paper-like restraint", "theme-linked accents may vary but the light/dark hierarchy remains"],
+    "forbidden": ["four unrelated panel backgrounds", "dominant gradients or neon fields", "people, phones, UI, or readable text painted into the background"],
+    "evidence": [{"asset":"evidence/overview.png","observation":"warm white and chocolate shapes visibly continue through all four equal-width scenes"}],
+    "confidence": {"score":0.98,"uncertain":[]}
+  },
+  "scenes": [
+    {"id":"tile-0","evidence_asset":"evidence/tile-0.png","groups":[
+      {"id":"editorial-photo-orbit","priority":"P0","elements":[
+        {"id":"photo-windows","type":"photo_group","count":4,"visible_fragment_count":4,"identity_basis":"direct_visual_evidence","bbox_norm":[0.0,0.0,0.99,0.99],"rotation_deg_visual":0,"z_order":2,"overflow_edges":["left","top","bottom"]},
+        {"id":"hero-title","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.05,0.43,0.42,0.19],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]}
+      ],"relations":[{"type":"wraps","source":"photo-windows","target":"hero-title"}],
+      "fixed_structure":["four unequal circular photographic windows orbit a compact central-left title gap", "the largest photos bleed at left and bottom while two smaller windows balance the upper and middle right"],
+      "creative_direction":["reinterpret the four photo subjects for the current App while retaining distinct scenes and editorial crops"],
+      "forbidden":["phone or UI", "flat placeholder circles", "fewer or more than four photo windows", "large title card"],
+      "evidence":[{"asset":"evidence/tile-0-grid.png","observation":"four separate round photos surround the title with asymmetric scale and edge bleed"}],
+      "confidence":{"score":0.97,"uncertain":[]}},
+      {"id":"labels-and-marks","priority":"P1","elements":[
+        {"id":"small-labels","type":"badge","count":2,"visible_fragment_count":2,"identity_basis":"direct_visual_evidence","bbox_norm":[0.12,0.03,0.58,0.66],"rotation_deg_visual":5,"z_order":6,"overflow_edges":[]},
+        {"id":"editorial-marks","type":"decoration","count":6,"visible_fragment_count":6,"identity_basis":"direct_visual_evidence","bbox_norm":[0.06,0.0,0.86,0.82],"rotation_deg_visual":0,"z_order":6,"overflow_edges":[]}
+      ],"relations":[{"type":"repeated","source":"editorial-marks","target":null}],
+      "fixed_structure":["two short pill labels bridge photo edges", "a sparse rhythm of hearts, stars, speech icon, and arrow fills gaps"],
+      "creative_direction":["replace literal fashion words and motifs with current-App visual language"],
+      "forbidden":["dense confetti", "extra explanatory copy"],
+      "evidence":[{"asset":"evidence/tile-0-2x.png","observation":"two brown labels and several isolated graphic marks connect the four photos"}],
+      "confidence":{"score":0.94,"uncertain":[]}}
+    ]},
+    {"id":"tile-1","evidence_asset":"evidence/tile-1.png","groups":[{"id":"title-phone-preview","priority":"P0","elements":[
+      {"id":"title-pill","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.08,0.04,0.84,0.13],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]},
+      {"id":"phone","type":"phone","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.07,0.19,0.86,0.81],"rotation_deg_visual":0,"z_order":2,"overflow_edges":["bottom"]},
+      {"id":"round-preview","type":"photo","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.72,0.22,0.20,0.13],"rotation_deg_visual":0,"z_order":4,"overflow_edges":[]}
+    ],"relations":[{"type":"above","source":"title-pill","target":"phone"},{"type":"overlaps","source":"round-preview","target":"phone"}],
+    "fixed_structure":["one upright centered phone dominates below a dark rounded title pill", "one small circular preview overlaps the phone upper-right edge"],
+    "creative_direction":["use the runtime screenshot as primary evidence and a theme-derived related preview"],
+    "forbidden":["tilted phone", "preview covering central UI", "title without dark support pill"],
+    "evidence":[{"asset":"evidence/tile-1-grid.png","observation":"phone fills most height, with title above and one circular overlap at upper right"}],
+    "confidence":{"score":0.98,"uncertain":[]}}]},
+    {"id":"tile-2","evidence_asset":"evidence/tile-2.png","groups":[{"id":"title-phone-front-result","priority":"P0","elements":[
+      {"id":"title-pill","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.08,0.04,0.84,0.13],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]},
+      {"id":"rear-phone","type":"phone","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.07,0.19,0.86,0.81],"rotation_deg_visual":0,"z_order":2,"overflow_edges":["bottom"]},
+      {"id":"front-result","type":"photo","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.01,0.34,0.98,0.60],"rotation_deg_visual":-4,"z_order":4,"overflow_edges":[]}
+    ],"relations":[{"type":"above","source":"title-pill","target":"rear-phone"},{"type":"in_front_of","source":"front-result","target":"rear-phone"},{"type":"overlaps","source":"front-result","target":"rear-phone"}],
+    "fixed_structure":["one large slightly counter-clockwise result photo covers most of an upright rear phone", "the phone frame and top UI remain visible behind it"],
+    "creative_direction":["reinterpret the front result from the current App capability"],
+    "forbidden":["result behind phone", "small inset result", "generated UI or text in result"],
+    "evidence":[{"asset":"evidence/tile-2-grid.png","observation":"large tilted portrait visibly sits in front of the centered phone"}],
+    "confidence":{"score":0.99,"uncertain":[]}}]},
+    {"id":"tile-3","evidence_asset":"evidence/tile-3.png","groups":[{"id":"title-phone-source-preview","priority":"P0","elements":[
+      {"id":"title-pill","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.08,0.04,0.84,0.13],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]},
+      {"id":"phone","type":"phone","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.07,0.19,0.86,0.81],"rotation_deg_visual":0,"z_order":2,"overflow_edges":["bottom"]},
+      {"id":"source-preview","type":"photo","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.0,0.22,0.23,0.13],"rotation_deg_visual":0,"z_order":4,"overflow_edges":["left"]}
+    ],"relations":[{"type":"above","source":"title-pill","target":"phone"},{"type":"overlaps","source":"source-preview","target":"phone"}],
+    "fixed_structure":["one large upright phone closes the sequence", "one small circular source preview overlaps the phone upper-left edge"],
+    "creative_direction":["runtime screenshot remains primary; preview dynamically indicates source or related state"],
+    "forbidden":["preview covering main result", "multiple preview circles", "title without dark support pill"],
+    "evidence":[{"asset":"evidence/tile-3-grid.png","observation":"single phone and small circular upper-left overlap sit under the title pill"}],
+    "confidence":{"score":0.98,"uncertain":[]}}]}
+  ]
+}

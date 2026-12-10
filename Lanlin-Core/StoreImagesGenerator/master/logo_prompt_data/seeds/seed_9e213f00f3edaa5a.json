@@ -1,0 +1,20 @@
+{
+  "id": "seed_9e213f00f3edaa5a",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Serun', featuring stylized, bubbly, and rounded sans-serif typography. The letters are thick, glossy yellow with orange-yellow highlights, outlined in a dark purple. Behind and slightly above the 'e' and 'r', a whimsical crescent moon graphic with a blue-purple gradient and white stars is integrated, with a larger, glowing star extending to the right. The background is a soft gradient from light purple to light blue. The overall design should evoke a playful, magical, and dreamy feel, with a clean and vibrant aesthetic. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 47
+  },
+  "created_at": "2026-09-10T11:43:46.739462+00:00",
+  "updated_at": "2026-09-10T11:43:46.739462+00:00"
+}

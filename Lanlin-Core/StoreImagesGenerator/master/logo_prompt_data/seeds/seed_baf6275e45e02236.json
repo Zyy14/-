@@ -1,0 +1,20 @@
+{
+  "id": "seed_baf6275e45e02236",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female silhouette. The silhouette is black with a vibrant neon yellow outline, striking a confident pose with flowing hair. The swimsuit area of the silhouette glows with a bright neon yellow gradient. The background is a textured, energetic neon yellow, adorned with scattered white starbursts of various sizes. The overall aesthetic is bold, glamorous, and playful, emphasizing modern femininity and allure. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 21
+  },
+  "created_at": "2026-09-10T11:43:47.525841+00:00",
+  "updated_at": "2026-09-10T11:43:47.525841+00:00"
+}

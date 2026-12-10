@@ -1,0 +1,228 @@
+{
+  "id": "journey-map",
+  "label": "Journey Map Five-Panel",
+  "tiles": 5,
+  "sample_project": {
+    "project_name": "Globi",
+    "app_desc": "A visual journey journal for organizing places, moments, routes, and memories into maps that are easy to revisit.",
+    "slogan": "Map the moments that matter",
+    "slogans": [
+      "Frame Your Journey, Travel Your World",
+      "Build Your Map",
+      "Track Every Trip",
+      "Roam Your World"
+    ],
+    "screenshots": [
+      "screenshots/20260811-144450_58f9_src_1.png",
+      "screenshots/20260811-144450_5981_src_2.png",
+      "screenshots/20260811-144450_cd94_src_3.png",
+      "screenshots/20260811-144450_665e_src_4.png"
+    ],
+    "canvas": {"w": 1290, "h": 2796, "tiles": 5}
+  },
+  "steps": [
+    {"id":"shot0","type":"load_asset","params":{"from":"screenshots","index":0}},
+    {"id":"shot1","type":"load_asset","params":{"from":"screenshots","index":1}},
+    {"id":"shot2","type":"load_asset","params":{"from":"screenshots","index":2}},
+    {"id":"shot3","type":"load_asset","params":{"from":"screenshots","index":3}},
+
+    {"id":"model0","type":"pick_person","params":{"gender":"female","index":0,"distinct_group":"journey-map-screens"}},
+    {"id":"model1","type":"pick_person","params":{"gender":"female","index":1,"distinct_group":"journey-map-screens"}},
+    {"id":"model2","type":"pick_person","params":{"gender":"female","index":2,"distinct_group":"journey-map-screens"}},
+    {"id":"model3","type":"pick_person","params":{"gender":"female","index":3,"distinct_group":"journey-map-screens"}},
+
+    {"id":"screen0","type":"replace_screen_photo","inputs":["shot0","model0"],"params":{"min_area_frac":0.05,"safe_top_frac":0.08,"corner_radius_frac":0.04}},
+    {"id":"screen1","type":"replace_screen_photo","inputs":["shot1","model1"],"params":{"min_area_frac":0.05,"safe_top_frac":0.08,"corner_radius_frac":0.04}},
+    {"id":"screen2","type":"replace_screen_photo","inputs":["shot2","model2"],"params":{"min_area_frac":0.05,"safe_top_frac":0.08,"corner_radius_frac":0.04}},
+    {"id":"screen3","type":"replace_screen_photo","inputs":["shot3","model3"],"params":{"min_area_frac":0.05,"safe_top_frac":0.08,"corner_radius_frac":0.04}},
+
+    {
+      "id":"theme",
+      "type":"analyze_theme",
+      "inputs":["screen0","screen1","screen2","screen3"],
+      "params":{
+        "color_saturation":"high",
+        "derive":{
+          "journey_background":"A concrete, polished App Store screenshot background art direction for this App. The primary and accent colors inferred from the screenshots must form a visibly chromatic, optimistic color field across more than 70% of the canvas, with a lighter related hue for quiet title zones and soft atmospheric edge forms. Explicitly avoid cream, beige, sand, tan, brown, gray, or off-white as the dominant field even when the App UI itself is neutral. Name suitable theme-specific shapes and surfaces without people, phones, UI, or text.",
+          "world_metaphor":"A single three-dimensional spherical micro-world or globe-like progress planet for this App, with visibly curved volume, a rounded horizon, and theme-relevant terrain or raised surface details. A clean dotted route must travel across and partly around the curved sphere, with exactly one small theme-relevant movement symbol following it near the lower-right. It must never become a flat dial, clock face, dashboard, plate, ring, interface, or icon wheel, and must not use travel-specific objects unless the App is actually about travel.",
+          "photo_scene":"A concise set of bright real-life situations in which one person naturally uses or benefits from this App; suitable for editorial photographic cards and adaptable to the App category."
+        }
+      }
+    },
+
+    {
+      "id":"bg_prompt",
+      "type":"build_prompt",
+      "inputs":["theme"],
+      "params":{
+        "template":"clean_bg",
+        "prompt_hint":"Create one clean portrait App Store screenshot background following {journey_background}. Preserve the reference relationship: an airy optimistic field with lighter atmospheric forms concentrated near the left and right edges, while the center and the top/bottom title bands remain quiet and high-contrast. A clearly chromatic hue derived from the current App's primary or accent color must cover at least 70% of the canvas; use a lighter related chromatic tint, not a neutral, in the title-safe bands. Make the outer 2% on both vertical edges a pale, low-detail related-color strip so five repeated tiles form deliberate separators. No readable text, people, phones, cards, UI, logos, large scenic landmarks, dark heavy texture, cream, beige, sand, tan, brown, gray, off-white dominant field, or large objects in title safe zones."
+      }
+    },
+    {
+      "id":"bg_tile",
+      "type":"ai_image",
+      "inputs":["bg_prompt"],
+      "params":{
+        "size":"1456x3152",
+        "quality_gate":{
+          "threshold":76,
+          "max_attempts":5,
+          "strategy":"best_of_all",
+          "instruction":"Evaluate only the candidate as an airy, chromatic App Store screenshot background. It should preserve the reference's quiet center, atmospheric edge rhythm, readable title bands, and repeated-panel compatibility while adapting colors and motifs to the current App. A primary- or accent-derived chromatic field must visibly cover most of the canvas.",
+          "references":[{"source":"asset","path":"references/journey-map/evidence/overview.png"}],
+          "rubric":["bright polished chromatic color field covering most of the canvas","quiet center and title zones in a lighter related chromatic tint","pale low-detail vertical edges suitable for repeated seams","theme-relevant atmosphere without literal reference-industry copying"],
+          "hard_fail_rules":["readable text or logo","person, phone, card, or UI","large landmark or scene dominates the canvas","dark, muddy, or texture-heavy field","cream, beige, sand, tan, brown, gray, or off-white neutrals cover more than half the image"]
+        }
+      }
+    },
+    {"id":"wide_bg","type":"stitch_tiles","inputs":["bg_tile","bg_tile","bg_tile","bg_tile","bg_tile"]},
+
+    {
+      "id":"hero_world_prompt",
+      "type":"build_prompt",
+      "inputs":["theme"],
+      "params":{
+        "template":"semantic_foreground",
+        "content":"On pure green, create exactly one large three-dimensional spherical theme-world following {world_metaphor}. Preserve the fixed relationship from the reference: one dominant globe-like world with an unmistakably curved surface and rounded horizon, a clean dotted route visibly crossing the front and wrapping around the sphere's curvature, and exactly one small theme-relevant movement symbol following that route near the lower-right. Use perspective, curved surface shading, and raised theme-relevant terrain to prove spherical volume. Keep the object complete and easy to cut out, with a solid clean edge and no baked shadow, glow, translucent rim, or green interior. The concrete world surface, route motif, and movement symbol must change with the current App category. Never create a flat dial, clock, dashboard, plate, ring, interface, icon wheel, second world, rectangle, panel, person, portrait, phone, App UI, card, logo, or readable text."
+      }
+    },
+    {
+      "id":"hero_world_layer",
+      "type":"gen_layer",
+      "inputs":["hero_world_prompt"],
+      "params":{
+        "out_size":[1664,1500],
+        "size":"2048x2048",
+        "layer_scope":{"kind":"span","tiles":[0,1]},
+        "contain_anchor":"center",
+        "post_shadow":{"color":[31,54,79],"opacity":90,"blur":18,"grow":1,"offset":[8,12]},
+        "keep_debug_layers":true,
+        "quality_gate":{
+          "threshold":78,
+          "max_attempts":3,
+          "strategy":"best_of_all",
+          "instruction":"Match the tile-0 reference's single three-dimensional spherical world, route-wrapping relationship, and lower-right movement cue while translating the concrete subject to the current App. Reject any flat dial or plate even if it is circular.",
+          "references":[{"source":"asset","path":"references/journey-map/evidence/tile-0.png"}],
+          "rubric":["exactly one complete three-dimensional spherical world with visible curved volume","route visibly crosses and wraps around the curved surface","one small movement symbol follows the route near lower-right","clean solid cutout with no text or UI"],
+          "hard_fail_rules":["missing or multiple spherical worlds","flat dial, clock, dashboard, plate, ring, or icon wheel","rectangular backing panel","phone, UI, readable text, or person","subject touches image edge or is clipped","baked translucent shadow or green holes"]
+        }
+      }
+    },
+    {"id":"with_world","type":"overlay_layer","inputs":["wide_bg","hero_world_layer"],"params":{"anchor":"top-left","offset":[90,620]}},
+
+    {
+      "id":"hero_portrait_prompt",
+      "type":"build_prompt",
+      "inputs":["theme"],
+      "params":{
+        "template":"foreground",
+        "content":"On pure green, create exactly three completely separated circular editorial portrait medallions. Use the three supplied local people one-to-one, one approved identity per medallion, in three different bright real-life situations based on {photo_scene}. Each medallion must be a clean full circle with a substantial white rim, a solid photographic interior, no baked shadow, and wide pure-green separation for cutting. Preserve each person's recognizable face, skin tone, hair, age, and identity. Do not add extra people, connect the circles, arrange a collage, draw a phone or UI, or write any text, number, or logo."
+      }
+    },
+    {
+      "id":"hero_portrait_cards",
+      "type":"gen_cards",
+      "inputs":["hero_portrait_prompt","model0","model1","model2"],
+      "params":{
+        "count":3,
+        "card_w_fracs":[0.050,0.056,0.050],
+        "centers":[[0.040,0.36],[0.150,0.45],[0.038,0.68]],
+        "angles":[0,0,0],
+        "z_order":[0,1,2],
+        "size":"3072x1024",
+        "shadow":{"blur":16,"opacity":110,"offset":[5,8],"grow":1,"color":[28,48,70]},
+        "keep_debug_layers":true,
+        "quality_gate":{
+          "threshold":80,
+          "max_attempts":3,
+          "strategy":"best_of_all",
+          "instruction":"Produce three independently cuttable circular portrait medallions matching the reference relationship. Each supplied local identity must appear exactly once; PIL controls final placement around the world.",
+          "references":["model0","model1","model2",{"source":"asset","path":"references/journey-map/evidence/tile-0.png"}],
+          "rubric":["exactly three separate full circles","one supplied identity per circle","clean white rims and solid photographic interiors","three visibly different current-App situations"],
+          "hard_fail_rules":["fewer or more than three circles","circles touch or form one connected region","identity duplicated, replaced, or mixed","extra person, text, phone, or UI","non-circular card shape"]
+        }
+      }
+    },
+    {"id":"with_hero_portraits","type":"overlay_layer","inputs":["with_world","hero_portrait_cards"]},
+
+    {"id":"g1","type":"resolve_layout","inputs":"screen0","params":{"tile":1,"layout":{"phone_anchor":"top","phone_top_frac":-0.06,"phone_height_frac":0.70,"phone_overflow":true,"title_center":[0.5,0.10]}}},
+    {"id":"p1","type":"place_phone","inputs":["with_hero_portraits","screen0","g1"],"params":{"mode":"composite"}},
+    {
+      "id":"collage_prompt",
+      "type":"build_prompt",
+      "inputs":["theme"],
+      "params":{
+        "template":"foreground",
+        "content":"On pure green, create exactly three completely separated rounded editorial photo-card objects, one for each supplied local person. Each card shows its person in a different bright real-life current-App situation derived from {photo_scene}; preserve each supplied person's identity. FRAME STYLE LOCK: give every photo one complete, substantial, bright pure-white outer frame with rounded corners; the full outer border must be white on all four sides, must remain visibly thick after scaling, and must override all theme colors. Do not add any navy, black, gray, colored, double, or secondary border and do not bake a shadow. Keep wide pure-green gaps so all three objects can be cut independently. PIL will place and rotate the cards over the main screenshot later, so this raw candidate must contain only the three separated cards on pure green; do not compose or overlap them yourself and do not generate the main screen. No extra person, phone, App UI, screenshot pixels, readable text, digit, logo, connected collage, or background panel."
+      }
+    },
+    {
+      "id":"collage_cards",
+      "type":"gen_cards",
+      "inputs":["collage_prompt","model0","model1","model2","screen0"],
+      "params":{
+        "count":3,
+        "card_w_fracs":[0.084,0.118,0.116],
+        "centers":[[0.234,0.165],[0.235,0.78],[0.358,0.435]],
+        "angles":[17,17,15],
+        "z_order":[0,1,2],
+        "size":"3072x1024",
+        "keep_debug_layers":true,
+        "quality_gate":{
+          "threshold":80,
+          "max_attempts":3,
+          "strategy":"best_of_all",
+          "instruction":"Evaluate this candidate as the processed transparent source layer for exactly three independently cuttable photo cards. Transparent exterior pixels may be previewed as black by the evaluator and must not be scored as a black background or border. It must not contain the main screenshot or final placement; PIL performs the reference's upper-left, lower-left, and right-over-screen placement later. Judge card count, separation, identities, photography, and the required single substantial pure-white outer frame. No shadow or secondary rim is applied to this layer.",
+          "references":["model0","model1","model2",{"source":"asset","path":"references/journey-map/evidence/tile-1.png"}],
+          "rubric":["exactly three separate rounded photo cards with transparent exterior","one supplied identity per card","one complete substantial pure-white outer frame on all four sides of every card with no solid dark or colored secondary border","three different current-App situations with no UI or text"],
+          "hard_fail_rules":["cards touch or form one connected region","missing, thin, incomplete, dark, gray, navy, black, colored, or double solid outer frame","identity duplicated, replaced, or mixed","extra person, phone, UI, main screenshot, or readable text","object-only card without a visible supplied person"]
+        }
+      }
+    },
+    {"id":"with_collage","type":"overlay_layer","inputs":["p1","collage_cards"]},
+
+    {"id":"wheat","type":"load_asset","params":{"path":"references/badge/wheat_laurel.png"}},
+    {
+      "id":"metric_badge",
+      "type":"gen_badge",
+      "inputs":["wheat","theme","screen0"],
+      "params":{
+        "out_size":[500,280],
+        "size":"2048x2048",
+        "category_hint":"a positive progress, trust, or achievement metric appropriate to the current App category",
+        "backdrop":false,
+        "keep_debug_layers":true,
+        "quality_gate":{
+          "threshold":70,
+          "max_attempts":5,
+          "strategy":"best_of_all",
+          "instruction":"Evaluate this as a compact lower-right achievement badge supporting the tile-1 collage, not as a dominant title.",
+          "references":[{"source":"asset","path":"references/journey-map/evidence/tile-1.png"}],
+          "rubric":["compact readable achievement metric","balanced symmetrical support shape","clean transparent edges","secondary visual weight"],
+          "hard_fail_rules":["unreadable or malformed main metric","large solid backing rectangle","phone or App UI","badge content is clipped"]
+        }
+      }
+    },
+    {"id":"with_badge","type":"overlay_layer","inputs":["with_collage","metric_badge"],"params":{"anchor":"top-left","offset":[2020,2380]}},
+
+    {"id":"g2","type":"resolve_layout","inputs":"screen1","params":{"tile":2,"layout":{"phone_anchor":"top","phone_top_frac":0.23,"phone_height_frac":0.80,"phone_overflow":true,"title_center":[0.52,0.10]}}},
+    {"id":"p2","type":"place_phone","inputs":["with_badge","screen1","g2"],"params":{"mode":"composite"}},
+    {"id":"g3","type":"resolve_layout","inputs":"screen2","params":{"tile":3,"layout":{"phone_anchor":"top","phone_top_frac":-0.05,"phone_height_frac":0.78,"phone_overflow":true,"title_center":[0.52,0.87]}}},
+    {"id":"p3","type":"place_phone","inputs":["p2","screen2","g3"],"params":{"mode":"composite"}},
+    {"id":"g4","type":"resolve_layout","inputs":"screen3","params":{"tile":4,"layout":{"phone_anchor":"top","phone_top_frac":0.23,"phone_height_frac":0.80,"phone_overflow":true,"title_center":[0.52,0.10]}}},
+    {"id":"p4","type":"place_phone","inputs":["p3","screen3","g4"],"params":{"mode":"composite"}},
+
+    {"id":"structural_overlay","type":"load_asset","params":{"path":"references/journey-map/structural-overlay.png"}},
+    {"id":"structured","type":"overlay_layer","inputs":["p4","structural_overlay"]},
+
+    {"id":"g0_top","type":"resolve_layout","inputs":"screen0","params":{"tile":0,"layout":{"phone_anchor":"top","phone_top_frac":0.30,"phone_height_frac":0.50,"title_center":[0.52,0.10]}}},
+    {"id":"t0_top","type":"gen_title","inputs":["structured","g0_top","theme"],"params":{"engine":"pil","text_style_id":"editorial_serif_clean","color_mode":"fixed_white","slogan_index":0}},
+    {"id":"t2","type":"gen_title","inputs":["t0_top","g2","theme"],"params":{"engine":"pil","text_style_id":"editorial_serif_clean","color_mode":"fixed_white","slogan_index":1}},
+    {"id":"t3","type":"gen_title","inputs":["t2","g3","theme"],"params":{"engine":"pil","text_style_id":"editorial_serif_clean","color_mode":"fixed_white","slogan_index":2}},
+    {"id":"wide_final","type":"gen_title","inputs":["t3","g4","theme"],"params":{"engine":"pil","text_style_id":"editorial_serif_clean","color_mode":"fixed_white","slogan_index":3}},
+    {"id":"tiles","type":"slice_tiles","inputs":"wide_final"}
+  ],
+  "outputs":["tiles"],
+  "debug_outputs":["screen0","screen1","screen2","screen3","wide_final","hero_world_layer","hero_portrait_cards","collage_cards","metric_badge"]
+}

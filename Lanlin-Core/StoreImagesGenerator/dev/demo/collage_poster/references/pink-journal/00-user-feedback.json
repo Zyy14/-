@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "template_id": "pink-journal",
+  "items": [
+    {
+      "id": "title-subtitle-is-blurry",
+      "status": "active",
+      "source": "user-feedback",
+      "feedback": "title 的 subtitle 有点糊，需要看一下是什么原因，该如何修改",
+      "target": {
+        "fields": [
+          "steps.title0.params.text_style_id",
+          "steps.title1.params.text_style_id",
+          "steps.title3.params.text_style_id",
+          "steps.title4.params.text_style_id"
+        ]
+      },
+      "acceptance_test": "四个 PIL 标题的副标题边缘清晰，无高斯模糊阴影造成的灰边，并在新生成的最终 tiles 中逐张可读。",
+      "created_at": "2026-08-18T16:51:36+08:00",
+      "updated_at": "2026-08-18T17:20:20+08:00",
+      "verification": null
+    },
+    {
+      "id": "tile-3-badge-is-distorted",
+      "status": "active",
+      "source": "user-feedback",
+      "feedback": "图3的徽章变形",
+      "target": {
+        "step_id": "no1_badge",
+        "fields": [
+          "steps.no1_badge.params.size",
+          "steps.no1_badge.params.fit_mode"
+        ]
+      },
+      "acceptance_test": "图3徽章从 AI 原始透明内容到最终贴回层保持同一宽高比，麦穗、主文案和副文案均无横向或纵向压缩。",
+      "created_at": "2026-08-18T16:51:36+08:00",
+      "updated_at": "2026-08-18T17:20:20+08:00",
+      "verification": null
+    },
+    {
+      "id": "background-color-should-follow-product-not-fixed-pink",
+      "status": "active",
+      "source": "user-feedback",
+      "feedback": "当前的模板：粉色日志五格，现在出来的背景色都是粉色系的，帮我看一下当前是怎么写的？不是根据产品来做的吗？（用户确认：不是想要固定粉色，希望背景色真正跟产品主题色走）",
+      "target": {
+        "step_id": "bg_prompt",
+        "fields": [
+          "steps.theme.params.derive.background_art_direction",
+          "steps.bg_prompt.params.prompt_hint"
+        ]
+      },
+      "acceptance_test": "bg_prompt 的最终 prompt 文本引用 {primary_color}/{accent_color} 而不是写死的 warm pink 字面量；derive.background_art_direction 角色句不再锁定 pink 色相，只保留高定/闪粉/留白等版式要求；新生成的背景色相随不同产品 primary_color/accent_color 变化，可在 prompts.json 中核对占位符已被替换为具体色值。",
+      "created_at": "2026-09-17T17:15:00+08:00",
+      "updated_at": "2026-09-17T17:15:00+08:00",
+      "verification": null
+    }
+  ]
+}

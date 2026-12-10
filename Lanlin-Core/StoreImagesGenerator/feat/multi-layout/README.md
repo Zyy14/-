@@ -1,0 +1,365 @@
+# BatchStoreImages · App Store 营销图批量生成系统
+
+BatchStoreImages 是一款专为 App Store 商店营销图（A面展示图）设计的高效自动化生成系统。系统基于 **Google Cloud Platform (GCP) Vertex AI 与 Gemini 图像大模型**（默认 `gemini-3.1-flash-image`），结合本地高精度图像合成与编排引擎，实现了从产品截图、模板贴合、模特人脸替换（Replace Mode）、背景生成到文案排版的全链路自动化设计。
+
+---
+
+## 目录
+- [一、 快速开始](#一-快速开始)
+- [二、 产品操作指南](#二-产品操作指南)
+- [三、 核心架构与模块分工](#三-核心架构与模块分工)
+- [四、 质量调优与生成参数](#四-质量调优与生成参数)
+- [五、 八级图生成流程映射](#五-八级图生成流程映射)
+- [六、 架构升级与技术细节（2026年6月）](#六-架构升级与技术细节2026年6月)
+- [七、 二次开发与素材更新指引](#七-二次开发与素材更新指引)
+- [八、 常见问题（FAQ）](#八-常见问题faq)
+
+---
+
+## 一、 快速开始
+
+> 交付包内**不含** `.env` 与 GCP 密钥文件。客户需在企业自有 GCP 项目中完成凭据准备后，按本节配置并启动。
+
+### 1. 运行环境
+
+| 项目 | 要求 |
+| :--- | :--- |
+| 操作系统 | macOS / Linux（推荐）；Windows 见下文「手动启动」 |
+| Python | **3.10+**（`python3 --version` 确认） |
+| 网络 | 本机可访问 `*.googleapis.com`（企业代理环境需放行） |
+| GCP | 企业已开通的 GCP 项目 + Vertex AI Gemini 图像模型调用权限 |
+
+### 2. 企业 GCP 准备（管理员 / 运维）
+
+本节面向**已有企业 GCP 账号**的客户。通常由贵司 GCP 管理员在控制台完成，应用开发者只需拿到 **项目 ID** 与 **服务账号 JSON 密钥**。
+
+#### 2.1 向管理员申请的资源清单
+
+请向 GCP 管理员提供以下信息，便于一次性开通：
+
+| 申请项 | 说明 |
+| :--- | :--- |
+| **GCP 项目** | 指定用于本系统的项目 ID（非项目显示名称） |
+| **结算** | 项目已关联企业结算账号（Vertex AI 按量计费） |
+| **API** | 启用 **Vertex AI API**（`aiplatform.googleapis.com`） |
+| **服务账号** | 为本系统单独创建服务账号（建议命名如 `batch-store-images@<project>.iam.gserviceaccount.com`） |
+| **IAM 角色** | 至少授予 **`Vertex AI User`**（`roles/aiplatform.user`）；若遇权限不足，可追加 **`Service Usage Consumer`** |
+| **密钥文件** | 为该服务账号创建并下载 **JSON 密钥**（组织策略若禁止密钥下载，见 [FAQ](#八-常见问题faq)） |
+| **配额** | 确认 Vertex AI 生成式图像模型配额可用（遇 `429 RESOURCE_EXHAUSTED` 需提配额工单） |
+
+#### 2.2 控制台操作参考（管理员）
+
+1. 打开 [Google Cloud Console](https://console.cloud.google.com/) → 选择目标项目。
+2. **API 和服务 → 库** → 搜索并启用 **Vertex AI API**。
+3. **IAM 和管理 → 服务账号** → **创建服务账号** → 授予角色 **`Vertex AI User`**。
+4. 进入该服务账号 → **密钥** → **添加密钥 → 创建新密钥 → JSON** → 下载保存。
+5. 将 JSON 文件放到运维约定目录（**勿放入项目仓库或 zip 包内**），记下绝对路径，例如：
+   - macOS/Linux：`/opt/keys/batch-store-images-sa.json`
+   - Windows：`C:\keys\batch-store-images-sa.json`
+
+> **安全提示**：JSON 密钥等同于账号密码，仅限本机或受控环境使用，禁止提交 Git、邮件或网盘公开分享。
+
+#### 2.3 本机验证 GCP 凭据（可选）
+
+配置好 `.env` 后，可在项目根目录执行以下命令验证密钥与项目是否可用：
+
+```bash
+# 需已创建 .venv 并 pip install -r requirements.txt
+.venv/bin/python -c "from config import get_client, GCP_PROJECT_ID; get_client(); print('GCP 客户端初始化成功，项目:', GCP_PROJECT_ID)"
+```
+
+若报错 `invalid_grant` / `Invalid JWT Signature`，多为密钥路径错误、密钥已轮换或系统时间偏差，请重新下载密钥或核对 `GOOGLE_APPLICATION_CREDENTIALS`。
+
+### 3. 初始化配置
+
+复制环境变量模板并填写**企业自有** GCP 信息：
+
+```bash
+cp .env.example .env
+```
+
+`.env` 最少需填写以下两项（其余可保持默认）：
+
+| 变量名 | 必填 | 默认值 | 说明 |
+| :--- | :--- | :--- | :--- |
+| `GCP_PROJECT_ID` | **是** | — | 企业 GCP **项目 ID** |
+| `GOOGLE_APPLICATION_CREDENTIALS` | **是** | — | 服务账号 JSON 的**绝对路径** |
+| `GCP_LOCATION` | 否 | `global` | Vertex AI 区域；图像模型通常用 `global` |
+| `IMAGE_MODEL` | 否 | `gemini-3.1-flash-image` | 默认生图模型 |
+| `IMAGE_TEMPERATURE` | 否 | `0.3` | 生成随机性，见 [§ 四](#四-质量调优与生成参数) |
+
+`.env` 示例（请替换为实际值）：
+
+```bash
+GCP_PROJECT_ID=your-enterprise-project-id
+GCP_LOCATION=global
+GOOGLE_APPLICATION_CREDENTIALS=/opt/keys/batch-store-images-sa.json
+IMAGE_MODEL=gemini-3.1-flash-image
+IMAGE_TEMPERATURE=0.3
+```
+
+### 4. 启动服务
+
+**macOS / Linux**（推荐）：
+
+```bash
+chmod +x run.sh   # 首次解压后若提示 Permission denied 再执行
+./run.sh
+```
+
+`run.sh` 会自动创建 `.venv`、安装 `requirements.txt` 依赖，并启动 Flask（默认端口 **5001**）。
+
+**Windows**（PowerShell）：
+
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python app.py
+```
+
+启动成功后，浏览器访问：**http://127.0.0.1:5001**
+
+### 5. 首次跑通验证
+
+建议按以下顺序自测，确认环境与 GCP 链路正常：
+
+1. 打开 **「🗂 示例素材」** → 左侧选择 `livia` 或 `raina`。
+2. 方案数选 **1**，模型保持默认，点击 **🚀 生成商店图**。
+3. 等待下方画廊出现 4 张图；若某格失败，卡片会显示错误码，可点击「重试」。
+4. 验证通过后，再切换 **「📤 上传生成」** 测试自有 App 截图流程。
+
+生成日志位于 `logs/generation.log`；失败详情见 `logs/failures/*.json`（首次运行后自动创建）。
+
+---
+
+## 二、 产品操作指南
+
+系统提供两种使用模式（通过页面顶部的 Tab 进行切换）：
+
+### 1. 内置示例素材生成
+1. 默认进入 **「🗂 示例素材」** 页面。
+2. 在左侧列表中选择预设产品（如 `raina`、`climo`），右侧会展示对应的 4 个页面的文案与原始截图。
+3. 选择所需的“方案数”（1~3 套，不同套数会自动轮换背景配色）。
+4. 点击 **🚀 生成商店图**，系统将异步执行任务，下方的生成画廊会实时渲染生成进度和最终大图。
+
+### 2. 自定义上传生成
+1. 切换至 **「📤 上传生成」** 页面，点击左侧列表的「+ 新建」。
+2. 输入项目名称，并依次上传 4 张 App 原始截图。
+   - **视觉设计规范**：系统默认将图 1~3 分配给女性模特场景，图 4 分配给男性模特场景。
+   - 每张图均可填入一句英文标题，排版时系统会自动高亮首个单词。
+3. 选择方案数，点击 **🚀 生成商店图**，系统将自动保存项目并执行生成。
+4. **删除项目**：鼠标悬停在左侧「我的项目」卡片上，点击垃圾桶图标 `🗑` 确认后，即可物理删除该项目及其所有的原图和生成图。如果删除的是当前活跃项目，系统会自动重置表单状态。
+
+### 3. 画廊交互与异常控制
+
+| 操作按钮 | 作用描述 | 触发机制与行为 |
+| :--- | :--- | :--- |
+| **单张下载** | 下载单张生成的商店图 | 点击卡片上的“下载”按钮，直接下载高清 PNG。 |
+| **精准重试** | 重新生成特定的商店图 | 点击“重试”按钮，使用**页面顶部当前选中的模型**重新渲染该格。成功后自动替换原图；若曾失败，系统会以原批次号和方案号进行补图。 |
+| **单张删除** | 删除单张图片 | 点击卡片上的 `✕` 按钮物理删除图片。 |
+| **⬇ 打包下载** | 批量导出当前项目结果 | 打包当前项目该批次的所有成功生成图为 ZIP 文件并下载。 |
+| **🗑 清空结果** | 清理当前项目历史 | 删除当前产品下的所有生成图，清空 `failures.json` 失败记录（需要二次确认，不删除 `logs/` 日志）。 |
+
+#### 实用细节说明
+- **灯箱预览**：点击画廊中的图片可放大预览，支持键盘 `←` `→` 键切换及 `Esc` 退出。
+- **持久化状态**：生成结果物理存储于 `outputs/<产品ID>/`，失败记录保存在 `outputs/<产品ID>/failures.json`。刷新页面时，画廊直接读取该 JSON，避免从日志中恢复历史记录导致界面刷屏。
+- **原图对照**：上传模式下原图展示在上方槽位；示例模式展示在“文案与素材”区。画廊中仅当槽位未加载完毕时临时展示原图，加载后仅展示生成结果，保持列对齐。
+- **错误卡片渲染**：如果生成触发安全策略被拦截（如 `PROMPT_IMAGE_SAFETY`），画廊对应位置会显示红色失败卡并附带错误码，提供“生成/重试”按钮。
+
+---
+
+## 三、 核心架构与模块分工
+
+### 1. 架构设计与工作流
+
+系统采用模块化设计，将 Web 调度、提示词装配、图像后期合成与 GCP 接口调用解耦。
+
+```mermaid
+graph TD
+    User([运营/开发人员]) -->|Web 交互/API| App[Flask 调度层 app.py]
+    App -->|异步任务队列| Orchestrator[核心控制器 core/orchestrator.py]
+    Orchestrator -->|1. 组装提示词| PromptBuilder[提示词拼装器 core/prompt_builder.py]
+    Orchestrator -->|2. 背景一致性控制| CacheManager[缓存管理器 core/cache_manager.py]
+    Orchestrator -->|3. API 异常与配额控制| VertexClient[GCP 客户端 core/vertex_client.py]
+    VertexClient -->|Vertex AI API| GCP[GCP Vertex AI]
+    Orchestrator -->|4. 去白底/贴合/人脸融合| ImageUtils[图像合成包 core/image_utils.py]
+    Orchestrator -->|5. 标题叠加与首词高亮| TextOverlay[文案排版 text_overlay.py]
+    Orchestrator -->|6. 物料输出与归档| Outputs[(本地存储 outputs/ & logs/)]
+```
+
+### 2. 目录结构与详细说明
+
+```
+BatchStoreImages/
+├── app.py                     # Flask 后端服务：提供 Web 路由、异步生成任务调度与 API 控制
+│                                ├── GET /api/projects - 获取所有项目列表
+│                                ├── POST /api/upload - 上传并保存用户项目截图和标题
+│                                ├── POST /api/generate - 异步生成任务（注册 queued 后台线程）
+│                                ├── GET /api/job/<id> - 前端轮询任务状态和已完成的单图结果
+│                                ├── POST /api/retry - 锁定特定方案和图序，携带原批次号和新模型重生成
+│                                ├── POST /api/project/<pid>/delete - 从磁盘物理删除上传项目及原图和生成图
+│                                ├── POST /api/clear - 清空某项目下所有生成图及 failures.json
+│                                └── GET /api/download_zip - 按项目ID与批次号打包生成图为 ZIP 返回
+├── config.py                  # 基础配置文件：加载环境变量，初始化 SDK，配置 9:16 长宽比与 22% 顶端留白参数
+├── materials.py               # 示例素材装载器：解析 assets/A面商店图基本资料.xlsx 并读取 Screenshots 转换为预设产品结构
+├── generator.py               # 兼容性生成接口包装器：向后兼容，包裹了 core 核心生成器并暴露出 generate_single 入口
+├── core/                      # 核心生图引擎算法包
+│   ├── __init__.py            # 包初始化：显式暴露并统一包装 generate_single
+│   ├── prompt_builder.py      # 提示词拼装器：
+│   │                            ├── build_background_prompt - 拼装 9:16 纯背景图生成提示词（整合渐变色块、LLM 主题装饰文案）
+│   │                            ├── build_replace_prompt - 拼装屏幕内大图人像替换的 Imagen 3 编辑提示词（Replace Mode）
+│   │                            ├── _build_corner_model_prompt - 拼装右下角 1:1 白底肖像提示词（含体型、服装、美妆布光规范）
+│   │                            └── resolve_palette_index - 将 variant 方案轮换与配置的 7 大高饱渐变色卡进行安全映射
+│   ├── image_utils.py         # 图像合成与算法处理工具箱：
+│   │                            ├── _overlay_foreground_elements - 绘制 3D 贴纸（不压手机屏幕，尺寸放大 1.3 倍）
+│   │                            ├── _remove_white_background - 白底抠图算法（含 BFS 泛洪扩散与透明边界相邻亮度清洗算法）
+│   │                            ├── _paste_corner_model - 将白底人像贴图带入右下角，并施加高斯模糊软阴影
+│   │                            ├── _composite_app_layer - 剪裁手机模板，将 App 截图贴入并在其上覆盖斜切高光反射层
+│   │                            └── _merge_replace_only_people - 大图人物融合组件（剪裁边界拓宽至 5%~96%，自然融合人物）
+│   ├── vertex_client.py       # GCP API 调用器：封装接口，集成 429 配额不足指数退避重试（Backoff）与失败快照日志记录
+│   ├── cache_manager.py       # 全景一致性背景缓存管理器：将批次号与方案号映射到本地 `outputs/<pid>/_bg_cache/`
+│   └── orchestrator.py        # 核心控制器：解析 intro 主题贴纸、控制生图流程、调用抠图与合成、覆盖文案与日志写入
+├── text_overlay.py            # 标题文案叠加层：使用 PIL 绘制文字，在背景图顶端叠加标题，并将首英文单词高亮为指定 accent 颜色
+├── run.sh                     # 运行脚本：拉取依赖，自建虚拟环境并以后台运行 flask 服务（Port: 5001）
+├── .env.example               # 本地开发环境变量配置模板
+├── templates/                 # 网页模板目录（基于毛玻璃和暗色霓虹风格）
+└── static/                    # 静态资源包（包含前端自定义模态弹窗控制 app.js 与 style.css）
+```
+
+---
+
+## 四、 质量调优与生成参数
+
+### 1. 温度控制（`IMAGE_TEMPERATURE`）
+控制生图模型的随机性，是调节画面版式的核心参数。在 `config.py` 或 `.env` 中设置：
+- **`0.2 ~ 0.4`（推荐，默认 `0.3`）**：构图收敛，背景光影和元素占比稳定，适合生产环境。
+- **`0.5 ~ 0.8`**：画面更具多样性与创意，但可能导致主体布局偏移。
+
+### 2. 方案数（Variants）
+每次生成 1~3 套方案，方案之间背景配色会自动在内置的 7 大高饱和度色卡中轮换，便于运营筛选最合适的配色效果。
+
+### 3. 模型选型
+可在页面下拉菜单中切换：
+- **全部图像模型**：系统默认的生图策略是**仅向大模型请求纯背景板图**（`background_only` -> `background_style`）。App 截图、设备框、右下角悬浮模特、前景贴纸等均由本地后期渲染引擎完成，不仅缩短了调用延迟，还最大程度规避了直接将原图上传导致的 `PROMPT_IMAGE_SAFETY` 拦截。
+
+---
+
+## 五、 八级图生成流程映射
+
+系统将设计团队的“八级图规范”映射为 `generator.py` 和 `core/` 下的算法步骤：
+
+| 八级图设计步骤 | 算法实现要点与职责划分 |
+| :--- | :--- |
+| **一、 模特选择** | 存储在 `assets/female_models/` 与 `assets/male_models/`。用于大图人像人脸替换（Replace）与右下角 AI 肖像生成。**注意：为防止安全过滤，背景生图时不传递模特参考图**。 |
+| **二、 主题模特** | 图 1~3 右下角强制生成白底女模（通过 `_build_corner_model_prompt` + 产品定制姿态动作）；图 4 强制生成男模。 |
+| **三、 贴合截图** | 截图居中完整不裁剪。通过提示词 `GENDER CASTING` 强制设定角色性别分流（图 1~3 为女性，图 4 为男性）。 |
+| **四、 二次创作** | 手机模型框由代码底层合成；背景 AI 绘制 3D 装饰；前景贴纸（3D emoji）由 Gemini 解析产品 `intro` 语义后通过 PIL 绘制在手机框边缘外侧（不遮挡截图主体）。 |
+| **五、 背景渲染** | 生成高饱和发光渐变，按方案轮换配色，保持全景渐变流畅。 |
+| **六、 文案标题** | 顶端留白 22% 用于排版文案。由 PIL 叠加标题（高清晰度字体、首个英文单词按配色方案高亮、加阴影描边）。 |
+
+---
+
+## 六、 架构升级与技术细节（2026年6月）
+
+为提升商店推广图的视觉一致性、生成速率并满足设计运营的高标准要求，系统引入了以下关键升级：
+
+### 1. 全景背景一致性缓存（Panoramic Background Consistency）
+- **机制**：在生成一组（4 张）图时，第一张图（Page 1）调用 Vertex AI 正常绘制纯背景板底图，并将其写入本地缓存目录 `outputs/<pid>/_bg_cache/bg_<stamp>_v<variant>.png`。后续 3 张图直接从磁盘秒级加载该背景，只调用 AI 补齐各自的模特图，最后通过本地图层合成与标题覆盖合成商店图。
+- **效果**：全套 4 张推广图的**背景渐变流向、3D abstract 装饰、光效达到 100% 绝对一致**，消除了此前每张背景随机突变的杂乱感；同时**整体生成速度提升约 75%**，API 配额消耗降低 75%。
+
+### 2. 全量图片强制贴人（Forced Corner Model Overlay）
+- **机制**：应运营设计要求，绕过基于原图皮肤面积占比的自动检测逻辑，强制令 `should_force_corner_model` 恒返回 `True`。
+- **效果**：前 3 张图均强制渲染叠加右下角女模特，第 4 张图强制叠加男模特，确保整套商店图的结构和视觉节奏高度统一。
+
+### 3. 右下角模特提示词控制规范（`_build_corner_model_prompt`）
+- **女性模特描述**：
+  - 核心关键词：`fit-and-curvy voluptuous hourglass` (`full prominent bust`, `very slim defined waist`, `lean torso`)。
+  - 服装搭配：`tailored fit / slim-fit short-sleeve / spaghetti-strap top` 紧身衣物，突出 `three-dimensional upper-body silhouette`（三维上半身轮廓）。
+  - 负面词排斥：显式排除 `overweight, chubby, plump, thick waist, belly bulge` 等。
+- **男性模特描述**：`healthy, fit`，宽肩，搭配 `fitted T-shirt / summer shirt / tank top`。
+- **背景与布光**：要求 `waist-up`（腰部以上半身照）、纯白底（`pure white background 255`）、专业人像美妆布光，并融合产品专属道具进行摆拍。
+- **屏幕内替换（`build_replace_prompt`）**：仅更换截图内人物的脸部、气质和环境光影，**严格保持 IMAGE 1 原人物框的剪裁和身材比例**，严禁写入 hourglass/丰胸等身材重塑描述，实现自然无痕人脸替换。
+
+### 4. 产品定制化故事设定（Product-Specific Custom Poses）
+废除 corner 模特单调的“手里抓着手机”的动作，对不同品类产品深度定制了动作与道具摆拍：
+*   **`climo`（衣橱）**：优雅展示夏季时尚穿搭（高街穿搭风）。
+*   **`raina`（日记）**：手持精致手账本或用钢笔书写（清新温和风）。
+*   **`pavi`（咖啡）**：手捧咖啡杯或享受手冲咖啡（悠闲生活风）。
+*   **`charo`（办公）**：在符合工学设计的桌前放松落座（现代舒适风）。
+*   **`livia`（美妆）**：手持高端唇膏贴近面部（彩妆大片风）。
+
+### 5. 内嵌融合边界拓宽（Expanded Crop Height Bounds）
+- **机制**：为防止 App 截图内原人物大图卡片的底部边缘漏出（未被新生成的模特人物完全覆盖），将 `_merge_replace_only_people` 图像合并算法的剪裁限制由原先的 `11% ~ 90%` 放宽至 **`5% ~ 96%`**。
+- **效果**：在安全避开系统状态栏与底部手势条的前提下，确保大图卡片彻底被新人物覆盖，消除底部拼贴缝隙。
+
+### 6. AI 驱动前景主题贴纸（Theme Stickers）
+- **机制**：`orchestrator._get_ai_theme()` 读取产品 `intro`，由 `gemini-3.5-flash`（`thinking_level=low`）在枚举白名单约束下分析输出 2 个 `theme_stickers` ID。`_overlay_foreground_elements` 据此绘制对应 3D 贴纸（如 lipstick, coffee, cloud, note, hanger, heart, star 等，已移除粉饼等圆球类易产生歧义的贴纸）。
+- **兜底**：当 LLM 提取失败时，系统根据 `intro` 关键词自动本地匹配，贴纸尺寸约为屏幕宽度的 18% 并放大 1.3 倍，锚定于手机框边缘外侧。
+
+---
+
+## 七、 二次开发与素材更新指引
+
+对于二次开发团队，在更新素材或扩展功能时，请务必注意以下设计原则：
+
+### 1. 原始素材与运行资产的解耦
+项目根目录下的 `原始素材/` 文件夹**仅作为原始需求备份**，运行时代码**完全不会读取**该文件夹中的任何内容。所有的运行时配置和静态资源必须在 **`assets/`** 目录中更新：
+- **更新内置产品的文案与标题**：请直接修改 **[`assets/A面商店图基本资料.xlsx`](file:///Users/admin/ME_Project/BatchStoreImages/assets/A%E9%9D%A2%E5%95%86%E5%BA%97%E5%9B%BE%E5%9F%BA%E6%9C%AC%E8%B5%84%E6%96%99.xlsx)**。
+- **更新内置产品页面截图**：请直接替换 **[`assets/screenshots/<产品英文ID>/`](file:///Users/admin/ME_Project/BatchStoreImages/assets/screenshots)** 下的图片。
+- **更新构图与排版参考图**：请替换 **[`assets/references/`](file:///Users/admin/ME_Project/BatchStoreImages/assets/references)** 下的物料。
+- **更新模特参考图（2.5 降级模式）**：请修改 **[`assets/female_models/`](file:///Users/admin/ME_Project/BatchStoreImages/assets/female_models)** 与 **[`assets/male_models/`](file:///Users/admin/ME_Project/BatchStoreImages/assets/male_models)**。
+
+> [!WARNING]
+> 修改 `原始素材/` 目录下的任何内容均不会在 Web 页面或生成结果中生效。
+
+### 2. 核心模块二次开发建议
+
+生图引擎的核心参数、提示词模板或合成算法，请统一在 **`core/`** 文件夹中修改，严禁在根目录 `generator.py` 中编写业务逻辑。常见开发任务与代码映射如下：
+
+*   **修改大模型提示词（背景、模特姿态、人脸替换）**：
+    *   背景生成 Prompt：修改 [`core/prompt_builder.py`](file:///Users/admin/ME_Project/BatchStoreImages/core/prompt_builder.py) -> `build_background_prompt()`。
+    *   右下角悬浮模特 Prompt：修改 [`core/prompt_builder.py`](file:///Users/admin/ME_Project/BatchStoreImages/core/prompt_builder.py) -> `_build_corner_model_prompt()`。
+    *   屏幕内大图人脸替换 (Replace Mode) Prompt：修改 [`core/prompt_builder.py`](file:///Users/admin/ME_Project/BatchStoreImages/core/prompt_builder.py) -> `build_replace_prompt()`。
+*   **修改前景 3D 贴纸判定及绘制逻辑**：
+    *   主题解析与贴纸判定 (LLM)：修改 [`core/orchestrator.py`](file:///Users/admin/ME_Project/BatchStoreImages/core/orchestrator.py) -> `_get_ai_theme()`。
+    *   贴纸类型白名单与绘制渲染：修改 [`core/image_utils.py`](file:///Users/admin/ME_Project/BatchStoreImages/core/image_utils.py) -> `THEME_STICKER_TYPES` 与 `_overlay_foreground_elements()`。
+*   **调整图像合成、抠图与人脸融合物理算法**：
+    *   物理手机模板套壳与高光层合成：修改 [`core/image_utils.py`](file:///Users/admin/ME_Project/BatchStoreImages/core/image_utils.py) -> `_composite_app_layer()`。
+    *   右下角悬浮模特去白底及软阴影：修改 [`core/image_utils.py`](file:///Users/admin/ME_Project/BatchStoreImages/core/image_utils.py) -> `_remove_white_background()` 与 `_paste_corner_model()`。
+    *   屏幕大图人脸融合区域剪裁边界：修改 [`core/image_utils.py`](file:///Users/admin/ME_Project/BatchStoreImages/core/image_utils.py) -> `_merge_replace_only_people()`。
+*   **修改 Vertex AI 接口调用与容灾重试**：
+    *   接口指数退避重试 (Backoff) 与配额处理：修改 [`core/vertex_client.py`](file:///Users/admin/ME_Project/BatchStoreImages/core/vertex_client.py)。
+*   **修改背景图缓存与复用策略**：
+    *   背景图全景一致性缓存：修改 [`core/cache_manager.py`](file:///Users/admin/ME_Project/BatchStoreImages/core/cache_manager.py)。
+
+---
+
+## 八、 常见问题（FAQ）
+
+**Q：启动时报「缺少 GCP_PROJECT_ID」？**
+- 未创建 `.env` 或文件中未填写 `GCP_PROJECT_ID`。执行 `cp .env.example .env` 并填入企业项目 ID。
+
+**Q：报错 `invalid_grant` / `Invalid JWT Signature`？**
+- 常见原因：① `GOOGLE_APPLICATION_CREDENTIALS` 路径写错；② JSON 密钥文件损坏或已被管理员轮换删除；③ 本机系统时间与 NTP 偏差过大。请重新下载服务账号密钥并更新 `.env` 中的路径。
+
+**Q：报错 `403 PERMISSION_DENIED` 或 `Permission denied on resource`？**
+- 服务账号缺少 Vertex AI 调用权限，或目标项目未启用 Vertex AI API。请管理员确认已授予 **`Vertex AI User`** 且 API 已启用。
+
+**Q：报错 `429 RESOURCE_EXHAUSTED`？**
+- Vertex AI 配额或 QPS 用尽。可在 GCP 控制台 **IAM 和管理 → 配额** 查看 `Vertex AI` 相关限额，或联系企业 GCP 管理员提升配额。
+
+**Q：企业组织策略禁止下载服务账号 JSON 密钥怎么办？**
+- 本系统当前通过 `GOOGLE_APPLICATION_CREDENTIALS` 读取 JSON 密钥（Application Default Credentials）。若组织禁止密钥下载，需由 GCP 管理员评估：① 为专用项目放宽密钥策略；② 或改为在已配置 Workload Identity / 元数据服务的 GCE/GKE 环境中部署（需二次集成，默认交付包为**本机运行**模式）。
+
+**Q：刷新页面后看不到之前生成的商店图？**
+- 系统画廊按产品/项目进行隔离展示。默认选中的产品如果无历史生成记录会显示为空，您只需在左侧列表中切回生成过结果的项目即可。
+
+**Q：为什么提示「请先上传截图并保存项目」？**
+- 说明您当前处于「📤 上传生成」Tab 且未上传完整的 4 张 App 截图。若要使用示例数据进行快速体验，请直接切回「🗂 示例素材」Tab。
+
+**Q：图片被「安全过滤拦截」该如何处理？**
+- 触发了 Google 平台人像或内容安全过滤机制（多发生于原图中人物肤色或特定敏感元素）。您可以尝试调整标题内容或更换截图，亦可在页面顶部切换生图模型（如换用 Gemini 2.5 或其他 Pro 版本）后点击失败格上的“重试”按钮重新生成。
+
+**Q：如何获取生图过程中的底层报错？**
+- 系统在 `logs/generation.log` 记录了单行 JSON 格式的请求日志。如果请求失败，系统还会在 `logs/failures/` 目录下保存一份包含失败原因、完整提示词、输入图路径及模型名称的快照 JSON 文件，方便定位问题。

@@ -1,0 +1,57 @@
+{
+  "grades": [
+    {
+      "id": "5",
+      "label": "5级 — 无人像（纯截图）",
+      "allow_corner": false,
+      "allow_replace": false,
+      "max_personages": 0,
+      "prefer_replace": false,
+      "corner_scale_mul": 1.0,
+      "corner_overflow_frac": null,
+      "model_prompt_hint": "",
+      "replace_style": "in_frame",
+      "extras": {}
+    },
+    {
+      "id": "6",
+      "label": "6级 — 屏内换人（内嵌，收敛外放）",
+      "allow_corner": false,
+      "allow_replace": true,
+      "max_personages": 2,
+      "prefer_replace": true,
+      "corner_scale_mul": 0.85,
+      "corner_overflow_frac": 0.0,
+      "model_prompt_hint": "fully dressed, no skin exposure, smaller person footprint fully inside the frame, sunny gentle smile, strongly theme-relevant, no suggestive poses or body language",
+      "replace_style": "in_frame",
+      "corner_fallback_when_no_big_photo": true,
+      "extras": {}
+    },
+    {
+      "id": "7",
+      "label": "7级 — 外放 + 内嵌并存（限页）",
+      "allow_corner": true,
+      "allow_replace": true,
+      "max_personages": 3,
+      "prefer_replace": true,
+      "corner_scale_mul": 1.0,
+      "corner_overflow_frac": null,
+      "model_prompt_hint": "fully dressed, no skin exposure, sunny gentle smile only, strongly theme-relevant, no suggestive expressions or body language",
+      "replace_style": "breakout",
+      "extras": {}
+    },
+    {
+      "id": "8",
+      "label": "8级 — 每页外放（现状）",
+      "allow_corner": true,
+      "allow_replace": false,
+      "max_personages": -1,
+      "prefer_replace": false,
+      "corner_scale_mul": 1.0,
+      "corner_overflow_frac": null,
+      "model_prompt_hint": "modest theme-appropriate outfit, sunny smile, no suggestive expressions or body language, keep the figure small and not dominating the frame",
+      "replace_style": "in_frame",
+      "extras": {}
+    }
+  ]
+}

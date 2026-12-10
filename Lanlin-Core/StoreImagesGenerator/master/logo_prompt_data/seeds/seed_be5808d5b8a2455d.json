@@ -1,0 +1,20 @@
+{
+  "id": "seed_be5808d5b8a2455d",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo for Banana Vibes, featuring a stylized, anthropomorphic cartoon banana. The banana is bright yellow with thick black outlines, sporting a wide, open-mouthed smile and wearing large, white-framed sunglasses with rainbow-gradient lenses. Its hands are making peace signs. A white speech bubble with three black dots floats near its head. The background is a vibrant radial gradient from bright pink to deep purple, with subtle radiating lines and small sparkles. The overall style is flat vector, exuding a playful, energetic, and cheerful vibe. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 17
+  },
+  "created_at": "2026-09-10T11:43:48.280110+00:00",
+  "updated_at": "2026-09-10T11:43:48.280110+00:00"
+}

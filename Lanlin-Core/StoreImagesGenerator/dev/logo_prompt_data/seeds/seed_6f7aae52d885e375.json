@@ -1,0 +1,20 @@
+{
+  "id": "seed_6f7aae52d885e375",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character. She has long, flowing dark hair with warm highlights, large expressive eyes, and a playful winking smile. She wears hoop earrings. Her right arm is extended forward as if taking a selfie. The character is framed within a radiant golden-orange circular glow, with subtle sparkling light effects around her. The background is a vibrant fuchsia pink, creating a lively and energetic mood. The overall style should be a gradient glow illustration, emphasizing warmth and vibrancy. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 54
+  },
+  "created_at": "2026-09-10T11:43:47.535164+00:00",
+  "updated_at": "2026-09-10T11:43:47.535164+00:00"
+}

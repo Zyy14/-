@@ -1,0 +1,20 @@
+{
+  "id": "seed_2b29bd7bd3c5a130",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo for a bakery, featuring a cute, anthropomorphic croissant character. The croissant is golden yellow with a soft, warm glow, wearing a pristine white chef's hat with a subtle purple stripe. It has large, expressive dark brown eyes, rosy pink cheeks, and a wide, happy smile. The background is a vibrant vertical gradient, transitioning from a bright fuchsia pink at the top to a warm orange at the bottom, with a subtle halftone dot pattern. Small, playful elements like white and teal spheres and yellow stars are scattered around the croissant. The overall style is soft 3D, cheerful, and inviting. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 0
+  },
+  "created_at": "2026-09-10T11:43:49.028371+00:00",
+  "updated_at": "2026-09-10T11:43:49.028371+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "gradient_pill",
+  "label": "渐变立体胶囊",
+  "italic_shear": 0.18,
+  "main_size_frac": 0.13,
+  "main_stroke_frac": 0.0,
+  "main_fill_gradient": [[255, 255, 255], [255, 255, 255]],
+  "main_pill": {
+    "fill_gradient": [[150, 102, 240], [92, 50, 178]],
+    "bevel_highlight_rgba": [230, 214, 255, 220],
+    "pad_x_frac": 0.42,
+    "pad_y_frac": 0.5,
+    "shadow_blur": 16,
+    "shadow_alpha": 90
+  },
+  "enabled": false
+}

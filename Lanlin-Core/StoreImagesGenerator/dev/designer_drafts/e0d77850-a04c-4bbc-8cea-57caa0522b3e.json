@@ -1,0 +1,285 @@
+{
+  "id": "e0d77850-a04c-4bbc-8cea-57caa0522b3e",
+  "name": "测试",
+  "version": 46,
+  "created_at": "2026-09-22T10:56:36.811472+00:00",
+  "updated_at": "2026-11-04T08:52:26.727054+00:00",
+  "updated_by": "",
+  "status": "analyzed",
+  "split_points": [
+    0,
+    400,
+    795,
+    1191,
+    1584
+  ],
+  "analysis_config": "default",
+  "pages": [
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#36A8E8",
+            "#0B6FB3",
+            "#BDEBFF",
+            "#FFFFFF",
+            "#FFE24A",
+            "#1F5FD6",
+            "#FF5CA8"
+          ],
+          "decorations": [
+            "glossy 3D abstract props",
+            "small flat sticker-like symbols",
+            "rounded capsule text panels",
+            "comic-style speech badge",
+            "soft drop shadows",
+            "high-saturation plastic-like highlights",
+            "layered foreground cutouts"
+          ],
+          "layout_structure": "Vertical 1290×2796 poster with a bright glossy blue framed environment. A large central rectangular visual window dominates the middle, containing a human model. Top area contains a rounded capsule title banner. Bottom area is packed with oversized 3D decorative props overlapping the central window, creating a playful layered composition.",
+          "mood": [
+            "playful",
+            "bright",
+            "youthful",
+            "energetic",
+            "cartoonish"
+          ],
+          "person_present": true,
+          "person_role": "Main emotional focal point inside the central visual window, positioned to create direct engagement and depth; the figure overlaps with foreground props to connect the middle and lower layers.",
+          "person_style": "Lifestyle model styling, friendly expression, polished commercial portrait look, vibrant casual color styling.",
+          "phone_position": "No phone or app screenshot is present; the main visual area is a framed portrait/image panel occupying roughly 65% of the poster height and about 78% of the width.",
+          "title_position": "Top center, inside the upper 10–14% of the canvas, placed within a translucent rounded capsule banner.",
+          "title_style": "Bold playful display lettering with white fill, thick blue outline, slight purple shadow, comic sticker effect, centered within a glossy rounded capsule.",
+          "visual_hierarchy": "Foreground: large glossy 3D abstract props and layered cutout shapes clustered across the bottom 25%, partially covering the central panel. Midground: central framed image window with the person occupying most of the visible area. Background: saturated blue recessed frame structure with side depth, soft highlights, and small sticker-like accents around the edges."
+        },
+        "bg_prompt": "Create a vertical 1290×2796 background only, with no people, no devices, no text, and no foreground product elements. Design a glossy playful blue recessed frame environment: a large central empty rectangular opening area with beveled edges, bright cyan-blue side panels, soft inner shadows, and a subtle perspective depth effect. Use a smooth gradient from #36A8E8 and #55C3F4 in the center to #0B6FB3 and #075C9A near the edges. Add soft plastic-like highlights, faint reflective streaks, rounded bevels, and a clean bottom platform in pale #BDEBFF. Include a few tiny generic sticker-like accent shapes near the side margins in #FFE24A and #FF5CA8, kept sparse and non-specific. Mood: playful, glossy, bright, energetic, cartoon-commercial style.",
+        "initial_prompt": "Vertical 1290×2796 App Store promotional layout. Background: a glossy saturated blue recessed frame structure with beveled side panels, soft inner shadows, and a central empty visual window; use a smooth cyan-to-deep-blue gradient, plastic-like highlights, and subtle depth. Top 10–14%: reserve a centered rounded capsule banner for the title overlay, translucent light-blue fill, white rim highlight, soft shadow; title will be composited later in a bold playful outlined style. Main visual area: place one large central rectangular image panel occupying about 78% width and 65% height, aligned center, framed by the blue structure; the panel should feel like a polished commercial image window. Person layer: one lifestyle model inside the central panel, upper body visible, centered, occupying about 55–65% of total canvas height, friendly direct-facing pose, clean studio-commercial lighting; allow slight overlap with foreground decorative elements. Foreground bottom 25%: cluster 5–7 oversized glossy 3D abstract decorative props and rounded cutout shapes, distributed asymmetrically from left to right, partially overlapping the central panel for depth; use high-saturation colors, soft shadows, and plastic highlights. Side edges: add a few small generic sticker-like decorative symbols, sparse and playful, without depicting specific recognizable objects. Visual hierarchy should read as: clear top title zone, dominant center model/image panel, energetic bottom 3D decoration cluster, all in a bright playful cartoon-commercial style. Overall mood keywords: playful, bright, youthful, energetic, glossy."
+      },
+      "config": {
+        "bg_prompt": "Create a vertical 1290×2796 background only, with no people, no devices, no text, and no foreground product elements. Design a glossy playful blue recessed frame environment: a large central empty rectangular opening area with beveled edges, bright cyan-blue side panels, soft inner shadows, and a subtle perspective depth effect. Use a smooth gradient from #36A8E8 and #55C3F4 in the center to #0B6FB3 and #075C9A near the edges. Add soft plastic-like highlights, faint reflective streaks, rounded bevels, and a clean bottom platform in pale #BDEBFF. Include a few tiny generic sticker-like accent shapes near the side margins in #FFE24A and #FF5CA8, kept sparse and non-specific. Mood: playful, glossy, bright, energetic, cartoon-commercial style.",
+        "has_model": true,
+        "has_screenshot": false,
+        "model_gender": "female",
+        "prompt": "Vertical 1290×2796 App Store promotional layout. Background: a glossy saturated blue recessed frame structure with beveled side panels, soft inner shadows, and a central empty visual window; use a smooth cyan-to-deep-blue gradient, plastic-like highlights, and subtle depth. Top 10–14%: reserve a centered rounded capsule banner for the title overlay, translucent light-blue fill, white rim highlight, soft shadow; title will be composited later in a bold playful outlined style. Main visual area: place one large central rectangular image panel occupying about 78% width and 65% height, aligned center, framed by the blue structure; the panel should feel like a polished commercial image window. Person layer: one lifestyle model inside the central panel, upper body visible, centered, occupying about 55–65% of total canvas height, friendly direct-facing pose, clean studio-commercial lighting; allow slight overlap with foreground decorative elements. Foreground bottom 25%: cluster 5–7 oversized glossy 3D abstract decorative props and rounded cutout shapes, distributed asymmetrically from left to right, partially overlapping the central panel for depth; use high-saturation colors, soft shadows, and plastic highlights. Side edges: add a few small generic sticker-like decorative symbols, sparse and playful, without depicting specific recognizable objects. Visual hierarchy should read as: clear top title zone, dominant center model/image panel, energetic bottom 3D decoration cluster, all in a bright playful cartoon-commercial style. Overall mood keywords: playful, bright, youthful, energetic, glossy.",
+        "screenshot": "",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/e0d77850-a04c-4bbc-8cea-57caa0522b3e/generated_0.png",
+      "generated_image": "generated_0.png",
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 0,
+      "intermediate_url": null,
+      "ref_image": "ref_p0.png",
+      "ref_url": "/api/designer/assets/e0d77850-a04c-4bbc-8cea-57caa0522b3e/ref_p0.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: She wears a cozy pastel pink knit sweater and beige pleated trousers while standing playfully and holding a small ribbon-wrapped gift box.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nVertical 1290×2796 background only, with no people, no devices, no text, and no foreground UI elements. Design a warm, celebratory gift-box-inspired recessed frame environment: a large central empty vertical rectangular opening area with soft, rounded beveled edges, framed by festive side panels in warm coral-peach, soft blush rose, and rich festive berry pink gradients (#FF7E82 to #FFAF9E blending into deeper accents near outer edges). Gentle ambient inner shadows and soft perspective depth make the central cavity feel like an open, premium keepsake presentation box. Add soft satin-like highlights, fine golden foil flecks, and delicate festive gift ribbons framing the corners, with a clean bottom platform in soft cream velvet (#FFF8F0). Float sparse, cute 3D-styled celebratory accents near the side margins including tiny wrapped present boxes with satin bows, small golden star tags, a heart-shaped gift tag, and a miniature calendar reminder marker. Mood: heartwarming, thoughtful, celebratory, elegant, and joyful.\n\n\n## Title copy for MY app\nEyebrow: THOUGHTFUL GIFT PLANNING\nHeadline:\nKEEP EVERY\nGIFT MOMENT\nCLOSE\n\n\n## CRITICAL rules\n\n- Create original visual elements that represent MY app's theme and features.\n- Do NOT insert a phone frame — the reference style is illustration-driven.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n",
+      "elapsed_sec": 93.1
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#16A7E8",
+            "#0B7FD0",
+            "#7EDCFF",
+            "#FFFFFF",
+            "#5A45E8",
+            "#9B63FF",
+            "#1B2F6F"
+          ],
+          "decorations": [
+            "hand-drawn sticker-style text placeholders",
+            "white outline doodle arrows",
+            "soft glowing rounded rectangle panel",
+            "glossy gradient call-to-action bar",
+            "subtle water-like light caustic texture",
+            "small geometric accent shapes"
+          ],
+          "layout_structure": "Tall portrait App Store composition with a large device frame on the left foreground, a lifestyle model on the right/midground, bright textured background filling the full canvas, sticker-style headline areas at top-right and lower-left, and a large rounded call-to-action panel at the bottom.",
+          "mood": [
+            "bright",
+            "playful",
+            "energetic",
+            "fresh",
+            "promotional"
+          ],
+          "person_present": true,
+          "person_role": "The model acts as an emotional focal point and scale reference, positioned behind and beside the device while visually presenting it toward the viewer.",
+          "person_style": "Lifestyle / sporty commercial model, friendly expression, clean high-key lighting, polished advertising retouching.",
+          "phone_position": "Device frame is placed in the upper-left to center-left area, occupying about 43–48% of the canvas height and about 45% of the canvas width, slightly tilted counterclockwise, overlapping the model's extended hand in the foreground.",
+          "title_position": "Primary title placeholder in the top-right 15–20% area; secondary title placeholder in the lower-left middle area; bottom headline/CTA placeholder inside a rounded panel in the bottom 15–18% of the frame.",
+          "title_style": "Bold playful sticker lettering with white fill, saturated purple-blue shadow/outline, slightly irregular hand-drawn shape, angled placement, high contrast against the background.",
+          "visual_hierarchy": "Foreground: large tilted device frame and extended hand overlap for depth. Midground: smiling model figure on the right occupying the main vertical mass. Background: full-frame bright blue reflective texture with subtle grid/caustic patterns. Overlay layer: sticker-style text placeholders, doodle arrows, and bottom rounded CTA panel."
+        },
+        "bg_prompt": "Create a vertical 1290x2796 background only, with a bright refreshing blue environment made of a smooth reflective surface and soft caustic light patterns. Use a luminous gradient from #7EDCFF in the center to #16A7E8 and #0B7FD0 toward the edges, with subtle tile-like grid lines blurred into the surface. Add gentle white sparkle highlights, underwater-like light refractions, and soft depth blur. Keep the center-left and right-middle areas visually clean for future foreground compositing. No people, no devices, no text, no logos, no objects.",
+        "initial_prompt": "Vertical 1290x2796 App Store promotional layout template. Background: full-canvas bright blue reflective texture with smooth radial gradient from #7EDCFF near the center to #16A7E8 and #0B7FD0 toward the edges, subtle grid-like surface detail, soft caustic light patterns, small glow particles, high-key commercial lighting.\n\nMain visual area: place a realistic smartphone device frame in the upper-left to center-left region, occupying 43–48% of the canvas height and around 45% of the canvas width. The device should have a slight 5–8° counterclockwise tilt, glossy glass reflections, clean black bezel, and a soft drop shadow. The screen area is reserved for a generic app UI screenshot supplied later; do not define the screen content.\n\nPerson layer: position a smiling lifestyle model on the right side, occupying roughly 50–60% of the canvas height and 45–55% of the canvas width. Crop from upper body to lower body depending on fit, with the figure extending from the mid-upper area toward the bottom edge. The model should slightly overlap behind the device, with one arm/hand reaching toward the foreground to create depth. Use polished advertising retouching, bright rim light, and natural skin tones. Keep styling generic sporty/lifestyle, without theme-specific props.\n\nTitle reserve areas: keep the top-right 15–20% of the frame clear for a large sticker-style title overlay. Reserve a secondary text area around the lower-left middle region, about 18–25% of canvas width, angled slightly. Reserve the bottom 15–18% for a large rounded call-to-action panel centered horizontally.\n\nDecoration layer: add 2–3 white hand-drawn doodle arrows pointing toward the main visual areas, placed near the top-right title, lower-left text area, and bottom panel. Add 3–5 small abstract geometric accents with glossy or soft-shadow treatment, distributed asymmetrically near the edges. Avoid any recognizable objects or theme-specific icons.\n\nBottom panel: create a wide rounded rectangle CTA container across the bottom center, occupying about 78–85% of the canvas width and 9–12% of the canvas height. Use a translucent white border, soft glow, and an inner purple-to-blue gradient fill from #9B63FF to #5A45E8. Leave the center of this panel clear for text to be composited later.\n\nOverall style: bright, playful, energetic, fresh, polished commercial App Store artwork with strong depth layering and clean readable empty zones."
+      },
+      "config": {
+        "bg_prompt": "Create a vertical 1290x2796 background only, with a bright refreshing blue environment made of a smooth reflective surface and soft caustic light patterns. Use a luminous gradient from #7EDCFF in the center to #16A7E8 and #0B7FD0 toward the edges, with subtle tile-like grid lines blurred into the surface. Add gentle white sparkle highlights, underwater-like light refractions, and soft depth blur. Keep the center-left and right-middle areas visually clean for future foreground compositing. No people, no devices, no text, no logos, no objects.",
+        "has_model": true,
+        "has_screenshot": true,
+        "model_gender": "female",
+        "prompt": "Vertical 1290x2796 App Store promotional layout template. Background: full-canvas bright blue reflective texture with smooth radial gradient from #7EDCFF near the center to #16A7E8 and #0B7FD0 toward the edges, subtle grid-like surface detail, soft caustic light patterns, small glow particles, high-key commercial lighting.\n\nMain visual area: place a realistic smartphone device frame in the upper-left to center-left region, occupying 43–48% of the canvas height and around 45% of the canvas width. The device should have a slight 5–8° counterclockwise tilt, glossy glass reflections, clean black bezel, and a soft drop shadow. The screen area is reserved for a generic app UI screenshot supplied later; do not define the screen content.\n\nPerson layer: position a smiling lifestyle model on the right side, occupying roughly 50–60% of the canvas height and 45–55% of the canvas width. Crop from upper body to lower body depending on fit, with the figure extending from the mid-upper area toward the bottom edge. The model should slightly overlap behind the device, with one arm/hand reaching toward the foreground to create depth. Use polished advertising retouching, bright rim light, and natural skin tones. Keep styling generic sporty/lifestyle, without theme-specific props.\n\nTitle reserve areas: keep the top-right 15–20% of the frame clear for a large sticker-style title overlay. Reserve a secondary text area around the lower-left middle region, about 18–25% of canvas width, angled slightly. Reserve the bottom 15–18% for a large rounded call-to-action panel centered horizontally.\n\nDecoration layer: add 2–3 white hand-drawn doodle arrows pointing toward the main visual areas, placed near the top-right title, lower-left text area, and bottom panel. Add 3–5 small abstract geometric accents with glossy or soft-shadow treatment, distributed asymmetrically near the edges. Avoid any recognizable objects or theme-specific icons.\n\nBottom panel: create a wide rounded rectangle CTA container across the bottom center, occupying about 78–85% of the canvas width and 9–12% of the canvas height. Use a translucent white border, soft glow, and an inner purple-to-blue gradient fill from #9B63FF to #5A45E8. Leave the center of this panel clear for text to be composited later.\n\nOverall style: bright, playful, energetic, fresh, polished commercial App Store artwork with strong depth layering and clean readable empty zones.",
+        "screenshot": "screenshot_p1.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/e0d77850-a04c-4bbc-8cea-57caa0522b3e/generated_1.png",
+      "generated_image": "generated_1.png",
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 1,
+      "intermediate_url": null,
+      "ref_image": "ref_p1.png",
+      "ref_url": "/api/designer/assets/e0d77850-a04c-4bbc-8cea-57caa0522b3e/ref_p1.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: A smiling young woman wearing a cozy cream knit sweater gently ties a satin ribbon onto a beautifully wrapped gift box.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA clean, elegant vertical 1290x2796 background designed for a gift planning app, featuring a soft, dreamy ambient gradient flowing smoothly from a luminous lavender pastel #BBAFD9 in the center toward rich, warm violet tones of #6E5ED3 and deep lilac near the edges. The surface is smooth and satiny, adorned with subtle, celebratory bokeh light orbs, soft shimmering gold dust particles, and delicate floating ribbon curls. Gently scattered across the peripheral depth-of-field are subtle, semi-translucent 3D decorative motifs celebrating thoughtful moments: miniature wrapped gift boxes with silky bows, soft heart shapes, calendar anniversary stars, and delicate gift tag silhouettes, softly blurred to create an inviting sense of depth and warmth. Keep the center-left and right-middle areas visually spacious and clean with gentle ambient lighting for foreground UI composition. No people, no mobile devices, no text, no logos.\n\n\n## Title copy for MY app\nHeadline:\nREADY TO\nGIFT?\nHeadline:\nSTART YOUR\nGIFTING\nJOURNEY\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#08AEEA",
+            "#00C6FF",
+            "#BFF4FF",
+            "#FFFFFF",
+            "#2458C9",
+            "#6A45D8",
+            "#FFB44D"
+          ],
+          "decorations": [
+            "glossy reflective surface texture",
+            "soft 3D abstract rounded props",
+            "subtle sparkle highlights",
+            "hand-drawn arrow accent",
+            "perspective depth blur",
+            "device drop shadow"
+          ],
+          "layout_structure": "Vertical app store screenshot layout with a large tilted smartphone mockup dominating the lower center, a clear title area at the top, and a bright immersive 3D-rendered background filling the full canvas.",
+          "mood": [
+            "fresh",
+            "playful",
+            "bright",
+            "energetic",
+            "modern"
+          ],
+          "person_present": false,
+          "person_role": "none",
+          "person_style": "none",
+          "phone_position": "The device frame is placed from the mid-lower area to the bottom edge, centered slightly to the right, occupying about 70–75% of the canvas height and 72–78% of the canvas width, tilted slightly counterclockwise with rounded corners and a soft shadow.",
+          "title_position": "Top 12–18% of the canvas, centered horizontally, positioned above the device with clear separation from the main mockup.",
+          "title_style": "Large uppercase handwritten display lettering, white fill with bold blue outline, slight shadow/offset for contrast, playful dynamic rhythm.",
+          "visual_hierarchy": "Foreground: large angled device frame with app UI screenshot placeholder. Midground: small hand-drawn accent near the title pointing toward the device. Background: bright glossy blue 3D environment with reflective texture, abstract rounded decorative elements, and subtle perspective depth."
+        },
+        "bg_prompt": "Create a vertical 1290×2796 background only, with no phone, no people, no text, and no foreground UI. Use a bright glossy blue environment with a reflective liquid-like surface texture, subtle grid-like edge geometry in perspective, and soft highlights. Color palette: vivid cyan #08AEEA and aqua #00C6FF in the central area, deeper blue #0478C8 toward the edges, pale sky blue #BFF4FF for highlights, and small warm accent shapes in #FFB44D plus soft green #8BD86B. Add several abstract rounded 3D decorative forms partially cropped near the edges, softly blurred by depth of field. Lighting should feel sunny, fresh, playful, and modern, with sparkling specular reflections and a clean App Store promotional aesthetic.",
+        "initial_prompt": "Vertical 1290×2796 App Store promotional layout. Background: full-canvas bright glossy 3D environment, using a cyan-to-deep-blue perspective gradient with reflective surface texture, subtle grid-like geometry, soft specular highlights, and mild depth blur. Top 15%: reserved title overlay area, keep visually clear; place large playful headline text later, centered, with high-contrast outlined display styling. Main visual area: a single rounded smartphone device frame placed in the lower center, slightly shifted right, occupying roughly 70–75% of frame height and 72–78% of frame width; rotate the device about 6–8° counterclockwise, with soft drop shadow and subtle rim light for depth. Inside the device: use a generic app UI screenshot placeholder only, no specific content requirements. Decorative layer: scatter 4–6 abstract glossy 3D rounded shapes around the background edges, partially cropped and varied in scale; keep them behind the phone. Add one small hand-drawn curved arrow or doodle accent between the title area and the device, rendered in white with a blue shadow, pointing generally toward the main device. Maintain a fresh, playful, bright, energetic, modern mood with clean spacing and strong foreground-background separation."
+      },
+      "config": {
+        "bg_prompt": "Create a vertical 1290×2796 background only, with no phone, no people, no text, and no foreground UI. Use a bright glossy blue environment with a reflective liquid-like surface texture, subtle grid-like edge geometry in perspective, and soft highlights. Color palette: vivid cyan #08AEEA and aqua #00C6FF in the central area, deeper blue #0478C8 toward the edges, pale sky blue #BFF4FF for highlights, and small warm accent shapes in #FFB44D plus soft green #8BD86B. Add several abstract rounded 3D decorative forms partially cropped near the edges, softly blurred by depth of field. Lighting should feel sunny, fresh, playful, and modern, with sparkling specular reflections and a clean App Store promotional aesthetic.",
+        "has_model": false,
+        "has_screenshot": true,
+        "model_gender": "female",
+        "prompt": "Vertical 1290×2796 App Store promotional layout. Background: full-canvas bright glossy 3D environment, using a cyan-to-deep-blue perspective gradient with reflective surface texture, subtle grid-like geometry, soft specular highlights, and mild depth blur. Top 15%: reserved title overlay area, keep visually clear; place large playful headline text later, centered, with high-contrast outlined display styling. Main visual area: a single rounded smartphone device frame placed in the lower center, slightly shifted right, occupying roughly 70–75% of frame height and 72–78% of frame width; rotate the device about 6–8° counterclockwise, with soft drop shadow and subtle rim light for depth. Inside the device: use a generic app UI screenshot placeholder only, no specific content requirements. Decorative layer: scatter 4–6 abstract glossy 3D rounded shapes around the background edges, partially cropped and varied in scale; keep them behind the phone. Add one small hand-drawn curved arrow or doodle accent between the title area and the device, rendered in white with a blue shadow, pointing generally toward the main device. Maintain a fresh, playful, bright, energetic, modern mood with clean spacing and strong foreground-background separation.",
+        "screenshot": "screenshot_p2.png",
+        "slogan": "",
+        "slogan_mode": "manual",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "ai_mimic_reference",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/e0d77850-a04c-4bbc-8cea-57caa0522b3e/generated_2.png",
+      "generated_image": "generated_2.png",
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 2,
+      "intermediate_url": null,
+      "ref_image": "ref_p2.png",
+      "ref_url": "/api/designer/assets/e0d77850-a04c-4bbc-8cea-57caa0522b3e/ref_p2.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n\n## Targeted edits to make\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA vertical 1290×2796 background for an App Store screenshot featuring a warm, dreamy gift-planning aesthetic with no phone, no people, and no UI text. The background consists of a smooth, soft-matte pastel gradient transitioning from a gentle lavender-lilac (#BBAFD9) in the center to a rich, refined royal purple (#6E5ED3) at the edges, accented with soft cream and warm blush-rose highlights. Flowing across the composition are elegant, gently floating 3D decorative keepsake elements partially cropped near the perimeter with soft depth of field: a beautifully tied satin ribbon bow, a glossy miniature gift box with gold trim, a delicate heart-shaped pendant, a sparkling celebration star icon, a miniature folded greeting card, and subtle confetti sparkles. The lighting is soft, warm, and magical, creating gentle specular glints on the ribbon edges and festive accents, leaving a clean, uncluttered open central area with a polished, heartwarming App Store promotional mood.\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Do NOT include any text/title — title will be composited later.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#11B8E8",
+            "#01A7D8",
+            "#7DEBFF",
+            "#FFFFFF",
+            "#4B7CFF",
+            "#7467FF",
+            "#0E4E8A"
+          ],
+          "decorations": [
+            "abstract refractive caustic texture",
+            "bright glow streaks",
+            "small sparkle highlights",
+            "soft gradient shadows",
+            "rounded glossy accent shape near bottom edge",
+            "bold outlined title treatment",
+            "pill-shaped call-to-action badge"
+          ],
+          "layout_structure": "Tall portrait store screenshot composition with multiple tilted device mockups cascading diagonally across the upper and middle area; lower area reserved for large promotional title and a rounded badge over a bright abstract background.",
+          "mood": [
+            "energetic",
+            "fresh",
+            "playful",
+            "bright",
+            "mobile-first"
+          ],
+          "person_present": false,
+          "person_role": "none",
+          "person_style": "none",
+          "phone_position": "Five tall smartphone frames are arranged diagonally, partially cropped at the left and right edges. The largest device sits slightly right of center in the upper half, occupying about 45% of frame height. Two secondary devices occupy the upper-left and mid-left areas, while two cropped devices appear along the right edge. Overall device layer covers roughly the top 70% of the canvas.",
+          "title_position": "Lower center, occupying the bottom 22–28% of the frame, placed over the background with clear separation from the device cluster.",
+          "title_style": "Large playful uppercase lettering with thick white fill, deep blue outline, subtle shadow, slightly irregular hand-drawn contour; secondary pill-shaped badge below with glossy gradient fill and outlined text.",
+          "visual_hierarchy": "Foreground contains the large bottom title and small rounded badge. Midground contains overlapping smartphone device frames with UI screenshots, angled for motion and depth. Background contains a bright cyan-blue abstract refractive texture with glow, sparkles, and soft gradient depth. Minor accent shape appears partially cropped near the lower-left edge."
+        },
+        "bg_prompt": "Create a tall 1290×2796 portrait background only, no phones, no people, no text. Use a vivid aqua-to-cyan abstract refractive caustic texture, with #11B8E8 and #01A7D8 as the main field, brighter #7DEBFF highlights, and subtle deeper #0E4E8A shading toward the lower and side edges. Add soft luminous wave-like light streaks, small sparkle glints, gentle bokeh dots, and a clean glossy summer-like atmosphere. Include a partially cropped rounded glossy accent form in the bottom-left corner using #FFFFFF, #FFB45C, and #7A8CFF, softly blurred and integrated into the background. Keep the center and lower-center visually clean enough for future title placement, high-resolution, smooth gradients, premium App Store promotional style.",
+        "initial_prompt": "Design a 1290×2796 vertical App Store promotional layout. Background: full-canvas bright aqua/cyan abstract refractive texture with smooth depth gradients, luminous caustic-like streaks, small sparkle highlights, and subtle bokeh; use a fresh high-saturation palette based on #11B8E8, #01A7D8, #7DEBFF, #FFFFFF, and #0E4E8A. Main visual area: place a cascading cluster of 5 tall smartphone device frames across the top 70% of the canvas. The largest device frame sits slightly right of center in the upper half, occupying about 45% of the total canvas height, rotated around 8–12 degrees clockwise, with a clean white bezel and soft blue drop shadow. Add two secondary device frames on the left side, partially cropped and rotated counterclockwise, each occupying 35–45% of canvas height. Add two additional cropped device frames along the right edge, angled and partially outside the canvas to create depth. Each device frame should display generic app UI screenshots without specifying the UI content. Layering: devices overlap with realistic shadows, glossy highlights, and slight perspective tilt to create a dynamic floating stack. Decoration layer: add small sparkle glints and soft light streaks around the device cluster; include one partially cropped rounded glossy accent shape at the bottom-left edge, rendered as a soft 3D gradient object without recognizable subject detail. Leave the lower 25% as a clear title zone. Title placeholder: bottom center, large bold playful uppercase text area with thick white fill, deep blue outline, and soft shadow; below it, a centered rounded pill badge placeholder with a purple-blue glossy gradient and white outlined label area. No standalone human model; no brand-specific or category-specific objects. Overall mood: energetic, fresh, playful, bright, mobile-first."
+      },
+      "config": {
+        "bg_prompt": "Create a tall 1290×2796 portrait background only, no phones, no people, no text. Use a vivid aqua-to-cyan abstract refractive caustic texture, with #11B8E8 and #01A7D8 as the main field, brighter #7DEBFF highlights, and subtle deeper #0E4E8A shading toward the lower and side edges. Add soft luminous wave-like light streaks, small sparkle glints, gentle bokeh dots, and a clean glossy summer-like atmosphere. Include a partially cropped rounded glossy accent form in the bottom-left corner using #FFFFFF, #FFB45C, and #7A8CFF, softly blurred and integrated into the background. Keep the center and lower-center visually clean enough for future title placement, high-resolution, smooth gradients, premium App Store promotional style.",
+        "decorate_mode": "overlay",
+        "frame_style_id": "auto",
+        "has_model": false,
+        "has_screenshot": true,
+        "model_gender": "female",
+        "prompt": "Design a 1290×2796 vertical App Store promotional layout. Background: full-canvas bright aqua/cyan abstract refractive texture with smooth depth gradients, luminous caustic-like streaks, small sparkle highlights, and subtle bokeh; use a fresh high-saturation palette based on #11B8E8, #01A7D8, #7DEBFF, #FFFFFF, and #0E4E8A. Main visual area: place a cascading cluster of 5 tall smartphone device frames across the top 70% of the canvas. The largest device frame sits slightly right of center in the upper half, occupying about 45% of the total canvas height, rotated around 8–12 degrees clockwise, with a clean white bezel and soft blue drop shadow. Add two secondary device frames on the left side, partially cropped and rotated counterclockwise, each occupying 35–45% of canvas height. Add two additional cropped device frames along the right edge, angled and partially outside the canvas to create depth. Each device frame should display generic app UI screenshots without specifying the UI content. Layering: devices overlap with realistic shadows, glossy highlights, and slight perspective tilt to create a dynamic floating stack. Decoration layer: add small sparkle glints and soft light streaks around the device cluster; include one partially cropped rounded glossy accent shape at the bottom-left edge, rendered as a soft 3D gradient object without recognizable subject detail. Leave the lower 25% as a clear title zone. Title placeholder: bottom center, large bold playful uppercase text area with thick white fill, deep blue outline, and soft shadow; below it, a centered rounded pill badge placeholder with a purple-blue glossy gradient and white outlined label area. No standalone human model; no brand-specific or category-specific objects. Overall mood: energetic, fresh, playful, bright, mobile-first.",
+        "render_mode": "fan",
+        "screenshot": "screenshot_p3.png",
+        "slogan": "",
+        "slogan_mode": "manual",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/e0d77850-a04c-4bbc-8cea-57caa0522b3e/generated_3.png",
+      "generated_image": "generated_3.png",
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 3,
+      "intermediate_image": "intermediate_3.png",
+      "intermediate_url": "/api/designer/assets/e0d77850-a04c-4bbc-8cea-57caa0522b3e/intermediate_3.png",
+      "ref_image": "ref_p3.png",
+      "ref_url": "/api/designer/assets/e0d77850-a04c-4bbc-8cea-57caa0522b3e/ref_p3.png",
+      "sent_prompt": "Create a decoration layer for an App Store screenshot (1290×2796).\nImage 1 is the page so far, with the device already in place. Use it only to see where the device sits and which areas are empty.\nImage 2 shows how dense and graphic the decorations should be. Do not copy its specific objects, and do not copy the phone in either image.\nThe output background must be a flat pure green (RGB 0,255,0), with no gradient, texture, scenery, or shadow on the green.\nDo not draw a phone, smartphone, device frame, bezel, screen, or app UI.\nDo not draw a poster, a full scene, or any text.\nOnly small decorative stickers that come from this product theme: 一、产品概述\n═══════════════════════════════════\n1. 产品名称与概念\n产品名称：Giftee\nGiftee 是一款围绕人与重要时刻打造的礼物规划应用。它将送礼对象、纪念日、灵感、准备事项与温暖回忆集中在一起，帮助用户从容完成每一次送礼，让心意不被遗忘，也让送礼过程成为值得珍藏的生活记录。\n2. 目标用户\n3. 核心价值\nGiftee 不只是记录送礼清单，而是把人物关系、重要场合、礼物灵感、送礼安排和温暖回忆连接成一套清晰体验。用户可以及时记下想法、提前准备、比较不同选择，并在送出后留下纪念，使每份礼物都更有条理、更贴合对方，也更有情感意义。\n二、App Store 商店信息（英文）\n═══════════════════════════════════\nApp Name\nGiftee\nSubtitle\nThoughtful Gift Planning\nDescription\nGiftee keeps important people, occasions, and gift ideas together on your iPhone. Plan thoughtful surprises, compare choices, and preserve memories after each gift is given.\nKeywords\ngift planner,birthday,anniversary,reminder,ideas,recipient,occasion,notes,keepsake.\nPlace the stickers in the empty areas around the device shown in image 1. Keep green visible around each sticker. Do not use green inside the stickers.\nDo not add a person. If a reference contains a person, ignore that person.\nThis page's layout:\nDesign a 1290×2796 vertical App Store promotional layout. Background: full-canvas bright aqua/cyan abstract refractive texture with smooth depth gradients, luminous caustic-like streaks, small sparkle highlights, and subtle bokeh; use a fresh high-saturation palette based on #11B8E8, #01A7D8, #7DEBFF, #FFFFFF, and #0E4E8A. Main visual area: place a cascading cluster of 5 tall smartphone device frames across the top 70% of the canvas. The largest device frame sits slightly right of center in the upper half, occupying about 45% of the total canvas height, rotated around 8–12 degrees clockwise, with a clean white bezel and soft blue drop shadow. Add two secondary device frames on the left side, partially cropped and rotated counterclockwise, each occupying 35–45% of canvas height. Add two additional cropped device frames along the right edge, angled and partially outside the canvas to create depth. Each device frame should display generic app UI screenshots without specifying the UI content. Layering: devices overlap with realistic shadows, glossy highlights, and slight perspective tilt to create a dynamic floating stack. Decoration layer: add small sparkle glints and soft light streaks around the device cluster; include one partially cropped rounded glossy accent shape at the bottom-left edge, rendered as a soft 3D gradient object without recognizable subject detail. Leave the lower 25% as a clear title zone. Title placeholder: bottom center, large bold playful uppercase text area with thick white fill, deep blue outline, and soft shadow; below it, a centered rounded pill badge placeholder with a purple-blue glossy gradient and white outlined label area. No standalone human model; no brand-specific or category-specific objects. Overall mood: energetic, fresh, playful, bright, mobile-first.\nEverything except the decorations is pure green RGB 0,255,0."
+    }
+  ],
+  "published_as": null,
+  "product_doc": "一、产品概述\n═══════════════════════════════════\n1. 产品名称与概念\n产品名称：Giftee\nGiftee 是一款围绕人与重要时刻打造的礼物规划应用。它将送礼对象、纪念日、灵感、准备事项与温暖回忆集中在一起，帮助用户从容完成每一次送礼，让心意不被遗忘，也让送礼过程成为值得珍藏的生活记录。\n2. 目标用户\n3. 核心价值\nGiftee 不只是记录送礼清单，而是把人物关系、重要场合、礼物灵感、送礼安排和温暖回忆连接成一套清晰体验。用户可以及时记下想法、提前准备、比较不同选择，并在送出后留下纪念，使每份礼物都更有条理、更贴合对方，也更有情感意义。\n二、App Store 商店信息（英文）\n═══════════════════════════════════\nApp Name\nGiftee\nSubtitle\nThoughtful Gift Planning\nDescription\nGiftee keeps important people, occasions, and gift ideas together on your iPhone. Plan thoughtful surprises, compare choices, and preserve memories after each gift is given.\nKeywords\ngift planner,birthday,anniversary,reminder,ideas,recipient,occasion,notes,keepsake",
+  "product_doc_url": "https://uag96dwdynp.feishu.cn/docx/THnZdVKSGoQqNnxCx9Vc8Dugnth?from=from_copylink",
+  "original_image": "image_20805.png"
+}

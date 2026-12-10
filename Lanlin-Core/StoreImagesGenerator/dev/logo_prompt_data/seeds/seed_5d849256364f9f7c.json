@@ -1,0 +1,20 @@
+{
+  "id": "seed_5d849256364f9f7c",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a cheerful, light blue, blob-like character with a white face, pink cheeks, and a wide, open-mouthed smile. The character has small, rounded ears/antennae and wears yellow gloves, waving enthusiastically with its right hand, which has a subtle glow. The background is a vibrant gradient transitioning from bright pink to warm orange, filled with scattered glowing white and yellow dots and subtle light rays. The overall style is soft 3D, cartoonish, and friendly, with smooth, rounded edges and a glossy finish. The composition should be dynamic and engaging, conveying joy and approachability. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 13
+  },
+  "created_at": "2026-09-10T11:43:49.033133+00:00",
+  "updated_at": "2026-09-10T11:43:49.033133+00:00"
+}

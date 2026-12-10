@@ -1,0 +1,261 @@
+{
+  "id": "Template 16",
+  "label": "模版16：（ 大图手机渐变粉）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 5,
+  "source_draft": "c8be5799-544d-452c-bcca-5f652bc2e97b",
+  "preview_images": [
+    {
+      "path": "references/Template 16/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 16/evidence/page_2.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 16/evidence/page_3.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 16/evidence/page_4.png",
+      "label": "效果图 4"
+    },
+    {
+      "path": "references/Template 16/evidence/page_5.png",
+      "label": "效果图 5"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Use the reference image as the modification source, not as a starting point for a new composition. Add or replace only the foreground layers while leaving the background unspecified. Keep the main smartphone center-left in the lower foreground at the same dimensions, slight angle, and hand-held placement, and keep the partially visible secondary phone cropped at the far right in the same position, size, and angle. Preserve the main screen's functional zoning: compact top header, one horizontal card area below it, a large two-column content-card grid, and a bottom navigation strip; replace the screen contents with the user's screenshots without describing or copying the reference UI. Keep the title block in the same upper position, scale, spacing, and alignment: one large uppercase line followed by one smaller handwritten-style line, but replace the original lettering with the new copy “STYLE LAB” and “your look, your way.” Keep the visible person and hands in the same regions, crop, and approximate proportions, but change the outfit, accessories, and action details to a modern cobalt-blue utility jacket, bright coral top, teal wearable accessory, and a confident friendly gesture. Keep the left sparkle, right circular badge, and curved underline in the same positions, relative sizes, and relationships, but redraw them as a cyan four-point light mark, a coral-and-teal circular brand mascot badge, and a vivid coral brushstroke. Change the foreground brand palette to cobalt blue, coral, cyan, and teal. Do not describe or alter the background in this pass, and do not add any absent objects or a new layout.",
+      "decor_prompt": "Create a pure chroma-key green background only, with the foreground person and decorations isolated for compositing. Keep the visible person in the same right-side and lower-left regions, with the same crop and approximate scale; keep the person interacting with the foreground phone in the same way, but change the clothing to a modern cobalt-blue utility jacket over a bright coral top, add a small teal wearable accessory, and give the person a confident, friendly hand gesture that remains within the original crop. Do not draw the phone, its screen, or any title text. Preserve the decoration positions and relationships: replace the small four-point sparkle to the left of the subtitle with a cyan four-point light mark, replace the small circular badge to the right with a coral-and-teal circular brand mascot badge, and replace the curved underline beneath the subtitle with a vivid coral brushstroke. Keep each decoration at the same approximate size and location; do not add any other decorations. Use pure flat green everywhere outside the person and these isolated decorations.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "## TWO-SCREENSHOT INDEPENDENT COMPOSITION & REDESIGN\n\nYou are redesigning a set of App Store screenshots based on the supplied reference image and the current Product document.\n\nThe reference contains two separate App Store screenshot templates, P1 and P2, displayed side by side. They are two independent vertical pages, not one continuous composition.\n\n### 1. INDEPENDENT PAGE RECOGNITION\n\nIdentify P1 and P2 as two separate screenshot compositions before redesigning.\n\nAnalyze each page independently and generate its own composition-specific visual structure.\n\n- P1 is a smartphone-led composition, featuring a prominent hand-held smartphone as the main visual subject.\n- P2 is a character-led composition, featuring a prominent female model and layered product interface elements.\n\nThese are characteristics of the supplied reference only. Do not transfer elements between the two pages or force them into identical layouts.\n\n### 2. REFERENCE LAYOUT PRESERVATION\n\nUse each reference page as its own layout and composition blueprint.\n\nPreserve the original page proportions, visual hierarchy, main subject placement, relative scale, camera perspective, cropping, foreground-background relationships, and spatial balance.\n\nFor P1, retain its distinctive hand-held smartphone presentation and the original relationship between the phone, hand, headline, and surrounding elements.\n\nFor P2, retain its distinctive character-led composition and the original relationship between the model, product interface elements, headline, and decorations.\n\nDo not merge, rearrange, duplicate, or transfer major composition elements between pages.\n\n### 3. PRODUCT-DRIVEN VISUAL REPLACEMENT\n\nThe current Product document is the sole source of truth for the new product identity.\n\nReplace the original template's theme-specific visual content with elements derived from the current Product document, including:\n\n- Change the background theme, title copy, decorative artwork, and brand color palette. Do not invent a new environment.\n- Brand colors, gradients, materials, and textures.\n- Character clothing, styling, and relevant accessories.\n- Decorative illustrations, objects, and visual details.\n- Product-related imagery and feature presentation.\n- Headline wording and visual expression.\n\nDo not reuse the original reference's outdated theme, objects, props, character styling, illustrations, or product-specific visual concepts.\n\nPreserve the composition, not the old theme.\n\n### 4. AUTHENTIC PRODUCT UI PROTECTION\n\nAny supplied app screenshots are the actual product interface and must remain visually unchanged.\n\nPreserve their original proportions, layout, text, icons, images, controls, spacing, and internal details.\n\nNever redraw, regenerate, stretch, squeeze, crop, warp, rotate, or perspective-distort the actual UI.\n\nFit each supplied screenshot into its corresponding device or interface presentation area while maintaining its original aspect ratio. If necessary, adapt the surrounding device or presentation area rather than altering the screenshot itself.\n\nDo not invent additional phones or interface elements that are not supported by the reference or supplied assets.\n\n### 5. HEADLINE & TYPOGRAPHY REDESIGN\n\nIdentify the headline and subtitle areas independently on each page.\n\nReplace the original wording with copy relevant to the current Product document.\n\nPreserve each page's original headline position, occupied area, line structure, alignment, and visual hierarchy, while allowing the typography itself to be creatively redesigned.\n\nExplore distinctive display fonts, expressive lettering, serif and sans-serif combinations, varied font weights, scale contrast, custom letterforms, and suitable decorative treatments.\n\nMake typography visually distinctive and brand-specific rather than repeatedly using generic bold fonts.\n\nKeep all text accurate, readable, and compositionally balanced.\n\n### 6. CREATIVE FEATURE PRESENTATION\n\nDo not automatically preserve conventional rectangular cards or mechanically recolor the original feature panels.\n\nReinterpret each page's product feature presentation according to the current Product document.\n\nExplore suitable visual forms such as circles, floating panels, overlapping compositions, organic shapes, irregular frames, visual clusters, or other product-relevant arrangements.\n\nChoose the presentation style that best communicates the actual product features.\n\nMaintain the original page's overall visual balance, occupied areas, and content hierarchy, while allowing creative redesign of individual feature presentations.\n\nAvoid repetitive shapes, identical backgrounds, uniform colors, and duplicated visual treatments.\n\n### 7. CONSISTENT BRAND IDENTITY ACROSS P1 AND P2\n\nBoth pages must belong to the same product and share a coherent visual identity.\n\nMaintain consistency in brand colors, typography language, materials, lighting, decorative style, and overall art direction.\n\nHowever, do not make the two pages visually identical.\n\nP1 should retain its original smartphone-led visual character. P2 should retain its original character-led visual character.\n\nCreate visual variety through different compositions, feature presentations, and supporting details while maintaining one recognizable brand system.\n\n### 8. FINAL OUTPUT RULES\n\nGenerate two independent App Store screenshots, not one combined image.\n\nEach output must preserve the original composition identity of its corresponding reference page.\n\nDo not include preview frames, page labels, generation times, status indicators, or interface elements belonging to the screenshot preview tool.\n\nDo not add major visual elements absent from the corresponding reference unless they are necessary and relevant to the current Product document.\n\nThe final result should feel like a professionally redesigned App Store screenshot series: original composition preserved, outdated theme completely replaced, authentic product UI protected, and a fresh, coherent brand identity established.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 16/evidence/page_0.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Using the reference image as the exact composition to modify, add only the foreground layer. There is no phone; do not add one. Keep the upper content area as two adjacent rounded portrait panels in the same positions, dimensions, crop relationships, and left-right arrangement, with no specific interface content described because those image areas will later be replaced by the user's own screenshots or images. Keep the large single-line title area in the same central band, with the same size, alignment, and footprint, but replace the original wording with new travel-journal copy. Keep the main woman in the same large lower-center region and crop, but change her outfit to a coral windbreaker over a warm-ivory top, give her a compact camera, and use a relaxed candid pose. Keep all decorative elements in their existing positions, sizes, and attachment relationships: the upper-left callout overlaps the upper image area, the upper-right callout sits beside it, and the remaining accents frame the lower portrait. Replace their forms with travel-journal motifs in deep teal, coral, warm ivory, and gold. If any small callout highlights the woman or the object in her hands, it must highlight this same woman and her new camera. Do not describe or alter the background.",
+      "decor_prompt": "On a pure chroma-key green background, add only the foreground person and decorative overlay elements in the same locations, sizes, crops, and relationships as the reference. Keep the same woman as the main lower-center portrait, with a similar large lower-body crop, but change her styling to a coral windbreaker over a warm-ivory top, holding a compact camera with both hands in a relaxed travel-journal pose. Preserve the two upper adjacent rounded portrait-card positions as image areas for the same person, restyled consistently, without drawing any interface or phone. Replace the upper-left comic callout with a coral-and-ivory travel-stamp burst, replace the upper-right small callout with a teal luggage-tag motif, and redraw the surrounding stars, ribbon-like accents, small sparkles, and lower framing marks as simplified map pins, route dashes, passport-stamp shapes, and paper-tape accents in deep teal, coral, ivory, and gold. Any callout or highlight that isolates the person or the item in her hands must correspond to this same woman and her compact camera. Do not draw a phone, screen UI, background, or the large title text.",
+      "models": [
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit the current reference image into a 1290×2796 App Store screenshot.\n\n**LAYOUT PRESERVATION**\nUse the reference image strictly as a structural template. Preserve its exact composition, layout, element positions, proportions, cropping and visual hierarchy. Do not add, remove or rearrange layout elements.\n\nChange the background theme, title copy, decorative artwork, and brand color palette. Keep the original page height and vertical proportion.\n\n**SUBJECT REDESIGN**\nGenerate all people, clothing, poses, accessories and supporting imagery according to the current Product document. Preserve facial identity only when model.png is supplied. Do not inherit previous styling.\n\n**TITLE**\nGenerate new product-specific wording. Preserve the reference title's position and hierarchy.\n",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 16/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Use the reference image as the base for a second-pass foreground modification only; do not create a new composition and do not describe or paint the background. Preserve the single upright phone centered in the lower portion at exactly the same position, size, angle, and crop. Inside it, preserve only the functional region structure: a slim top header, a narrow segmented control below it, one horizontal list card, a large staggered two-column image-card area, and a bottom navigation bar; do not retain or describe the reference interface’s specific content because these regions will later be replaced by the user’s screenshot. Keep the upper-center title region at the same size, with two centered lines and the first line smaller than the second, but replace the text with “Discover Styles” and “Made For You.” There is no separate replaceable person outside the phone, so do not add one. Keep a small callout overlapping the phone’s upper-right edge at the same size and location, with its pointer aimed at the same upper phone-interface area, but redesign it as a faceted cyan-and-violet badge reading “FRESH!” with a dark cobalt outline. Retain the two short bottom indicator bars in the same positions and proportions, recolored electric cyan and pale lavender. Replace all foreground brand accents with cobalt, midnight blue, electric cyan, and violet.",
+      "decor_prompt": "Create a pure chroma-green (#00FF00) overlay containing only the decorations that will be composited onto the reference layout. There is no separate replaceable person, so add no person. At the same upper-right position and scale as the reference callout, create a compact faceted cyan-and-violet badge with a dark cobalt outline and the word “FRESH!”; preserve its small pointer and direct that pointer toward the same upper interface area of the existing phone. Near the bottom, retain the two short horizontal indicator bars at the same locations, lengths, and thicknesses, but recolor the left bar electric cyan and the right bar pale lavender. Keep every other pixel pure green. Do not draw the background, phone, screen, title, or any additional objects.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Modify this reference image on a 1290×2796 canvas while preserving the centered vertical phone, its large rounded-rectangle size, straight-on angle, and near full-height placement. Preserve the screen functional layout: a top header area, a secondary tab or selector area beneath it, a two-column grid of repeated content cards occupying the main body, and a bottom navigation area. Replace the actual screen contents with the user's own screenshots; do not describe or retain the reference interface details. Preserve the title area above the phone: two centered lines with the first line smaller and the second line larger, using the same overall size, spacing, and alignment, but replace the original wording. There is no person in the reference, so do not add one. Preserve the decorative relationships and approximate placements: the oval accent remains behind the second title line, the small tilted label remains attached near the upper-left edge of the phone and points inward toward the screen, and the lower horizontal accent remains near the bottom of the page. These decorations must change in artwork and color, while their positions, scale, and relationships stay consistent. Change the background theme, title copy, decorative artwork, and brand color palette. Keep the original page height and vertical proportion.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "manual",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 16/evidence/page_3.png"
+    },
+    {
+      "index": 4,
+      "prompt": "Using the supplied reference image as the modification base, add or replace only the foreground elements while preserving the existing composition. Keep the centered phone in the same position, size, angle, and near-full-height scale. Preserve the screen’s functional regions: the large image area above and in the middle, the stacked control/list areas below it, and the bottom navigation strip; use these only as regions for the user’s future screenshots, without reproducing the reference interface content. Keep the title block above the phone in the same position, size, three-line structure, spacing, and centered alignment, but replace the wording with “Create Botanical Art With / Perfect / Precision.” Keep the person in the same central image region with the same head-to-waist crop and approximate proportion, but change her to a woman wearing a teal tailored jumpsuit and holding a small terracotta botanical vase. Keep the small accent badge attached to the phone’s upper-right edge in the same position, size, and relationship, but change it into a botanical leaf-shaped badge. Change the decorative objects and the brand colors to a botanical palette of teal, sage, cream, and terracotta. Do not describe or alter the background in this pass.",
+      "decor_prompt": "Create a pure chroma-green background layer containing only the foreground person and the decorative accent. Keep the woman in the same central screen-image region, with the same approximate scale and head-to-waist crop, and keep her pose generally compatible with the reference while changing her styling to a teal tailored jumpsuit and having her hold a small terracotta vase with simple botanical stems. Keep the small accent badge attached to the phone’s upper-right edge in the same position, size, and relationship, but redesign it as a rounded botanical leaf-shaped badge using sage green, cream, and terracotta accents. Do not add a background, phone, screen, interface, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Modify this reference image on a 1290×2796 canvas while preserving the centered vertical phone, its large rounded-rectangle size, straight-on angle, and near full-height placement. Preserve the screen functional layout: a top header area, a secondary tab or selector area beneath it, a two-column grid of repeated content cards occupying the main body, and a bottom navigation area. Replace the actual screen contents with the user's own screenshots; do not describe or retain the reference interface details. Preserve the title area above the phone: two centered lines with the first line smaller and the second line larger, using the same overall size, spacing, and alignment, but replace the original wording. There is no person in the reference, so do not add one. Preserve the decorative relationships and approximate placements: the oval accent remains behind the second title line, the small tilted label remains attached near the upper-left edge of the phone and points inward toward the screen, and the lower horizontal accent remains near the bottom of the page. These decorations must change in artwork and color, while their positions, scale, and relationships stay consistent. Change the background theme, title copy, decorative artwork, and brand color palette. Keep the original page height and vertical proportion.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 16/evidence/page_4.png"
+    },
+    {
+      "index": 5,
+      "prompt": "Using the reference image as the modification source, add only the foreground structure while leaving the background unchanged. Preserve the centered vertical phone, its near full-height rounded shape, straight-on angle, and size. Preserve the screen functional zones: a top header area, a selector or tab area below it, a two-column repeated-card grid in the main screen, and a bottom navigation area; replace all actual interface contents with the user's own screenshots. Preserve the title area above the phone as two centered lines with the same relative sizing, spacing, and alignment, but replace the original words with the new two-line title “Plan Your Day” and “With Less Stress”. There is no person in the reference, so do not add one. Preserve the decoration placement and relationships: an accent shape behind the second title line, a small tilted label attached near the phone’s upper-left edge and pointing inward toward the screen, and a thin horizontal accent near the bottom. Change the decorative artwork to botanical productivity motifs and use a deep teal, coral, and cream brand palette. Do not describe or modify the background in this pass; this prompt is not used to render the complete image.",
+      "decor_prompt": "On a pure chroma-key green background, create only the foreground person-and-decoration overlay for the revised image. There is no person in the reference, so do not add a person. Preserve the decoration layout and approximate scale: keep a rounded horizontal accent shape behind the second title line, keep a small tilted tag attached near the upper-left edge of the centered phone and pointing inward toward the upper screen area, and keep a slim horizontal accent near the lower edge of the page. Re-theme these decorations for a botanical productivity app: use a deep teal and warm coral palette, make the upper accent a soft leaf-shaped teal/coral graphic, make the tilted tag a coral task label with a simple leaf/check symbol, and make the lower accent a teal-and-coral progress stroke. Do not draw a phone, screen, title text, background, or any unrelated objects.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Modify this reference image on a 1290×2796 canvas while preserving the centered vertical phone, its large rounded-rectangle size, straight-on angle, and near full-height placement. Preserve the screen functional layout: a top header area, a secondary tab or selector area beneath it, a two-column grid of repeated content cards occupying the main body, and a bottom navigation area. Replace the actual screen contents with the user's own screenshots; do not describe or retain the reference interface details. Preserve the title area above the phone: two centered lines with the first line smaller and the second line larger, using the same overall size, spacing, and alignment, but replace the original wording. There is no person in the reference, so do not add one. Preserve the decorative relationships and approximate placements: the oval accent remains behind the second title line, the small tilted label remains attached near the upper-left edge of the phone and points inward toward the screen, and the lower horizontal accent remains near the bottom of the page. These decorations must change in artwork and color, while their positions, scale, and relationships stay consistent. Change the background theme, title copy, decorative artwork, and brand color palette. Keep the original page height and vertical proportion.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 16/evidence/page_5.png"
+    }
+  ]
+}

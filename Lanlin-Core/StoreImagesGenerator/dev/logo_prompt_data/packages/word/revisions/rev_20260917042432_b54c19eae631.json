@@ -1,0 +1,25 @@
+{
+  "revision_id": "rev_20260917042432_b54c19eae631",
+  "theme": "word",
+  "package": {
+    "theme": "word",
+    "base_prompt": "Create a polished app logo.",
+    "dimensions": [],
+    "rules": [],
+    "negative_constraints": "Sharp square corners, no rounded corners, no rounded-rectangle app-icon frame, no circular crop.",
+    "template": [
+      "product_context",
+      "base_prompt",
+      "dimensions",
+      "rules",
+      "logo_requirement",
+      "negative_constraints"
+    ],
+    "candidate_batch_id": "batch_b0491669109a4d5e9b6e2b55c98cdc31",
+    "candidate_version": 77
+  },
+  "package_hash": "09373af28438cce1f280e5cab77348638783916b538796e5b8c6aef9feec353e",
+  "publisher": "agent",
+  "change_note": "编译模板追加 negative_constraints 段落（方角约束），修复 Logo 生成默认带圆角问题",
+  "published_at": "2026-09-17T04:24:32.882006+00:00"
+}

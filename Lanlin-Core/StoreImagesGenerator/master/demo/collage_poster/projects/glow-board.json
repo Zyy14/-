@@ -1,0 +1,23 @@
+{
+  "id": "glow-board",
+  "label": "Glow Board（约会正能量）",
+  "project_name": "Glow Board",
+  "app_desc": "Glow Board 是一个正能量成就评分与追踪工具，帮助用户将每天的小成就、感恩时刻和努力方向结构化记录，通过评分算法生成「Glow Score」（光芒分），并以可视化统计展示用户的正能量趋势。用户可以创建成就卡片、为其打分分类、查看统计仪表盘、编辑和删除条目，形成持续的正向反馈循环。",
+  "slogan": "Find your someone special today",
+  "slogans": [
+    "Find your someone special",
+    "Match by real interests",
+    "Chat that feels natural",
+    "Meet today, not someday"
+  ],
+  "screenshots": [
+    "screenshots/dating_1.png",
+    "screenshots/dating_2.png",
+    "screenshots/dating_3.png",
+    "screenshots/dating_4.png"
+  ],
+  "canvas": {
+    "w": 1290,
+    "h": 2796
+  }
+}

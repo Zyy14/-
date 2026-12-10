@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "template_id": "Template 24",
+  "items": [
+    {
+      "id": "feedback-flat-background",
+      "status": "superseded",
+      "source": "stage-5-user-reply",
+      "feedback": "模板24 现在在处理中的背景效果，太过花了，和我们的参考图不太一致，先找一下原因",
+      "target": {
+        "step_id": "ai_prompt",
+        "fields": [
+          "pages[0].ai_prompt",
+          "pages[1].ai_prompt",
+          "pages[2].ai_prompt",
+          "pages[3].ai_prompt"
+        ]
+      },
+      "acceptance_test": "四张成图的背景保持参考图那种满版平涂色场和各自的边缘色带，只换当前产品的品牌色。底上不出现纸纹、布纹、花卉、丝带、胶片、闪光或摄影场景。",
+      "created_at": "2026-11-25T05:22:00+00:00",
+      "updated_at": "2026-11-25T06:53:00+00:00",
+      "verification": null
+    },
+    {
+      "id": "feedback-flat-color-layout-lock",
+      "status": "active",
+      "source": "stage-5-user-reply",
+      "feedback": "所以我现在要改一下这个 Prompt，要这样：1. 顶部和底部的花纹保留 2. 背景也使用纯色，但四张图的颜色不要一致 3. 内容排版就按照参考图来",
+      "target": {
+        "step_id": "ai_prompt",
+        "fields": [
+          "pages[0].ai_prompt",
+          "pages[1].ai_prompt",
+          "pages[2].ai_prompt",
+          "pages[3].ai_prompt"
+        ]
+      },
+      "acceptance_test": "四张成图保留参考图已有的顶部和底部棋盘格花纹；每页背景是一块纯色，四页颜色彼此不同；手机、标题、卡片和人物的位置与数量跟各自的参考图一致。",
+      "created_at": "2026-11-25T06:53:00+00:00",
+      "updated_at": "2026-11-25T07:20:00+00:00",
+      "verification": null
+    },
+    {
+      "id": "feedback-p2-small-avatars",
+      "status": "active",
+      "source": "stage-5-user-reply",
+      "feedback": "帮我看一下 p2 的生成，现在小头像会比较奇怪",
+      "target": {
+        "step_id": "ai_prompt",
+        "fields": [
+          "pages[1].ai_prompt"
+        ]
+      },
+      "acceptance_test": "P2 上下两排各 6 个圆头像里，脸填满圆框，头肩比例正常，没有融化的五官或缩小的头。",
+      "created_at": "2026-11-25T07:35:00+00:00",
+      "updated_at": "2026-11-25T07:56:00+00:00",
+      "verification": null
+    }
+  ]
+}

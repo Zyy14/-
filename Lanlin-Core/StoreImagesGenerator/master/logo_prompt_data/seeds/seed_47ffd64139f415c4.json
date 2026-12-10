@@ -1,0 +1,20 @@
+{
+  "id": "seed_47ffd64139f415c4",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Climo', featuring highly stylized, playful, and rounded bubble-like letterforms. Each letter should have a thick, soft pink outline and a smooth white-to-light-pink gradient fill, creating a plump, three-dimensional effect. The 'i' should have a perfectly circular dot. The background is a soft, radial gradient transitioning from a light peach/pink in the center to a deeper magenta/purple at the edges. Scattered around the wordmark are small, cheerful decorative elements like stars, dots, squiggles, and simple flower shapes in pastel colors (yellow, light blue, light pink, orange). The overall aesthetic is sweet, energetic, and friendly. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 3
+  },
+  "created_at": "2026-09-10T11:43:46.724342+00:00",
+  "updated_at": "2026-09-10T11:43:46.724342+00:00"
+}

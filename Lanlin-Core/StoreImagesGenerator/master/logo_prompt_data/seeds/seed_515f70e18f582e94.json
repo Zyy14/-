@@ -1,0 +1,20 @@
+{
+  "id": "seed_515f70e18f582e94",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character. She has long, wavy dark brown hair, a confident and friendly expression with a slight smile, and expressive eyes. She is posed dynamically, sitting with one knee bent, wearing a white cropped t-shirt and high-waisted pink pants. The character is set against a vibrant, swirling background of gradient pinks, oranges, and yellows, with subtle glowing starbursts and light streaks. The overall aesthetic is bright, energetic, and feminine, with a clean, illustrative style. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 35
+  },
+  "created_at": "2026-09-10T11:43:47.529532+00:00",
+  "updated_at": "2026-09-10T11:43:47.529532+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_bc28707921a54ba0",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character with long, flowing dark brown hair, large hoop earrings, and a sleek black spaghetti strap top. She has a friendly, inviting expression with a slight smile and direct eye contact. Her right hand holds a modern, minimalist smartphone. The character is set against a vibrant, glowing circular background that transitions from a rich purple on the left to a warm, luminous orange-pink on the right. Sparkling starbursts and smaller scattered stars are subtly integrated into the background. The overall aesthetic should be glamorous, energetic, and appealing to a youthful, trend-conscious audience. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 45
+  },
+  "created_at": "2026-09-10T11:43:47.532533+00:00",
+  "updated_at": "2026-09-10T11:43:47.532533+00:00"
+}

@@ -1,0 +1,38 @@
+{
+  "revision_id": "rev_20260910114930_e66d754f5f46",
+  "theme": "word",
+  "package": {
+    "theme": "word",
+    "base_prompt": "Create a polished app logo.",
+    "dimensions": [
+      {
+        "id": "background_color",
+        "name_zh": "自检重命名",
+        "options": [
+          {
+            "id": "opt-abc12345",
+            "prompt_fragment": "extra fragment for selfcheck",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "template": [
+      "product_context",
+      "base_prompt",
+      "dimensions",
+      "rules",
+      "logo_requirement"
+    ],
+    "candidate_batch_id": "batch_86428d4b89264e058e79e27b805fae3d",
+    "candidate_version": 2
+  },
+  "package_hash": "2c9648eeb1c0e650053a8e21dd3588cb7fbef71168c61aceb098428ceb366b57",
+  "publisher": "selfcheck-agent",
+  "change_note": "自检发布",
+  "published_at": "2026-09-10T11:49:30.082816+00:00"
+}

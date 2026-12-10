@@ -1,0 +1,71 @@
+{
+  "id": "white_card_purple_stars",
+  "label": "白底卡紫渐变字+黄星（副标题右移白字黑描边）",
+  "font_id": "Jellee-Bold",
+  "emphasis_mode": "first_n",
+  "emphasis_n": 1,
+  "main_size_frac": 0.16,
+  "sub_size_frac": 0.085,
+  "line_gap_frac": 0.55,
+  "block_rotate_deg": -2.0,
+  "sub_offset_x_frac": 0.14,
+  "effects": [
+    {
+      "type": "decor", "source": "shape", "shape": "pill", "mode": "band",
+      "which": "emphasis", "z": -30,
+      "fill": [255, 255, 255, 255],
+      "quad_offsets": [[0.0, -0.12], [0.1, 0.2], [-0.1, -0.1], [-0.12, 0]],
+      "corner_radii": [0.2, 0.2, 0.2, 0.2],
+      "pad_left_frac": 0.4, "pad_right_frac": 0.4,
+      "pad_top_frac": 0.2, "pad_bottom_frac": 0.4,
+      "shadow_blur": 22, "shadow_alpha": 55
+    },
+    {
+      "type": "decor", "source": "shape", "shape": "star", "z": -20,
+      "anchor": "main.top_right", "offset_frac": [0.02, 0.01],
+      "size_frac": 0.05, "color": [255, 205, 60]
+    },
+    {
+      "type": "decor", "source": "shape", "shape": "star", "z": -20,
+      "anchor": "main.top_right", "offset_frac": [0.07, 0.05],
+      "size_frac": 0.035, "color": [255, 190, 40]
+    },
+    {
+      "type": "decor", "source": "shape", "shape": "star", "z": -20,
+      "anchor": "main.bottom_left", "offset_frac": [-0.05, 0.0],
+      "size_frac": 0.05, "color": [255, 205, 60]
+    },
+    {
+      "type": "decor", "source": "shape", "shape": "star", "z": -20,
+      "anchor": "main.bottom_left", "offset_frac": [-0.1, 0.03],
+      "size_frac": 0.035, "color": [255, 190, 40]
+    },
+    {
+      "type": "stroke", "z": 10, "width_frac": 0.1, "which": "main",
+      "gradient": {"colors": [[98, 132, 255], [162, 59, 254]]}
+    },
+    {
+      "type": "fill", "z": 20, "which": "main",
+      "color": [255, 255, 255, 255] 
+    },
+    {
+      "type": "shadow", "z": -5, "which": "main",
+      "color": [254, 213, 100, 255], "offset": [0, 20], "blur": 0,
+      "stroke_width_frac": 0.15
+    },
+    {
+      "type": "shadow", "z": -5, "which": "sub",
+      "color": [0, 0, 0, 120], "offset": [0, 4], "blur": 4,
+      "stroke_width_frac": 0.08
+    },
+    {
+      "type": "stroke", "z": 10, "width_frac": 0.08, "which": "sub",
+      "color": [25, 25, 30, 255]
+    },
+    {
+      "type": "fill", "z": 20, "kind": "solid", "which": "sub",
+      "color": [255, 255, 255]
+    }
+  ],
+  "enabled": true
+}

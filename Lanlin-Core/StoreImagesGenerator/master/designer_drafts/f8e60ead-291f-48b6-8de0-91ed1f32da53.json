@@ -1,0 +1,717 @@
+{
+  "id": "f8e60ead-291f-48b6-8de0-91ed1f32da53",
+  "name": "模版1：（阶梯矩形绿）",
+  "version": 66,
+  "created_at": "2026-09-23T09:22:15.110825+00:00",
+  "updated_at": "2026-11-13T06:40:11.225177+00:00",
+  "updated_by": "",
+  "status": "published",
+  "split_points": [
+    0,
+    304,
+    611,
+    919,
+    1226,
+    1538
+  ],
+  "analysis_config": "default",
+  "pages": [
+    {
+      "analysis": {
+        "ai_prompt": "Modify this reference page rather than creating a new composition. Use a 1290×2796 vertical canvas and preserve the original vertical proportions. KEEP UNCHANGED: there is no phone, so do not add one. Keep the replaceable app-function region at the top in the same position and scale: one large horizontal rounded card followed by three smaller stacked horizontal rows, preserving their relative heights, spacing, thumbnail zones, text/list zones, and right-side circular action zones, while removing all original interface content so the areas can later receive the user’s screenshots. Keep the large central-lower person in the same region, at the same approximate scale, with the same head-to-lower-torso crop and overlap relationships. Keep the main headline as one large, centered line near the bottom, and keep the two smaller diagonal pill-shaped callout text regions on the middle left and middle right; replace every original word. Keep all decorations in their current positions and sizes: the three tilted portrait inset cards around the person must continue to feature that same person and remain associated with her transformation journey; the circular icon remains above her head; the small stickers remain at the upper-right and lower-left edges; and the symmetrical ornamental marks remain on both sides of the bottom headline. CHANGE: replace the background with a luxury fragrance night-to-dawn theme; use new copy—“Scent No. 1” for the bottom headline, “Note Journey” for the left callout, and “Scent Wardrobe” for the right callout. Restyle the same woman in a pearl-toned satin outfit, have her hold a small perfume bottle near her chest, and give her a poised fragrance-testing gesture. Change the inset cards together with her so they show the same woman and the same perfume concept, not unrelated products. Replace the hair-related icon with a perfume atomizer symbol, redesign the stickers as fragrance-themed illustrated emblems, and replace the lower ornaments with delicate botanical flourishes. Change the brand palette completely to deep plum, warm apricot, pearl cream, and metallic rose gold.",
+        "analysis": {
+          "person_present": true,
+          "phone_position": "none"
+        },
+        "bg_prompt": "Rework only the background of the reference image on a 1290×2796 vertical canvas. Preserve its full-bleed structure, tall vertical proportions, dark expansive upper field, brighter lower zone, and open central area reserved for the foreground subject. Change the theme completely to a luxury fragrance night-to-dawn atmosphere. Use a top-to-bottom gradient from deep plum and muted aubergine into warm apricot and pearl cream near the bottom, with a soft diffused glow rising from the lower center. Keep the upper center and central vertical corridor visually quiet so the existing foreground layout remains readable. Replace the original specific scenery and green palette with subtle translucent scent-mist trails and sparse rose-gold light particles, keeping them low-contrast and away from the reserved content areas. Do not include a phone, interface, person, title, cards, stickers, icons, or other foreground decorations.",
+        "decor_prompt": "Create a foreground overlay on a solid pure chroma-green background. Do not draw any background scene, phone, app interface, screen region, or title lettering. Keep the same large central-lower person region, approximate scale, and head-to-lower-torso crop as the reference. Use the same woman consistently across all related elements, but restyle her in a pearl satin outfit and have her hold a small perfume bottle near her chest in a poised fragrance-testing gesture. Preserve the positions, sizes, tilts, and overlaps of the three inset portrait cards around her; update all three cards together so they feature this same woman and the same perfume concept, never an unrelated product. Keep the circular decoration above her head but replace its imagery with a rose-gold perfume atomizer icon. Preserve the upper-right and lower-left sticker positions, replacing them with distinct fragrance-themed illustrated emblems in plum, apricot, pearl, and rose gold. Preserve the two diagonal pill-shaped callout containers but leave them blank with no text. Keep the symmetrical ornaments flanking the lower headline area, changing them into delicate rose-gold botanical sprigs; preserve the small accent marks beneath the headline area but recolor and restyle them to match. Use clean cutout edges and no shadows or spill outside the overlay elements.",
+        "initial_prompt": "Use the reference image as the modification base for a second-pass edit of the middle image, adding or replacing foreground elements only. Do not describe or alter the background. There is no phone in the reference, so do not add one. Preserve the top app-function region exactly in position, size, and structure: one larger horizontal rounded card above three smaller stacked horizontal rows, with the same relative thumbnail areas, list/text areas, right-side circular action areas, spacing, and alignment. Remove all original interface details and keep these as replaceable zones for the user’s screenshots. Preserve the large central-lower person region, approximate scale, and head-to-lower-torso crop. Restyle the same woman in a pearl satin outfit, place a small perfume bottle near her chest, and give her a poised fragrance-testing gesture. Preserve the one-line centered headline region near the bottom and replace its copy with “Scent No. 1.” Preserve the two diagonal pill-shaped callout regions at middle left and middle right, replacing their copy with “Note Journey” and “Scent Wardrobe.” Keep every decoration in its original position, scale, tilt, attachment, and pointing relationship, but redesign it for a fragrance brand: the three tilted inset portrait cards must still depict the same central woman and now coordinate with the same perfume product she holds; the circular icon above her head becomes a rose-gold perfume atomizer; the upper-right and lower-left stickers become fragrance-themed illustrated emblems; and the ornaments flanking the bottom headline become delicate botanical sprigs. Replace the original brand colors with deep plum, warm apricot, pearl cream, and metallic rose gold."
+      },
+      "config": {
+        "ai_prompt": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\nThis reference has no phone or device frame. Do not add one.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nThis page has no phone. Do not place a device frame or a screenshot on it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nThis page has no phone.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+        "bg_prompt": "",
+        "decor_prompt": "Create a foreground overlay on a solid pure chroma-green background. Do not draw any background scene, phone, app interface, screen region, or title lettering. Keep the same large central-lower person region, approximate scale, and head-to-lower-torso crop as the reference. Use the same woman consistently across all related elements, but restyle her in a pearl satin outfit and have her hold a small perfume bottle near her chest in a poised fragrance-testing gesture. Preserve the positions, sizes, tilts, and overlaps of the three inset portrait cards around her; update all three cards together so they feature this same woman and the same perfume concept, never an unrelated product. Keep the circular decoration above her head but replace its imagery with a rose-gold perfume atomizer icon. Preserve the upper-right and lower-left sticker positions, replacing them with distinct fragrance-themed illustrated emblems in plum, apricot, pearl, and rose gold. Preserve the two diagonal pill-shaped callout containers but leave them blank with no text. Keep the symmetrical ornaments flanking the lower headline area, changing them into delicate rose-gold botanical sprigs; preserve the small accent marks beneath the headline area but recolor and restyle them to match. Use clean cutout edges and no shadows or spill outside the overlay elements.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": false,
+        "layout_id": "",
+        "model_gender": "female",
+        "models": [
+          {
+            "gender": "female"
+          }
+        ],
+        "prompt": "Use the reference image as the modification base for a second-pass edit of the middle image, adding or replacing foreground elements only. Do not describe or alter the background. There is no phone in the reference, so do not add one. Preserve the top app-function region exactly in position, size, and structure: one larger horizontal rounded card above three smaller stacked horizontal rows, with the same relative thumbnail areas, list/text areas, right-side circular action areas, spacing, and alignment. Remove all original interface details and keep these as replaceable zones for the user’s screenshots. Preserve the large central-lower person region, approximate scale, and head-to-lower-torso crop. Restyle the same woman in a pearl satin outfit, place a small perfume bottle near her chest, and give her a poised fragrance-testing gesture. Preserve the one-line centered headline region near the bottom and replace its copy with “Scent No. 1.” Preserve the two diagonal pill-shaped callout regions at middle left and middle right, replacing their copy with “Note Journey” and “Scent Wardrobe.” Keep every decoration in its original position, scale, tilt, attachment, and pointing relationship, but redesign it for a fragrance brand: the three tilted inset portrait cards must still depict the same central woman and now coordinate with the same perfume product she holds; the circular icon above her head becomes a rose-gold perfume atomizer; the upper-right and lower-left stickers become fragrance-themed illustrated emblems; and the ornaments flanking the bottom headline become delicate botanical sprigs. Replace the original brand colors with deep plum, warm apricot, pearl cream, and metallic rose gold.",
+        "render_mode": "ai_edit",
+        "screenshot": "",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/generated_0.png",
+      "generated_image": "generated_0.png",
+      "generation_scene": {
+        "final_prompt": "",
+        "flow": [
+          {
+            "text": "整图 Prompt 原文进入。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、前 1 张截图和每一名模特与整图 Prompt 一起交给模型。产品文档附在文案末尾。",
+            "title": "一次出图"
+          },
+          {
+            "text": "每一条标题写进出图文案，由模型直接画上。整页选 AI 时每条都另写；手填时第 1 条用填写的字，后面的空条由 AI 写。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "女",
+            "name": "模特",
+            "url": ""
+          },
+          {
+            "detail": "由 AI 写 · 画进图里",
+            "name": "标题 1",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "附在出图文案末尾。整图 Prompt 有字时背景不再改写",
+            "tag": "产品文档",
+            "text": "产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+            "used": true,
+            "where": "系统步骤"
+          },
+          {
+            "note": "原文进入",
+            "tag": "整图 Prompt",
+            "text": "Edit reference.png into a 1290×2796 App Store poster.\n\n**1. REFERENCE — COMPOSITION LOCK**\n\nPreserve the original composition, layout, element positions, proportions, cropping and visual hierarchy.\n\nKeep:\n- Upper-left decorative cluster.\n- Upper-right circular portrait card.\n- Lower-left framed image.\n- Lower center/right woman placement.\n- Original title positions, sizes, alignments and line counts.\n- Original relationships between all visual elements.\n\nPreserve spatial structure only. Do not preserve original colors, background surfaces or visual styling.\n\n**2. BACKGROUND — COMPLETE REDESIGN**\n\nCompletely replace the entire original background.\n\nDo not retain its original base color, gradients, patterns, textures, lighting, shadows, color distribution or decorative graphics.\n\nCreate a completely new background concept based exclusively on the current Baking product document.\n\nFreely redesign the background palette, visual layers, textures, atmosphere, lighting and decorative details. The new background must be visibly different from the reference, not a recolored version.\n\nIntegrate the new background naturally with the woman, title and decorative elements.\n\n**3. PRODUCT — BAKING VISUAL IDENTITY**\n\nBuild the entire visual identity around Baking Journal.\n\nUse baking-related imagery, ingredients, finished pastries, recipe notes, baking tools and personal baking memories.\n\nReplace all previous theme-specific objects, illustrations, props and decorative artwork.\n\nCreate a warm, refined editorial baking aesthetic with a fresh product-specific color palette. Do not inherit the reference's original palette.\n\n**4. MODEL — COMPLETE RESTYLING**\n\nUse model.png only for facial identity.\n\nPreserve her face, but completely redesign her clothing, hairstyle styling, accessories, pose and activity for the Baking theme.\n\nUse a cream linen apron, soft sage-green sweater and relaxed jeans. Give her a natural baking-related action with appropriate props.\n\nDo not retain previous outfit styling or visual atmosphere.\n\n**5. TITLE — EXACT COPY**\n\nEyebrow: Bake\n\nHeadline:\nREMEMBER\nEVERY\nBAKE\n\nPreserve the original title locations, line count, alignment, scale and hierarchy. Replace all original wording. Typography and visual effects may be redesigned.\n\n**6. FINAL VISUAL RESULT**\n\nCreate a completely new Baking Journal campaign while retaining the original composition.\n\nThe background, model styling, decorative artwork, colors and visual atmosphere must all be newly designed.\n\nReference = layout only.\nProduct document = complete visual identity.\nmodel.png = facial identity only.\n\nNever preserve or reuse the original background design or previous product themes.",
+            "used": true,
+            "where": "不变项和变化项"
+          },
+          {
+            "note": "留给布局贴图的背景步",
+            "tag": "背景 Prompt",
+            "text": "（空）",
+            "used": false,
+            "where": "不进入整图"
+          },
+          {
+            "note": "留给改中间图",
+            "tag": "页面生成 Prompt",
+            "text": "Use the reference image as the modification base for a second-pass edit of the middle image, adding or replacing foreground elements only. Do not describe or alter the background. There is no phone in the reference, so do not add one. Preserve the top app-function region exactly in position, size, and structure: one larger horizontal rounded card above three smaller stacked horizontal rows, with the same relative thumbnail areas, list/text areas, right-side circular action areas, spacing, and alignment. Remove all original interface details and keep these as replaceable zones for the user’s screenshots. Preserve the large central-lower person region, approximate scale, and head-to-lower-torso crop. Restyle the same woman in a pearl satin outfit, place a small perfume bottle near her chest, and give her a poised fragrance-testing gesture. Preserve the one-line centered headline region near the bottom and replace its copy with “Scent No. 1.” Preserve the two diagonal pill-shaped callout regions at middle left and middle right, replacing their copy with “Note Journey” and “Scent Wardrobe.” Keep every decoration in its original position, scale, tilt, attachment, and pointing relationship, but redesign it for a fragrance brand: the three tilted inset portrait cards must still depict the same central woman and now coordinate with the same perfume product she holds; the circular icon above her head becomes a rose-gold perfume atomizer; the upper-right and lower-left stickers become fragrance-themed illustrated emblems; and the ornaments flanking the bottom headline become delicate botanical sprigs. Replace the original brand colors with deep plum, warm apricot, pearl cream, and metallic rose gold.",
+            "used": false,
+            "where": "不进入整图"
+          }
+        ],
+        "ref": {
+          "name": "ref_p0.png",
+          "url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/ref_p0.png"
+        },
+        "title_note": "标题 1画进图里。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 0,
+      "intermediate_url": null,
+      "ref_image": "ref_p0.png",
+      "ref_url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/ref_p0.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: A smiling young woman wearing a relaxed linen apron and cream knit sweater happily arranges fresh berries and sliced avocado into a ceramic bowl in a sunlit kitchen.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA vertical 1290x2796 promotional background with no people, no devices, and no text. Smooth radial gradient backdrop centered around rich earthy forest green #2E523D, gracefully fading into deep moss #1B3326 and near-black dark olive #0E1B14 at the outer edges. Soft, warm morning light diagonal beams softly stream in from the upper left and upper right corners, highlighting delicate translucent floating food ingredients and fresh culinary silhouettes like tiny avocado slices, crisp broccoli florets, blueberry clusters, delicate whole wheat toast outlines, soft steamed rice bowls, and gentle tea leaves. In the lower central zone, a refined organic micro-dot stippling texture adds subtle craft-notebook depth. A warm, glowing peach-cream accent aura in #E0BE9B gently rises from the bottom 22% with a smooth, foggy ambient diffusion. The center stays clean, open, and luminous with balanced contrast, offering a warm, wholesome, fresh, and friendly culinary notebook ambiance tailored for high-end App Store display.\n\n\n## Title copy for MY app\nHeadline: Meal Ideas\nHeadline: Easy Pairing\n\n\n## CRITICAL rules\n\n- Create original visual elements that represent MY app's theme and features.\n- Do NOT insert a phone frame — the reference style is illustration-driven.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    },
+    {
+      "analysis": {
+        "ai_prompt": "Edit this reference image while preserving the phone's position, size, and angle: one large smartphone, tilted diagonally across the page from upper left toward lower right. Preserve the screen's functional layout only: a large upper image area, followed by a vertically stacked list of entries with image thumbnails and text areas; do not retain or describe the reference interface content. Preserve the title area at the top: large, two-line? No—the reference has a single-line title aligned left within a rounded horizontal block; replace its wording with new copy. Preserve the woman's area, crop, and approximate scale: several portrait thumbnails of the same woman appear in the lower screen list; keep the same person in those areas, but change her clothing, props, and pose. Preserve the page's tall 1290×2796 proportions. Keep the existing decorative placements, sizes, and relationships to the person and her held object; change what the decorations depict. Change the background theme, title copy, character styling, decorative imagery, and brand colors.",
+        "analysis": {
+          "person_present": true,
+          "phone_position": "center"
+        },
+        "bg_prompt": "Replace only the reference page's background: a full-bleed tall canvas with a narrow light border around the inset artwork, a dark upper field transitioning diagonally into a bright lower-left field, and open space around the tilted central content. Use a fresh botanical greenhouse theme with deep forest green shifting into vivid coral and pale mint; do not reuse the reference's specific scenery or exact colors. Do not include a phone, screen, person, title, or decorative objects.",
+        "decor_prompt": "Pure green background. Recreate only the people and overlaid decorations in their reference positions, sizes, crops, and relationships. Keep the same woman in the repeated portrait areas, with a new modern greenhouse-gardener outfit, holding a small seedling in one portrait. Replace the small attached product-detail callout with a matching close-up of that same seedling, keeping its connection to her and its placement. Replace the small scissors and spool motifs with botanical pruning shears and a seed packet in corresponding positions. Use coral, mint, and white accents. Do not include a background scene, phone, screen, or title text.",
+        "initial_prompt": "Modify the reference image by adding or replacing only its foreground content. Keep the phone's position, size, and angle unchanged: a large smartphone tilted diagonally from upper left toward lower right. Preserve the screen's functional regions and arrangement: one large image area above a vertical list of entries with thumbnails and text areas; leave the specific interface content open for the user's screenshots. Keep the title area in its original top position, size, single-line layout, and left alignment, but replace the wording with “Garden Notes”. Keep the same woman in the same lower-screen portrait areas, crops, and approximate scale, while changing her outfit to modern gardener clothing, her pose and props, including a small seedling. Keep decorative elements in their original positions and sizes, with their existing relationships to the person and her held object; redraw them as botanical pruning shears, a seed packet, and a matching seedling close-up callout tied to the same woman and seedling. Change the brand colors to coral, mint, and white. Do not describe or alter the background."
+      },
+      "config": {
+        "ai_prompt": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+        "bg_prompt": "",
+        "decor_prompt": "Pure green background. Recreate only the people and overlaid decorations in their reference positions, sizes, crops, and relationships. Keep the same woman in the repeated portrait areas, with a new modern greenhouse-gardener outfit, holding a small seedling in one portrait. Replace the small attached product-detail callout with a matching close-up of that same seedling, keeping its connection to her and its placement. Replace the small scissors and spool motifs with botanical pruning shears and a seed packet in corresponding positions. Use coral, mint, and white accents. Do not include a background scene, phone, screen, or title text.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "models": [
+          {
+            "gender": "female"
+          },
+          {
+            "gender": "female"
+          },
+          {
+            "gender": "female"
+          }
+        ],
+        "prompt": "Modify the reference image by adding or replacing only its foreground content. Keep the phone's position, size, and angle unchanged: a large smartphone tilted diagonally from upper left toward lower right. Preserve the screen's functional regions and arrangement: one large image area above a vertical list of entries with thumbnails and text areas; leave the specific interface content open for the user's screenshots. Keep the title area in its original top position, size, single-line layout, and left alignment, but replace the wording with “Garden Notes”. Keep the same woman in the same lower-screen portrait areas, crops, and approximate scale, while changing her outfit to modern gardener clothing, her pose and props, including a small seedling. Keep decorative elements in their original positions and sizes, with their existing relationships to the person and her held object; redraw them as botanical pruning shears, a seed packet, and a matching seedling close-up callout tied to the same woman and seedling. Change the brand colors to coral, mint, and white. Do not describe or alter the background.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p1.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 91.3,
+      "gen_url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/generated_1.png",
+      "generated_image": "generated_1.png",
+      "generation_scene": {
+        "execution": {
+          "elapsed_sec": 91.3,
+          "error": "",
+          "model_used": "37dc0a349e29808166b29727d44a0c93.jpg",
+          "status": "done",
+          "title_note": "AI 直出模式：AI 生成标题文案 主标题「Dog Trip Prep」 已由出图 AI 直接渲染在图中"
+        },
+        "final_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — The image to edit. Follow \"What stays and what changes\" below for which geometry stays and which surfaces change. Do not invent a new layout.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n3. **model-1.png** — A woman to use as the identity reference (face). Match this woman only to a person of the same gender already in reference.png. Restyle that person's outfit, props and activity to this product theme: A young woman poses casually wearing a sporty navy blue windbreaker jacket over a white t-shirt and grey leggings while holding a small leather dog leash.. Do NOT keep unrelated clothing, scenery or props from this image.\n\n4. **model-2.png** — A woman to use as the identity reference (face). Match this woman only to a person of the same gender already in reference.png. Restyle that person's outfit, props and activity to this product theme: A young woman poses casually wearing a sporty navy blue windbreaker jacket over a white t-shirt and grey leggings while holding a small leather dog leash.. Do NOT keep unrelated clothing, scenery or props from this image.\n\n5. **model-3.png** — A woman to use as the identity reference (face). Match this woman only to a person of the same gender already in reference.png. Restyle that person's outfit, props and activity to this product theme: A young woman poses casually wearing a sporty navy blue windbreaker jacket over a white t-shirt and grey leggings while holding a small leather dog leash.. Do NOT keep unrelated clothing, scenery or props from this image.\n\n\n## Targeted edits to make\n\n- **Person**: match each attached model to a person of the same gender already in reference.png, in attachment order (model-1.png, model-2.png, and so on). Do not add people who are not already in reference.png. If one gender has more model references than people of that gender, do not use the extra references. If one gender has more people than references of the same gender, the extra people keep the look from reference.png. Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Keep and change**: follow \"What stays and what changes\" below. Keep the listed geometry. Change only the listed surfaces.\n\n\n## What stays and what changes\nEdit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.\n\n\n## Title copy for MY app\nHeadline: Dog Trip Prep\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Follow \"What stays and what changes\". Do not copy a surface that section says must change. Do not move a region that section says must stay.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\n产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+        "flow": [
+          {
+            "text": "整图 Prompt 原文进入。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、前 1 张截图和每一名模特与整图 Prompt 一起交给模型。产品文档附在文案末尾。",
+            "title": "一次出图"
+          },
+          {
+            "text": "每一条标题写进出图文案，由模型直接画上。整页选 AI 时每条都另写；手填时第 1 条用填写的字，后面的空条由 AI 写。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "本页 screenshot_p1.png",
+            "file": "screenshot_p1.png",
+            "name": "截图",
+            "url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/screenshot_p1.png"
+          },
+          {
+            "detail": "女",
+            "name": "模特 1",
+            "url": ""
+          },
+          {
+            "detail": "女",
+            "name": "模特 2",
+            "url": ""
+          },
+          {
+            "detail": "女",
+            "name": "模特 3",
+            "url": ""
+          },
+          {
+            "detail": "另换一名女模特，不占上面的名单",
+            "name": "截图内模特",
+            "url": ""
+          },
+          {
+            "detail": "由 AI 写 · 画进图里",
+            "name": "标题 1",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "附在出图文案末尾。整图 Prompt 有字时背景不再改写",
+            "tag": "产品文档",
+            "text": "产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+            "used": true,
+            "where": "系统步骤"
+          },
+          {
+            "note": "原文进入",
+            "tag": "整图 Prompt",
+            "text": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+            "used": true,
+            "where": "不变项和变化项"
+          },
+          {
+            "note": "留给布局贴图的背景步",
+            "tag": "背景 Prompt",
+            "text": "（空）",
+            "used": false,
+            "where": "不进入整图"
+          },
+          {
+            "note": "留给改中间图",
+            "tag": "页面生成 Prompt",
+            "text": "Modify the reference image by adding or replacing only its foreground content. Keep the phone's position, size, and angle unchanged: a large smartphone tilted diagonally from upper left toward lower right. Preserve the screen's functional regions and arrangement: one large image area above a vertical list of entries with thumbnails and text areas; leave the specific interface content open for the user's screenshots. Keep the title area in its original top position, size, single-line layout, and left alignment, but replace the wording with “Garden Notes”. Keep the same woman in the same lower-screen portrait areas, crops, and approximate scale, while changing her outfit to modern gardener clothing, her pose and props, including a small seedling. Keep decorative elements in their original positions and sizes, with their existing relationships to the person and her held object; redraw them as botanical pruning shears, a seed packet, and a matching seedling close-up callout tied to the same woman and seedling. Change the brand colors to coral, mint, and white. Do not describe or alter the background.",
+            "used": false,
+            "where": "不进入整图"
+          }
+        ],
+        "ref": {
+          "name": "ref_p1.png",
+          "url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/ref_p1.png"
+        },
+        "title_note": "标题 1画进图里。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 1,
+      "intermediate_url": null,
+      "ref_image": "ref_p1.png",
+      "ref_url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/ref_p1.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — The image to edit. Follow \"What stays and what changes\" below for which geometry stays and which surfaces change. Do not invent a new layout.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n3. **model-1.png** — A woman to use as the identity reference (face). Match this woman only to a person of the same gender already in reference.png. Restyle that person's outfit, props and activity to this product theme: A young woman poses casually wearing a sporty navy blue windbreaker jacket over a white t-shirt and grey leggings while holding a small leather dog leash.. Do NOT keep unrelated clothing, scenery or props from this image.\n\n4. **model-2.png** — A woman to use as the identity reference (face). Match this woman only to a person of the same gender already in reference.png. Restyle that person's outfit, props and activity to this product theme: A young woman poses casually wearing a sporty navy blue windbreaker jacket over a white t-shirt and grey leggings while holding a small leather dog leash.. Do NOT keep unrelated clothing, scenery or props from this image.\n\n5. **model-3.png** — A woman to use as the identity reference (face). Match this woman only to a person of the same gender already in reference.png. Restyle that person's outfit, props and activity to this product theme: A young woman poses casually wearing a sporty navy blue windbreaker jacket over a white t-shirt and grey leggings while holding a small leather dog leash.. Do NOT keep unrelated clothing, scenery or props from this image.\n\n\n## Targeted edits to make\n\n- **Person**: match each attached model to a person of the same gender already in reference.png, in attachment order (model-1.png, model-2.png, and so on). Do not add people who are not already in reference.png. If one gender has more model references than people of that gender, do not use the extra references. If one gender has more people than references of the same gender, the extra people keep the look from reference.png. Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Keep and change**: follow \"What stays and what changes\" below. Keep the listed geometry. Change only the listed surfaces.\n\n\n## What stays and what changes\nEdit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.\n\n\n## Title copy for MY app\nHeadline: Dog Trip Prep\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Follow \"What stays and what changes\". Do not copy a surface that section says must change. Do not move a region that section says must stay.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\n产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt"
+    },
+    {
+      "analysis": {
+        "ai_prompt": "Modify the provided reference artwork rather than creating a new composition. KEEP UNCHANGED: the 1290×2796 vertical page ratio; both overlapping smartphones, including the dominant phone spanning the center to lower-right and the partially cropped secondary phone entering from the left, with their exact positions, sizes, rotations, overlap order, and edge crops; the screen-region architecture, with a large portrait-image area on the dominant screen, compact interface controls around it, and a lower information/list section, plus the secondary screen’s stacked cards and bottom navigation; the person remaining inside the same large portrait-image region with the same approximate head-and-upper-torso scale and crop; and the large single-line, centered title region at the top with the same dimensions and alignment, while removing all original wording. Preserve every decorative element’s position, scale, attachment, overlap, and target relationship, including the tiny title-adjacent accent, the small line-art accent attached near the dominant phone’s upper-right interface area, and all framing marks around the composition. CHANGE: replace the background with a coastal wellness theme; change the title to “Glow in One Tap”; restyle the same person in a coral athletic jacket, holding a small aqua skincare applicator and making a confident presentation gesture; reinterpret the decorative accents as coral shell, aqua droplet, and navy wave-line graphics without moving them or changing what they point to; and replace the original brand colors with coral, deep navy, aqua, and warm ivory. Do not add any object, panel, person, or layout element absent from the reference.",
+        "analysis": {
+          "person_present": true,
+          "phone_position": "center-right and left"
+        },
+        "bg_prompt": "Using the reference only as a structural guide, replace its background layer while preserving the 1290×2796 vertical canvas. Keep a full-bleed background with no outer margin, a bright open upper field behind the headline zone, diagonally divided color areas through the middle, and a darker weighted region toward the bottom, while retaining comparable negative space around the central device footprint. Reimagine it as an abstract coastal-wellness setting using a coral-to-warm-ivory upper transition, soft aqua diagonal planes, and a deep navy lower field, with subtle water-light texture and broad wave-like tonal bands instead of the reference’s specific scenery, patterns, or colors. Do not include phones, screens, interface content, people, title text, or foreground decorations.",
+        "decor_prompt": "Create a pure chroma-key green overlay layer only. Preserve the person in the exact same region inside the dominant phone’s large portrait-image opening, with the same approximate head-and-upper-torso scale, frontal orientation, and crop. Restyle the same person in a coral athletic jacket, holding a small aqua skincare applicator and making a confident presentation gesture. Preserve every overlay decoration’s exact position, size, attachment, overlap, and target relationship from the reference: keep the tiny accent beside the top title region and the small line-art accent attached near the dominant phone’s upper-right interface area, but redraw them as a coral shell symbol and an aqua droplet-and-wave doodle, with any remaining framing accents converted to deep navy wave lines. The person, held product, and any corresponding product-focused accent must represent the same new skincare product and must not become unrelated objects. Add no other person or decoration. Do not draw the background, either phone, any screen region, or title text.",
+        "initial_prompt": "Edit the middle artwork from the supplied reference; do not create a new composition. Add only the foreground components while leaving the background unspecified. Preserve both overlapping smartphones exactly: the dominant phone across the center and lower-right and the partially cropped secondary phone entering from the left, including their positions, dimensions, rotations, overlap order, and crops. Preserve the screen architecture without reproducing the original interface content: retain the dominant screen’s large portrait-image region, surrounding compact controls, and lower information/list area, and retain the secondary screen’s stacked content cards and bottom navigation. Keep the large single-line centered title region at the top at the same size and alignment, remove the original wording, and replace it with “Glow in One Tap.” Keep the person in the same dominant-screen portrait region with the same approximate head-and-upper-torso scale and crop, but change the same person to a coral athletic jacket, holding a small aqua skincare applicator and making a confident presentation gesture. Preserve every decoration’s exact position, size, attachment, and pointing relationship, including the small title-adjacent accent and the line-art accent attached near the dominant phone’s upper-right area; redraw them as coral shell, aqua droplet, and deep navy wave-line motifs. Apply a new coral, deep navy, aqua, and warm ivory brand palette. Do not add elements absent from the reference and do not describe or generate the background."
+      },
+      "config": {
+        "ai_prompt": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+        "bg_prompt": "",
+        "decor_prompt": "Create a pure chroma-key green overlay layer only. Preserve the person in the exact same region inside the dominant phone’s large portrait-image opening, with the same approximate head-and-upper-torso scale, frontal orientation, and crop. Restyle the same person in a coral athletic jacket, holding a small aqua skincare applicator and making a confident presentation gesture. Preserve every overlay decoration’s exact position, size, attachment, overlap, and target relationship from the reference: keep the tiny accent beside the top title region and the small line-art accent attached near the dominant phone’s upper-right interface area, but redraw them as a coral shell symbol and an aqua droplet-and-wave doodle, with any remaining framing accents converted to deep navy wave lines. The person, held product, and any corresponding product-focused accent must represent the same new skincare product and must not become unrelated objects. Add no other person or decoration. Do not draw the background, either phone, any screen region, or title text.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "",
+        "lock_layout": true,
+        "model_gender": "female",
+        "models": [
+          {
+            "gender": "female"
+          }
+        ],
+        "prompt": "Edit the middle artwork from the supplied reference; do not create a new composition. Add only the foreground components while leaving the background unspecified. Preserve both overlapping smartphones exactly: the dominant phone across the center and lower-right and the partially cropped secondary phone entering from the left, including their positions, dimensions, rotations, overlap order, and crops. Preserve the screen architecture without reproducing the original interface content: retain the dominant screen’s large portrait-image region, surrounding compact controls, and lower information/list area, and retain the secondary screen’s stacked content cards and bottom navigation. Keep the large single-line centered title region at the top at the same size and alignment, remove the original wording, and replace it with “Glow in One Tap.” Keep the person in the same dominant-screen portrait region with the same approximate head-and-upper-torso scale and crop, but change the same person to a coral athletic jacket, holding a small aqua skincare applicator and making a confident presentation gesture. Preserve every decoration’s exact position, size, attachment, and pointing relationship, including the small title-adjacent accent and the line-art accent attached near the dominant phone’s upper-right area; redraw them as coral shell, aqua droplet, and deep navy wave-line motifs. Apply a new coral, deep navy, aqua, and warm ivory brand palette. Do not add elements absent from the reference and do not describe or generate the background.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p2.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 80.4,
+      "gen_url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/generated_2.png",
+      "generated_image": "generated_2.png",
+      "generation_scene": {
+        "final_prompt": "",
+        "flow": [
+          {
+            "text": "整图 Prompt 原文进入。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、前 1 张截图和每一名模特与整图 Prompt 一起交给模型。产品文档附在文案末尾。",
+            "title": "一次出图"
+          },
+          {
+            "text": "每一条标题写进出图文案，由模型直接画上。整页选 AI 时每条都另写；手填时第 1 条用填写的字，后面的空条由 AI 写。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "本页 screenshot_p2.png",
+            "file": "screenshot_p2.png",
+            "name": "截图",
+            "url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/screenshot_p2.png"
+          },
+          {
+            "detail": "女",
+            "name": "模特",
+            "url": ""
+          },
+          {
+            "detail": "另换一名女模特，不占上面的名单",
+            "name": "截图内模特",
+            "url": ""
+          },
+          {
+            "detail": "由 AI 写 · 画进图里",
+            "name": "标题 1",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "附在出图文案末尾。整图 Prompt 有字时背景不再改写",
+            "tag": "产品文档",
+            "text": "产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+            "used": true,
+            "where": "系统步骤"
+          },
+          {
+            "note": "原文进入",
+            "tag": "整图 Prompt",
+            "text": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+            "used": true,
+            "where": "不变项和变化项"
+          },
+          {
+            "note": "留给布局贴图的背景步",
+            "tag": "背景 Prompt",
+            "text": "（空）",
+            "used": false,
+            "where": "不进入整图"
+          },
+          {
+            "note": "留给改中间图",
+            "tag": "页面生成 Prompt",
+            "text": "Edit the middle artwork from the supplied reference; do not create a new composition. Add only the foreground components while leaving the background unspecified. Preserve both overlapping smartphones exactly: the dominant phone across the center and lower-right and the partially cropped secondary phone entering from the left, including their positions, dimensions, rotations, overlap order, and crops. Preserve the screen architecture without reproducing the original interface content: retain the dominant screen’s large portrait-image region, surrounding compact controls, and lower information/list area, and retain the secondary screen’s stacked content cards and bottom navigation. Keep the large single-line centered title region at the top at the same size and alignment, remove the original wording, and replace it with “Glow in One Tap.” Keep the person in the same dominant-screen portrait region with the same approximate head-and-upper-torso scale and crop, but change the same person to a coral athletic jacket, holding a small aqua skincare applicator and making a confident presentation gesture. Preserve every decoration’s exact position, size, attachment, and pointing relationship, including the small title-adjacent accent and the line-art accent attached near the dominant phone’s upper-right area; redraw them as coral shell, aqua droplet, and deep navy wave-line motifs. Apply a new coral, deep navy, aqua, and warm ivory brand palette. Do not add elements absent from the reference and do not describe or generate the background.",
+            "used": false,
+            "where": "不进入整图"
+          }
+        ],
+        "ref": {
+          "name": "ref_p2.png",
+          "url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/ref_p2.png"
+        },
+        "title_note": "标题 1画进图里。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 2,
+      "intermediate_url": null,
+      "ref_image": "ref_p2.png",
+      "ref_url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/ref_p2.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — The image to edit. Follow \"What stays and what changes\" below for which geometry stays and which surfaces change. Do not invent a new layout.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: A young woman stands casually posing in a comfortable cream sweater and slim jeans while holding a small leather dog leash.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Keep and change**: follow \"What stays and what changes\" below. Keep the listed geometry. Change only the listed surfaces.\n\n\n## What stays and what changes\nEdit reference.png into a 1290×2796 App Store poster.\n\n**1. REFERENCE — COMPOSITION LOCK**\n\nPreserve the original composition, layout, element positions, proportions, cropping and visual hierarchy.\n\nKeep:\n- Upper-left decorative cluster.\n- Upper-right circular portrait card.\n- Lower-left framed image.\n- Lower center/right woman placement.\n- Original title positions, sizes, alignments and line counts.\n- Original relationships between all visual elements.\n\nPreserve spatial structure only. Do not preserve original colors, background surfaces or visual styling.\n\n**2. BACKGROUND — COMPLETE REDESIGN**\n\nCompletely replace the entire original background.\n\nDo not retain its original base color, gradients, patterns, textures, lighting, shadows, color distribution or decorative graphics.\n\nCreate a completely new background concept based exclusively on the current Baking product document.\n\nFreely redesign the background palette, visual layers, textures, atmosphere, lighting and decorative details. The new background must be visibly different from the reference, not a recolored version.\n\nIntegrate the new background naturally with the woman, title and decorative elements.\n\n**3. PRODUCT — BAKING VISUAL IDENTITY**\n\nBuild the entire visual identity around Baking Journal.\n\nUse baking-related imagery, ingredients, finished pastries, recipe notes, baking tools and personal baking memories.\n\nReplace all previous theme-specific objects, illustrations, props and decorative artwork.\n\nCreate a warm, refined editorial baking aesthetic with a fresh product-specific color palette. Do not inherit the reference's original palette.\n\n**4. MODEL — COMPLETE RESTYLING**\n\nUse model.png only for facial identity.\n\nPreserve her face, but completely redesign her clothing, hairstyle styling, accessories, pose and activity for the Baking theme.\n\nUse a cream linen apron, soft sage-green sweater and relaxed jeans. Give her a natural baking-related action with appropriate props.\n\nDo not retain previous outfit styling or visual atmosphere.\n\n**5. TITLE — EXACT COPY**\n\nEyebrow: Bake\n\nHeadline:\nREMEMBER\nEVERY\nBAKE\n\nPreserve the original title locations, line count, alignment, scale and hierarchy. Replace all original wording. Typography and visual effects may be redesigned.\n\n**6. FINAL VISUAL RESULT**\n\nCreate a completely new Baking Journal campaign while retaining the original composition.\n\nThe background, model styling, decorative artwork, colors and visual atmosphere must all be newly designed.\n\nReference = layout only.\nProduct document = complete visual identity.\nmodel.png = facial identity only.\n\nNever preserve or reuse the original background design or previous product themes.\n\n\n## Title copy for MY app\nHeadline: Ready to Go\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Follow \"What stays and what changes\". Do not copy a surface that section says must change. Do not move a region that section says must stay.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\n产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt"
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#06220F",
+            "#0B3A1A",
+            "#C7FF00",
+            "#F6FF00",
+            "#FFFFFF",
+            "#050505",
+            "#A56BFF"
+          ],
+          "decorations": [
+            "neon gradient glow",
+            "soft particle highlights",
+            "abstract 3D decorative shapes",
+            "diagonal stripe pattern",
+            "rounded rectangular title plaque",
+            "high-contrast drop shadows"
+          ],
+          "layout_structure": "Vertical App Store screenshot layout with a large centered device mockup in the middle-lower area, a bold title plaque at the top, and decorative abstract elements around the sides and corners.",
+          "mood": [
+            "bold",
+            "playful",
+            "high-contrast",
+            "modern",
+            "energetic"
+          ],
+          "person_present": false,
+          "person_role": "none",
+          "person_style": "none",
+          "phone_position": "Single upright phone mockup centered horizontally, occupying about 72% of the canvas height and 78% of the canvas width, starting below the title area and extending close to the bottom edge. The device has a thick light border and strong shadow separation from the background.",
+          "title_position": "Top center, occupying roughly the upper 12–15% of the canvas, inside a wide rounded rectangular plaque with margins on both sides.",
+          "title_style": "Large bold rounded lettering, dark fill on a bright neon plaque, high contrast, playful display style, minimal shadow.",
+          "visual_hierarchy": "Foreground: large centered device frame with UI screenshot placeholder and strong white border. Midground: top rounded title plaque and side abstract decorative accents partially overlapping the device area. Background: dark green gradient field with neon lime glow near the bottom, soft particles, and diagonal stripe textures along the sides."
+        },
+        "bg_prompt": "Create a vertical 1290×2796 background only, no phone, no people, no text. Use a deep dark green base with a subtle radial gradient from #0B3A1A near the center to #03140A at the edges. Add a bright neon lime glow rising from the bottom using #C7FF00 and #B8FF2B, softly diffused. Include sparse tiny light particles and soft bokeh dots in pale green-white, mostly around the upper and lower edges. Add abstract diagonal stripe patterns along the left and right sides, thin high-contrast lines in #B7FF28 and #050505, partially faded into the background. Place a few blurred glossy abstract accent shapes near the corners, using #A56BFF, #F6FF00, and #FFFFFF, kept subtle and peripheral. Overall mood: bold, playful, modern, high-contrast, energetic.",
+        "initial_prompt": "Vertical 1290×2796 App Store promotional layout. Background: deep dark green radial gradient, darker at the edges and slightly brighter toward the center, with a neon lime glow rising from the bottom; add subtle particle glow and side diagonal stripe textures for energy. Top 12–15%: reserve a clear centered title area using a wide rounded rectangular plaque, bright neon fill, high-contrast bold rounded headline style; keep this zone clean for later text replacement. Main visual area: place one upright device frame centered horizontally in the middle-lower 75% of the canvas, occupying about 70–75% of frame height and 75–80% of frame width; use a thick light outer border, rounded corners, and a strong soft drop shadow to separate it from the background. Inside the device, show a generic app UI screenshot placeholder with modular cards, image blocks, text rows, and button areas only, without implying any specific app category. Decorative layer: scatter 4–6 abstract glossy 3D decorative elements around the top-right, side edges, and lower corners; keep them partially cropped and asymmetrically placed, never covering the main UI. Add thin diagonal graphic stripes along one or both side edges behind the device. Maintain a bold, playful, modern, high-contrast mood with bright neon accents and clean foreground readability."
+      },
+      "config": {
+        "ai_prompt": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+        "bg_prompt": "",
+        "frame_style_id": "auto",
+        "has_model": false,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "prompt": "Vertical 1290×2796 App Store promotional layout. Background: deep dark green radial gradient, darker at the edges and slightly brighter toward the center, with a neon lime glow rising from the bottom; add subtle particle glow and side diagonal stripe textures for energy. Top 12–15%: reserve a clear centered title area using a wide rounded rectangular plaque, bright neon fill, high-contrast bold rounded headline style; keep this zone clean for later text replacement. Main visual area: place one upright device frame centered horizontally in the middle-lower 75% of the canvas, occupying about 70–75% of frame height and 75–80% of frame width; use a thick light outer border, rounded corners, and a strong soft drop shadow to separate it from the background. Inside the device, show a generic app UI screenshot placeholder with modular cards, image blocks, text rows, and button areas only, without implying any specific app category. Decorative layer: scatter 4–6 abstract glossy 3D decorative elements around the top-right, side edges, and lower corners; keep them partially cropped and asymmetrically placed, never covering the main UI. Add thin diagonal graphic stripes along one or both side edges behind the device. Maintain a bold, playful, modern, high-contrast mood with bright neon accents and clean foreground readability.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p3.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 76.2,
+      "gen_url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/generated_3.png",
+      "generated_image": "generated_3.png",
+      "generation_scene": {
+        "execution": {
+          "elapsed_sec": 76.2,
+          "error": "",
+          "model_used": "",
+          "status": "done",
+          "title_note": "AI 直出模式：AI 生成标题文案 主标题「Dog Trip Prep」 已由出图 AI 直接渲染在图中"
+        },
+        "final_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — The image to edit. Follow \"What stays and what changes\" below for which geometry stays and which surfaces change. Do not invent a new layout.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n\n## Targeted edits to make\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Keep and change**: follow \"What stays and what changes\" below. Keep the listed geometry. Change only the listed surfaces.\n\n\n## What stays and what changes\nEdit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.\n\n\n## Title copy for MY app\nHeadline: Dog Trip Prep\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Follow \"What stays and what changes\". Do not copy a surface that section says must change. Do not move a region that section says must stay.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\n产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+        "flow": [
+          {
+            "text": "整图 Prompt 原文进入。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、前 1 张截图和每一名模特与整图 Prompt 一起交给模型。产品文档附在文案末尾。",
+            "title": "一次出图"
+          },
+          {
+            "text": "每一条标题写进出图文案，由模型直接画上。整页选 AI 时每条都另写；手填时第 1 条用填写的字，后面的空条由 AI 写。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "本页 screenshot_p3.png",
+            "file": "screenshot_p3.png",
+            "name": "截图",
+            "url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/screenshot_p3.png"
+          },
+          {
+            "detail": "另换一名女模特，不占上面的名单",
+            "name": "截图内模特",
+            "url": ""
+          },
+          {
+            "detail": "由 AI 写 · 画进图里",
+            "name": "标题 1",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "附在出图文案末尾。整图 Prompt 有字时背景不再改写",
+            "tag": "产品文档",
+            "text": "产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+            "used": true,
+            "where": "系统步骤"
+          },
+          {
+            "note": "原文进入",
+            "tag": "整图 Prompt",
+            "text": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+            "used": true,
+            "where": "不变项和变化项"
+          },
+          {
+            "note": "留给布局贴图的背景步",
+            "tag": "背景 Prompt",
+            "text": "（空）",
+            "used": false,
+            "where": "不进入整图"
+          },
+          {
+            "note": "留给改中间图",
+            "tag": "页面生成 Prompt",
+            "text": "Vertical 1290×2796 App Store promotional layout. Background: deep dark green radial gradient, darker at the edges and slightly brighter toward the center, with a neon lime glow rising from the bottom; add subtle particle glow and side diagonal stripe textures for energy. Top 12–15%: reserve a clear centered title area using a wide rounded rectangular plaque, bright neon fill, high-contrast bold rounded headline style; keep this zone clean for later text replacement. Main visual area: place one upright device frame centered horizontally in the middle-lower 75% of the canvas, occupying about 70–75% of frame height and 75–80% of frame width; use a thick light outer border, rounded corners, and a strong soft drop shadow to separate it from the background. Inside the device, show a generic app UI screenshot placeholder with modular cards, image blocks, text rows, and button areas only, without implying any specific app category. Decorative layer: scatter 4–6 abstract glossy 3D decorative elements around the top-right, side edges, and lower corners; keep them partially cropped and asymmetrically placed, never covering the main UI. Add thin diagonal graphic stripes along one or both side edges behind the device. Maintain a bold, playful, modern, high-contrast mood with bright neon accents and clean foreground readability.",
+            "used": false,
+            "where": "不进入整图"
+          }
+        ],
+        "ref": {
+          "name": "ref_p3.png",
+          "url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/ref_p3.png"
+        },
+        "title_note": "标题 1画进图里。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 3,
+      "intermediate_url": null,
+      "ref_image": "ref_p3.png",
+      "ref_url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/ref_p3.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — The image to edit. Follow \"What stays and what changes\" below for which geometry stays and which surfaces change. Do not invent a new layout.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n\n## Targeted edits to make\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Keep and change**: follow \"What stays and what changes\" below. Keep the listed geometry. Change only the listed surfaces.\n\n\n## What stays and what changes\nEdit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.\n\n\n## Title copy for MY app\nHeadline: Dog Trip Prep\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Follow \"What stays and what changes\". Do not copy a surface that section says must change. Do not move a region that section says must stay.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\n产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt"
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#C8FF00",
+            "#E6FF12",
+            "#06351F",
+            "#0B542C",
+            "#000000",
+            "#F7F7F2",
+            "#FFFFFF"
+          ],
+          "decorations": [
+            "neon diagonal bands along the side edges",
+            "high-contrast geometric stripe patterns",
+            "soft circular glow particles",
+            "small scattered light specks",
+            "subtle radial light blooms",
+            "rounded neon accent shapes"
+          ],
+          "layout_structure": "Portrait App Store promotional composition with a large centered device mockup occupying the upper and middle zones, a separate bold title block centered near the bottom, and a high-contrast graphic background visible around the device edges.",
+          "mood": [
+            "bold",
+            "modern",
+            "playful",
+            "high-energy",
+            "premium editorial"
+          ],
+          "person_present": false,
+          "person_role": "null",
+          "person_style": "null",
+          "phone_position": "A single upright device frame is centered horizontally, extending close to the top edge and occupying approximately 82% of the canvas width and 75% of the canvas height. The lower edge is rounded and positioned above the bottom title block, with minimal perspective distortion.",
+          "title_position": "Bottom-center, directly beneath the device, occupying approximately 80% of the canvas width and 9–10% of the canvas height.",
+          "title_style": "Large bold rounded black display lettering on a vivid fluorescent yellow-green rounded rectangle, with strong contrast, compact spacing, and a small playful decorative accent near the left side.",
+          "visual_hierarchy": "Foreground: the white rounded device frame and the bold bottom title panel. Midground: the device interface made of stacked rounded cards, compact data modules, thumbnail modules, and abstract line-based visualization elements. Background: a vertical neon chartreuse-to-deep-green gradient, dark framing areas, diagonal geometric bands, and soft glowing particles concentrated around the lower region."
+        },
+        "bg_prompt": "Create a portrait 1290x2796 abstract background only, with no devices, people, text, logos, or foreground objects. Use a high-contrast vertical gradient: luminous fluorescent chartreuse #C8FF00 across the upper central region, gradually transitioning through deep green #0B542C into near-black forest green #06351F toward the lower portion and outer edges. Add angular diagonal stripe motifs in #0A1710 and #B9F500 along the far left and right edges, partially cropped by the canvas boundaries. Include subtle radial lime light blooms, a soft dark vignette, sparse out-of-focus circular glow particles concentrated in the lower third, and a restrained fine-grain texture. Keep the center mostly clean and readable for later compositing, with a modern energetic premium editorial atmosphere.",
+        "initial_prompt": "Create a portrait 1290x2796 App Store promotional layout using a bold neon editorial style. Upper and middle area: place one upright white device frame centered horizontally, spanning approximately 82% of the canvas width and 75% of the canvas height, extending close to the top edge with a softly rounded lower corner treatment and minimal perspective distortion. Inside the device, show a generic high-fidelity mobile interface composed only of stacked rounded content cards, compact information modules, thumbnail modules, and abstract line-based visualization components; keep all interface content non-specific and replaceable. Device treatment: matte white shell, crisp black and white interface contrast, rounded internal panels, subtle edge definition, and a restrained soft shadow for separation. Surrounding background: use a vivid chartreuse-to-deep-green vertical gradient with dark green outer framing, high-contrast angular diagonal bands cropped along the far left and right edges, and sparse soft glowing particles concentrated around the lower third. Bottom area: reserve approximately 12% of the canvas for a centered title overlay, with a vivid fluorescent yellow-green rounded rectangle occupying about 80% of the canvas width and 9–10% of the canvas height; leave the wording unspecified for later compositing and style it with large bold rounded black display lettering plus one small playful abstract accent. Maintain strong vertical alignment, generous separation between the device and title block, sharp contrast, and a bold modern playful premium atmosphere."
+      },
+      "config": {
+        "ai_prompt": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\nThis reference is one upright device and a bottom title plaque, with no person. Do not add a person.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nThis page has no person. Do not add a person, portrait, or lifestyle figure.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nThis page has no person.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+        "bg_prompt": "",
+        "frame_style_id": "auto",
+        "has_model": false,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "prompt": "Create a portrait 1290x2796 App Store promotional layout using a bold neon editorial style. Upper and middle area: place one upright white device frame centered horizontally, spanning approximately 82% of the canvas width and 75% of the canvas height, extending close to the top edge with a softly rounded lower corner treatment and minimal perspective distortion. Inside the device, show a generic high-fidelity mobile interface composed only of stacked rounded content cards, compact information modules, thumbnail modules, and abstract line-based visualization components; keep all interface content non-specific and replaceable. Device treatment: matte white shell, crisp black and white interface contrast, rounded internal panels, subtle edge definition, and a restrained soft shadow for separation. Surrounding background: use a vivid chartreuse-to-deep-green vertical gradient with dark green outer framing, high-contrast angular diagonal bands cropped along the far left and right edges, and sparse soft glowing particles concentrated around the lower third. Bottom area: reserve approximately 12% of the canvas for a centered title overlay, with a vivid fluorescent yellow-green rounded rectangle occupying about 80% of the canvas width and 9–10% of the canvas height; leave the wording unspecified for later compositing and style it with large bold rounded black display lettering plus one small playful abstract accent. Maintain strong vertical alignment, generous separation between the device and title block, sharp contrast, and a bold modern playful premium atmosphere.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p4.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/generated_4.png",
+      "generated_image": "generated_4.png",
+      "generation_scene": {
+        "final_prompt": "",
+        "flow": [
+          {
+            "text": "整图 Prompt 原文进入。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、前 1 张截图和每一名模特与整图 Prompt 一起交给模型。产品文档附在文案末尾。",
+            "title": "一次出图"
+          },
+          {
+            "text": "每一条标题写进出图文案，由模型直接画上。整页选 AI 时每条都另写；手填时第 1 条用填写的字，后面的空条由 AI 写。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "本页 screenshot_p4.png",
+            "file": "screenshot_p4.png",
+            "name": "截图",
+            "url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/screenshot_p4.png"
+          },
+          {
+            "detail": "另换一名女模特，不占上面的名单",
+            "name": "截图内模特",
+            "url": ""
+          },
+          {
+            "detail": "由 AI 写 · 画进图里",
+            "name": "标题 1",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "附在出图文案末尾。整图 Prompt 有字时背景不再改写",
+            "tag": "产品文档",
+            "text": "产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+            "used": true,
+            "where": "系统步骤"
+          },
+          {
+            "note": "原文进入",
+            "tag": "整图 Prompt",
+            "text": "Edit reference.png into a 1290×2796 App Store poster.\n\n**1. REFERENCE — COMPOSITION LOCK**\n\nPreserve the original composition, layout, element positions, proportions, cropping and visual hierarchy.\n\nKeep:\n- Upper-left decorative cluster.\n- Upper-right circular portrait card.\n- Lower-left framed image.\n- Lower center/right woman placement.\n- Original title positions, sizes, alignments and line counts.\n- Original relationships between all visual elements.\n\nPreserve spatial structure only. Do not preserve original colors, background surfaces or visual styling.\n\n**2. BACKGROUND — COMPLETE REDESIGN**\n\nCompletely replace the entire original background.\n\nDo not retain its original base color, gradients, patterns, textures, lighting, shadows, color distribution or decorative graphics.\n\nCreate a completely new background concept based exclusively on the current Baking product document.\n\nFreely redesign the background palette, visual layers, textures, atmosphere, lighting and decorative details. The new background must be visibly different from the reference, not a recolored version.\n\nIntegrate the new background naturally with the woman, title and decorative elements.\n\n**3. PRODUCT — BAKING VISUAL IDENTITY**\n\nBuild the entire visual identity around Baking Journal.\n\nUse baking-related imagery, ingredients, finished pastries, recipe notes, baking tools and personal baking memories.\n\nReplace all previous theme-specific objects, illustrations, props and decorative artwork.\n\nCreate a warm, refined editorial baking aesthetic with a fresh product-specific color palette. Do not inherit the reference's original palette.\n\n**4. MODEL — COMPLETE RESTYLING**\n\nUse model.png only for facial identity.\n\nPreserve her face, but completely redesign her clothing, hairstyle styling, accessories, pose and activity for the Baking theme.\n\nUse a cream linen apron, soft sage-green sweater and relaxed jeans. Give her a natural baking-related action with appropriate props.\n\nDo not retain previous outfit styling or visual atmosphere.\n\n**5. TITLE — EXACT COPY**\n\nEyebrow: Bake\n\nHeadline:\nREMEMBER\nEVERY\nBAKE\n\nPreserve the original title locations, line count, alignment, scale and hierarchy. Replace all original wording. Typography and visual effects may be redesigned.\n\n**6. FINAL VISUAL RESULT**\n\nCreate a completely new Baking Journal campaign while retaining the original composition.\n\nThe background, model styling, decorative artwork, colors and visual atmosphere must all be newly designed.\n\nReference = layout only.\nProduct document = complete visual identity.\nmodel.png = facial identity only.\n\nNever preserve or reuse the original background design or previous product themes.",
+            "used": true,
+            "where": "不变项和变化项"
+          },
+          {
+            "note": "留给布局贴图的背景步",
+            "tag": "背景 Prompt",
+            "text": "（空）",
+            "used": false,
+            "where": "不进入整图"
+          },
+          {
+            "note": "留给改中间图",
+            "tag": "页面生成 Prompt",
+            "text": "Create a portrait 1290x2796 App Store promotional layout using a bold neon editorial style. Upper and middle area: place one upright white device frame centered horizontally, spanning approximately 82% of the canvas width and 75% of the canvas height, extending close to the top edge with a softly rounded lower corner treatment and minimal perspective distortion. Inside the device, show a generic high-fidelity mobile interface composed only of stacked rounded content cards, compact information modules, thumbnail modules, and abstract line-based visualization components; keep all interface content non-specific and replaceable. Device treatment: matte white shell, crisp black and white interface contrast, rounded internal panels, subtle edge definition, and a restrained soft shadow for separation. Surrounding background: use a vivid chartreuse-to-deep-green vertical gradient with dark green outer framing, high-contrast angular diagonal bands cropped along the far left and right edges, and sparse soft glowing particles concentrated around the lower third. Bottom area: reserve approximately 12% of the canvas for a centered title overlay, with a vivid fluorescent yellow-green rounded rectangle occupying about 80% of the canvas width and 9–10% of the canvas height; leave the wording unspecified for later compositing and style it with large bold rounded black display lettering plus one small playful abstract accent. Maintain strong vertical alignment, generous separation between the device and title block, sharp contrast, and a bold modern playful premium atmosphere.",
+            "used": false,
+            "where": "不进入整图"
+          }
+        ],
+        "ref": {
+          "name": "ref_p4.png",
+          "url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/ref_p4.png"
+        },
+        "title_note": "标题 1画进图里。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 4,
+      "intermediate_url": null,
+      "ref_image": "ref_p4.png",
+      "ref_url": "/api/designer/assets/f8e60ead-291f-48b6-8de0-91ed1f32da53/ref_p4.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n\n## Targeted edits to make\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nPortrait 1290x2796 background for an organic meal-pairing app showcase, with no mobile devices, phones, mockups, humans, or UI text. High-contrast vertical gradient flowing smoothly from a warm, luminous oat milk cream and soft wheat tint #E0BE9B in the upper-middle area, blending downward into a deep earthy forest sage #2E523D, and settling into a rich, dark botanical pine green near the bottom edge. Along the far left and right edges, stylized, sleek diagonal geometric ribbon motifs and abstract cut-paper food silhouettes (minimalist avocado halves, fresh broccoli sprigs, delicate tea leaves, sliced berries, and whole grain shapes) in deep forest green and soft toasted almond cream gracefully frame the scene. Soft radial warm-light blooms diffuse from the top, while the lower third contains subtle out-of-focus bokeh floaters and natural fine-grain texture. The large central region remains clean, airy, and uncluttered with maximum negative space for screenshot readability, embodying a modern, warm, artisanal culinary notebook aesthetic.\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Do NOT include any text/title — title will be composited later.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    }
+  ],
+  "published_as": "Template 1",
+  "product_doc": "产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+  "product_doc_url": "https://uag96dwdynp.feishu.cn/wiki/OPoowvm0oirtXokP2jLchUzFnrd?from=from_copylink",
+  "original_image": "screenshot-20260922-185710.png",
+  "archived": true
+}

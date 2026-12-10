@@ -1,0 +1,20 @@
+{
+  "id": "seed_565f8f37623089b3",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo for CherryBurst, featuring two stylized, plump cherries with a soft 3D render style. The cherries should be a vibrant fuchsia, transitioning to a deeper magenta with glossy highlights, and outlined with a thick, dark border. The stems are a bright lime green, connected at the top. Two small, white, four-pointed stars are subtly placed in the upper left corner, adding a touch of sparkle. The background is a radial gradient from a deep purple at the edges to a lighter magenta in the center, creating a vibrant and playful mood. The composition is clean and centered, emphasizing the cherries. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 18
+  },
+  "created_at": "2026-09-10T11:43:48.280368+00:00",
+  "updated_at": "2026-09-10T11:43:48.280368+00:00"
+}

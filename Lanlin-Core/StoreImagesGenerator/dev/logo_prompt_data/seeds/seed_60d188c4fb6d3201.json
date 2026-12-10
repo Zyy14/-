@@ -1,0 +1,20 @@
+{
+  "id": "seed_60d188c4fb6d3201",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a cheerful, round, orange blob-like character with a glossy, soft 3D render style. The character has large, expressive dark brown eyes with white highlights, rosy pink cheeks, and a wide open mouth showing a happy expression. It has small, stubby arms and legs, and a single vibrant green leaf-like sprout on its head. The character is surrounded by a small yellow star and subtle white dash accents, suggesting sparkle and movement. The background is a smooth, vibrant gradient transitioning from bright pink on the left to warm orange and yellow on the right, creating a playful and energetic mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 7
+  },
+  "created_at": "2026-09-10T11:43:49.031364+00:00",
+  "updated_at": "2026-09-10T11:43:49.031364+00:00"
+}

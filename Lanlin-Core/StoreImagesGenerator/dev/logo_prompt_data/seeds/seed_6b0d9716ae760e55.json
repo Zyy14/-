@@ -1,0 +1,20 @@
+{
+  "id": "seed_6b0d9716ae760e55",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo for Campio, featuring a cute, round, white blob-like character with a light blue face screen, large black oval eyes, and a wide, happy red mouth. Include small, round, pink blush marks on its cheeks. Add a small, yellow, spherical antenna on top of its head and two small, round, yellow feet/paws at the bottom. The character should have two small, white, rounded arms extending from its sides, depicted in a joyful, floating pose. Incorporate small yellow 'sparkle' accents around it and a white star sparkle in the top right. The background should be a vibrant orange to soft pink to light blue/purple gradient. Render in a soft 3D style with smooth, rounded edges. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 2
+  },
+  "created_at": "2026-09-10T11:43:49.029716+00:00",
+  "updated_at": "2026-09-10T11:43:49.029716+00:00"
+}

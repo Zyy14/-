@@ -1,0 +1,214 @@
+{
+  "id": "Template 24",
+  "label": "模版24：（  四横屏风格）衍生风格 1",
+  "engine": "designer_ai",
+  "toolflow_enabled": false,
+  "tiles": 4,
+  "source_draft": "ed6a173e-5553-42af-88df-c52a29270107",
+  "preview_images": [
+    {
+      "path": "references/Template 24/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 24/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 24/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 24/evidence/page_3.png",
+      "label": "效果图 4"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Modify the reference image by adding only the missing foreground layout on a 1290 × 2796 canvas; do not define or redraw the background. Preserve three overlapping portrait phones across the upper-middle area, spanning approximately 4%–96% of the width and 19%–50% of the height. Keep the left phone behind the center phone and tilted about 11 degrees counterclockwise, the largest center phone frontmost and nearly upright, and the right phone behind it and tilted about 11 degrees clockwise. Preserve their relative dimensions, perspective, edge proximity, overlap order, and cropping. Within every phone, keep a narrow top control bar, one large vertical media region occupying most of the display, and a compact bottom information-and-action region; use the current product screenshots inside these unchanged regions. Preserve two compact single-line title panels above the phones, with the left panel tilted counterclockwise and the right panel tilted clockwise, each overlapping the upper phone edges and pointing toward the phone group. Preserve the long rounded single-line title panel directly below and overlapping the phones, extending from the left margin to about two-thirds of the page width, including its small circular portrait insert at the left end. Keep the lower two-row, three-column arrangement of rounded portrait cards from approximately 56% of the page height to the bottom. The first row has two fully visible cards and a right card cropped by the page edge; the second row has three cards cropped by the bottom edge, with a narrower left card. Preserve the people's scale and upper-body or close facial crops within those cards. Keep the shallow alternating-square decorative strip across the top, both tilted outlined panels above the phones, the small element above the upper-right panel, the element overlapping the upper-left corner of the first lower card, the element near the gap above the second row, and the clustered small elements attached to the right and lower edges of the long title panel. Preserve every decoration's position, size, angle, overlap, attachment, and target. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create only the green-screen overlay layer on a 1290 × 2796 canvas, using a uniform pure chroma-key green background. Do not draw phones, phone screens, background artwork, or title text. Preserve the lower portrait-card arrangement from approximately 56% of the page height to the bottom: two rows of three rounded cards with narrow gutters, with the first row's right card cropped by the right edge and every second-row card cropped by the bottom edge. Keep the people at the same scale and with the same upper-body or close facial cropping. Preserve the small circular portrait insert positioned near the left end of the long empty title-panel area. Keep the shallow full-width decorative strip at the top edge; the two empty outlined decorative panels in the upper-left and upper-right areas with their opposing tilts; the long empty rounded panel below them; and the small decorative elements above the upper-right panel, at the upper-left corner of the first lower card, near the gap above the second row, and clustered around the right and lower edges of the long panel. Preserve their dimensions, tilts, overlaps, attachment points, and targets, but leave every title area without text. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "models": [
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "# APP STORE VISUAL — LAYOUT FROM THE REFERENCE, FLAT COLOR FIELD\n**1290 × 2796 px**\n\n### 1. CONTENT LAYOUT FOLLOWS THE REFERENCE\nUse reference.png as the layout. Keep the same content arrangement: the same phones, title blocks, photo cards, people, stickers, and edge bands, with the same count, position, size, tilt, overlap, crop, and stacking order.\n\nThis is a recolor and content swap. Do not invent a new composition. Do not move, resize, add, or remove a major region. Do not replace a card, frame, sticker, or title block with a different shape.\n\n### 2. KEEP THE TOP AND BOTTOM PATTERNS\nKeep the decorative pattern bands on the top edge and the bottom edge of reference.png. Keep the checkerboard pattern itself, its height, and its placement.\n\nKeep a top band when reference.png has one. Keep a bottom band when reference.png has one. When an edge has no pattern band, leave that edge as the solid field. Do not invent a band.\n\nRecolor the checkerboard so it belongs to this page's solid color. Keep the checker pattern. Do not replace it with flowers, ribbons, film strips, sparkles, or a new motif.\n\nAlso keep any narrow side color strip that reference.png already shows, in the same place.\n\n### 3. SOLID BACKGROUND\nThe open background field is one flat solid color. No gradient. No paper texture, fabric texture, photograph, or scenery. No flowers, ribbons, film strips, sparkles, or torn-paper corners scattered on the field.\n\nThis page uses the product's primary brand color as one saturated flat field.\nDo not copy the reference image's original pink, orange, yellow, or green. Take the color from the current product.\n\nThe four pages of this set each use a different field color. This page uses only the color role above.\n\n### 4. CONTENT SWAP\nPlace the supplied screenshots inside the existing phone screens. Keep each phone frame, tilt, position, and size.\n\nKeep each title block where reference.png places it, with the same alignment, line count, and size relationship. Replace the words with the current product's title. English only.\n\nKeep each person in the same region and crop. Use the supplied model face. Clothing may follow the current product. Do not move the person or change the crop.\n\nRecolor flat fills to this page's field color. Keep the shapes.\n\n### 5. OUTPUT\n1290 × 2796 px, portrait.\n",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 24/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Modify the reference image by adding only the foreground layout; do not describe or generate the background. Keep two upright portrait phones with no rotation. Place the larger phone at the upper left, approximately x 25–405 and y 325–1020 on a 1290×2796 canvas, fully visible and overlapping the left edge of the upper showcase panel. Place the smaller phone at the lower right, approximately x 925–1260 and y 1850–2545, fully visible and overlapping the right edge of the lower showcase panel. On both screens, preserve a narrow top header, two equal media columns in the upper section, a stacked information area in the middle, a wide primary-action area near the bottom, and a narrow bottom navigation bar; replace only the contents of these regions with the current product's screenshots.\n\nKeep the main title block centered approximately within x 200–1200 and y 1215–1590. Preserve two large centered lines with tight line spacing of about 1.15 line height, plus one smaller centered supporting line around y 1670–1740. Keep the upper rounded showcase panel behind the first phone, approximately x 360–1290 and y 360–1015, clipped by the right edge. Keep the lower rounded showcase panel behind the second phone, approximately x 0–955 and y 1955–2545, clipped by the left edge.\n\nPreserve a horizontal row of six closely spaced circular head-and-shoulder portraits in the upper portion of each showcase panel. The same six individuals remain repeated in the same sequence across both rows, with similarly sized circular crops and slight overlap. Preserve one centered single-line label region and one large centered decorative graphic within each panel.\n\nKeep the large label badge around x 0–420 and y 965–1175, rotated slightly counterclockwise and overlapping the upper phone and panel. Keep the smaller label badge around x 0–250 and y 1775–1950, also rotated slightly counterclockwise and overlapping the lower panel area. Preserve the clustered accent marks on both sides of the main title, pointing inward toward it, and preserve the thin sweeping line accents near the upper-right panel and lower-right title area. Maintain the original overlap order and relative scale.\n\nReplace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create a foreground overlay on a pure green chroma-key background at 1290×2796. Do not include the page background, phones, phone screens, or title text.\n\nKeep a full-width decorative band of evenly sized repeating modules along the top edge and a matching band along the bottom edge. Keep an upper rounded showcase panel approximately at x 360–1290 and y 360–1015, clipped by the right edge, and a lower rounded showcase panel approximately at x 0–955 and y 1955–2545, clipped by the left edge. In the upper portion of each panel, preserve a horizontal row of the same six people in the same sequence. Crop each person to the head and upper shoulders inside similarly sized circular frames, with close spacing and slight overlap. Keep one large centered decorative graphic in the lower portion of each panel, but include no label or title text.\n\nKeep a large tilted label-shaped decoration around x 0–420 and y 965–1175, rotated slightly counterclockwise, and a smaller matching label-shaped decoration around x 0–250 and y 1775–1950, also rotated slightly counterclockwise; leave both without text. Preserve the clustered accent marks on both sides of the central title area, pointing inward toward that empty title area. Preserve the thin sweeping line accents near the upper-right panel edge and around the lower-right side of the empty title area. Maintain all original overlaps and relative scale.\n\nReplace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "# APP STORE VISUAL — LAYOUT FROM THE REFERENCE, FLAT COLOR FIELD\n**1290 × 2796 px**\n\n### 1. CONTENT LAYOUT FOLLOWS THE REFERENCE\nUse reference.png as the layout. Keep the same content arrangement: the same phones, title blocks, photo cards, people, stickers, and edge bands, with the same count, position, size, tilt, overlap, crop, and stacking order.\n\nThis is a recolor and content swap. Do not invent a new composition. Do not move, resize, add, or remove a major region. Do not replace a card, frame, sticker, or title block with a different shape.\n\n### 2. KEEP THE TOP AND BOTTOM PATTERNS\nKeep the decorative pattern bands on the top edge and the bottom edge of reference.png. Keep the checkerboard pattern itself, its height, and its placement.\n\nKeep a top band when reference.png has one. Keep a bottom band when reference.png has one. When an edge has no pattern band, leave that edge as the solid field. Do not invent a band.\n\nRecolor the checkerboard so it belongs to this page's solid color. Keep the checker pattern. Do not replace it with flowers, ribbons, film strips, sparkles, or a new motif.\n\nAlso keep any narrow side color strip that reference.png already shows, in the same place.\n\n### 3. SOLID BACKGROUND\nThe open background field is one flat solid color. No gradient. No paper texture, fabric texture, photograph, or scenery. No flowers, ribbons, film strips, sparkles, or torn-paper corners scattered on the field.\n\nThis page uses the product's accent color as one saturated flat field. The hue must differ from the primary brand color.\nDo not copy the reference image's original pink, orange, yellow, or green. Take the color from the current product.\n\nThe four pages of this set each use a different field color. This page uses only the color role above.\n\n### 4. CONTENT SWAP\nPlace the supplied screenshots inside the existing phone screens. Keep each phone frame, tilt, position, and size.\n\nKeep each title block where reference.png places it, with the same alignment, line count, and size relationship. Replace the words with the current product's title. English only.\n\nKeep each person in the same region and crop. Use the supplied model face. Clothing may follow the current product. Do not move the person or change the crop.\n\nRecolor flat fills to this page's field color. Keep the shapes.\n\n### 5. OUTPUT\n1290 × 2796 px, portrait.\n",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 24/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Modify the reference image by adding only the foreground layout elements while preserving their visible composition. Keep one upright, front-facing phone centered in the lower portion, at roughly two-thirds of the canvas width, beginning slightly below the middle and extending beyond the bottom edge with its lower end cropped. Preserve the phone's straight angle and rounded frame. Inside the screen, retain only the functional region structure: a slim top navigation area, one large image region centered in the upper half, a broad open content area below, and a narrow bottom navigation row. Keep the main title as one large centered line across the upper-middle area, spanning about four-fifths of the width with tight line spacing. No separate foreground person is present; do not add one. Preserve two overlapping rounded-square decorative cards above the title, with the larger left card behind, the right card overlapping it at an opposing tilt, and a smaller decorative form partially hidden behind them. Preserve the small emphasis marks beside the right end of the title, angled inward. Preserve the wide pill-shaped callout attached across the phone's upper-left edge and the second wide pill-shaped callout attached across the phone's lower-right edge, with the lower callout partially cropped by the right and bottom boundaries. Replace the title copy with the current product's copy. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create only the overlay layer on a pure green background, matching the reference placement and scale. No separate foreground person is present; do not add one. Preserve two overlapping rounded-square decorative cards in the upper area: the larger left card sits behind and is slightly tilted, while the right card overlaps it and tilts in the opposite direction. Preserve the smaller decorative form partially hidden behind and between those cards. Preserve the compact emphasis marks near the right side of the upper-middle area, angled inward. Preserve one wide pill-shaped callout positioned across the upper-left edge of the phone area and another wide pill-shaped callout positioned across the lower-right edge of the phone area, with the latter extending into the right and bottom crop. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not draw any phone, screen interface, title text, or background elements.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "# APP STORE VISUAL — LAYOUT FROM THE REFERENCE, FLAT COLOR FIELD\n**1290 × 2796 px**\n\n### 1. CONTENT LAYOUT FOLLOWS THE REFERENCE\nUse reference.png as the layout. Keep the same content arrangement: the same phones, title blocks, photo cards, people, stickers, and edge bands, with the same count, position, size, tilt, overlap, crop, and stacking order.\n\nThis is a recolor and content swap. Do not invent a new composition. Do not move, resize, add, or remove a major region. Do not replace a card, frame, sticker, or title block with a different shape.\n\n### 2. KEEP THE TOP AND BOTTOM PATTERNS\nKeep the decorative pattern bands on the top edge and the bottom edge of reference.png. Keep the checkerboard pattern itself, its height, and its placement.\n\nKeep a top band when reference.png has one. Keep a bottom band when reference.png has one. When an edge has no pattern band, leave that edge as the solid field. Do not invent a band.\n\nRecolor the checkerboard so it belongs to this page's solid color. Keep the checker pattern. Do not replace it with flowers, ribbons, film strips, sparkles, or a new motif.\n\nAlso keep any narrow side color strip that reference.png already shows, in the same place.\n\n### 3. SOLID BACKGROUND\nThe open background field is one flat solid color. No gradient. No paper texture, fabric texture, photograph, or scenery. No flowers, ribbons, film strips, sparkles, or torn-paper corners scattered on the field.\n\nThis page uses a third hue from the product palette, taken from a supporting color already visible in the app screenshot. It must differ from both the primary brand color and the accent color.\nDo not copy the reference image's original pink, orange, yellow, or green. Take the color from the current product.\n\nThe four pages of this set each use a different field color. This page uses only the color role above.\n\n### 4. CONTENT SWAP\nPlace the supplied screenshots inside the existing phone screens. Keep each phone frame, tilt, position, and size.\n\nKeep each title block where reference.png places it, with the same alignment, line count, and size relationship. Replace the words with the current product's title. English only.\n\nKeep each person in the same region and crop. Use the supplied model face. Clothing may follow the current product. Do not move the person or change the crop.\n\nRecolor flat fills to this page's field color. Keep the shapes.\n\n### 5. OUTPUT\n1290 × 2796 px, portrait.\n",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 24/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Modify only the missing foreground layout on the reference image. Keep two upright, front-facing phones with no rotation: one fully visible in the upper-right half at roughly 52% of the canvas width and 46% of its height, and one of similar width beginning in the lower-left half and extending beyond the bottom edge. In each screen, preserve a narrow top header, a dominant large-image region below it, and a lower region of vertically stacked information and controls; keep the lower phone’s lower content cropped by the canvas. Preserve an upper-left, left-aligned title group with a large two-line title and a smaller two-line subtitle beneath it, plus a lower-right, left-aligned title group with a large three-line title and a smaller two-line subtitle beneath it. Maintain the existing relative text sizes, close title line spacing, wider subtitle line spacing, and separation between title and subtitle. There is no standalone foreground person; do not add one. Preserve the full-width decorative band along the top edge and its stepped lower boundary. Preserve four small rectangular decorations: two stacked beneath the upper-left title area with opposite slight tilts, one slightly clockwise between the two phones near the upper phone’s lower-right area, and one slightly counterclockwise at the lower-right edge with its bottom cropped. Maintain their sizes, spacing, tilts, and overlap relationships. Replace the title copy with the current product's copy. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create an isolated overlay on a pure green chroma-key background. There is no standalone foreground person; do not add one. Preserve a full-width decorative band flush with the top edge, approximately 12% of the page height, with a stepped lower boundary. Preserve four small rectangular decorations: two stacked in the upper-left area beneath the title zone, each about one-fifth of the canvas width, with the upper one tilted slightly clockwise and the lower one tilted slightly counterclockwise; one slightly clockwise decoration between the two phone zones near the lower-right side of the upper phone zone; and one slightly counterclockwise decoration at the lower-right edge, partially cropped by the bottom. Maintain their existing spacing, tilt, edge contact, and overlap relationships. Do not draw the background artwork, phones, screens, or title text. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "# APP STORE VISUAL — LAYOUT FROM THE REFERENCE, FLAT COLOR FIELD\n**1290 × 2796 px**\n\n### 1. CONTENT LAYOUT FOLLOWS THE REFERENCE\nUse reference.png as the layout. Keep the same content arrangement: the same phones, title blocks, photo cards, people, stickers, and edge bands, with the same count, position, size, tilt, overlap, crop, and stacking order.\n\nThis is a recolor and content swap. Do not invent a new composition. Do not move, resize, add, or remove a major region. Do not replace a card, frame, sticker, or title block with a different shape.\n\n### 2. KEEP THE TOP AND BOTTOM PATTERNS\nKeep the decorative pattern bands on the top edge and the bottom edge of reference.png. Keep the checkerboard pattern itself, its height, and its placement.\n\nKeep a top band when reference.png has one. Keep a bottom band when reference.png has one. When an edge has no pattern band, leave that edge as the solid field. Do not invent a band.\n\nRecolor the checkerboard so it belongs to this page's solid color. Keep the checker pattern. Do not replace it with flowers, ribbons, film strips, sparkles, or a new motif.\n\nAlso keep any narrow side color strip that reference.png already shows, in the same place.\n\n### 3. SOLID BACKGROUND\nThe open background field is one flat solid color. No gradient. No paper texture, fabric texture, photograph, or scenery. No flowers, ribbons, film strips, sparkles, or torn-paper corners scattered on the field.\n\nThis page uses a fourth hue from the product palette. It must differ from the primary, the accent, and the third hue. If the product only has two hues, use a clearly lighter or darker solid of one of them so this page is still easy to tell apart from the other three.\nDo not copy the reference image's original pink, orange, yellow, or green. Take the color from the current product.\n\nThe four pages of this set each use a different field color. This page uses only the color role above.\n\n### 4. CONTENT SWAP\nPlace the supplied screenshots inside the existing phone screens. Keep each phone frame, tilt, position, and size.\n\nKeep each title block where reference.png places it, with the same alignment, line count, and size relationship. Replace the words with the current product's title. English only.\n\nKeep each person in the same region and crop. Use the supplied model face. Clothing may follow the current product. Do not move the person or change the crop.\n\nRecolor flat fills to this page's field color. Keep the shapes.\n\n### 5. OUTPUT\n1290 × 2796 px, portrait.\n",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "manual",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 24/evidence/page_3.png"
+    }
+  ]
+}

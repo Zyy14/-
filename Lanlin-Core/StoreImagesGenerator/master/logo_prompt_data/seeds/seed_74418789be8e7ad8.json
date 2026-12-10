@@ -1,0 +1,20 @@
+{
+  "id": "seed_74418789be8e7ad8",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo for a cute and friendly brand, featuring a chubby, cartoon puppy resembling a Shiba Inu or Corgi. The puppy has bright orange fur, a white belly and muzzle, and pink inner ears. It is winking playfully with one eye and raising a paw as if waving, with visible pink paw pads. A small, rounded speech bubble with the word 'hi' in a playful pink font is positioned near its head. The puppy wears a pink collar with a yellow star. It is surrounded by a soft, glowing, swirling line and scattered yellow stars of various sizes. The background is a vibrant radial gradient from bright pink to deep purple, with subtle sparkling effects. The overall style is soft 3D, with smooth, rounded edges and a cheerful, energetic mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 24
+  },
+  "created_at": "2026-09-10T11:43:49.036564+00:00",
+  "updated_at": "2026-09-10T11:43:49.036564+00:00"
+}

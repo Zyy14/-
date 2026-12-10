@@ -1,0 +1,20 @@
+{
+  "id": "seed_cc8e46996f691c11",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a full-body female silhouette in a confident, elegant pose, with one arm gracefully raised and the other hand on her hip. The silhouette should have long, flowing hair and appear to be wearing a stylish one-piece garment. The character is outlined with a vibrant, glowing neon pink light. In the background, a large, stylized outline of a social media camera icon, also glowing with a soft pink and orange gradient, frames the figure. The overall color scheme should be dominated by energetic pinks, with subtle peach and white gradients creating depth and radiance. The design should be clean, impactful, and convey a sense of modern femininity and glamour. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 38
+  },
+  "created_at": "2026-09-10T11:43:47.530249+00:00",
+  "updated_at": "2026-09-10T11:43:47.530249+00:00"
+}

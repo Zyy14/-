@@ -1,0 +1,806 @@
+{
+  "schema_version": 1,
+  "template_id": "pink-journal",
+  "reference_images": [
+    "/Users/hql/Downloads/图片/新模板/模板8/20260810-145219.jpeg"
+  ],
+  "background": {
+    "fixed_structure": {
+      "continuity": "five coordinated portrait scene fields separated by visible white gutters; no background landmark is proven to continue pixel-for-pixel across a gutter",
+      "safe_zones": [
+        {
+          "scene_id": "tile-0",
+          "bbox_norm": [
+            0.02,
+            0.01,
+            0.96,
+            0.14
+          ]
+        },
+        {
+          "scene_id": "tile-1",
+          "bbox_norm": [
+            0.06,
+            0.01,
+            0.88,
+            0.18
+          ]
+        },
+        {
+          "scene_id": "tile-2",
+          "bbox_norm": [
+            0.43,
+            0.79,
+            0.54,
+            0.19
+          ]
+        },
+        {
+          "scene_id": "tile-3",
+          "bbox_norm": [
+            0.03,
+            0.34,
+            0.94,
+            0.19
+          ]
+        },
+        {
+          "scene_id": "tile-4",
+          "bbox_norm": [
+            0.01,
+            0.02,
+            0.98,
+            0.17
+          ]
+        }
+      ],
+      "density_map": "bright pink field with fine white sparkles throughout; major title zones remain comparatively quiet; tile-0 alone fades its hero photo into a peach-pink lower field",
+      "contrast_role": "high-key field separates white and hot-pink typography and supports dominant phones, portraits, and cards without becoming a second focal object",
+      "gutter_observation": "five unequal source spans are separated by four white gaps in the overview"
+    },
+    "creative_direction": [
+      "reinterpret the bright polished color field, small sparkles, and soft glow in colors and motifs derived from the current App theme",
+      "generate theme-specific atmosphere and surface treatment freely while preserving the quiet title zones and foreground readability",
+      "allow each scene to vary locally while retaining a clearly related gallery-wide visual family"
+    ],
+    "forbidden": [
+      "removing the visible separation between the five portrait scenes when reproducing the reference presentation",
+      "placing readable copy, phones, people, cards, or other large focal objects into the background layer itself",
+      "dense decoration behind title safe zones",
+      "claiming a pixel-continuous panoramic background from the shared pink styling alone"
+    ],
+    "evidence": [
+      {
+        "asset": "evidence/overview.png",
+        "observation": "all five portrait scenes use a related pink sparkle field, with clear white gutters between their source spans"
+      },
+      {
+        "asset": "evidence/spans.json",
+        "observation": "content spans are [5,291], [308,595], [623,911], [940,1227], and [1249,1530], confirming four gaps"
+      },
+      {
+        "asset": "evidence/tile-0-2x.png",
+        "observation": "the first scene uniquely blends a large photo into its lower pink field"
+      }
+    ],
+    "confidence": {
+      "score": 0.96,
+      "uncertain": []
+    }
+  },
+  "scenes": [
+    {
+      "id": "tile-0",
+      "evidence_asset": "evidence/tile-0.png",
+      "groups": [
+        {
+          "id": "hero-editorial-stack",
+          "priority": "P0",
+          "elements": [
+            {
+              "id": "top-title",
+              "type": "title",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.04,
+                0.02,
+                0.72,
+                0.14
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 4,
+              "overflow_edges": []
+            },
+            {
+              "id": "hero-photo",
+              "type": "photo",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.0,
+                0.15,
+                1.0,
+                0.54
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 1,
+              "overflow_edges": [
+                "left",
+                "right"
+              ]
+            },
+            {
+              "id": "lower-title",
+              "type": "title",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.13,
+                0.72,
+                0.76,
+                0.17
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": []
+            }
+          ],
+          "relations": [
+            {
+              "type": "above",
+              "source": "top-title",
+              "target": "hero-photo"
+            },
+            {
+              "type": "above",
+              "source": "hero-photo",
+              "target": "lower-title"
+            },
+            {
+              "type": "overlaps",
+              "source": "lower-title",
+              "target": "hero-photo"
+            }
+          ],
+          "fixed_structure": [
+            "one oversized short title anchors the top-left while the hero photo occupies nearly the full scene width beneath it",
+            "the lower edge of the hero photo dissolves into the pink field instead of ending as a hard rectangular cut",
+            "a centered two-line lower title overlaps the photo-to-background transition and occupies the lower third"
+          ],
+          "creative_direction": [
+            "reinterpret the hero subject and held thematic object for the current App theme",
+            "retain a bright editorial portrait treatment and bold rounded display-copy hierarchy without preserving skincare-specific content"
+          ],
+          "forbidden": [
+            "shrinking the hero into a small floating card",
+            "moving the lower title wholly below all photographic content",
+            "turning the upper and lower titles into one contiguous text block"
+          ],
+          "evidence": [
+            {
+              "asset": "evidence/tile-0-grid.png",
+              "observation": "top title occupies roughly x=.04-.76/y=.02-.16; the full-width portrait runs from about y=.15 to .69; the lower two-line title sits around y=.72-.89"
+            },
+            {
+              "asset": "evidence/tile-0-2x.png",
+              "observation": "soft white fade visibly merges the portrait bottom with the lower pink field"
+            }
+          ],
+          "confidence": {
+            "score": 0.97,
+            "uncertain": []
+          }
+        },
+        {
+          "id": "sticker-label-orbit",
+          "priority": "P1",
+          "elements": [
+            {
+              "id": "speech-labels",
+              "type": "badge",
+              "count": 3,
+              "visible_fragment_count": 3,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                -0.01,
+                0.65,
+                1.0,
+                0.32
+              ],
+              "rotation_deg_visual": 3,
+              "z_order": 7,
+              "overflow_edges": [
+                "left"
+              ]
+            },
+            {
+              "id": "portrait-stickers",
+              "type": "decoration",
+              "count": 2,
+              "visible_fragment_count": 2,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.02,
+                0.76,
+                0.97,
+                0.23
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 8,
+              "overflow_edges": []
+            },
+            {
+              "id": "illustrated-avatar-sticker",
+              "type": "decoration",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.02,
+                0.69,
+                0.18,
+                0.12
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 8,
+              "overflow_edges": []
+            },
+            {
+              "id": "top-corner-icon",
+              "type": "decoration",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.79,
+                0.02,
+                0.18,
+                0.12
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 6,
+              "overflow_edges": []
+            }
+          ],
+          "relations": [
+            {
+              "type": "repeated",
+              "source": "speech-labels",
+              "target": null
+            },
+            {
+              "type": "repeated",
+              "source": "portrait-stickers",
+              "target": null
+            },
+            {
+              "type": "overlaps",
+              "source": "portrait-stickers",
+              "target": "speech-labels"
+            }
+          ],
+          "fixed_structure": [
+            "three hot-pink speech-label shapes alternate around the lower title area in a loose descending rhythm",
+            "two circular portrait stickers counterbalance the lower-left and lower-right edges",
+            "one illustrated avatar joins the upper-left of the lower-title cluster, while one small thematic icon balances the top title at the upper-right"
+          ],
+          "creative_direction": [
+            "replace portraits, illustrations, label contents, and small iconography with theme-derived visual content",
+            "preserve the lively editorial-sticker rhythm and rounded cutout language"
+          ],
+          "forbidden": [
+            "flattening the stickers into one regular row",
+            "making all three speech labels identical in position or length",
+            "letting support stickers dominate or obscure the lower title"
+          ],
+          "evidence": [
+            {
+              "asset": "evidence/tile-0-2x.png",
+              "observation": "three distinct pink labels, two circular portraits, one illustrated avatar, and one upper-right icon are visibly separated"
+            }
+          ],
+          "confidence": {
+            "score": 0.94,
+            "uncertain": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tile-1",
+      "evidence_asset": "evidence/tile-1.png",
+      "groups": [
+        {
+          "id": "routine-phone-with-card-cascade",
+          "priority": "P0",
+          "elements": [
+            {
+              "id": "title",
+              "type": "title",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.13,
+                0.02,
+                0.74,
+                0.16
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": []
+            },
+            {
+              "id": "phone",
+              "type": "phone",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "cross_scene_continuity",
+              "bbox_norm": [
+                0.4,
+                0.18,
+                0.68,
+                0.83
+              ],
+              "rotation_deg_visual": -1,
+              "z_order": 2,
+              "overflow_edges": [
+                "right",
+                "bottom"
+              ]
+            },
+            {
+              "id": "day-card-cascade",
+              "type": "card_group",
+              "count": 3,
+              "visible_fragment_count": 3,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                -0.02,
+                0.19,
+                0.57,
+                0.75
+              ],
+              "rotation_deg_visual": 7,
+              "z_order": 4,
+              "overflow_edges": [
+                "left"
+              ]
+            },
+            {
+              "id": "day-badges",
+              "type": "badge",
+              "count": 3,
+              "visible_fragment_count": 3,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.08,
+                0.29,
+                0.47,
+                0.65
+              ],
+              "rotation_deg_visual": 4,
+              "z_order": 5,
+              "overflow_edges": []
+            }
+          ],
+          "relations": [
+            {
+              "type": "above",
+              "source": "title",
+              "target": "phone"
+            },
+            {
+              "type": "left_of",
+              "source": "day-card-cascade",
+              "target": "phone"
+            },
+            {
+              "type": "overlaps",
+              "source": "day-card-cascade",
+              "target": "phone"
+            },
+            {
+              "type": "in_front_of",
+              "source": "day-card-cascade",
+              "target": "phone"
+            },
+            {
+              "type": "repeated",
+              "source": "day-badges",
+              "target": "day-card-cascade"
+            }
+          ],
+          "fixed_structure": [
+            "a centered two-line title occupies the clear top band",
+            "one oversized near-upright phone starts below the title, dominates the right side, and bleeds through the right and bottom edges",
+            "three separate rounded photo cards descend along the left in an even stagger, overlap the phone edge, and remain in front of it",
+            "each card carries a small attached pill badge, producing a three-beat progress rhythm",
+            "the phone continues visually into tile-2 as the partial rear phone visible at tile-2 left"
+          ],
+          "creative_direction": [
+            "reinterpret card imagery, attached progress symbols, and phone UI for the current App theme",
+            "retain the playful progress-story cadence and bright editorial cutout treatment"
+          ],
+          "forbidden": [
+            "placing the three cards behind the phone",
+            "collapsing three cards into one collage image",
+            "moving the cascade to the right side",
+            "fitting the entire phone inside the scene with no right or bottom bleed",
+            "reversing the phone continuation so that tile-2 no longer receives the rear fragment"
+          ],
+          "evidence": [
+            {
+              "asset": "evidence/tile-1-grid.png",
+              "observation": "three left cards occupy a descending x≈0-.53 path from y≈.19-.93 and overlap a large right phone beginning around x=.40/y=.18"
+            },
+            {
+              "asset": "evidence/overview.png",
+              "observation": "the phone content leaving tile-1 at the right is continued by the rear phone fragment entering tile-2 at the left"
+            }
+          ],
+          "confidence": {
+            "score": 0.93,
+            "uncertain": []
+          }
+        },
+        {
+          "id": "cascade-path",
+          "priority": "P1",
+          "elements": [
+            {
+              "id": "dotted-path",
+              "type": "decoration",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.0,
+                0.27,
+                0.49,
+                0.73
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 1,
+              "overflow_edges": [
+                "left",
+                "bottom"
+              ]
+            }
+          ],
+          "relations": [
+            {
+              "type": "aligned",
+              "source": "dotted-path",
+              "target": null
+            }
+          ],
+          "fixed_structure": [
+            "one loose white dotted path snakes behind the three-card cascade, reinforcing the top-to-bottom progression and exiting the lower edge"
+          ],
+          "creative_direction": [
+            "use a theme-compatible dotted, stitched, or sparkling trail while preserving its routing role"
+          ],
+          "forbidden": [
+            "turning the path into a heavy divider",
+            "drawing the path in front of card faces or phone UI"
+          ],
+          "evidence": [
+            {
+              "asset": "evidence/tile-1-2x.png",
+              "observation": "a white dotted curve is visible behind the cards from the upper-left cluster toward the lower-left edge"
+            }
+          ],
+          "confidence": {
+            "score": 0.9,
+            "uncertain": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tile-2",
+      "evidence_asset": "evidence/tile-2.png",
+      "groups": [
+        {
+          "id": "crossed-phones-and-ranking",
+          "priority": "P0",
+          "elements": [
+            {
+              "id": "rear-continuing-phone",
+              "type": "phone",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "cross_scene_continuity",
+              "bbox_norm": [
+                -0.47,
+                0.17,
+                0.77,
+                0.84
+              ],
+              "rotation_deg_visual": -1,
+              "z_order": 1,
+              "overflow_edges": [
+                "left",
+                "bottom"
+              ]
+            },
+            {
+              "id": "front-phone",
+              "type": "phone",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.02,
+                -0.04,
+                0.96,
+                0.81
+              ],
+              "rotation_deg_visual": 6,
+              "z_order": 4,
+              "overflow_edges": [
+                "top"
+              ]
+            },
+            {
+              "id": "ranking-badge",
+              "type": "badge",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.42,
+                0.81,
+                0.55,
+                0.17
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": []
+            }
+          ],
+          "relations": [
+            {
+              "type": "overlaps",
+              "source": "front-phone",
+              "target": "rear-continuing-phone"
+            },
+            {
+              "type": "in_front_of",
+              "source": "front-phone",
+              "target": "rear-continuing-phone"
+            },
+            {
+              "type": "above",
+              "source": "front-phone",
+              "target": "ranking-badge"
+            },
+            {
+              "type": "right_of",
+              "source": "ranking-badge",
+              "target": "rear-continuing-phone"
+            }
+          ],
+          "fixed_structure": [
+            "the front phone is the dominant object, tilts clockwise with its top toward the right, and enters from beyond the top edge",
+            "a much larger rear phone continues from tile-1 and is visible only as a narrow left-side fragment that also bleeds through the bottom",
+            "the front phone overlaps and remains in front of the rear continuation",
+            "a centered-right ranking badge fills the open lower-right zone beneath the front phone"
+          ],
+          "creative_direction": [
+            "reinterpret both phones' UI imagery and the ranking symbol for the current App theme",
+            "retain the energetic crossing, oversized crop, and celebratory ranking emphasis"
+          ],
+          "forbidden": [
+            "making the two phone layers equal in visibility or prominence",
+            "placing the rear continuation in front of the tilted phone",
+            "rotating the front phone with its top toward the left",
+            "moving the ranking badge into the phone screen",
+            "treating the rear left fragment as an unrelated card or panel"
+          ],
+          "evidence": [
+            {
+              "asset": "evidence/tile-2-grid.png",
+              "observation": "a clockwise front phone spans roughly x=.02-.98/y=-.04-.77, covering a rear phone fragment at x<.30; the ranking badge occupies the lower-right"
+            },
+            {
+              "asset": "evidence/overview.png",
+              "observation": "the rear fragment matches the large phone that exits tile-1, including its vertical position and visible content progression"
+            }
+          ],
+          "confidence": {
+            "score": 0.93,
+            "uncertain": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tile-3",
+      "evidence_asset": "evidence/tile-3.png",
+      "groups": [
+        {
+          "id": "wrapped-phone-around-title",
+          "priority": "P0",
+          "elements": [
+            {
+              "id": "wrapped-phone",
+              "type": "phone",
+              "count": 1,
+              "visible_fragment_count": 2,
+              "identity_basis": "user_decision",
+              "bbox_norm": [
+                0.06,
+                -0.25,
+                0.9,
+                1.5
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 2,
+              "overflow_edges": [
+                "top",
+                "bottom"
+              ]
+            },
+            {
+              "id": "middle-title",
+              "type": "title",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.04,
+                0.35,
+                0.92,
+                0.17
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": []
+            }
+          ],
+          "relations": [
+            {
+              "type": "wraps",
+              "source": "wrapped-phone",
+              "target": "middle-title"
+            },
+            {
+              "type": "below",
+              "source": "middle-title",
+              "target": "wrapped-phone"
+            }
+          ],
+          "fixed_structure": [
+            "one logical upright phone wraps vertically across the scene boundary and therefore appears as exactly two disconnected visible fragments",
+            "the upper fragment enters from the top and ends around y=.32; the lower fragment begins around y=.55 and exits through the bottom",
+            "one centered two-line title occupies the open band between the two fragments",
+            "the title does not represent a second panel and the two UI fragments do not represent two phones"
+          ],
+          "creative_direction": [
+            "reinterpret the single phone's UI and imagery for the current App theme while preserving its vertical wrap",
+            "retain the bright centered title treatment and sparse sparkle accents in the middle band"
+          ],
+          "forbidden": [
+            "two phones",
+            "two screenshots",
+            "two independent panels",
+            "one fully visible phone placed only above or only below the title",
+            "merging the two fragments across the title band",
+            "moving the title out of the middle gap"
+          ],
+          "evidence": [
+            {
+              "asset": "evidence/tile-3-grid.png",
+              "observation": "two disconnected UI-bearing fragments share the same near-full-width phone alignment at the top and bottom, with the title centered in the gap"
+            },
+            {
+              "asset": "evidence/tile-3-2x.png",
+              "observation": "the top and bottom pieces visibly preserve the same pink-edged, white UI surface language"
+            },
+            {
+              "asset": "00-user-decisions.json#tile-3-object-topology",
+              "observation": "active decision defines one phone, two visible fragments, bottom-edge bleed continuing at the top, and a middle title"
+            }
+          ],
+          "confidence": {
+            "score": 0.99,
+            "uncertain": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tile-4",
+      "evidence_asset": "evidence/tile-4.png",
+      "groups": [
+        {
+          "id": "title-over-single-phone",
+          "priority": "P0",
+          "elements": [
+            {
+              "id": "title",
+              "type": "title",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.01,
+                0.03,
+                0.98,
+                0.16
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 4,
+              "overflow_edges": []
+            },
+            {
+              "id": "phone",
+              "type": "phone",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [
+                0.07,
+                0.22,
+                0.91,
+                0.8
+              ],
+              "rotation_deg_visual": 0,
+              "z_order": 2,
+              "overflow_edges": [
+                "bottom"
+              ]
+            }
+          ],
+          "relations": [
+            {
+              "type": "above",
+              "source": "title",
+              "target": "phone"
+            },
+            {
+              "type": "aligned",
+              "source": "title",
+              "target": "phone"
+            }
+          ],
+          "fixed_structure": [
+            "one centered two-line title occupies the top fifth",
+            "one large upright phone sits centered below with narrow side margins and exits through the bottom edge",
+            "the phone's own screen presents a vertically scrolling content rhythm, but those internal cards remain screenshot content rather than separate scene-level objects"
+          ],
+          "creative_direction": [
+            "reinterpret the phone UI, internal imagery, and content for the current App theme",
+            "retain the calm centered hierarchy and generous separation between title and phone"
+          ],
+          "forbidden": [
+            "splitting the one phone into multiple scene-level cards or devices",
+            "tilting the phone",
+            "placing the phone beside the title",
+            "showing the entire phone with clear space below instead of bottom bleed"
+          ],
+          "evidence": [
+            {
+              "asset": "evidence/tile-4-grid.png",
+              "observation": "the centered title spans y≈.03-.18, and one upright phone begins near y=.22 with x≈.07-.98 and continues beyond the bottom"
+            },
+            {
+              "asset": "evidence/tile-4-2x.png",
+              "observation": "all vertically stacked photo cards and navigation controls are visibly contained inside one continuous phone frame"
+            }
+          ],
+          "confidence": {
+            "score": 0.97,
+            "uncertain": []
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_9d511700a0bce206",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Levin', featuring stylized, playful, and rounded script typography. The letters have a vibrant yellow gradient fill, transitioning from lighter yellow at the top to a deeper yellow at the bottom. Each letter is outlined with a prominent light blue inner stroke/shadow effect, followed by a bold dark blue outer stroke, creating a layered, almost 3D appearance. Small white sparkle accents are strategically placed around the letterforms to enhance a cheerful and energetic mood. The background features a radial swirl pattern in bright yellow and orange tones, with scattered yellow stars of various sizes. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 21
+  },
+  "created_at": "2026-09-10T11:43:46.730259+00:00",
+  "updated_at": "2026-09-10T11:43:46.730259+00:00"
+}

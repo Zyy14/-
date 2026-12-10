@@ -1,0 +1,20 @@
+{
+  "id": "seed_bb50db4cf0ac85b7",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a large, friendly, anthropomorphic yellow star with a cute winking expression, rosy cheeks, and black eyes. The star is surrounded by smaller glowing stars and light streaks. To the right of the star, there is a small, soft 3D purple envelope with a pink heart on its flap and a red '1' notification bubble. The background is a vibrant gradient transitioning from a rich purple at the top to a warm orange-pink at the bottom. The overall style is soft 3D, playful, and inviting, with glowing outlines and smooth textures. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 1
+  },
+  "created_at": "2026-09-10T11:43:49.029095+00:00",
+  "updated_at": "2026-09-10T11:43:49.029095+00:00"
+}

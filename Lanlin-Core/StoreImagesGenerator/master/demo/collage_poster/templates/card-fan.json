@@ -1,0 +1,635 @@
+{
+  "id": "card-fan",
+  "label": "卡片扇形手持",
+  "steps": [
+    {
+      "id": "shot1",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 0
+      }
+    },
+    {
+      "id": "shot2",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 1
+      }
+    },
+    {
+      "id": "shot3",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 2
+      }
+    },
+    {
+      "id": "shot4",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 3
+      }
+    },
+    {
+      "id": "ref_hero",
+      "type": "load_asset",
+      "params": {
+        "path": "references/card-fan/hero.png"
+      }
+    },
+    {
+      "id": "ref1",
+      "type": "load_asset",
+      "params": {
+        "path": "references/card-fan/hand1.png"
+      }
+    },
+    {
+      "id": "ref2",
+      "type": "load_asset",
+      "params": {
+        "path": "references/card-fan/hand2.png"
+      }
+    },
+    {
+      "id": "ref3",
+      "type": "load_asset",
+      "params": {
+        "path": "references/card-fan/hand3.png"
+      }
+    },
+    {
+      "id": "theme",
+      "type": "analyze_theme",
+      "inputs": [
+        "shot1",
+        "shot2",
+        "shot3",
+        "shot4"
+      ],
+      "params": {
+        "override": {
+          "primary_color": "#7C3AED",
+          "accent_color": "#A78BFA",
+          "title_text_color": "#FFFDF7"
+        }
+      }
+    },
+    {
+      "id": "bg_photos",
+      "type": "gen_theme_photos",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "count": 12,
+        "theme_count": 4,
+        "female_ratio": 0.75,
+        "square_size": 1024
+      }
+    },
+    {
+      "id": "bg",
+      "type": "photo_collage",
+      "inputs": [
+        "bg_photos",
+        "theme"
+      ],
+      "params": {
+        "rows": 4,
+        "cols": 3,
+        "gap_frac": 0.06,
+        "tilt_deg": 8,
+        "photo_alpha_top": 0.6,
+        "photo_alpha_bottom": 0.0,
+        "bg_color": "255,255,255",
+        "wash_accent_key": "accent_color",
+        "wash_primary_key": "primary_color",
+        "wash_alpha_top": 0.85,
+        "wash_alpha_bottom": 0.5
+      }
+    },
+    {
+      "id": "hero_shot1C",
+      "type": "crop_screenshot",
+      "inputs": [
+        "shot1"
+      ],
+      "params": {
+        "target_size": [
+          867,
+          1601
+        ],
+        "fit": "cover",
+        "anchor": "top"
+      }
+    },
+    {
+      "id": "hero_shot2C",
+      "type": "crop_screenshot",
+      "inputs": [
+        "shot2"
+      ],
+      "params": {
+        "target_size": [
+          867,
+          1601
+        ],
+        "fit": "cover",
+        "anchor": "top"
+      }
+    },
+    {
+      "id": "hero_shot3C",
+      "type": "crop_screenshot",
+      "inputs": [
+        "shot3"
+      ],
+      "params": {
+        "target_size": [
+          867,
+          1601
+        ],
+        "fit": "cover",
+        "anchor": "top"
+      }
+    },
+    {
+      "id": "hero_shot4C",
+      "type": "crop_screenshot",
+      "inputs": [
+        "shot4"
+      ],
+      "params": {
+        "target_size": [
+          867,
+          1601
+        ],
+        "fit": "cover",
+        "anchor": "top"
+      }
+    },
+    {
+      "id": "shot1F",
+      "type": "add_frame",
+      "inputs": [
+        "bg",
+        "hero_shot1C"
+      ]
+    },
+    {
+      "id": "shot2F",
+      "type": "add_frame",
+      "inputs": [
+        "bg",
+        "hero_shot2C"
+      ]
+    },
+    {
+      "id": "shot3F",
+      "type": "add_frame",
+      "inputs": [
+        "bg",
+        "hero_shot3C"
+      ]
+    },
+    {
+      "id": "shot4F",
+      "type": "add_frame",
+      "inputs": [
+        "bg",
+        "hero_shot4C"
+      ]
+    },
+    {
+      "id": "sc1_shotC",
+      "type": "crop_screenshot",
+      "inputs": [
+        "shot1"
+      ],
+      "params": {
+        "target_size": [
+          1125,
+          2143
+        ],
+        "fit": "cover",
+        "anchor": "top"
+      }
+    },
+    {
+      "id": "sc2_shotC",
+      "type": "crop_screenshot",
+      "inputs": [
+        "shot2"
+      ],
+      "params": {
+        "target_size": [
+          1125,
+          2143
+        ],
+        "fit": "cover",
+        "anchor": "top"
+      }
+    },
+    {
+      "id": "sc3_shotC",
+      "type": "crop_screenshot",
+      "inputs": [
+        "shot3"
+      ],
+      "params": {
+        "target_size": [
+          1125,
+          2143
+        ],
+        "fit": "cover",
+        "anchor": "top"
+      }
+    },
+    {
+      "id": "sc1_shotF",
+      "type": "add_frame",
+      "inputs": [
+        "bg",
+        "sc1_shotC"
+      ]
+    },
+    {
+      "id": "sc2_shotF",
+      "type": "add_frame",
+      "inputs": [
+        "bg",
+        "sc2_shotC"
+      ]
+    },
+    {
+      "id": "sc3_shotF",
+      "type": "add_frame",
+      "inputs": [
+        "bg",
+        "sc3_shotC"
+      ]
+    },
+    {
+      "id": "hero_fg_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "foreground",
+        "skip_decor_constraint": true,
+        "content": "我给你 1 张扇形版式示意图和 4 张 App 截图，共 5 个文件。第 1 个文件是最终版式的示意图，它已经画好了这几张卡片的扇形层叠布局、每张卡片的位置/大小/角度/前后层叠顺序、卡片簇在画面中的整体位置与四周留白——请把它当作最终版式，严格保持这套版式与画面比例完全不变。你的任务是把示意图里的每一张占位卡片，原样替换成对应的 App 截图（示意图中最靠前/最上层的卡片替换成第 1 张截图，其后依次替换成第 2、3、4 张截图），只替换卡片正面显示的画面内容；卡片的位置、大小、角度、层叠顺序、彼此间距、以及卡片簇在画面中的位置和四周留白都必须与示意图完全一致，不要重新编排布局、不要把卡片缩小或放大、不要改变扇形的张开幅度、也不要改变示意图原有的留白多少。画面中有且只有这 4 张卡片，不要多画或少画。注意：这几张截图每一张都已经自带一圈手机外壳边框（圆角描边+机身外框）——请把每张截图连同它自带的这圈外壳边框一起、完整清晰地贴进对应卡片，界面内容与外壳边框都不得重绘、改写或替换成别的样式；四张截图自带的外壳边框本就颜色、粗细、圆角、样式完全相同，出图后也必须保持这四个外壳彼此完全一致。不要照抄示意图里占位卡片原有的任何界面、文字或画面，也不要画出示意图里可能出现的手。补充说明这张示意图的版式：4 张卡片的右下角严格对齐、重合在同一个点上，就以这个共同的右下角为旋转轴，绕它像一叠扑克牌摊开那样张成扇形；最靠前/最上层的一张朝左偏一点，其后每往下/往后一张就依次朝右多转一点、压在前一张后面，最底部/最后一张朝右旋转角最大、摊得最开。请沿用这套「右下角重合为共同旋转轴、最上层朝左、其余依次朝右」的摊牌式扇形，枢轴点、每张的旋转方向与角度、层叠顺序都保持不变。每一张截图（连同自带的手机外壳边框）的宽高比约为 5:9（竖向长方形），贴进卡片时必须严格保持这个宽高比，只可整体等比缩放、旋转与透视，绝对不要把它拉宽、压扁或改变长宽比，四张的宽高比也要彼此一致。最后，在几张卡片右下角汇聚、彼此交叠的那个汇聚角上，贴一枚圆形贴纸：圆形白底、细描边用主题强调色 {accent_color}、带一点柔和投影，圆盘正中优先画一个贴合本 App 主题的母题图案（可依主题微调），造型扁平简洁精致、配色贴合主题；贴纸不透明地压在这个汇聚角上、盖住卡片的交叠点，大小约为单张机模宽度的三分之一，不要做成过大的卡通贴纸感，也不要遮住界面主要内容。"
+      }
+    },
+    {
+      "id": "hero_layer",
+      "type": "gen_layer",
+      "inputs": [
+        "hero_fg_prompt",
+        "ref_hero",
+        "shot1F",
+        "shot2F",
+        "shot3F",
+        "shot4F"
+      ],
+      "params": {
+        "out_size": [
+          1921,
+          2163
+        ],
+        "backend": "gemini",
+        "temperature": 0.2,
+        "keep_debug_layers": true,
+        "quality_gate": {
+          "threshold": 82,
+          "max_attempts": 3,
+          "strategy": "stop_on_threshold",
+          "instruction": "本门槛只验收扇形卡片簇的几何，不验收卡面截图内容，也不要以卡面 UI 判断顺序。候选必须以扇形示意图为唯一几何真源：仅四张 5:9 竖卡，右下角共用同一旋转轴。逐张比较方向，不能把整组扇形粗略视为正确：最前/最上层卡向左轻微偏转；其后第 2、3、4 张依次比前一张更向右偏转，最底/最后一张向右最大；四张的枢轴点、旋转方向、角度递进、层叠顺序、位置和留白必须与示意图一致。每张卡必须是边缘笔直、四角可信、宽高比一致的单一平面，不得弯曲、扭折、局部拉伸或透视互相冲突。保留当前大胆、贴近画幅边缘的卡簇尺度。对任何一张卡的方向或几何关系无法确认时，必须判定不通过并给出该卡序号，不能给出高分或以整体近似替代逐卡比较。",
+          "references": [
+            {"source": "product", "id": "ref_hero", "label": "扇形几何示意图"}
+          ],
+          "dimensions": [
+            {"id": "fan_layout", "weight": 0.65, "min_score": 92, "references": ["扇形几何示意图"], "requirements": ["恰好四卡，层叠顺序、共同右下汇聚点、整体位置、留白和扇形张开关系与示意图一致", "最前/最上层卡向左轻微偏转；第 2、3、4 张依次比前一张更向右偏转，最后一张向右最大", "逐张比较四张卡的旋转方向和角度递进，不可只判断整组大致像扇形"], "failure_conditions": ["少于或多于四张卡", "手或其他主体混入", "最前卡未向左偏转", "第 2、3、4 张未按序逐张更向右偏转，或最后一张不是向右最大", "任一张卡方向、角度、层叠顺序或共同汇聚点明显偏离示意图", "无法确认某张卡的方向或角度递进"]},
+            {"id": "card_geometry", "weight": 0.35, "min_score": 90, "references": ["扇形几何示意图"], "requirements": ["每张卡保持与示意图一致的竖向 5:9 比例和可信四角", "每张卡的上下边、左右边保持笔直且相互平行，作为单一刚性平面变换", "四张卡的比例、透视和边框厚度关系一致"], "failure_conditions": ["任一卡片弯曲、扭折、局部拉伸、压扁或拉宽", "卡片四边不直、四角不可信，或卡面与边框不共面", "不同卡片出现互相冲突的比例或透视", "无法确认某张卡是否为可信刚性平面"]}
+          ],
+          "hard_fail_rules": ["画面残留大面积绿色背景", "出现额外卡片、手或人物", "主体严重裁切", "最前卡未向左偏转，或第 2、3、4 张未按序逐张更向右偏转", "任一卡片明显弯曲、扭折、局部拉伸，或不再是可信的刚性平面"]
+        }
+      }
+    },
+    {
+      "id": "hero_fg",
+      "type": "overlay_layer",
+      "inputs": [
+        "bg",
+        "hero_layer"
+      ],
+      "params": {
+        "anchor": "center",
+        "offset": [
+          0,
+          250
+        ]
+      }
+    },
+    {
+      "id": "hero_title_prompt",
+      "type": "build_prompt",
+      "params": {
+        "template": "title_decor_layer",
+        "title_size_frac": 0.16,
+        "instruction": "只在顶部留白居中写出给定 slogan 的完整英文原文，逐字准确，不得自拟、替换、拆词或裁切。字形采用清晰的粗圆无衬线，字高较大但四周保留安全边距；文字和小装饰的具体颜色由你根据参考图的背景、卡片与整体氛围自行选择，须清晰、高对比、精致且协调，不能与背景融在一起。标题附近仅可有 2–4 个小型低对比度装饰，不要让装饰压住标题或卡片。"
+      }
+    },
+    {
+      "id": "hero_dec",
+      "type": "overlay_foreground",
+      "inputs": [
+        "hero_fg",
+        "hero_title_prompt"
+      ],
+      "params": {
+        "size": "canvas",
+        "keep_debug_layers": true
+      }
+    },
+    {
+      "id": "heroF",
+      "type": "bottom_mask",
+      "inputs": [
+        "hero_dec",
+        "theme"
+      ],
+      "params": {
+        "color_key": "primary_color",
+        "height_frac": 0.22,
+        "max_alpha": 200
+      }
+    },
+    {
+      "id": "sc1_fg_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "foreground",
+        "skip_decor_constraint": true,
+        "content": "我给你 2 张图：第 1 张是手持构图示意图，里面有一只手从下方捏着一张占位的手机卡片（手从画面下方伸上来、指尖向上捏住卡片下缘）；第 2 张是要展示的 App 手机截图。请把第 1 张示意图当作最终版式，严格保持这只手「从下方、指尖向上捏住卡片下缘」的姿势，以及手的外观、造型、比例、位置，还有那张卡片在画面中的位置、大小、倾斜角度与四周留白完全不变——不要把手改成从上方按压或其它握法，不要重新演绎手型、不要缩放或移动卡片、不要改变整体构图与画面比例。你唯一要做的事：把示意图里那张占位卡片正面显示的画面，原样替换成第 2 张截图。注意：第 2 张截图本身已经自带一圈手机外壳边框（圆角描边+机身外框，即机模）——替换时必须把截图连同它自带的这圈机模外壳一整块贴上去、完整清晰，界面内容与机模外壳都不得重绘、改写或替换成别的样式，也不要再给它套一层新的边框、更不要去掉它原有的机模。不要照抄示意图里占位卡片原有的任何界面、文字或边框。露出的那截手臂穿着两件式的衣着：里面是一件白色衬衣，外面套一件 {accent_color} 这一单一、明确强调色的外套；外套（衣服布料）用 {accent_color}，露出的衬衣部分保持白色，裸露的手掌、手指、指甲与所有皮肤必须保持自然真实的肤色，绝不可染成 {accent_color} 或任何非肤色。"
+      }
+    },
+    {
+      "id": "sc1_fg",
+      "type": "overlay_foreground",
+      "inputs": [
+        "bg",
+        "sc1_fg_prompt",
+        "ref1",
+        "sc1_shotF"
+      ],
+      "params": {
+        "size": "1773x3152",
+        "backend": "gemini",
+        "temperature": 0.6,
+        "keep_debug_layers": true,
+        "fit": "width",
+        "foreground_anchor": "bottom",
+        "quality_gate": {
+          "threshold": 82,
+          "max_attempts": 3,
+          "strategy": "stop_on_threshold",
+          "instruction": "候选须以手持示意图为唯一几何依据：手从画面下方、指尖向上捏住卡片下缘；只把占位卡替换为给定截图（连同原机模外框），不得改手势、位置、比例、卡片角度或留白。",
+          "references": [
+            {"source": "product", "id": "ref1", "label": "下方捏持几何示意图"},
+            {"source": "product", "id": "sc1_shotF", "label": "目标截图（含机模）"}
+          ],
+          "dimensions": [
+            {"id": "pose_and_layout", "weight": 0.55, "min_score": 85, "references": ["下方捏持几何示意图"], "requirements": ["手从下方进入，指尖向上捏住卡片下缘", "手、卡片的大小、角度、位置及四周留白与示意图一致"], "failure_conditions": ["手从上方进入或改变为托举、按压等手势", "手或卡片明显移位、缩放、变形或被裁断", "多手、多指或多卡"]},
+            {"id": "screen_fidelity", "weight": 0.25, "min_score": 80, "references": ["目标截图（含机模）"], "requirements": ["目标截图和其原机模外框完整清晰、比例正确"], "failure_conditions": ["UI 被重绘、乱码或替换", "机模外框被去掉、重画或额外加框"]},
+            {"id": "wardrobe", "weight": 0.2, "min_score": 80, "requirements": ["外套为单一主题强调色，内衬白色，手和指甲为自然肤色"], "failure_conditions": ["皮肤或指甲被染成主题色", "衣着颜色与白色内衬关系错误"]}
+          ],
+          "hard_fail_rules": ["画面残留大面积绿色背景", "主体严重裁切", "出现额外手、手指或手机"]
+        }
+      }
+    },
+    {
+      "id": "sc1_decor_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decor_layer",
+        "skip_theme_color_constraint": true,
+        "instruction": "只在手捏卡片四周的留白处点缀 4–6 个扁平精致的小装饰：以「{icon_motif}」为主要母题，可少量搭配与当前 App 情绪相符的小物件、心情/笑脸符号或叶片；疏密克制、不喧宾夺主。装饰的具体色相、明度与材质由你根据参考图中的背景、卡片和整体氛围自行决定，选择与背景清晰区分但协调的颜色，绝不机械沿用主题主色或强调色；不要画衣架、图钉或任何文字。"
+      }
+    },
+    {
+      "id": "sc1_dec",
+      "type": "overlay_foreground",
+      "inputs": [
+        "sc1_fg",
+        "sc1_decor_prompt"
+      ],
+      "params": {
+        "size": "canvas"
+      }
+    },
+    {
+      "id": "sc1F",
+      "type": "bottom_mask",
+      "inputs": [
+        "sc1_dec",
+        "theme"
+      ],
+      "params": {
+        "color_key": "primary_color",
+        "height_frac": 0.22,
+        "max_alpha": 200
+      }
+    },
+    {
+      "id": "sc2_fg_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "foreground",
+        "skip_decor_constraint": true,
+        "content": "我给你 2 张图：第 1 张是手持构图示意图，里面有一只手从下方捏着一张占位的手机卡片（手从画面下方伸上来、指尖向上捏住卡片下缘）；第 2 张是要展示的 App 手机截图。请把第 1 张示意图当作最终版式，严格保持这只手「从下方、指尖向上捏住卡片下缘」的姿势，以及手的外观、造型、比例、位置，还有那张卡片在画面中的位置、大小、倾斜角度与四周留白完全不变——不要把手改成从上方按压或其它握法，不要重新演绎手型、不要缩放或移动卡片、不要改变整体构图与画面比例。你唯一要做的事：把示意图里那张占位卡片正面显示的画面，原样替换成第 2 张截图。注意：第 2 张截图本身已经自带一圈手机外壳边框（圆角描边+机身外框，即机模）——替换时必须把截图连同它自带的这圈机模外壳一整块贴上去、完整清晰，界面内容与机模外壳都不得重绘、改写或替换成别的样式，也不要再给它套一层新的边框、更不要去掉它原有的机模。不要照抄示意图里占位卡片原有的任何界面、文字或边框。露出的那截手臂穿着两件式的衣着：里面是一件白色衬衣，外面套一件 {accent_color} 这一单一、明确强调色的外套；外套（衣服布料）用 {accent_color}，露出的衬衣部分保持白色，裸露的手掌、手指、指甲与所有皮肤必须保持自然真实的肤色，绝不可染成 {accent_color} 或任何非肤色。"
+      }
+    },
+    {
+      "id": "sc2_fg",
+      "type": "overlay_foreground",
+      "inputs": [
+        "bg",
+        "sc2_fg_prompt",
+        "ref2",
+        "sc2_shotF"
+      ],
+      "params": {
+        "size": "1773x3152",
+        "backend": "gemini",
+        "temperature": 0.6,
+        "keep_debug_layers": true,
+        "fit": "width",
+        "foreground_anchor": "bottom",
+        "quality_gate": {
+          "threshold": 82,
+          "max_attempts": 3,
+          "strategy": "stop_on_threshold",
+          "instruction": "候选须以手持示意图为唯一几何依据：手从画面下方、指尖向上捏住卡片下缘；只把占位卡替换为给定截图（连同原机模外框），不得改手势、位置、比例、卡片角度或留白。",
+          "references": [
+            {"source": "product", "id": "ref2", "label": "下方捏持几何示意图"},
+            {"source": "product", "id": "sc2_shotF", "label": "目标截图（含机模）"}
+          ],
+          "dimensions": [
+            {"id": "pose_and_layout", "weight": 0.55, "min_score": 85, "references": ["下方捏持几何示意图"], "requirements": ["手从下方进入，指尖向上捏住卡片下缘", "手、卡片的大小、角度、位置及四周留白与示意图一致"], "failure_conditions": ["手从上方进入或改变为托举、按压等手势", "手或卡片明显移位、缩放、变形或被裁断", "多手、多指或多卡"]},
+            {"id": "screen_fidelity", "weight": 0.25, "min_score": 80, "references": ["目标截图（含机模）"], "requirements": ["目标截图和其原机模外框完整清晰、比例正确"], "failure_conditions": ["UI 被重绘、乱码或替换", "机模外框被去掉、重画或额外加框"]},
+            {"id": "wardrobe", "weight": 0.2, "min_score": 80, "requirements": ["外套为单一主题强调色，内衬白色，手和指甲为自然肤色"], "failure_conditions": ["皮肤或指甲被染成主题色", "衣着颜色与白色内衬关系错误"]}
+          ],
+          "hard_fail_rules": ["画面残留大面积绿色背景", "主体严重裁切", "出现额外手、手指或手机"]
+        }
+      }
+    },
+    {
+      "id": "sc2_decor_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decor_layer",
+        "skip_theme_color_constraint": true,
+        "instruction": "只在手捏卡片四周的留白处点缀 4–6 个扁平精致的小装饰：以「{icon_motif}」为主要母题，可少量搭配与当前 App 情绪相符的小物件、心情/笑脸符号或叶片；疏密克制、不喧宾夺主。装饰的具体色相、明度与材质由你根据参考图中的背景、卡片和整体氛围自行决定，选择与背景清晰区分但协调的颜色，绝不机械沿用主题主色或强调色；不要画衣架、图钉或任何文字。"
+      }
+    },
+    {
+      "id": "sc2_dec",
+      "type": "overlay_foreground",
+      "inputs": [
+        "sc2_fg",
+        "sc2_decor_prompt"
+      ],
+      "params": {
+        "size": "canvas"
+      }
+    },
+    {
+      "id": "sc2F",
+      "type": "bottom_mask",
+      "inputs": [
+        "sc2_dec",
+        "theme"
+      ],
+      "params": {
+        "color_key": "primary_color",
+        "height_frac": 0.22,
+        "max_alpha": 200
+      }
+    },
+    {
+      "id": "sc3_fg_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "foreground",
+        "skip_decor_constraint": true,
+        "content": "我给你 2 张图：第 1 张是手持构图示意图，里面有一只手从上方捏着一张占位的手机卡片（手从画面上方伸下来、指尖向下捏住卡片上缘）；第 2 张是要展示的 App 手机截图。请把第 1 张示意图当作最终版式，严格保持这只手「从上方、指尖向下捏住卡片上缘」的姿势，以及手的外观、造型、比例、位置，还有那张卡片在画面中的位置、大小、倾斜角度与四周留白完全不变——不要把手改成从下方托举或其它握法，不要重新演绎手型、不要缩放或移动卡片、不要改变整体构图与画面比例。你唯一要做的事：把示意图里那张占位卡片正面显示的画面，原样替换成第 2 张截图。注意：第 2 张截图本身已经自带一圈手机外壳边框（圆角描边+机身外框，即机模）——替换时必须把截图连同它自带的这圈机模外壳一整块贴上去、完整清晰，界面内容与机模外壳都不得重绘、改写或替换成别的样式，也不要再给它套一层新的边框、更不要去掉它原有的机模。不要照抄示意图里占位卡片原有的任何界面、文字或边框。露出的那截手臂穿着两件式的衣着：里面是一件白色衬衣，外面套一件 {accent_color} 这一单一、明确强调色的外套；外套（衣服布料）用 {accent_color}，露出的衬衣部分保持白色，裸露的手掌、手指、指甲与所有皮肤必须保持自然真实的肤色，绝不可染成 {accent_color} 或任何非肤色。"
+      }
+    },
+    {
+      "id": "sc3_fg",
+      "type": "overlay_foreground",
+      "inputs": [
+        "bg",
+        "sc3_fg_prompt",
+        "ref3",
+        "sc3_shotF"
+      ],
+      "params": {
+        "size": "1773x3152",
+        "backend": "gemini",
+        "temperature": 0.6,
+        "keep_debug_layers": true,
+        "fit": "width",
+        "foreground_anchor": "top",
+        "quality_gate": {
+          "threshold": 82,
+          "max_attempts": 3,
+          "strategy": "stop_on_threshold",
+          "instruction": "候选须以手持示意图为唯一几何依据：手从画面上方、指尖向下捏住卡片上缘；只把占位卡替换为给定截图（连同原机模外框），不得改手势、位置、比例、卡片角度或留白。",
+          "references": [
+            {"source": "product", "id": "ref3", "label": "上方捏持几何示意图"},
+            {"source": "product", "id": "sc3_shotF", "label": "目标截图（含机模）"}
+          ],
+          "dimensions": [
+            {"id": "pose_and_layout", "weight": 0.55, "min_score": 85, "references": ["上方捏持几何示意图"], "requirements": ["手从上方进入，指尖向下捏住卡片上缘", "手、卡片的大小、角度、位置及四周留白与示意图一致"], "failure_conditions": ["手从下方进入或改变为托举、按压等手势", "手或卡片明显移位、缩放、变形或被裁断", "多手、多指或多卡"]},
+            {"id": "screen_fidelity", "weight": 0.25, "min_score": 80, "references": ["目标截图（含机模）"], "requirements": ["目标截图和其原机模外框完整清晰、比例正确"], "failure_conditions": ["UI 被重绘、乱码或替换", "机模外框被去掉、重画或额外加框"]},
+            {"id": "wardrobe", "weight": 0.2, "min_score": 80, "requirements": ["外套为单一主题强调色，内衬白色，手和指甲为自然肤色"], "failure_conditions": ["皮肤或指甲被染成主题色", "衣着颜色与白色内衬关系错误"]}
+          ],
+          "hard_fail_rules": ["画面残留大面积绿色背景", "主体严重裁切", "出现额外手、手指或手机"]
+        }
+      }
+    },
+    {
+      "id": "sc3_decor_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decor_layer",
+        "skip_theme_color_constraint": true,
+        "instruction": "只在手捏卡片四周的留白处点缀 4–6 个扁平精致的小装饰：以「{icon_motif}」为主要母题，可少量搭配与当前 App 情绪相符的小物件、心情/笑脸符号或叶片；疏密克制、不喧宾夺主。装饰的具体色相、明度与材质由你根据参考图中的背景、卡片和整体氛围自行决定，选择与背景清晰区分但协调的颜色，绝不机械沿用主题主色或强调色；不要画衣架、图钉或任何文字。"
+      }
+    },
+    {
+      "id": "sc3_dec",
+      "type": "overlay_foreground",
+      "inputs": [
+        "sc3_fg",
+        "sc3_decor_prompt"
+      ],
+      "params": {
+        "size": "canvas"
+      }
+    },
+    {
+      "id": "sc3F",
+      "type": "bottom_mask",
+      "inputs": [
+        "sc3_dec",
+        "theme"
+      ],
+      "params": {
+        "color_key": "primary_color",
+        "height_frac": 0.22,
+        "max_alpha": 200
+      }
+    }
+  ],
+  "outputs": [
+    "heroF",
+    "sc1F",
+    "sc2F",
+    "sc3F"
+  ],
+  "debug_outputs": [
+    "bg",
+    "hero_layer",
+    "hero_fg",
+    "hero_dec",
+    "sc1_fg",
+    "sc2_fg",
+    "sc3_fg"
+  ]
+}

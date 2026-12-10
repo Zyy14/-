@@ -1,0 +1,20 @@
+{
+  "id": "seed_64849f2438857541",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo for PeachBerry, featuring a stylized fruit that combines elements of a peach and a strawberry. The fruit should have a heart-like, plump shape, rendered in a vibrant, cheerful pink. Scatter numerous small, white, oval-shaped dots across its surface to suggest seeds or texture. At the bottom, include a small, light turquoise, leaf-like element composed of two rounded shapes. The entire fruit should have a thick, clean white outline, giving it a sticker-like, flat vector appearance. The background should be a smooth gradient transitioning from a bright cyan in the top left to a deep purple in the bottom right, creating a playful and energetic mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 2
+  },
+  "created_at": "2026-09-10T11:43:48.275196+00:00",
+  "updated_at": "2026-09-10T11:43:48.275196+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "template_id": "pink-journal",
+  "items": [
+    {
+      "id": "title-subtitle-is-blurry",
+      "status": "active",
+      "source": "user-feedback",
+      "feedback": "title 的 subtitle 有点糊，需要看一下是什么原因，该如何修改",
+      "target": {
+        "fields": [
+          "steps.title0.params.text_style_id",
+          "steps.title1.params.text_style_id",
+          "steps.title3.params.text_style_id",
+          "steps.title4.params.text_style_id"
+        ]
+      },
+      "acceptance_test": "四个 PIL 标题的副标题边缘清晰，无高斯模糊阴影造成的灰边，并在新生成的最终 tiles 中逐张可读。",
+      "created_at": "2026-08-18T16:51:36+08:00",
+      "updated_at": "2026-08-18T17:20:20+08:00",
+      "verification": null
+    },
+    {
+      "id": "tile-3-badge-is-distorted",
+      "status": "active",
+      "source": "user-feedback",
+      "feedback": "图3的徽章变形",
+      "target": {
+        "step_id": "no1_badge",
+        "fields": [
+          "steps.no1_badge.params.size",
+          "steps.no1_badge.params.fit_mode"
+        ]
+      },
+      "acceptance_test": "图3徽章从 AI 原始透明内容到最终贴回层保持同一宽高比，麦穗、主文案和副文案均无横向或纵向压缩。",
+      "created_at": "2026-08-18T16:51:36+08:00",
+      "updated_at": "2026-08-18T17:20:20+08:00",
+      "verification": null
+    }
+  ]
+}

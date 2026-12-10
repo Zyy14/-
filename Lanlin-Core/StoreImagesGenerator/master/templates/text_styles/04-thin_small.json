@@ -1,0 +1,12 @@
+{
+  "id": "thin_small",
+  "label": "细体小字",
+  "main_size_frac": 0.09,
+  "sub_size_frac": 0.042,
+  "main_stroke_frac": 0.018,
+  "font_candidates": [
+    "/System/Library/Fonts/Supplemental/Arial.ttf",
+    "/System/Library/Fonts/SFNS.ttf"
+  ],
+  "enabled": false
+}

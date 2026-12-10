@@ -1,0 +1,12 @@
+{
+  "id": "dark_sub",
+  "label": "重影副标",
+  "shadow_alpha": 255,
+  "shadow_blur": 0,
+  "shadow_offsets": [[14, 14]],
+  "main_size_frac": 0.16,
+  "main_stroke_frac": 0.08,
+  "sub_stroke_frac" : 0.08,
+  "sub_size_frac": 0.10,
+  "line_gap_frac": 0.10
+}

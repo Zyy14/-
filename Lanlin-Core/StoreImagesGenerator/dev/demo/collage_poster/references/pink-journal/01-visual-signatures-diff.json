@@ -1,0 +1,823 @@
+{
+  "blocking_conflicts": 28,
+  "conflicts": [
+    {
+      "scene": "tile-0",
+      "field": "element_type_counts",
+      "draft": {
+        "command-title:title:1": 1,
+        "hero-person:person:1": 1,
+        "command-icon:decoration:1": 1,
+        "journal-title:title:1": 1,
+        "speech-stickers:badge:3": 1,
+        "round-avatars:photo:3": 1
+      },
+      "review": {
+        "top-title:title:1": 1,
+        "hero-photo:photo:1": 1,
+        "lower-title:title:1": 1,
+        "speech-labels:badge:3": 1,
+        "portrait-stickers:decoration:2": 1,
+        "illustrated-avatar-sticker:decoration:1": 1,
+        "top-corner-icon:decoration:1": 1
+      },
+      "blocking": true
+    },
+    {
+      "scene": "tile-0",
+      "field": "visible_fragment_counts",
+      "draft": [
+        [
+          "command-icon",
+          1
+        ],
+        [
+          "command-title",
+          1
+        ],
+        [
+          "hero-person",
+          1
+        ],
+        [
+          "journal-title",
+          1
+        ],
+        [
+          "round-avatars",
+          3
+        ],
+        [
+          "speech-stickers",
+          3
+        ]
+      ],
+      "review": [
+        [
+          "hero-photo",
+          1
+        ],
+        [
+          "illustrated-avatar-sticker",
+          1
+        ],
+        [
+          "lower-title",
+          1
+        ],
+        [
+          "portrait-stickers",
+          2
+        ],
+        [
+          "speech-labels",
+          3
+        ],
+        [
+          "top-corner-icon",
+          1
+        ],
+        [
+          "top-title",
+          1
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-0",
+      "field": "overflow",
+      "draft": [
+        [
+          "command-icon",
+          []
+        ],
+        [
+          "command-title",
+          []
+        ],
+        [
+          "hero-person",
+          []
+        ],
+        [
+          "journal-title",
+          []
+        ],
+        [
+          "round-avatars",
+          [
+            "bottom",
+            "right"
+          ]
+        ],
+        [
+          "speech-stickers",
+          [
+            "bottom",
+            "left",
+            "right"
+          ]
+        ]
+      ],
+      "review": [
+        [
+          "hero-photo",
+          [
+            "left",
+            "right"
+          ]
+        ],
+        [
+          "illustrated-avatar-sticker",
+          []
+        ],
+        [
+          "lower-title",
+          []
+        ],
+        [
+          "portrait-stickers",
+          []
+        ],
+        [
+          "speech-labels",
+          [
+            "left"
+          ]
+        ],
+        [
+          "top-corner-icon",
+          []
+        ],
+        [
+          "top-title",
+          []
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-0",
+      "field": "rotation_directions",
+      "draft": [
+        [
+          "command-icon",
+          0
+        ],
+        [
+          "command-title",
+          0
+        ],
+        [
+          "hero-person",
+          0
+        ],
+        [
+          "journal-title",
+          0
+        ],
+        [
+          "round-avatars",
+          0
+        ],
+        [
+          "speech-stickers",
+          0
+        ]
+      ],
+      "review": [
+        [
+          "hero-photo",
+          0
+        ],
+        [
+          "illustrated-avatar-sticker",
+          0
+        ],
+        [
+          "lower-title",
+          0
+        ],
+        [
+          "portrait-stickers",
+          0
+        ],
+        [
+          "speech-labels",
+          1
+        ],
+        [
+          "top-corner-icon",
+          0
+        ],
+        [
+          "top-title",
+          0
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-0",
+      "field": "relation_types",
+      "draft": [
+        "above",
+        "overlaps",
+        "right_of",
+        "wraps",
+        "wraps"
+      ],
+      "review": [
+        "above",
+        "above",
+        "overlaps",
+        "overlaps",
+        "repeated",
+        "repeated"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "group_count",
+      "draft": 1,
+      "review": 2,
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "group_priorities",
+      "draft": [
+        "P0"
+      ],
+      "review": [
+        "P0",
+        "P1"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "element_type_counts",
+      "draft": {
+        "routine-title:title:1": 1,
+        "dominant-phone:phone:1": 1,
+        "day-cards:card_group:3": 1,
+        "day-badges:badge:3": 1
+      },
+      "review": {
+        "title:title:1": 1,
+        "phone:phone:1": 1,
+        "day-card-cascade:card_group:3": 1,
+        "day-badges:badge:3": 1,
+        "dotted-path:decoration:1": 1
+      },
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "visible_fragment_counts",
+      "draft": [
+        [
+          "day-badges",
+          3
+        ],
+        [
+          "day-cards",
+          3
+        ],
+        [
+          "dominant-phone",
+          1
+        ],
+        [
+          "routine-title",
+          1
+        ]
+      ],
+      "review": [
+        [
+          "day-badges",
+          3
+        ],
+        [
+          "day-card-cascade",
+          3
+        ],
+        [
+          "dotted-path",
+          1
+        ],
+        [
+          "phone",
+          1
+        ],
+        [
+          "title",
+          1
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "overflow",
+      "draft": [
+        [
+          "day-badges",
+          []
+        ],
+        [
+          "day-cards",
+          [
+            "left"
+          ]
+        ],
+        [
+          "dominant-phone",
+          [
+            "bottom",
+            "right"
+          ]
+        ],
+        [
+          "routine-title",
+          []
+        ]
+      ],
+      "review": [
+        [
+          "day-badges",
+          []
+        ],
+        [
+          "day-card-cascade",
+          [
+            "left"
+          ]
+        ],
+        [
+          "dotted-path",
+          [
+            "bottom",
+            "left"
+          ]
+        ],
+        [
+          "phone",
+          [
+            "bottom",
+            "right"
+          ]
+        ],
+        [
+          "title",
+          []
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "rotation_directions",
+      "draft": [
+        [
+          "day-badges",
+          1
+        ],
+        [
+          "day-cards",
+          1
+        ],
+        [
+          "dominant-phone",
+          -1
+        ],
+        [
+          "routine-title",
+          0
+        ]
+      ],
+      "review": [
+        [
+          "day-badges",
+          1
+        ],
+        [
+          "day-card-cascade",
+          1
+        ],
+        [
+          "dotted-path",
+          0
+        ],
+        [
+          "phone",
+          -1
+        ],
+        [
+          "title",
+          0
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "relation_types",
+      "draft": [
+        "above",
+        "left_of",
+        "overlaps",
+        "overlaps",
+        "repeated"
+      ],
+      "review": [
+        "above",
+        "aligned",
+        "in_front_of",
+        "left_of",
+        "overlaps",
+        "repeated"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-2",
+      "field": "element_type_counts",
+      "draft": {
+        "rear-phone-fragment:phone:1": 1,
+        "front-phone:phone:1": 1,
+        "ranking-seal:badge:1": 1
+      },
+      "review": {
+        "rear-continuing-phone:phone:1": 1,
+        "front-phone:phone:1": 1,
+        "ranking-badge:badge:1": 1
+      },
+      "blocking": true
+    },
+    {
+      "scene": "tile-2",
+      "field": "visible_fragment_counts",
+      "draft": [
+        [
+          "front-phone",
+          1
+        ],
+        [
+          "ranking-seal",
+          1
+        ],
+        [
+          "rear-phone-fragment",
+          1
+        ]
+      ],
+      "review": [
+        [
+          "front-phone",
+          1
+        ],
+        [
+          "ranking-badge",
+          1
+        ],
+        [
+          "rear-continuing-phone",
+          1
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-2",
+      "field": "overflow",
+      "draft": [
+        [
+          "front-phone",
+          [
+            "top"
+          ]
+        ],
+        [
+          "ranking-seal",
+          []
+        ],
+        [
+          "rear-phone-fragment",
+          [
+            "bottom",
+            "left"
+          ]
+        ]
+      ],
+      "review": [
+        [
+          "front-phone",
+          [
+            "top"
+          ]
+        ],
+        [
+          "ranking-badge",
+          []
+        ],
+        [
+          "rear-continuing-phone",
+          [
+            "bottom",
+            "left"
+          ]
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-2",
+      "field": "rotation_directions",
+      "draft": [
+        [
+          "front-phone",
+          1
+        ],
+        [
+          "ranking-seal",
+          0
+        ],
+        [
+          "rear-phone-fragment",
+          -1
+        ]
+      ],
+      "review": [
+        [
+          "front-phone",
+          1
+        ],
+        [
+          "ranking-badge",
+          0
+        ],
+        [
+          "rear-continuing-phone",
+          -1
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-2",
+      "field": "relation_types",
+      "draft": [
+        "below",
+        "in_front_of",
+        "overlaps"
+      ],
+      "review": [
+        "above",
+        "in_front_of",
+        "overlaps",
+        "right_of"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-3",
+      "field": "element_type_counts",
+      "draft": {
+        "wrapped-phone:phone:1": 1,
+        "notes-title:title:1": 1
+      },
+      "review": {
+        "wrapped-phone:phone:1": 1,
+        "middle-title:title:1": 1
+      },
+      "blocking": true
+    },
+    {
+      "scene": "tile-3",
+      "field": "visible_fragment_counts",
+      "draft": [
+        [
+          "notes-title",
+          1
+        ],
+        [
+          "wrapped-phone",
+          2
+        ]
+      ],
+      "review": [
+        [
+          "middle-title",
+          1
+        ],
+        [
+          "wrapped-phone",
+          2
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-3",
+      "field": "overflow",
+      "draft": [
+        [
+          "notes-title",
+          []
+        ],
+        [
+          "wrapped-phone",
+          [
+            "bottom",
+            "right",
+            "top"
+          ]
+        ]
+      ],
+      "review": [
+        [
+          "middle-title",
+          []
+        ],
+        [
+          "wrapped-phone",
+          [
+            "bottom",
+            "top"
+          ]
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-3",
+      "field": "rotation_directions",
+      "draft": [
+        [
+          "notes-title",
+          0
+        ],
+        [
+          "wrapped-phone",
+          0
+        ]
+      ],
+      "review": [
+        [
+          "middle-title",
+          0
+        ],
+        [
+          "wrapped-phone",
+          0
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-3",
+      "field": "relation_types",
+      "draft": [
+        "above",
+        "wraps"
+      ],
+      "review": [
+        "below",
+        "wraps"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-4",
+      "field": "element_type_counts",
+      "draft": {
+        "management-title:title:1": 1,
+        "feed-phone:phone:1": 1,
+        "stacked-feed-cards:card_group:2": 1
+      },
+      "review": {
+        "title:title:1": 1,
+        "phone:phone:1": 1
+      },
+      "blocking": true
+    },
+    {
+      "scene": "tile-4",
+      "field": "visible_fragment_counts",
+      "draft": [
+        [
+          "feed-phone",
+          1
+        ],
+        [
+          "management-title",
+          1
+        ],
+        [
+          "stacked-feed-cards",
+          2
+        ]
+      ],
+      "review": [
+        [
+          "phone",
+          1
+        ],
+        [
+          "title",
+          1
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-4",
+      "field": "overflow",
+      "draft": [
+        [
+          "feed-phone",
+          [
+            "bottom"
+          ]
+        ],
+        [
+          "management-title",
+          []
+        ],
+        [
+          "stacked-feed-cards",
+          [
+            "bottom"
+          ]
+        ]
+      ],
+      "review": [
+        [
+          "phone",
+          [
+            "bottom"
+          ]
+        ],
+        [
+          "title",
+          []
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-4",
+      "field": "rotation_directions",
+      "draft": [
+        [
+          "feed-phone",
+          0
+        ],
+        [
+          "management-title",
+          0
+        ],
+        [
+          "stacked-feed-cards",
+          0
+        ]
+      ],
+      "review": [
+        [
+          "phone",
+          0
+        ],
+        [
+          "title",
+          0
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-4",
+      "field": "relation_types",
+      "draft": [
+        "above",
+        "contains",
+        "repeated"
+      ],
+      "review": [
+        "above",
+        "aligned"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "background",
+      "field": "continuity",
+      "draft": "continuous visual language across five separately framed scenes; narrow white gutters are outside the scenes, not part of the background",
+      "review": "five coordinated portrait scene fields separated by visible white gutters; no background landmark is proven to continue pixel-for-pixel across a gutter",
+      "blocking": true
+    }
+  ]
+}

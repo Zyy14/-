@@ -1,0 +1,12 @@
+{
+  "id": "white_pink_glow",
+  "label": "白字粉描边柔光",
+  "emphasis_mode": "uniform",
+  "main_size_frac": 0.14,
+  "main_stroke_frac": 0.045,
+  "main_stroke_rgba": [244, 128, 170, 255],
+  "main_fill_gradient": [[255, 255, 255], [255, 255, 255]],
+  "main_glow_rgba": [255, 230, 240, 200],
+  "main_glow_blur": 14,
+  "enabled": false
+}

@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App 商店图生成器</title>
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v={{ asset_version }}" />
+  <style>:root { --shot-ratio: {{ canvas_width }} / {{ canvas_height }}; }</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🎨</span>
+      <div>
+        <h1>App 商店图生成器</h1>
+        <p class="sub">上传 4 张原始截图，一键生成吸睛商店图</p>
+      </div>
+    </div>
+    <div class="meta">
+      <a href="/bg-prompts" class="bg-prompts-link" title="管理背景描述池">🎨 背景描述池</a>
+      <a href="/model-studio" class="bg-prompts-link" title="参考图驱动的透明背景模特图">🧍 模特工坊</a>
+      <a href="/test" class="bg-prompts-link" title="写死素材，一键出一张图看效果">🧪 单张测试</a>
+      <label class="model-select">
+        <span>模型</span>
+        <select id="model-select">
+          {% for m in models %}
+          <option value="{{ m.id }}" {% if m.id == default_model %}selected{% endif %}>{{ m.label }}</option>
+          {% endfor %}
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <!-- 顶部 Tab 切换：生成器 / 上包 / Logo / 任务 -->
+  <nav class="main-tabs" id="main-tabs">
+    <button id="tab-generator" class="main-tab active" type="button">🎨 生成器</button>
+    <button id="tab-uploader" class="main-tab" type="button">📦 上包</button>
+    <button id="tab-logo" class="main-tab" type="button">🎯 Logo</button>
+    <button id="tab-tasks" class="main-tab" type="button">📋 任务<span id="tab-tasks-badge" class="task-center-badge hidden">0</span></button>
+  </nav>
+
+  <!-- 生成器 Tab -->
+  <div id="panel-generator">
+  <main class="layout">
+    <!-- 项目栏收起后的展开按钮（仅在收起态显示） -->
+    <button id="sidebar-expand" class="sidebar-expand hidden" type="button" title="显示项目栏">»</button>
+    <!-- 左侧：项目/产品列表 -->
+    <aside class="sidebar">
+      <!-- 上传模式：项目列表 -->
+      <div id="side-upload">
+        <div class="side-head">
+          <button id="sidebar-collapse" class="sidebar-collapse-btn" type="button" title="隐藏项目栏">«</button>
+          <div class="side-head-actions">
+            <button id="feishu-import-btn" class="ghost-btn small" type="button" title="从飞书表格拉取产品并触发生成，导入完成前不可再次触发">🪁 飞书导入</button>
+            <button id="batch-import-open" class="ghost-btn small" type="button">📦 批量导入</button>
+            <button id="new-project" class="ghost-btn small">+ 新建</button>
+          </div>
+        </div>
+        <div class="multi-bar">
+          <label class="multi-toggle">
+            <input type="checkbox" id="multi-mode-toggle" />
+            <span>多选</span>
+          </label>
+          <div id="multi-actions" class="multi-actions hidden">
+            <button id="batch-select-all" type="button" class="ghost-btn small">全选</button>
+            <button id="batch-select-none" type="button" class="ghost-btn small">反选</button>
+            <button id="batch-delete-btn" type="button" class="ghost-btn small danger" disabled>🗑 删除选中 (0)</button>
+          </div>
+        </div>
+        <div id="feishu-import-progress" class="feishu-progress hidden">
+          <div class="feishu-progress-head">
+            <span id="feishu-progress-phase">飞书导入中…</span>
+            <span id="feishu-progress-count"></span>
+          </div>
+          <div class="feishu-progress-bar"><div id="feishu-progress-fill" class="feishu-progress-fill"></div></div>
+          <div id="feishu-progress-last" class="feishu-progress-last"></div>
+        </div>
+        <ul class="product-list" id="project-list"></ul>
+        <button id="batch-generate-btn" type="button" class="primary hidden" disabled>🚀 批量生成选中 (0)</button>
+      </div>
+    </aside>
+
+    <!-- 右侧主区 -->
+    <section class="content">
+      <!-- 空白态：未选项目时展示的工作台功能介绍 -->
+      <div id="welcome-panel" class="welcome-panel">
+        <div class="welcome-hero">
+          <span class="welcome-logo">🎨</span>
+          <h2>欢迎使用 App 商店图生成器</h2>
+          <p>围绕真实产品截图，自动完成背景生成、模特叠加、标题排版与边框装饰。从左侧「新建」或选择一个项目开始，也可以先批量导入一组产品。</p>
+          <div class="welcome-cta">
+            <button id="welcome-new" class="primary" type="button">+ 新建项目</button>
+            <button id="welcome-import" class="secondary" type="button">📦 批量导入</button>
+          </div>
+        </div>
+
+        <div class="welcome-grid">
+          <div class="welcome-card">
+            <div class="welcome-icon">🖼️</div>
+            <h3>单个精修</h3>
+            <p>新建项目并上传 4 张原始截图，逐张填写标题、逐页精调布局与模特，一键生成商店图。</p>
+          </div>
+          <div class="welcome-card">
+            <div class="welcome-icon">🚀</div>
+            <h3>批量生成</h3>
+            <p>开启左侧「多选」勾选多个产品，或用「批量导入」一次带入整组，并行出图省时省力。</p>
+          </div>
+          <div class="welcome-card">
+            <div class="welcome-icon">✨</div>
+            <h3>重组编辑</h3>
+            <p>生成后进入编辑器，可重调背景、模特位置、标题文字与贴纸，所见即所得地精修。</p>
+          </div>
+          <div class="welcome-card">
+            <a href="/bg-prompts">🎨 背景描述池</a>
+            <a href="/model-studio">🧍 模特工坊</a>
+            <a href="/test">🧪 单张测试</a>
+            <p>背景提示词库、透明背景模特图，以及写死素材的单张出图验证，都在这些入口。</p>
+          </div>
+        </div>
+
+        <ol class="welcome-flow">
+          <li><span>1</span> 上传截图并填写 App 描述</li>
+          <li><span>2</span> 选择模型，单张或批量生成</li>
+          <li><span>3</span> 在编辑器里重组精修</li>
+          <li><span>4</span> 从画廊查看并使用结果</li>
+        </ol>
+      </div>
+
+      <!-- 上传/编辑表单 -->
+      <div id="upload-panel" class="upload-panel hidden">
+        <div class="detail-head">
+          <h2 id="up-title">新建项目</h2>
+          <button type="button" id="save-project-btn" class="secondary"
+            title="保存项目名称、包名、App 描述与各页标题（无需点生成）">💾 保存信息</button>
+        </div>
+        <div class="form-row">
+          <label>项目名称
+            <input type="text" id="proj-name" placeholder="例如：Livia 美妆 App" />
+          </label>
+        </div>
+        <div class="form-row">
+          <label>包名
+            <input type="text" class="package-name-input" id="package-name-input"
+              placeholder="com.xxx.app（用于过审状态飞书同步匹配）" />
+          </label>
+        </div>
+        <div class="form-row">
+          <label>App 描述（建议填写）
+            <textarea id="proj-theme" rows="3"
+              placeholder="描述这款 App 是做什么的、核心功能与目标用户（中文即可）。系统会据此自动派生「产品画像」，驱动贴纸主体与模特场景。例如：一款本地优先的可爱照片贴纸工作室，用户给相册照片拖放趣味贴纸、缩放旋转后导出保存。"></textarea>
+          </label>
+        </div>
+        <div class="form-row">
+          <button type="button" id="gen-titles-btn" class="ghost-btn">✨ 一键生成标题</button>
+          <span class="hint">据 App 描述与已上传截图生成英文标题（需先保存项目）</span>
+        </div>
+        <div class="form-row">
+          <label>默认级别
+            <select class="project-grade-select" id="project-grade-select"></select>
+          </label>
+        </div>
+        <div class="profile-panel" id="profile-panel" style="display:none">
+          <div class="profile-head">
+            <span class="profile-title">🧬 产品画像</span>
+            <button type="button" id="profile-regen" class="profile-regen">重新生成</button>
+          </div>
+          <p class="hint profile-body" id="profile-body">尚未派生。保存项目后会据 App 描述自动生成。</p>
+        </div>
+
+        <p class="hint">上传客户提供的 4 张原始 App 截图。建议图1-3 用女性模特、图4 用男性模特。每张可选填一句英文标题（首词会被高亮）。</p>
+
+        <div class="slots" id="slots"></div>
+
+        <section class="generation-engine-panel" aria-label="生成方式">
+          <div class="generation-engine-toggle" id="generation-engine-toggle" role="group" aria-label="生成方式">
+            <button type="button" class="active" data-engine="standard" aria-pressed="true">标准生成</button>
+            <button type="button" data-engine="collage" aria-pressed="false">模板生成</button>
+          </div>
+          <div id="collage-generation-settings" class="collage-generation-settings hidden">
+            <label>模板
+              <select id="collage-template-select" disabled>
+                <option value="">加载模板中…</option>
+              </select>
+            </label>
+            <div class="collage-template-preview-strip">
+              <div class="collage-preview-thumb" aria-hidden="true">
+                <img id="collage-preview-thumb-image" class="hidden" alt="" />
+                <span id="collage-preview-thumb-empty">暂无参考图</span>
+              </div>
+              <div class="collage-preview-summary">
+                <strong id="collage-preview-template-label">选择模板后查看效果</strong>
+                <span id="collage-preview-image-count">0 张参考图</span>
+              </div>
+              <button id="collage-preview-trigger" class="secondary small" type="button" disabled>
+                查看效果
+              </button>
+            </div>
+            <div id="collage-source-pages" class="collage-source-pages"></div>
+            <p id="collage-config-error" class="collage-config-error hidden" role="alert"></p>
+          </div>
+        </section>
+
+        <div class="controls-actions" style="margin-top:18px">
+          <button id="gen-random-btn" class="primary">🚀 生成商店图</button>
+        </div>
+
+        <details class="controls-advanced standard-generation-only" style="margin-top:12px">
+          <summary>⚙️ 高级设置（默认随机，可展开手动指定各项菜单）</summary>
+          <div class="controls" style="margin-top:12px">
+            <label>布局
+              <select class="layout-select" data-panel="upload"></select>
+            </label>
+            <label>文字样式
+              <select class="text-style-select" data-panel="upload"></select>
+            </label>
+            <label>字体
+              <select class="font-select" data-panel="upload"></select>
+            </label>
+            <label>模特
+              <select class="model-spec-select" data-panel="upload"></select>
+            </label>
+            <label>模特引擎
+              <select class="model-backend-select" data-panel="upload"></select>
+            </label>
+            <label>边框样式
+              <select class="frame-style-select" data-panel="upload"></select>
+            </label>
+            <label>背景来源
+              <select class="bg-source-select" data-panel="upload">
+                <option value="ai" selected>AI 生成</option>
+                <option value="upload">本地上传</option>
+              </select>
+            </label>
+            <label>背景描述
+              <select class="bg-prompt-select" data-panel="upload"></select>
+            </label>
+            <label class="bg-prompt-upload-label">上传背景图入池
+              <input type="file" class="bg-prompt-infer-input" data-panel="upload"
+                accept="image/png,image/jpeg,image/webp" />
+            </label>
+            <label>背景色系
+              <select class="color-family-select" data-panel="upload">
+                <option value="auto">自动（多方案时每行一套色）</option>
+                <option value="red">红色系</option>
+                <option value="orange">橙色系</option>
+                <option value="pink">粉色系</option>
+                <option value="purple">紫色系</option>
+                <option value="blue_purple">蓝紫色系</option>
+                <option value="pink_yellow">粉黄色系</option>
+                <option value="black">黑色系</option>
+              </select>
+            </label>
+            <label>方案数
+              <select id="variants">
+                <option value="1" selected>1 份</option>
+                <option value="2">2 份</option>
+                <option value="3">3 份</option>
+              </select>
+            </label>
+            <div class="controls-actions">
+              <button id="gen-btn" class="primary" style="display:none">🚀 按当前设置生成</button>
+            </div>
+          </div>
+          <label class="model-global-label">全局人物图（兜底）
+            <input type="file" id="model-global-input" accept="image/png,image/jpeg,image/webp" />
+          </label>
+          <p class="hint">为没有单独上传人物图的页提供兜底人物图；优先级：该页人物图 → 全局人物图 → 系统自动挑。透明 PNG 直接贴角落不抠图。</p>
+        </details>
+        <p class="hint" id="bg-upload-hint" style="display:none">本地背景：可在上方每张截图槽位单独上传该页背景；下方为整项目兜底背景（按页优先）。</p>
+        <label id="bg-global-label" style="display:none">整项目兜底背景
+          <input type="file" id="bg-global-input" accept="image/png,image/jpeg,image/webp" />
+        </label>
+      </div>
+
+      <!-- 进度 -->
+      <div class="progress-wrap hidden" id="progress-wrap">
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        <span id="progress-text">准备中…</span>
+      </div>
+
+            <!-- 结果 -->
+      <div class="results-head" id="results-head" style="display:none">
+        <h3 class="section-title" id="results-title">生成结果（已保存）</h3>
+        <div class="results-actions">
+          <button id="regen-fallback-btn" class="ghost-btn" type="button" hidden
+            title="把当前项目所有 AI 模特失败的回退图批量重生">🔄 重新生成 AI 模特</button>
+          <button id="confirm-selection-btn" class="primary" type="button" disabled
+            title="先在下方选一套，再点此确认提审">✅ 确认提审所选套</button>
+        </div>
+      </div>
+      <div id="results"></div>
+    </section>
+  </main>
+  </div>
+  <!-- /生成器 Tab -->
+
+  <!-- 上包 Tab -->
+  <div id="panel-uploader" class="panel-uploader hidden">
+    <div class="uploader-head">
+      <h2>📦 上包</h2>
+      <div class="uploader-search-bar">
+        <input id="uploader-search" type="text" placeholder="按 App 名检索…（清空显示全部）" />
+        <button id="uploader-search-btn" class="ghost-btn small" type="button">🔍 搜索</button>
+        <div class="uploader-asset-filter" role="group" aria-label="下载资产类型">
+          <button class="asset-filter-btn active" type="button" data-asset="store">商店图</button>
+          <button class="asset-filter-btn" type="button" data-asset="logo">Logo</button>
+          <button class="asset-filter-btn" type="button" data-asset="all">全部</button>
+        </div>
+        <button id="review-sync-btn" class="ghost-btn small" type="button">🔄 同步过审状态</button>
+        <button id="uploader-download-btn" class="primary" type="button" disabled>📦 批量下载选中</button>
+      </div>
+    </div>
+    <div id="uploader-list" class="uploader-list">
+      <p class="hint">加载中…</p>
+    </div>
+  </div>
+
+  <!-- 任务 Tab：列出所有批量生成任务的实时进度 -->
+  <div id="panel-tasks" class="panel-tasks hidden">
+    <div class="uploader-head">
+      <h2>📋 任务</h2>
+    </div>
+    <p class="task-center-hint">这里列出所有批量生成任务（含正在进行与已完成）。任务在服务运行期间保留，刷新页面后正在进行的任务会自动恢复跟踪。</p>
+    <div id="task-center-list" class="task-center-list"></div>
+  </div>
+
+  <!-- Logo Tab：复用项目列表，批量配置 Logo 生成、方案选择与启动图编辑 -->
+  <div id="panel-logo" class="panel-logo hidden">
+    <div class="logo-layout">
+      <!-- 左侧：项目列表（复用生成器同一项目集，无上传/导入入口） -->
+      <aside class="logo-sidebar">
+        <div class="logo-side-head">
+          <input id="logo-search" type="text" placeholder="按项目名检索…" />
+          <select id="logo-status-filter" title="按 Logo 状态筛选">
+            <option value="">全部状态</option>
+            <option value="has_selected">已选定</option>
+            <option value="has_generated">已生成</option>
+            <option value="no_logo">未生成</option>
+          </select>
+        </div>
+        <div class="logo-multi-bar">
+          <button id="logo-select-all" class="ghost-btn small" type="button">全选</button>
+          <button id="logo-select-none" class="ghost-btn small" type="button">清空</button>
+          <button id="logo-delete-btn" class="ghost-btn small danger" type="button" disabled>🗑 删除选中 (0)</button>
+          <span id="logo-select-count" class="logo-select-count">已选 0</span>
+        </div>
+        <ul id="logo-project-list" class="logo-project-list"></ul>
+      </aside>
+
+      <!-- 右侧主区：批量参数面板 + 选中项目的方案卡片 -->
+      <section class="logo-content">
+        <div class="logo-batch-panel">
+          <div class="uploader-head">
+            <h2>🎯 Logo 工作台</h2>
+          </div>
+          <p class="hint">从左侧勾选项目，配置参数后批量生成 Logo。参数优先级：项目自身设置 &gt; 本批量默认 &gt; 系统默认。</p>
+          <div class="logo-batch-fields">
+            <label class="logo-field">
+              <span>方案数</span>
+              <input id="logo-variants" type="number" min="1" max="10" value="2" />
+            </label>
+            <label class="logo-field">
+              <span>Logo 类型</span>
+              <select id="logo-theme">
+                <option value="cartoon">卡通图形</option>
+                <option value="beauty">美妆质感</option>
+                <option value="fruit">水果图形</option>
+                <option value="word">文字标志</option>
+              </select>
+            </label>
+            <label class="logo-field">
+              <span>生成模式</span>
+              <select id="logo-mode">
+                <option value="direct">直接生成</option>
+                <option value="llm">智能扩写</option>
+                <option value="img2img">参考图生成</option>
+              </select>
+            </label>
+            <label class="logo-field logo-field-check"><input id="logo-include-name" type="checkbox" checked /><span>生成时带 App 名</span></label>
+            <label class="logo-field logo-field-check"><input id="logo-include-description" type="checkbox" checked /><span>带产品文档</span></label>
+          </div>
+          <div class="logo-batch-actions">
+            <button id="logo-generate-btn" class="primary" type="button" disabled>🎯 批量生成选中 (0)</button>
+          </div>
+        </div>
+
+        <div id="logo-detail" class="logo-detail">
+          <p class="hint">选择单个项目查看已有方案，或勾选多个项目批量生成。</p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- 批量导入弹窗 -->
+  <div id="batch-modal" class="batch-modal-overlay hidden">
+    <div class="batch-modal-box">
+      <div class="batch-modal-head">
+        <h2>📦 批量导入</h2>
+        <button id="batch-modal-close" class="ghost-btn small" type="button" title="关闭">✕</button>
+      </div>
+      <ol class="batch-steps">
+        <li>选一个母文件夹（其下每个子文件夹 = 一个 App 项目，子文件夹名 = 项目名）。</li>
+        <li>粘贴各 App 文案（格式见下方占位），点「解析预览」核对匹配。</li>
+        <li>确认无误后「导入项目」，导入的项目会出现在左侧「我的项目」列表。</li>
+      </ol>
+
+      <label class="batch-field">
+        <span>母文件夹</span>
+        <input id="batch-folder-input" type="file" webkitdirectory directory multiple>
+      </label>
+
+      <label class="batch-field">
+        <span>文案（可粘贴多个 App）</span>
+        <textarea id="batch-titles-text" rows="8"
+          placeholder="AppName&#10;图1：第一张文案&#10;图2：第二张文案&#10;图3：第三张文案&#10;图4：第四张文案&#10;&#10;AnotherApp&#10;图1：..."></textarea>
+      </label>
+
+      <div class="batch-field">
+        <button id="batch-preview-btn" type="button">解析预览</button>
+        <button id="batch-import-btn" type="button" disabled>导入项目</button>
+      </div>
+
+      <table id="batch-preview-table" class="batch-preview" style="display:none">
+        <thead>
+          <tr><th>App / 项目名</th><th>截图数</th><th>配到文案</th><th>含背景</th></tr>
+        </thead>
+        <tbody id="batch-preview-body"></tbody>
+      </table>
+
+      <ul id="batch-warnings" class="batch-warnings"></ul>
+    </div>
+  </div>
+
+
+  <!-- 大图预览 -->
+  <div id="lightbox" class="lightbox hidden">
+    <span class="close">&times;</span>
+    <button id="lb-prev" class="lb-nav lb-prev" type="button" aria-label="上一张">&#8249;</button>
+    <img id="lightbox-img" src="" alt="预览" />
+    <button id="lb-next" class="lb-nav lb-next" type="button" aria-label="下一张">&#8250;</button>
+  </div>
+
+  <div id="collage-template-preview" class="template-preview-overlay hidden"
+    role="dialog" aria-modal="true" aria-labelledby="collage-preview-title">
+    <div class="template-preview-dialog">
+      <header class="template-preview-head">
+        <h2 id="collage-preview-title">模板效果</h2>
+        <button id="collage-preview-close" class="template-preview-close" type="button" aria-label="关闭">&times;</button>
+      </header>
+      <div class="template-preview-stage">
+        <button id="collage-preview-prev" class="template-preview-nav template-preview-prev" type="button" aria-label="上一张">&#8249;</button>
+        <img id="collage-preview-image" alt="" />
+        <div id="collage-preview-error" class="template-preview-error hidden" role="status">参考图加载失败</div>
+        <button id="collage-preview-next" class="template-preview-nav template-preview-next" type="button" aria-label="下一张">&#8250;</button>
+      </div>
+      <footer class="template-preview-footer">
+        <span id="collage-preview-caption"></span>
+        <span id="collage-preview-count"></span>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    window.MODELS = {{ models|tojson }};
+  </script>
+  <script src="{{ url_for('static', filename='collage_contract.js') }}?v={{ asset_version }}"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v={{ asset_version }}"></script>
+</body>
+</html>

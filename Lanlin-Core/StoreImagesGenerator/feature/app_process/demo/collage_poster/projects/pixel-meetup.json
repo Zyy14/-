@@ -1,0 +1,17 @@
+{
+  "id": "pixel-meetup",
+  "label": "Beadly（拼豆像素画）",
+  "project_name": "Beadly",
+  "app_desc": "Beadly 是一款拼豆/像素画创作工具，用户可以把照片或灵感一键转成像素网格图纸，按色号拼摆珠豆，边拼边预览，并把完成的作品收进个人作品集里分类浏览、回顾与分享，形成轻松上手又有成就感的手工创作流。",
+  "slogan": "Pixel by Pixel, Piece by Piece",
+  "slogans": [
+    "Turn photos into pixel art"
+  ],
+  "screenshots": [
+    "screenshots/pixelart_1.png"
+  ],
+  "canvas": {
+    "w": 1290,
+    "h": 2796
+  }
+}

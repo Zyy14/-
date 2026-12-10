@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "template_id": "Template 1",
+  "items": [
+    {
+      "id": "pavior-p1-p5-theme",
+      "status": "resolved",
+      "source": "user-reply",
+      "feedback": "Pavior - Puzzle & Piece 今天生成的 模板1 的图片，p1 和 p5 主题不对",
+      "target": {
+        "step_id": "pages[0].ai_prompt, pages[4].ai_prompt",
+        "fields": ["pages.0.ai_prompt", "pages.4.ai_prompt"]
+      },
+      "acceptance_test": "模板 1 第 1 页和第 5 页的整图 Prompt 不得写死 Baking 或香水主题，画面主题必须来自当前产品文档。第 1 页保持无手机，第 5 页保持单手机加底部标题、不加人。Pavior 复跑后 p1、p5 应是实体拼图手账，不再是烘焙场景。",
+      "created_at": "2026-11-13T12:30:00+08:00",
+      "updated_at": "2026-11-13T12:40:00+08:00",
+      "verification": {
+        "run": "outputs/238844e9d2/collage/20261113_100342967200/v1",
+        "evidence": "p1 改为拼图桌与拼图片，无手机；p5 改为拼图货架截图加木桌拼图，没有人物、没有烘焙。整图 Prompt 已改为只跟当前产品文档。p1 底部标题这次文案生成失败，仍留下参考图的 No.1。"
+      }
+    }
+  ]
+}

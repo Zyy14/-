@@ -1,0 +1,20 @@
+{
+  "id": "seed_9e7c9f28686ba254",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Avero', featuring stylized, bubbly, rounded sans-serif typography. The letters are light pink with a subtle gradient, giving them a glossy, candy-like finish. Each letter has a thick magenta outline followed by a thin white outline, creating a sticker effect. A small, bright yellow, four-petal flower accent is placed above the 'v'. The background is a soft gradient from light peach to vibrant pink, adorned with scattered small stars and dots in pink, blue, yellow, and purple. The overall aesthetic is playful, sweet, and cheerful. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 0
+  },
+  "created_at": "2026-09-10T11:43:46.723014+00:00",
+  "updated_at": "2026-09-10T11:43:46.723014+00:00"
+}

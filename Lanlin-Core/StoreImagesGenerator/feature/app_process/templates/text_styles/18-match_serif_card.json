@@ -1,0 +1,25 @@
+{
+  "id": "match_serif_card",
+  "label": "奶白衬线深褐底卡",
+  "emphasis_mode": "uniform",
+  "main_size_frac": 0.135,
+  "main_stroke_frac": 0.05,
+  "main_stroke_rgba": [40, 10, 20, 255],
+  "main_fill_gradient": [[245, 240, 238], [245, 240, 238]],
+  "font_candidates": [
+    "/System/Library/Fonts/Supplemental/Georgia Bold.ttf",
+    "/System/Library/Fonts/Times.ttc"
+  ],
+  "shadow_alpha": 120,
+  "shadow_blur": 6,
+  "main_pill": {
+    "enabled": true,
+    "fill_rgba": [45, 15, 25, 255],
+    "radius_frac": 0.28,
+    "pad_x_frac": 0.45,
+    "pad_y_frac": 0.4,
+    "shadow_blur": 16,
+    "shadow_alpha": 90
+  },
+  "enabled": false
+}

@@ -1,0 +1,112 @@
+{
+  "id": "Template 3",
+  "label": "模版3：（柜子空间蓝）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 4,
+  "source_draft": "23a954e7-32a3-4145-851d-0b489984f68e",
+  "preview_images": [
+    {
+      "path": "references/Template 3/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 3/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 3/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 3/evidence/page_3.png",
+      "label": "效果图 4"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Create a vertical 1290x2796 app-store promotional composition using a bright, playful, polished commercial style.\n\n- Overall structure: a tall poster layout enclosed by a thick dimensional blue rectangular frame, with a lighter central inset panel and strong vertical symmetry.\n- Background: use a vivid blue beveled frame with a gradient from deep navy-blue #07538F at the outer recesses to bright cyan-blue #1688C8 on the inner edges; add subtle geometric panel lines, glossy highlights, and soft ambient occlusion. Keep the central inset panel pale cool gray-blue with minimal texture so the foreground remains clear.\n- Top 10%: reserve a centered horizontal rounded capsule occupying approximately 78% of the canvas width. Leave this area clean for later title compositing. The capsule should have a translucent blue gradient, a soft white rim, gentle inner glow, and dimensional shadow.\n- Main visual area: from approximately 14% to 78% of the canvas height, place a centered lifestyle portrait figure occupying about 62% of the canvas width and 58% of the canvas height. Use a polished commercial photographic rendering style, bright soft lighting, natural facial expression, and a casual colorful appearance. Crop the figure from approximately mid-thigh or waist level upward, allowing the head and shoulders to remain clearly separated from the background.\n- Central foreground layer: place one oversized glossy rounded circular prop across the lower-middle area, spanning approximately 78% of the canvas width and overlapping the lower part of the figure. Use bold alternating high-saturation color regions, smooth inflated material, strong specular highlights, and a soft contact shadow. Keep it abstract and content-neutral.\n- Mid-lower text zone: reserve a broad central area around 48%–66% of the canvas height for large promotional typography to be composited later. Maintain strong contrast and avoid placing complex details directly behind this zone.\n- Lower action zone: reserve a rounded pill-shaped call-to-action area centered around 67%–74% of the canvas height, approximately 48% of the canvas width. Render it as a glossy blue-violet capsule with a white rim, soft glow, and dimensional drop shadow, leaving the interior empty for later text.\n- Bottom 18%: add a layered cluster of 4–6 colorful 3D decorative props with varied sizes, positioned mainly along the lower-left and lower-center areas. Use playful rounded geometry, saturated blue, yellow, white, pink, and red accents, glossy plastic or soft inflatable materials, and overlapping depth. Do not use recognizable product-specific forms.\n- Side borders: distribute approximately 6–10 small flat decorative symbols asymmetrically along the left and right blue frame, concentrated between 18% and 72% of the canvas height. Use simple playful silhouettes, white outlines, pink and yellow accents, and subtle shadows.\n- Secondary callout: place one small rounded speech-bubble-like decorative panel near the upper-right portion of the central portrait area, occupying roughly 18% of the canvas width. Give it a pale blue fill, white border, blue shadow, and leave its interior clear for later text.\n- Lighting and finish: use bright front-facing illumination, crisp edges, glossy highlights, soft contact shadows, clean commercial retouching, and a cheerful high-energy palette. Maintain clear separation between the central figure, foreground props, frame, and reserved text zones.\n- Atmosphere keywords: playful, energetic, bright, friendly, polished.",
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a vertical 1290x2796 promotional background with a vivid dimensional blue rectangular frame. Use a deep cobalt-to-cyan gradient, transitioning from #07538F in the outer corners to #1688C8 along the inner frame edges, with darker navy recesses around the perimeter for depth. Build a symmetrical beveled border with subtle perspective lines, soft ambient occlusion, glossy plastic-like highlights, and faint diagonal geometric paneling. Place a large pale cool-gray central inset panel from approximately 8% to 92% of the canvas width and from 14% to 98% of the canvas height, using a very subtle #F4F7F8-to-#DCEAF1 vertical gradient. Add restrained soft reflections and fine smooth texture, keeping the center area clean and evenly lit for later compositing. No foreground objects, people, devices, text, or symbols.",
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 3/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Create a 1290x2796 vertical App Store promotional composition using a clean, energetic, playful lifestyle-editorial structure.\n\n- Background: full-bleed vivid blue photographic texture, transitioning from brighter cyan-blue in the central area to deeper blue near the edges, with soft reflective highlights, flowing ripple-like patterns, subtle depth blur, and a premium commercial finish.\n- Main visual area: place one large smartphone-style device frame in the upper-left to center-left region, occupying approximately 34% of the canvas width and 38% of the canvas height. Hold it close to the viewer with a slight perspective angle, visible rounded edges, realistic glass reflections, and a soft directional shadow. The screen may contain an app UI screenshot supplied separately, but do not prescribe its content.\n- Human figure: place a polished lifestyle model on the right side and extending into the lower-middle area, occupying roughly 52% of the canvas width and 62% of the canvas height. Use a natural commercial-photo pose, direct friendly expression, fitted contemporary styling, and realistic lighting. Crop the figure from approximately mid-thigh or lower upward, allowing the arm and hand to extend toward the foreground device. Let the figure overlap the device slightly to create depth.\n- Upper headline zone: reserve the upper-right 24% of the canvas height for a short title overlay. Keep sufficient local contrast and avoid important background details in this area. Use bold hand-lettered uppercase typography with white fill, blue-violet outline, soft shadow, and playful irregular contours; text is composited later.\n- Secondary text zone: reserve the lower-left area above the bottom panel, approximately 18% of the canvas height, for a compact supporting headline. Keep it visually separated from the device and model while maintaining the same hand-drawn typographic treatment.\n- Decorative layer: distribute 2–4 small hand-drawn directional line accents asymmetrically around the headline zones and device, using white strokes with blue-violet edging and a subtle glow. Add restrained translucent circular highlights and soft light flecks without introducing recognizable objects.\n- Bottom action zone: place a wide rounded rectangular panel centered near the bottom, spanning approximately 82% of the canvas width and 13% of the canvas height. Use a translucent glass-like fill with a thin white border, soft blue-violet inner glow, gentle shadow, and a centered text-safe area for a later action label.\n- Frame treatment: maintain a narrow clean white or pale-gray border around the full composition, approximately 2–3% of the canvas width, with consistent margins.\n- Overall atmosphere: energetic, fresh, playful, aspirational, and premium. Preserve clear negative space around all text zones and maintain strong foreground-background separation.",
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a 1290x2796 vertical full-bleed photographic background with a vivid cyan-to-deep-blue palette. Use a bright luminous blue textured surface with soft flowing ripple patterns, subtle reflective highlights, gentle depth variation, and a slightly brighter central area fading into richer blue toward the edges. Add delicate white-cyan glints and sparse translucent circular highlights for freshness and energy. Keep the center and upper-right areas visually legible with moderate contrast and avoid any objects, people, devices, text, logos, or recognizable thematic elements. Premium commercial lifestyle photography mood, clean, energetic, polished, high brightness, realistic texture.",
+      "title": {
+        "mode": "separate",
+        "text_source": "manual",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 3/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Portrait App Store composition, 1290x2796. Reserve the top 15% of the canvas as a clean title zone, positioned from the upper-left toward the upper-center; keep this area visually open for later text compositing. Main visual area: place one large rounded device frame in the lower-center, occupying approximately 76% of the canvas height and 78% of the width, with its bottom edge close to the lower margin. Tilt the device slightly counterclockwise and give it a bright pale bezel, soft dimensional shadow, and crisp rounded corners. Inside the frame, show a generic polished app UI screenshot with modular interface sections, rounded controls, data-like panels, and one prominent photographic/content panel, without specifying any subject matter or business context. Surrounding background: use a vivid cyan-to-deep-blue abstract fluid texture with reflective highlights and a subtle geometric grid region toward the top. Add 3–5 glossy rounded abstract decorative forms distributed asymmetrically near the outer edges, plus sparse light particles and one thin hand-drawn curved directional stroke near the title area; keep all decorations secondary to the device. Use saturated aqua, cobalt blue, white, orange, and lime accents, with a playful energetic modern finish. Maintain clear separation between the title zone and the main device, while allowing the device to overlap the textured background naturally.",
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a full-bleed portrait background for a 1290x2796 composition. Use a vivid cyan-to-deep-blue palette, with a luminous aqua center and darker saturated blue toward the outer edges. Build an abstract fluid surface with soft wave contours, translucent ripples, scattered white specular reflections, and a subtle watery sheen. Add a restrained cool geometric grid texture in the upper section, slightly blurred and integrated into the blue field. Place a few soft-focus glossy rounded color accents near the far edges in warm orange-white and fresh lime green, keeping them peripheral and low-detail. Maintain strong contrast, clean modern saturation, energetic freshness, and generous uninterrupted central space for foreground compositing. No text, no device frame, no person, no interface, no logos, and no identifiable objects.",
+      "title": {
+        "mode": "separate",
+        "text_source": "manual",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 3/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Create a vertical 1290x2796 App Store promotional composition using a bright, energetic, playful, and modern visual language.\n\n- Background: full-bleed luminous aqua-to-cyan gradient, transitioning from moderately deep turquoise near the upper area to brighter cyan toward the lower area. Apply an abstract fluid caustic texture, soft wave-like light patterns, scattered micro-sparkles, and subtle white-blue glow. Keep the lower-center area comparatively uncluttered for typography.\n- Main visual area: arrange approximately 6–8 tall rounded device frames across the upper 70% of the canvas. Use one dominant device frame centered slightly above the vertical midpoint, occupying roughly 32–38% of the canvas width and 50–58% of the canvas height. Tilt it subtly by approximately 5–10 degrees and give it a clean light bezel, soft ambient shadow, and faint cyan rim light.\n- Secondary device frames: place additional rounded device panels diagonally around the dominant frame, with two or more partially cropped by the left and right edges. Vary their scale and rotation slightly, creating a layered editorial collage. Let some panels overlap behind the central frame while maintaining clear separation through white edges, shadows, and cyan gaps.\n- Device interiors: use abstract app-interface compositions only, consisting of modular cards, charts, controls, image placeholders, navigation areas, and varied UI blocks. Do not specify any business category or concrete content. Maintain a predominantly white interface surface with small cyan, blue, and soft violet accents.\n- Embedded image areas: include a few rectangular photographic content regions inside selected device frames, using clean contemporary lifestyle photography with neutral, varied human figures where appropriate. Treat these as secondary content inside the devices rather than standalone subjects.\n- Decorative layer: add 5–9 small abstract glossy accents distributed asymmetrically around the device collage. Use translucent rounded forms, tiny geometric details, subtle sparkle points, soft reflections, and cyan-white light flares. Avoid recognizable object silhouettes.\n- Lower-left accent: place one partially cropped glossy rounded abstract form entering from the lower-left edge, occupying approximately 12–16% of the canvas width, with warm yellow-orange highlights contrasting against the cyan background.\n- Title zone: reserve the lower-center region from approximately 72% to 87% of the canvas height for a large centered headline overlay. Keep this region visually open and high contrast. Use playful hand-lettered display typography in white with a thick dark-blue outline, slight shadow, and subtle glow.\n- Call-to-action zone: place a centered rounded pill-shaped button beneath the headline, around 88–94% of the canvas height. Use a soft violet-to-blue gradient, a bright border, gentle inner glow, and compact high-contrast placeholder lettering. The button should occupy approximately 38–46% of the canvas width.\n- Maintain strong vertical hierarchy: abstract textured background first, layered device collage second, bold outlined title third, and the pill-shaped call-to-action last. Preserve clear margins around the bottom text and button while allowing the upper device frames to feel dense, energetic, and slightly cropped by the edges.",
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a portrait 1290x2796 abstract background with a vivid luminous cyan and aqua color palette. Use a smooth diagonal transition from slightly deeper turquoise in the upper area to brighter electric cyan toward the lower area. Add a realistic fluid caustic light texture with soft irregular wave patterns, layered translucent highlights, fine sparkling reflections, and gentle white-blue light glints. Keep the texture clean and open in the lower-center region so foreground typography can remain highly legible. Add subtle depth through low-contrast gradients and soft glow, with no devices, people, text, icons, objects, or thematic imagery.",
+      "title": {
+        "mode": "separate",
+        "text_source": "manual",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 3/evidence/page_3.png"
+    }
+  ]
+}

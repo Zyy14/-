@@ -1,0 +1,1268 @@
+{
+  "id": "2c9d207a-294e-4197-9892-b53722407ca6",
+  "name": "模板 8：（折页效果）",
+  "version": 34,
+  "created_at": "2026-11-03T03:33:32.261359+00:00",
+  "updated_at": "2026-11-03T06:20:17.513961+00:00",
+  "updated_by": "",
+  "status": "published",
+  "split_points": [
+    0,
+    287,
+    610,
+    912,
+    1211,
+    1492
+  ],
+  "analysis_config": "default",
+  "pages": [
+    {
+      "analysis": {
+        "ANALYSIS": {
+          "canvas": {
+            "orientation": "portrait",
+            "recommended_size": "1290x2796",
+            "visual_ratio": "approximately 0.46:1"
+          },
+          "color_scheme": {
+            "accent_colors": [
+              "dark forest green",
+              "coral red",
+              "tomato red",
+              "golden yellow",
+              "orange",
+              "muted teal"
+            ],
+            "background": [
+              "warm cream",
+              "pale peach",
+              "soft apricot",
+              "light yellow"
+            ],
+            "contrast_strategy": "Use dark green or near-black typography against warm light surfaces, with coral and yellow accents for calls to action and food imagery.",
+            "ui_surface": "warm ivory and off-white cards with soft gray shadows"
+          },
+          "decorations": {
+            "estimated_count": "8-12",
+            "style": "Playful editorial stickers combining flat outlined illustrations, glossy food objects, hand-drawn marks, small sparkles and subtle dimensional shadows.",
+            "visible_or_implied_elements": [
+              "small globe or planet icon in the upper-left",
+              "red-orange burger or food sticker in the upper-right",
+              "pink sparkle stars",
+              "small black and white motion lines",
+              "outlined hand cursor near the lower-left call-to-action",
+              "red chili pepper on a food card",
+              "bread or baguette illustration near the lower-left",
+              "pumpkin or orange food character near the bottom",
+              "small circular globe or food-themed sticker near the right edge"
+            ]
+          },
+          "human_models": {
+            "appearance": "Realistic adult female lifestyle model with dark hair pulled back, natural makeup, warm expression and visible head-to-upper torso or head-to-hips framing.",
+            "count": 1,
+            "cutout_treatment": "Clean photographic silhouette with soft but realistic edge integration; no environmental background around the model.",
+            "pose": "Three-quarter profile facing toward the right, naturally overlapping the main UI panel.",
+            "styling": "Casual contemporary outfit with a light-colored off-shoulder or sleeveless top and delicate jewelry."
+          },
+          "layout_structure": {
+            "column_logic": "The composition behaves like a loose four-column collage: title and stickers in the upper band, model and main content in the left-center, stacked UI cards in the central and right-center, and the paper-fold transition in the lower-right.",
+            "composition": "A tall layered composition with a dominant upper title, a large lifestyle photograph on the left, several overlapping rounded app-content cards in the center and lower area, and a dramatic diagonal paper-peel transition covering the lower-right corner.",
+            "reading_flow": [
+              "large title at the upper center",
+              "small themed subtitle beneath the title",
+              "female lifestyle model occupying the left-middle area",
+              "stacked and tilted app UI cards through the center",
+              "chat or call-to-action banner crossing the lower-left area",
+              "large curled paper sheet sweeping upward from the lower-right corner"
+            ],
+            "type": "editorial scrapbook collage"
+          },
+          "main_visual": {
+            "preservation_rule": "When an actual app screenshot is supplied, place it inside the collage without redrawing, replacing, or creatively altering its UI, typography, icons, spacing or content.",
+            "primary_subject": "A travel and food discovery app presentation.",
+            "ui_panels": [
+              {
+                "content": "profile or discovery interface with a small outlined action button and a large food-related image card",
+                "form": "large cream rounded rectangular card, slightly tilted",
+                "position": "center-left to center"
+              },
+              {
+                "content": "profile thumbnails, food images, names and short labels",
+                "form": "multiple smaller overlapping cream cards",
+                "position": "lower-center"
+              },
+              {
+                "content": "chat-related wording with a black arrow and hand cursor graphic",
+                "form": "yellow rounded call-to-action strip",
+                "position": "lower-left"
+              }
+            ]
+          },
+          "negative_observations": [
+            "Avoid a rigid grid layout.",
+            "Avoid excessive interface redesign or replacement of the supplied app screenshot.",
+            "Avoid photorealistic environmental scenery behind the model.",
+            "Avoid heavy dark gradients that reduce the warm paper-collage feeling.",
+            "Avoid making the page curl look like a metallic ribbon or a simple white triangle."
+          ],
+          "paper_effects": {
+            "construction": [
+              "bright white folded upper surface",
+              "soft gray underside",
+              "strong diagonal crease",
+              "curved rolled tip at the lower-right",
+              "soft directional shadow cast onto the app cards",
+              "ambient occlusion at the fold attachment points"
+            ],
+            "depth_behavior": "The curled sheet visibly overlaps the collage and conceals part of the lower-right UI, creating a physical page-turn transition rather than a flat graphic overlay.",
+            "signature_element": "A large white page curl begins near the lower-middle area and rises diagonally toward the right edge."
+          },
+          "texture_and_lighting": {
+            "background_texture": "subtle paper grain with faint halftone dots and lightly distressed editorial marks",
+            "depth": "Use layered drop shadows, slight rotation differences, overlapping edges and realistic paper occlusion.",
+            "lighting": "soft warm diffuse light with gentle shadows beneath cards, model and stickers"
+          },
+          "title_area": {
+            "flexibility": "Title wording, typeface, line breaks, color, orientation and shadow may change according to the app theme while preserving a strong editorial hierarchy.",
+            "placement": "upper-center, slightly left of center",
+            "primary_title": "Global",
+            "secondary_text": "small decorative phrase approximately equivalent to 'Meet Food Lovers', placed on a curved or angled baseline below the title",
+            "typography": "large expressive serif or hand-painted editorial display lettering, dark green with a subtle warm shadow or offset outline"
+          },
+          "visual_hierarchy": [
+            "Oversized dark green editorial title reading approximately 'Global'.",
+            "Smaller curved or angled subtitle related to meeting food lovers.",
+            "Realistic female model as the primary human focal point.",
+            "Cream UI cards layered over and behind the model.",
+            "Bright yellow call-to-action element near the lower-left.",
+            "Large white three-dimensional page curl as the strongest foreground depth cue.",
+            "Small food, travel and sparkle decorations distributed around the edges."
+          ]
+        },
+        "BG_PROMPT": "Generate a 1290x2796 portrait background only for a premium editorial scrapbook-style App Store screenshot. Use a warm cream base with coordinated pale peach, apricot, soft coral and golden-yellow gradient transitions inspired by a global food and travel app. Add subtle paper grain, delicate halftone dot fields, faint distressed print marks, translucent irregular geometric shapes and soft atmospheric lighting. Keep the center and lower-middle areas visually calm enough for overlapping UI cards and a human cutout, while allowing richer texture near the outer edges. Maintain a playful modern magazine aesthetic with balanced negative space and warm analog paper character. No devices, no UI, no screenshots, no people, no stickers, no paper folds, no page curls and no text.",
+        "DECOR_PROMPT": "Create an isolated decoration and model layer on a pure chroma green background. Include 4-6 realistic three-dimensional white curled-paper corner overlays, especially a large diagonal page-peel sheet rising from the lower-middle toward the lower-right. Show bright folded paper surfaces, gray undersides, realistic creases, rolled tips, ambient occlusion and soft directional shadows. Add 6-10 asymmetrically arranged food and travel stickers: a small globe, burger, chili pepper, bread, pumpkin or orange food character, sparkle stars, outlined motion lines and a hand cursor. Use glossy dimensional rendering, playful editorial outlines and subtle shadows. Include one realistic female half-body fashion model, visible from head to hips, with dark hair, natural expression, light contemporary clothing and a clean photographic cutout silhouette positioned for overlap with a central UI panel. No background scenery, no gradients, no devices, no phone frames, no UI, no screenshots and absolutely no text.",
+        "DYNAMIC_CUSTOMIZATION_RULES": {
+          "app_specific_adaptation": {
+            "food_or_travel_app": "Use globe, cuisine, restaurant, map, chat and ingredient motifs with warm cream, coral, yellow and green accents.",
+            "shopping_or_lifestyle_app": "Use product, sparkle, tag, bag and fashion motifs with brighter glossy accents.",
+            "social_or_community_app": "Use profile, chat, reaction, connection and conversation motifs while retaining the scrapbook paper language.",
+            "wellness_or_health_app": "Use calm botanical, sun, water and wellness motifs with softer pastel colors."
+          },
+          "may_change": [
+            "Title wording, subtitle wording and language.",
+            "Typography family, weight, size, color, outline, shadow and line arrangement.",
+            "Background palette according to the supplied app identity.",
+            "Model appearance, hairstyle, clothing, pose and facial expression.",
+            "Sticker subjects according to the app category.",
+            "Number, angle and placement of UI panels.",
+            "Paper-curl location and fold direction, while retaining recognizable physical page-turn realism."
+          ],
+          "must_remain_consistent": [
+            "Portrait App Store canvas and tall editorial collage proportions.",
+            "Warm paper-based background with premium magazine styling.",
+            "Layered overlapping UI cards with visible depth and slight rotation.",
+            "A realistic human cutout integrated into the UI collage when appropriate.",
+            "Three-dimensional white paper-curl or page-peel effect with a visible gray underside and directional shadow.",
+            "Asymmetrical decorative elements around the edges rather than a rigid symmetrical layout.",
+            "Clear visual hierarchy with a prominent title, central app showcase and foreground depth."
+          ],
+          "quality_constraints": [
+            "Do not distort or replace supplied app screenshots.",
+            "Do not allow decorative stickers to obscure important UI content.",
+            "Keep the model silhouette clean and anatomically realistic.",
+            "Make every paper fold read as physical paper rather than a flat white shape.",
+            "Maintain sufficient contrast between title, UI text and warm background.",
+            "Preserve realistic shadows and occlusion at every overlap."
+          ]
+        },
+        "INITIAL_PROMPT": "Create a premium 1290x2796 portrait App Store promotional screenshot based on a warm editorial scrapbook collage for a global food and travel discovery app. Use a pale cream, peach and golden-yellow paper background. Place a large expressive dark-green title near the upper center, with a smaller curved subtitle about meeting food lovers beneath it. Build a layered four-column editorial collage from multiple slightly rotated cream rounded UI cards containing the supplied actual app screenshot or original app UI; preserve all supplied interface content, typography, proportions, icons and details without redesigning them. Add one realistic female lifestyle model with dark hair, natural expression and light contemporary clothing, shown from head to hips and overlapping the left-center UI panel. Add food and travel-themed decorations such as a globe, burger, chili pepper, bread, pumpkin, sparkles, hand-drawn motion lines and a cursor sticker, distributed asymmetrically around the composition. Include a bright yellow chat call-to-action strip near the lower-left. Preserve a large realistic three-dimensional white paper page curl sweeping diagonally from the lower-middle toward the lower-right, with visible folded edges, gray underside, crease, ambient occlusion and directional shadows covering part of the UI. Use premium magazine collage styling, playful Y2K-inspired graphics, realistic photography, paper grain, subtle halftone texture, warm diffuse lighting and sophisticated layered depth."
+      },
+      "config": {
+        "bg_prompt": "# GPT Image – Universal App Store Screenshot Design Prompt\n\nYou are a professional App Store visual designer and creative director. Your task is to transform the uploaded reference image into a premium, visually striking App Store promotional screenshot for my application.\n\n## 1. INPUT IMAGES\n\n**Image 1 – Reference Image**\nUse this image strictly as the visual and layout reference. Preserve its recognizable editorial collage composition, spatial hierarchy, layered arrangement, visual proportions and distinctive three-dimensional paper-folding effects.\n\nDo not copy its original app content, text, branding, colors, models or theme-specific decorations.\n\n**Image 2 – My App Screenshot**\nThis is the actual UI of my application. Use it as the primary interface content in the generated promotional image.\n\nPreserve the original UI as accurately as possible, including layout, typography, icons, buttons, colors and interface details. Do not invent or redesign interface elements.\n\n## 2. AUTOMATIC APP THEME ADAPTATION\n\nFirst, visually analyze my uploaded app screenshot and identify its overall visual identity, design language and application theme.\n\nAutomatically generate a matching promotional visual direction, including:\n\n* Background colors and gradient combinations.\n* Appropriate decorative graphic elements.\n* Female model appearance, hairstyle, clothing and pose.\n* Overall lighting, atmosphere and visual texture.\n* Title wording and typography style.\n\nEvery new application must have its own unique visual identity. Do not reuse the original reference image's specific theme or decorative objects.\n\n## 3. LAYOUT AND COMPOSITION\n\nCreate a premium 1290×2796 vertical App Store promotional image.\n\nMaintain the reference image's distinctive editorial collage style:\n\n* Large, visually prominent app UI presentation panels.\n* Rounded rectangular interface cards with realistic depth and subtle shadows.\n* Layered overlapping graphic elements.\n* Balanced foreground, midground and background.\n* Dynamic magazine-style composition with rich visual hierarchy.\n* Clean spacing and carefully controlled visual density.\n\nKeep the overall structural proportions and recognizable composition consistent with the reference.\n\n## 4. SIGNATURE 3D PAPER-FOLD EFFECTS – MUST PRESERVE\n\nThis is one of the most important visual characteristics of the reference image.\n\nReproduce the distinctive realistic white paper-curl and page-peel effects.\n\nInclude:\n\n* Large curled white paper corners.\n* Clearly visible folded paper edges.\n* Realistic gray or darker paper undersides.\n* Natural paper creases and curved surfaces.\n* Soft directional shadows and ambient occlusion.\n* Convincing three-dimensional paper peeling and page-turn effects.\n\nPlace these folded-paper effects around selected upper and lower corners of the composition, naturally overlapping the UI presentation panels.\n\nThe paper-folding effects must remain prominent and recognizable in every new generation. Do not replace them with simple triangular shapes, flat white stickers or ordinary shadows.\n\n## 5. DYNAMIC TITLE DESIGN\n\nGenerate the title according to the supplied App's theme and promotional direction.\n\nThe title is fully customizable:\n\n* Freely generate suitable English promotional wording.\n* Freely change font styles, typography, size and weight.\n* Use creative multi-line or single-line arrangements.\n*\n",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "prompt": "# GPT Image – Universal App Store Screenshot Design Prompt\n\nYou are a professional App Store visual designer and creative director. Your task is to transform the uploaded reference image into a premium, visually striking App Store promotional screenshot for my application.\n\n## 1. INPUT IMAGES\n\n**Image 1 – Reference Image**\nUse this image strictly as the visual and layout reference. Preserve its recognizable editorial collage composition, spatial hierarchy, layered arrangement, visual proportions and distinctive three-dimensional paper-folding effects.\n\nDo not copy its original app content, text, branding, colors, models or theme-specific decorations.\n\n**Image 2 – My App Screenshot**\nThis is the actual UI of my application. Use it as the primary interface content in the generated promotional image.\n\nPreserve the original UI as accurately as possible, including layout, typography, icons, buttons, colors and interface details. Do not invent or redesign interface elements.\n\n## 2. AUTOMATIC APP THEME ADAPTATION\n\nFirst, visually analyze my uploaded app screenshot and identify its overall visual identity, design language and application theme.\n\nAutomatically generate a matching promotional visual direction, including:\n\n* Background colors and gradient combinations.\n* Appropriate decorative graphic elements.\n* Female model appearance, hairstyle, clothing and pose.\n* Overall lighting, atmosphere and visual texture.\n* Title wording and typography style.\n\nEvery new application must have its own unique visual identity. Do not reuse the original reference image's specific theme or decorative objects.\n\n## 3. LAYOUT AND COMPOSITION\n\nCreate a premium 1290×2796 vertical App Store promotional image.\n\nMaintain the reference image's distinctive editorial collage style:\n\n* Large, visually prominent app UI presentation panels.\n* Rounded rectangular interface cards with realistic depth and subtle shadows.\n* Layered overlapping graphic elements.\n* Balanced foreground, midground and background.\n* Dynamic magazine-style composition with rich visual hierarchy.\n* Clean spacing and carefully controlled visual density.\n\nKeep the overall structural proportions and recognizable composition consistent with the reference.\n\n## 4. SIGNATURE 3D PAPER-FOLD EFFECTS – MUST PRESERVE\n\nThis is one of the most important visual characteristics of the reference image.\n\nReproduce the distinctive realistic white paper-curl and page-peel effects.\n\nInclude:\n\n* Large curled white paper corners.\n* Clearly visible folded paper edges.\n* Realistic gray or darker paper undersides.\n* Natural paper creases and curved surfaces.\n* Soft directional shadows and ambient occlusion.\n* Convincing three-dimensional paper peeling and page-turn effects.\n\nPlace these folded-paper effects around selected upper and lower corners of the composition, naturally overlapping the UI presentation panels.\n\nThe paper-folding effects must remain prominent and recognizable in every new generation. Do not replace them with simple triangular shapes, flat white stickers or ordinary shadows.\n\n## 5. DYNAMIC TITLE DESIGN\n\nGenerate the title according to the supplied App's theme and promotional direction.\n\nThe title is fully customizable:\n\n* Freely generate suitable English promotional wording.\n* Freely change font styles, typography, size and weight.\n* Use creative multi-line or single-line arrangements.\n*\n",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p0.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_style": "comic_pop_bw",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 77.8,
+      "gen_url": null,
+      "generated_image": null,
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 0,
+      "intermediate_url": null,
+      "ref_image": "ref_p0.png",
+      "ref_url": "/api/designer/assets/2c9d207a-294e-4197-9892-b53722407ca6/ref_p0.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: She wears a cream-colored knit sweater paired with a minimalist taupe linen apron and light-wash denim jeans while gently holding a wooden rolling pin.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA warm, high-end editorial magazine collage background for a baking journal app, featuring a smooth vertical gradient transitioning from warm terracotta amber (#BD5938) at the top to a sun-warmed golden honey (#EAA639) and soft cream at the bottom. Floating tactile 3D elements frame the center: beautifully curled realistic parchment paper peeling from the top-left and bottom-right corners revealing subtle kraft paper textures underneath, accompanied by delicate culinary touches like scattered golden wheat stalks, delicate star anise, dusted white flour speckles, tiny vanilla beans, and a miniature wooden rolling pin and metal whisk resting at dynamic angles. Layered behind the central UI area are soft-edged rounded cards in cream with warm drop shadows, subtle measuring spoons and timer graphic line-art motifs, and glowing morning sunlight casting soft, elegant diagonal shadows across a clean artisan countertop surface.\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Do NOT include any text/title — title will be composited later.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    },
+    {
+      "analysis": {
+        "image_analysis": {
+          "aspect_ratio": "approximately 1:2.02 portrait",
+          "background_elements": {
+            "illustrated_elements": [
+              "pineapple graphic at upper left",
+              "wine bottle and wine glass on left side",
+              "small cocktail and fruit motifs",
+              "cartoon drink or character near left middle",
+              "small fruit and beverage stickers"
+            ],
+            "photo_panels": [
+              "woman seated in a cafe or restaurant",
+              "wine and cocktail scenes",
+              "restaurant table settings",
+              "social dining imagery",
+              "warm indoor lifestyle moments"
+            ],
+            "texture": [
+              "soft paper-like warmth",
+              "subtle photographic grain",
+              "layered collage edges",
+              "light pastel color wash"
+            ]
+          },
+          "color_palette": {
+            "accent_colors": [
+              "#FFCF38",
+              "#E94465",
+              "#6E9C68",
+              "#4B3A2A",
+              "#FFFFFF"
+            ],
+            "color_description": "Warm peach, blush pink, cream and coral dominate the composition, with yellow, green and dark brown accents used for stickers, food and typography.",
+            "dominant_colors": [
+              "#F5B59F",
+              "#F58BA7",
+              "#F8D6A6",
+              "#E9B45E",
+              "#F7E6C9",
+              "#D86A70"
+            ]
+          },
+          "decorative_elements": {
+            "count_estimate": "approximately 8–12",
+            "distribution": "Asymmetrical placement concentrated along the upper corners, side edges and lower foreground.",
+            "items": [
+              "pineapple sticker",
+              "wine bottle illustration",
+              "wine glass illustration",
+              "fruit and cocktail mini-icons",
+              "cartoon drink character",
+              "heart accent",
+              "small utensil or sparkle marks",
+              "food and pastry foreground arrangement",
+              "yellow Tasty speech bubble",
+              "upper-right doodle character"
+            ],
+            "rendering": "Combination of flat illustrated stickers, hand-drawn outlines, glossy food photography and dimensional paper labels."
+          },
+          "depth_and_lighting": {
+            "depth_strategy": [
+              "central model overlaps background photo panels",
+              "pastry tray overlaps the model's lower body",
+              "speech bubbles float above the collage",
+              "paper curl creates a foreground peel effect",
+              "stickers sit at multiple visual depths"
+            ],
+            "lighting": "Warm, soft commercial lighting with gentle highlights on skin, glass and pastries.",
+            "shadows": "Subtle drop shadows under paper labels, stickers and the folded page corner."
+          },
+          "estimated_dimensions": {
+            "height": 653,
+            "width": 323
+          },
+          "foreground_food": {
+            "content": [
+              "croissants",
+              "danishes",
+              "sweet pastries",
+              "possibly chocolate- or fruit-topped baked goods"
+            ],
+            "function": "Provides a strong appetizing base layer and reinforces the food-and-cafe theme.",
+            "placement": "Bottom center and extending across the lower edge",
+            "treatment": "Highly realistic close-up commercial food photography with warm golden tones."
+          },
+          "generation_constraints": {
+            "avoid": [
+              "cold corporate UI styling",
+              "minimal empty layouts",
+              "generic device mockups replacing the collage",
+              "excessively dark colors",
+              "flat paper folds without shadows",
+              "overly formal typography",
+              "removing the lifestyle and food context"
+            ],
+            "must_preserve": [
+              "portrait editorial collage structure",
+              "large central lifestyle model",
+              "warm peach-pink palette",
+              "food and beverage visual language",
+              "foreground pastry arrangement",
+              "upper-right three-dimensional paper curl",
+              "asymmetrical sticker placement",
+              "playful handwritten label typography"
+            ]
+          },
+          "image_type": "App Store promotional screenshot",
+          "layout_structure": {
+            "background_grid": "A loose four-column collage of narrow lifestyle photographs and illustrated food panels sits behind the model.",
+            "composition": "Single tall editorial collage with a central foreground model layered over a multi-panel food and lifestyle background.",
+            "layer_order": [
+              "soft peach and pink background",
+              "multiple vertical lifestyle photo panels",
+              "illustrated food and beverage graphics",
+              "central female model cutout",
+              "foreground pastry tray",
+              "speech-bubble labels and stickers",
+              "top-right folded paper corner",
+              "small edge decorations"
+            ],
+            "main_visual_axis": "The main subject is centered slightly left of the vertical axis, occupying most of the middle and lower two-thirds.",
+            "negative_space": "Limited negative space; the composition is intentionally dense, with the model and labels providing the primary visual hierarchy.",
+            "visual_balance": "The large central portrait creates strong focus, while food imagery and small stickers balance the left, right and lower edges."
+          },
+          "main_subject": {
+            "expression": "Relaxed, playful and inviting",
+            "framing": "head to approximately waist or hips",
+            "photographic_treatment": "High-detail commercial lifestyle photography with warm highlights and soft skin retouching",
+            "pose": "Holding a tall iced beverage with one hand while tasting it through a straw with the other hand near her face.",
+            "position": "center foreground",
+            "styling": "Long blonde hair, natural glam makeup, light yellow short-sleeve top",
+            "type": "realistic female lifestyle model"
+          },
+          "overall_style": [
+            "premium editorial collage",
+            "lifestyle food and beverage promotion",
+            "playful scrapbook composition",
+            "soft pastel Y2K-inspired design",
+            "realistic fashion photography combined with illustrated stickers"
+          ],
+          "paper_effects": {
+            "details": [
+              "diagonal folded edge from upper center toward the right side",
+              "white front paper surface",
+              "light gray underside",
+              "soft directional shadow",
+              "visible peel-away transition revealing the collage beneath"
+            ],
+            "primary_effect": "Large white page-curl overlay in the upper-right corner.",
+            "secondary_effects": [
+              "small irregular paper-like edge overlaps",
+              "layered card or label edges around text bubbles",
+              "white torn or folded accents near the lower section"
+            ],
+            "signature_importance": "The upper-right page curl is a major recurring visual signature and should remain recognizable in future variations."
+          },
+          "reusable_template": {
+            "adaptable_title_area": "Upper-right or lower-right sticker label, using expressive handwritten or editorial display typography.",
+            "canvas": "1290x2796 portrait",
+            "recommended_app_theme": "Restaurant discovery, cafe booking, food recommendation, recipe, travel dining or social lifestyle app.",
+            "recommended_structure": [
+              "Use a warm pastel gradient base.",
+              "Arrange several narrow vertical lifestyle or app-content panels behind the subject.",
+              "Place one large realistic half-body female model in the foreground.",
+              "Add a food or product hero object across the lower edge.",
+              "Use two or three irregular speech-bubble labels for customizable marketing copy.",
+              "Add 6–10 small food, beverage or lifestyle stickers asymmetrically.",
+              "Include a prominent white three-dimensional page curl in the upper-right corner.",
+              "Preserve layered shadows, paper grain and collage depth."
+            ]
+          },
+          "theme": {
+            "marketing_mood": [
+              "tasty",
+              "refreshing",
+              "social",
+              "summer lifestyle",
+              "casual luxury",
+              "travel and dining"
+            ],
+            "primary_category": "food, drinks and cafe lifestyle",
+            "visual_keywords": [
+              "cocktail",
+              "wine",
+              "pastries",
+              "cafe",
+              "brunch",
+              "female lifestyle model",
+              "pink editorial collage"
+            ]
+          },
+          "typography": {
+            "placements": {
+              "lower_right": "Tasty in large black handwritten lettering inside a yellow rounded speech bubble.",
+              "upper_right": "Mia with a red heart and the phrase Love this place! inside a white irregular speech-bubble label."
+            },
+            "text_style": [
+              "playful handwritten display lettering",
+              "bold black script",
+              "small coral or pink supporting text",
+              "high-contrast sticker-style placement"
+            ],
+            "typographic_hierarchy": "The lower-right Tasty label is the strongest graphic text element, while the upper-right Mia label acts as a secondary conversational annotation.",
+            "visible_text": [
+              "Mia",
+              "Love this place!",
+              "Tasty"
+            ]
+          },
+          "ui_presentation": {
+            "interpretation": "The image functions as a lifestyle marketing poster rather than a direct product UI showcase.",
+            "presence": "No conventional app interface or device frame is visible.",
+            "recommended_reusable_adaptation": "If used as an App Store template, preserve the central lifestyle subject and collage structure while inserting the supplied app screenshot into one or more rounded photo-like panels in the background."
+          }
+        }
+      },
+      "config": {
+        "bg_prompt": "# GPT Image – Universal App Store Screenshot Design Prompt\n\nYou are a professional App Store visual designer and creative director. Your task is to transform the uploaded reference image into a premium, visually striking App Store promotional screenshot for my application.\n\n## 1. INPUT IMAGES\n\n**Image 1 – Reference Image**\nUse this image strictly as the visual and layout reference. Preserve its recognizable editorial collage composition, spatial hierarchy, layered arrangement, visual proportions and distinctive three-dimensional paper-folding effects.\n\nDo not copy its original app content, text, branding, colors, models or theme-specific decorations.\n\n**Image 2 – My App Screenshot**\nThis is the actual UI of my application. Use it as the primary interface content in the generated promotional image.\n\nPreserve the original UI as accurately as possible, including layout, typography, icons, buttons, colors and interface details. Do not invent or redesign interface elements.\n\n## 2. AUTOMATIC APP THEME ADAPTATION\n\nFirst, visually analyze my uploaded app screenshot and identify its overall visual identity, design language and application theme.\n\nAutomatically generate a matching promotional visual direction, including:\n\n* Background colors and gradient combinations.\n* Appropriate decorative graphic elements.\n* Female model appearance, hairstyle, clothing and pose.\n* Overall lighting, atmosphere and visual texture.\n* Title wording and typography style.\n\nEvery new application must have its own unique visual identity. Do not reuse the original reference image's specific theme or decorative objects.\n\n## 3. LAYOUT AND COMPOSITION\n\nCreate a premium 1290×2796 vertical App Store promotional image.\n\nMaintain the reference image's distinctive editorial collage style:\n\n* Large, visually prominent app UI presentation panels.\n* Rounded rectangular interface cards with realistic depth and subtle shadows.\n* Layered overlapping graphic elements.\n* Balanced foreground, midground and background.\n* Dynamic magazine-style composition with rich visual hierarchy.\n* Clean spacing and carefully controlled visual density.\n\nKeep the overall structural proportions and recognizable composition consistent with the reference.\n\n## 4. SIGNATURE 3D PAPER-FOLD EFFECTS – MUST PRESERVE\n\nThis is one of the most important visual characteristics of the reference image.\n\nReproduce the distinctive realistic white paper-curl and page-peel effects.\n\nInclude:\n\n* Large curled white paper corners.\n* Clearly visible folded paper edges.\n* Realistic gray or darker paper undersides.\n* Natural paper creases and curved surfaces.\n* Soft directional shadows and ambient occlusion.\n* Convincing three-dimensional paper peeling and page-turn effects.\n\nPlace these folded-paper effects around selected upper and lower corners of the composition, naturally overlapping the UI presentation panels.\n\nThe paper-folding effects must remain prominent and recognizable in every new generation. Do not replace them with simple triangular shapes, flat white stickers or ordinary shadows.\n\n## 5. DYNAMIC TITLE DESIGN\n\nGenerate the title according to the supplied App's theme and promotional direction.\n\nThe title is fully customizable:\n\n* Freely generate suitable English promotional wording.\n* Freely change font styles, typography, size and weight.\n* Use creative multi-line or single-line arrangements.\n*\n",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": false,
+        "layout_id": "",
+        "model_gender": "female",
+        "prompt": "# GPT Image – Universal App Store Screenshot Design Prompt\n\nYou are a professional App Store visual designer and creative director. Your task is to transform the uploaded reference image into a premium, visually striking App Store promotional screenshot for my application.\n\n## 1. INPUT IMAGES\n\n**Image 1 – Reference Image**\nUse this image strictly as the visual and layout reference. Preserve its recognizable editorial collage composition, spatial hierarchy, layered arrangement, visual proportions and distinctive three-dimensional paper-folding effects.\n\nDo not copy its original app content, text, branding, colors, models or theme-specific decorations.\n\n**Image 2 – My App Screenshot**\nThis is the actual UI of my application. Use it as the primary interface content in the generated promotional image.\n\nPreserve the original UI as accurately as possible, including layout, typography, icons, buttons, colors and interface details. Do not invent or redesign interface elements.\n\n## 2. AUTOMATIC APP THEME ADAPTATION\n\nFirst, visually analyze my uploaded app screenshot and identify its overall visual identity, design language and application theme.\n\nAutomatically generate a matching promotional visual direction, including:\n\n* Background colors and gradient combinations.\n* Appropriate decorative graphic elements.\n* Female model appearance, hairstyle, clothing and pose.\n* Overall lighting, atmosphere and visual texture.\n* Title wording and typography style.\n\nEvery new application must have its own unique visual identity. Do not reuse the original reference image's specific theme or decorative objects.\n\n## 3. LAYOUT AND COMPOSITION\n\nCreate a premium 1290×2796 vertical App Store promotional image.\n\nMaintain the reference image's distinctive editorial collage style:\n\n* Large, visually prominent app UI presentation panels.\n* Rounded rectangular interface cards with realistic depth and subtle shadows.\n* Layered overlapping graphic elements.\n* Balanced foreground, midground and background.\n* Dynamic magazine-style composition with rich visual hierarchy.\n* Clean spacing and carefully controlled visual density.\n\nKeep the overall structural proportions and recognizable composition consistent with the reference.\n\n## 4. SIGNATURE 3D PAPER-FOLD EFFECTS – MUST PRESERVE\n\nThis is one of the most important visual characteristics of the reference image.\n\nReproduce the distinctive realistic white paper-curl and page-peel effects.\n\nInclude:\n\n* Large curled white paper corners.\n* Clearly visible folded paper edges.\n* Realistic gray or darker paper undersides.\n* Natural paper creases and curved surfaces.\n* Soft directional shadows and ambient occlusion.\n* Convincing three-dimensional paper peeling and page-turn effects.\n\nPlace these folded-paper effects around selected upper and lower corners of the composition, naturally overlapping the UI presentation panels.\n\nThe paper-folding effects must remain prominent and recognizable in every new generation. Do not replace them with simple triangular shapes, flat white stickers or ordinary shadows.\n\n## 5. DYNAMIC TITLE DESIGN\n\nGenerate the title according to the supplied App's theme and promotional direction.\n\nThe title is fully customizable:\n\n* Freely generate suitable English promotional wording.\n* Freely change font styles, typography, size and weight.\n* Use creative multi-line or single-line arrangements.\n*\n",
+        "render_mode": "ai_edit",
+        "screenshot": "",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_style": "comic_pop_bw",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 82.9,
+      "gen_url": "/api/designer/assets/2c9d207a-294e-4197-9892-b53722407ca6/generated_1.png",
+      "generated_image": "generated_1.png",
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 1,
+      "intermediate_url": null,
+      "ref_image": "ref_p1.png",
+      "ref_url": "/api/designer/assets/2c9d207a-294e-4197-9892-b53722407ca6/ref_p1.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: She wears a cream-colored knit sweater paired with a minimalist taupe linen apron and light-wash denim jeans while standing relaxed and holding a single wooden rolling pin.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA warm, artisanal editorial backdrop designed for a vertical 1290x2796 baking journal app screenshot. The background features a smooth, cozy vertical gradient blending soft warm cream (#FAF6F0), delicate toasted vanilla, and subtle terracotta peach undertones, overlaid with a tactile natural linen kitchen cloth texture. In the upper right and lower left corners, hyper-realistic 3D white paper-curl and page-peel effects reveal soft baking-parchment-toned undersides with delicate dimensional creases and soft ambient contact shadows. Scattered artfully around the open frame margins are charming, minimalist culinary accents: a delicate stainless steel wire whisk, a rustic wooden rolling pin dusted with a fine dusting of powdery flour, dried wheat stalks, a cracked vanilla bean pod, a miniature glass bowl of golden honey, and floating line-art sticker badges of a golden sourdough loaf, a butter croissant, and a chocolate chip cookie. Warm morning sunlight streams softly from the upper left, casting gentle natural window shadows that evoke a cozy Sunday morning home bakery kitchen, leaving an open, uncluttered center for the app interface cards.\n\n\n## CRITICAL rules\n\n- Create original visual elements that represent MY app's theme and features.\n- Do NOT insert a phone frame — the reference style is illustration-driven.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Do NOT include any text/title — title will be composited later.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    },
+    {
+      "analysis": {
+        "image_analysis": {
+          "background": {
+            "base_color": "warm pale cream",
+            "negative_space": "generous cream space surrounds the central app panel, especially at the left and right edges",
+            "overall_mood": "warm, playful, handcrafted, friendly and food-oriented",
+            "palette": [
+              "#F7E4BD",
+              "#FFEBC9",
+              "#F4CBA5",
+              "#F29A68",
+              "#E97F54",
+              "#D9B56D"
+            ],
+            "visual_treatment": [
+              "soft cream-to-peach tonal variation",
+              "subtle paper grain",
+              "faint halftone dot textures behind the title",
+              "light hand-painted brush marks",
+              "minimal atmospheric shading"
+            ]
+          },
+          "canvas": {
+            "dominant_composition": "single central mobile-app showcase on a warm editorial background",
+            "estimated_aspect_ratio": "1290:2796",
+            "orientation": "portrait",
+            "reference_resolution": "approximately 302×656 pixels"
+          },
+          "color_scheme": {
+            "contrast_strategy": "dark typography and saturated food accents against a pale creamy background",
+            "primary": [
+              "warm cream",
+              "peach",
+              "orange",
+              "terracotta",
+              "dark chocolate brown"
+            ],
+            "secondary": [
+              "mustard yellow",
+              "blush pink",
+              "sage green",
+              "tomato red",
+              "muted gray"
+            ]
+          },
+          "decorative_elements": {
+            "elements": [
+              {
+                "location": "upper-right side of the Companions heading",
+                "style": "glossy red 3D cartoon fruit with green leaves and a smiling face",
+                "type": "red tomato sticker"
+              },
+              {
+                "location": "right side of the upper profile-card grid",
+                "style": "flat illustrated ingredient with dimensional shading",
+                "type": "red chili pepper"
+              },
+              {
+                "location": "lower-right area near the profile cards",
+                "style": "glossy red cartoon tomato with green stem and face",
+                "type": "small tomato sticker"
+              },
+              {
+                "location": "bottom-right corner",
+                "style": "playful outlined mascot partially covered by the paper fold",
+                "type": "yellow and brown food character"
+              },
+              {
+                "location": "lower-left outer edge",
+                "style": "large cropped hand-drawn beige food icon",
+                "type": "bread or pastry illustration"
+              },
+              {
+                "location": "around the title and subtitle",
+                "style": "small coral-pink four-point and starburst accents",
+                "type": "sparkles"
+              },
+              {
+                "location": "near the upper-right edge",
+                "style": "tiny orange and dark decorative mark partially clipped by the paper edge",
+                "type": "small top-right graphic"
+              },
+              {
+                "location": "left and right sides of the main panel",
+                "style": "thin white hand-drawn dashed lines",
+                "type": "dashed contour accents"
+              }
+            ],
+            "quantity": "approximately 8-10 visible elements",
+            "visual_language": "organic food illustrations, glossy cartoon stickers, hand-drawn accents and irregular editorial marks"
+          },
+          "generation_prompt": "Create a premium 1290×2796 portrait App Store promotional graphic in a warm editorial food-collage style. Center one tall rounded mobile app UI panel with a cream and pale-peach interface, a large dark retro serif title over an irregular orange brush stroke, a smaller italic subtitle, a Companions-style section heading, rounded filter chips, and a two-column grid of realistic female portrait profile cards with food-themed labels. Surround the panel with generous warm cream negative space, subtle halftone dots, paper grain, hand-painted marks, coral sparkles, glossy tomato and chili stickers, illustrated food mascots and dashed contour accents. Add a realistic white three-dimensional paper peel curling over the lower-right corner, with a gray paper underside, visible crease, ambient occlusion and soft directional shadow. Preserve a premium magazine collage aesthetic, tactile paper layering, playful Y2K-inspired graphics and clear app UI readability.",
+          "human_models": {
+            "count_visible": "approximately five portraits",
+            "crop": "mostly head-and-shoulders or upper-body portrait crops",
+            "in_reference": true,
+            "presentation": "female portrait cutouts embedded inside app profile cards rather than floating outside the UI",
+            "recommended_reusable_treatment": "retain realistic portrait photography inside cards; optional external fashion model cutouts should only be added if the composition requires stronger editorial layering",
+            "role": "profile identities for the food-friend discovery interface",
+            "styling": "natural lifestyle photography with varied hairstyles and contemporary clothing"
+          },
+          "layout_structure": {
+            "content_flow": [
+              "large promotional title area at the top",
+              "small subtitle and decorative sparkles below the title",
+              "section heading and filter chips",
+              "two-column grid of food-friend profile cards",
+              "additional partially visible cards continuing toward the bottom",
+              "bottom navigation bar with illustrated food-related icons"
+            ],
+            "main_panel": {
+              "position": "centered, occupying approximately 78% of the canvas width and 90% of the canvas height",
+              "shape": "tall rounded rectangle with softly rounded corners",
+              "surface": "warm ivory and pale peach app interface",
+              "treatment": "slightly elevated from the background with subtle edge shading and dimensional paper layering"
+            },
+            "spatial_hierarchy": [
+              "large orange brush-stroke title",
+              "prominent central app UI panel",
+              "profile-card portraits and food illustrations",
+              "paper-peel foreground layer at the lower-right",
+              "small decorative stickers around the edges"
+            ],
+            "type": "vertical editorial app-store collage"
+          },
+          "lighting_and_depth": {
+            "depth_sources": [
+              "paper-curl cast shadows",
+              "slight panel elevation",
+              "glossy highlights on food stickers",
+              "layered card overlap",
+              "subtle tonal separation between UI and background"
+            ],
+            "lighting": "soft diffuse editorial lighting",
+            "rendering_style": "hybrid of realistic photography, flat illustration and tactile paper collage"
+          },
+          "main_visual": {
+            "app_theme": "food discovery and social food-friend matching",
+            "app_title": "Find",
+            "card_design": {
+              "colors": [
+                "dark espresso brown",
+                "terracotta orange",
+                "muted mustard yellow",
+                "pale blush pink",
+                "deep sage green",
+                "cream"
+              ],
+              "imagery": "female portrait photography mixed with illustrated food motifs",
+              "shape_language": "rounded rectangles with varied color blocks and subtle irregularity",
+              "style": "editorial profile cards with bold serif headings and compact category labels"
+            },
+            "interface_elements": [
+              "rounded category filter chips",
+              "profile cards arranged in a two-column grid",
+              "food and cuisine labels",
+              "small illustrated dish and ingredient icons",
+              "bottom navigation with food-themed symbols"
+            ],
+            "section_title": "Companions",
+            "subtitle": "Food Friends",
+            "visible_profile_content": [
+              "Elara Voss",
+              "Mila Hale",
+              "Lina Mercer",
+              "Sophia Blair",
+              "Chloe West"
+            ]
+          },
+          "paper_effects": {
+            "appearance": {
+              "geometry": "curved triangular fold with a pointed peeling tip",
+              "lighting": "soft directional light from upper-left",
+              "material_quality": "realistic physical paper with smooth curvature and slightly tactile texture",
+              "shadows": "gray ambient occlusion beneath the curl and along the fold crease",
+              "top_surface": "matte white paper",
+              "underside": "cool gray shadowed paper"
+            },
+            "locations": [
+              "large curled page-peel overlay emerging from the lower-right corner of the central panel",
+              "small folded or peeled edge visible along the upper-right side",
+              "subtle irregular paper edges along selected panel boundaries"
+            ],
+            "presence": "mandatory and visually prominent",
+            "reusable_signature": "a large dimensional page-turn or paper-curl transition overlapping the lower-right UI area"
+          },
+          "reusable_template_rules": {
+            "may_change": [
+              "app title and subtitle",
+              "profile names and card content",
+              "portrait identities, poses and styling",
+              "filter labels",
+              "food illustrations and stickers",
+              "background gradient intensity",
+              "typographic details and exact color balance"
+            ],
+            "must_preserve": [
+              "single tall rounded app panel centered on a portrait canvas",
+              "large expressive title near the top of the panel",
+              "strong cream, peach and terracotta palette family",
+              "asymmetrical food-related decorative accents",
+              "realistic portrait imagery integrated into modular cards",
+              "large three-dimensional paper curl overlapping a lower corner",
+              "visible editorial hierarchy between title, section heading and cards"
+            ]
+          },
+          "style_keywords": [
+            "premium editorial app-store screenshot",
+            "food discovery app",
+            "warm Y2K-inspired collage",
+            "retro serif typography",
+            "hand-painted brush textures",
+            "cream paper background",
+            "glossy food stickers",
+            "realistic portrait cards",
+            "dimensional paper peel",
+            "playful magazine layout"
+          ],
+          "title_area": {
+            "background_treatment": "broad hand-painted orange brush stroke with rough irregular edges",
+            "placement": "upper section of the central app panel",
+            "primary_text": "Find",
+            "secondary_text": {
+              "content": "Food Friends",
+              "placement": "centered beneath the primary title",
+              "style": "small dark italic serif or handwritten editorial lettering"
+            },
+            "typography": {
+              "color": "dark olive-black",
+              "effects": "light cream offset or shadow for dimensional contrast",
+              "style": "large bold condensed serif or retro editorial display type"
+            }
+          },
+          "typography": {
+            "card_style": "bold condensed serif headings paired with small uppercase or compact sans-serif labels",
+            "color": "mostly dark brown, charcoal and olive-black",
+            "hierarchy": [
+              "large display title",
+              "medium section title",
+              "profile names",
+              "small cuisine labels and filter controls"
+            ],
+            "primary_style": "retro editorial serif with strong contrast",
+            "secondary_style": "italic serif or handwritten display lettering"
+          }
+        }
+      },
+      "config": {
+        "bg_prompt": "# GPT Image – Universal App Store Screenshot Design Prompt\n\nYou are a professional App Store visual designer and creative director. Your task is to transform the uploaded reference image into a premium, visually striking App Store promotional screenshot for my application.\n\n## 1. INPUT IMAGES\n\n**Image 1 – Reference Image**\nUse this image strictly as the visual and layout reference. Preserve its recognizable editorial collage composition, spatial hierarchy, layered arrangement, visual proportions and distinctive three-dimensional paper-folding effects.\n\nDo not copy its original app content, text, branding, colors, models or theme-specific decorations.\n\n**Image 2 – My App Screenshot**\nThis is the actual UI of my application. Use it as the primary interface content in the generated promotional image.\n\nPreserve the original UI as accurately as possible, including layout, typography, icons, buttons, colors and interface details. Do not invent or redesign interface elements.\n\n## 2. AUTOMATIC APP THEME ADAPTATION\n\nFirst, visually analyze my uploaded app screenshot and identify its overall visual identity, design language and application theme.\n\nAutomatically generate a matching promotional visual direction, including:\n\n* Background colors and gradient combinations.\n* Appropriate decorative graphic elements.\n* Female model appearance, hairstyle, clothing and pose.\n* Overall lighting, atmosphere and visual texture.\n* Title wording and typography style.\n\nEvery new application must have its own unique visual identity. Do not reuse the original reference image's specific theme or decorative objects.\n\n## 3. LAYOUT AND COMPOSITION\n\nCreate a premium 1290×2796 vertical App Store promotional image.\n\nMaintain the reference image's distinctive editorial collage style:\n\n* Large, visually prominent app UI presentation panels.\n* Rounded rectangular interface cards with realistic depth and subtle shadows.\n* Layered overlapping graphic elements.\n* Balanced foreground, midground and background.\n* Dynamic magazine-style composition with rich visual hierarchy.\n* Clean spacing and carefully controlled visual density.\n\nKeep the overall structural proportions and recognizable composition consistent with the reference.\n\n## 4. SIGNATURE 3D PAPER-FOLD EFFECTS – MUST PRESERVE\n\nThis is one of the most important visual characteristics of the reference image.\n\nReproduce the distinctive realistic white paper-curl and page-peel effects.\n\nInclude:\n\n* Large curled white paper corners.\n* Clearly visible folded paper edges.\n* Realistic gray or darker paper undersides.\n* Natural paper creases and curved surfaces.\n* Soft directional shadows and ambient occlusion.\n* Convincing three-dimensional paper peeling and page-turn effects.\n\nPlace these folded-paper effects around selected upper and lower corners of the composition, naturally overlapping the UI presentation panels.\n\nThe paper-folding effects must remain prominent and recognizable in every new generation. Do not replace them with simple triangular shapes, flat white stickers or ordinary shadows.\n\n## 5. DYNAMIC TITLE DESIGN\n\nGenerate the title according to the supplied App's theme and promotional direction.\n\nThe title is fully customizable:\n\n* Freely generate suitable English promotional wording.\n* Freely change font styles, typography, size and weight.\n* Use creative multi-line or single-line arrangements.\n*\n",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "prompt": "# GPT Image – Universal App Store Screenshot Design Prompt\n\nYou are a professional App Store visual designer and creative director. Your task is to transform the uploaded reference image into a premium, visually striking App Store promotional screenshot for my application.\n\n## 1. INPUT IMAGES\n\n**Image 1 – Reference Image**\nUse this image strictly as the visual and layout reference. Preserve its recognizable editorial collage composition, spatial hierarchy, layered arrangement, visual proportions and distinctive three-dimensional paper-folding effects.\n\nDo not copy its original app content, text, branding, colors, models or theme-specific decorations.\n\n**Image 2 – My App Screenshot**\nThis is the actual UI of my application. Use it as the primary interface content in the generated promotional image.\n\nPreserve the original UI as accurately as possible, including layout, typography, icons, buttons, colors and interface details. Do not invent or redesign interface elements.\n\n## 2. AUTOMATIC APP THEME ADAPTATION\n\nFirst, visually analyze my uploaded app screenshot and identify its overall visual identity, design language and application theme.\n\nAutomatically generate a matching promotional visual direction, including:\n\n* Background colors and gradient combinations.\n* Appropriate decorative graphic elements.\n* Female model appearance, hairstyle, clothing and pose.\n* Overall lighting, atmosphere and visual texture.\n* Title wording and typography style.\n\nEvery new application must have its own unique visual identity. Do not reuse the original reference image's specific theme or decorative objects.\n\n## 3. LAYOUT AND COMPOSITION\n\nCreate a premium 1290×2796 vertical App Store promotional image.\n\nMaintain the reference image's distinctive editorial collage style:\n\n* Large, visually prominent app UI presentation panels.\n* Rounded rectangular interface cards with realistic depth and subtle shadows.\n* Layered overlapping graphic elements.\n* Balanced foreground, midground and background.\n* Dynamic magazine-style composition with rich visual hierarchy.\n* Clean spacing and carefully controlled visual density.\n\nKeep the overall structural proportions and recognizable composition consistent with the reference.\n\n## 4. SIGNATURE 3D PAPER-FOLD EFFECTS – MUST PRESERVE\n\nThis is one of the most important visual characteristics of the reference image.\n\nReproduce the distinctive realistic white paper-curl and page-peel effects.\n\nInclude:\n\n* Large curled white paper corners.\n* Clearly visible folded paper edges.\n* Realistic gray or darker paper undersides.\n* Natural paper creases and curved surfaces.\n* Soft directional shadows and ambient occlusion.\n* Convincing three-dimensional paper peeling and page-turn effects.\n\nPlace these folded-paper effects around selected upper and lower corners of the composition, naturally overlapping the UI presentation panels.\n\nThe paper-folding effects must remain prominent and recognizable in every new generation. Do not replace them with simple triangular shapes, flat white stickers or ordinary shadows.\n\n## 5. DYNAMIC TITLE DESIGN\n\nGenerate the title according to the supplied App's theme and promotional direction.\n\nThe title is fully customizable:\n\n* Freely generate suitable English promotional wording.\n* Freely change font styles, typography, size and weight.\n* Use creative multi-line or single-line arrangements.\n*\n",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p2.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_style": "comic_pop_bw",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": null,
+      "generated_image": null,
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 2,
+      "intermediate_url": null,
+      "ref_image": "ref_p2.png",
+      "ref_url": "/api/designer/assets/2c9d207a-294e-4197-9892-b53722407ca6/ref_p2.png"
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "canvas": {
+            "estimated_aspect_ratio": "0.46:1",
+            "orientation": "portrait",
+            "recommended_output_dimensions": "1290x2796 px",
+            "reference_dimensions": "approximately 299x650 px"
+          },
+          "color_palette": {
+            "approximate_hex_colors": {
+              "background_cream": "#FFF3D9",
+              "charcoal_text": "#28251F",
+              "coral_red": "#E96955",
+              "main_pink": "#F36E9F",
+              "peach": "#F9C1A8",
+              "sage_green": "#DCE8D4",
+              "warm_yellow": "#F6D66B"
+            },
+            "dominant_colors": [
+              "coral pink",
+              "warm peach",
+              "cream",
+              "soft yellow",
+              "pale sage green",
+              "tomato red",
+              "dark charcoal"
+            ]
+          },
+          "depth_and_materials": [
+            "Flat pastel background with subtle grain",
+            "Soft shadow around the central UI card",
+            "Paper-curl dimensionality in the upper-left corner",
+            "Rounded card surfaces with gentle separation shadows",
+            "Glossy but restrained food photography",
+            "Hand-drawn graphic accents layered above and behind the UI"
+          ],
+          "human_models": {
+            "preferred_appearance": "Contemporary casual fashion, warm natural expression, clean cutout silhouette and no environmental background.",
+            "present_in_reference": false,
+            "recommended_use": "Optional only. If included for a broader editorial campaign, use a small half-body female lifestyle model outside the central app panel so the food UI remains legible."
+          },
+          "illustration_and_decoration": [
+            "Green cartoon rabbit or vegetable-like mascot with pink cheeks in the upper-right of the app panel",
+            "Small pink sparkle and starburst motifs",
+            "White hand-drawn accent strokes around the panel",
+            "Dashed travel route with a location pin",
+            "Food illustrations including bowl, cup, knife and tomato-based dish",
+            "Multiple rounded food photography cards",
+            "Subtle halftone dot texture behind the hero title"
+          ],
+          "layout_structure": {
+            "composition": "Single tall editorial app showcase centered on a pastel background, rather than a four-column collage.",
+            "content_flow": [
+              "Large hero title near the upper portion",
+              "Secondary handwritten subtitle beneath the title",
+              "Food-discovery dashboard header",
+              "Two-column category card grid",
+              "Bottom navigation bar"
+            ],
+            "main_panel": "One large vertically oriented rounded-rectangle app UI panel occupying most of the canvas height and centered horizontally.",
+            "outer_background": "Soft cream border with pale peach and pink atmospheric fields.",
+            "panel_position": "Approximately 6% from the left edge, 5% from the top edge, and 6% from the right edge.",
+            "panel_shape": "Large rounded corners with a subtle physical-card or poster appearance."
+          },
+          "main_ui_content": {
+            "app_theme": "Food discovery, restaurant exploration and local flavor recommendations.",
+            "bottom_navigation": "Rounded white navigation strip containing several circular or pill-shaped icon areas, including a food or home icon, a highlighted yellow-orange tab, a central circular control and a small illustrated mascot icon.",
+            "category_grid": {
+              "card_styles": [
+                "pale sage green",
+                "soft peach",
+                "cream",
+                "light yellow",
+                "food photo tiles",
+                "illustrated food mascot tiles"
+              ],
+              "structure": "Two-column card grid with rounded rectangular tiles.",
+              "visible_categories": [
+                "Origin Stories",
+                "Cook ing... / Cooking",
+                "Street Food",
+                "East Eats",
+                "Kitchen Craft",
+                "Flavor"
+              ]
+            },
+            "hero_section": {
+              "subtitle": "New Flavors",
+              "supporting_elements": [
+                "food photography card",
+                "location pin",
+                "dashed route line",
+                "small botanical illustration"
+              ],
+              "title": "Explore"
+            }
+          },
+          "paper_effects": {
+            "importance": "The upper-left fold is a recognizable signature element and should remain visible in every variation.",
+            "material_quality": "Matte white paper, visible fold edge, soft ambient occlusion and realistic directional shadow.",
+            "other_corners": "Use restrained curled-paper overlays at selected lower or side corners without obscuring the app UI.",
+            "upper_left": "Strong white triangular page-peel or folded paper corner overlapping the pink hero background, with a gray underside and soft shadow."
+          },
+          "typography": {
+            "main_title": "Large expressive black or dark-brown retro brush-script lettering with irregular hand-painted character.",
+            "subtitle": "Small black handwritten or calligraphic lettering.",
+            "text_treatment": "High contrast, slightly playful, editorial and hand-crafted.",
+            "ui_labels": "Bold compact serif or slab-serif headings paired with smaller friendly sans-serif descriptions."
+          },
+          "visual_hierarchy": [
+            "Large black decorative script title reading 'Explore'",
+            "Coral-pink and orange brush-stroke title backdrop",
+            "Handwritten subtitle 'New Flavors'",
+            "Prominent food discovery UI card",
+            "Two-column grid of food categories",
+            "Small illustrated mascot and location/route decoration",
+            "Bottom navigation icons"
+          ]
+        },
+        "bg_prompt": "Generate a 1290x2796 portrait background only for a food-discovery App Store screenshot. Use a warm cream base with coordinated peach, coral-pink and soft yellow gradient areas, leaving a calm central region for a tall rounded app UI panel. Add subtle halftone dots concentrated around the upper-middle area, delicate paper grain, faint translucent organic shapes, soft atmospheric lighting and restrained hand-drawn graphic texture. Maintain generous negative space and a premium editorial magazine feel. The palette should feel cheerful, warm, appetizing and contemporary, inspired by fresh food, local markets and playful restaurant branding. No devices, no UI, no screenshots, no people, no stickers, no paper folds and no text.",
+        "decor_prompt": "Create an isolated decoration and model layer on a pure chroma green background. Include one large realistic white paper page-peel overlay for the upper-left corner and 3 to 5 smaller curled-paper corner overlays for selected lower or side corners. Each fold must show a clean white curled surface, gray underside, folded edge, natural crease, ambient occlusion and a soft directional shadow. Add approximately 6 to 10 food-themed decorative elements: a green cartoon rabbit or vegetable mascot, pink sparkle stars, small hand-drawn white accent strokes, a location pin, a tiny botanical sprig, a bowl illustration, a cooking utensil, a tomato or flavor icon and small glossy food-themed stickers. Keep all elements as clean independent cutouts. Human models are optional and should only be included if needed: use one realistic female half-body lifestyle model with a clean silhouette, contemporary casual outfit and natural expression, positioned outside the app UI area. Do not add scenery, gradients, devices, phone frames, UI screenshots, environmental backgrounds or any text.",
+        "dynamic_customization_rules": {
+          "avoid": [
+            "Do not convert the composition into a device mockup unless explicitly requested.",
+            "Do not replace the actual app UI with a newly invented interface.",
+            "Do not obscure the main title, category grid or bottom navigation.",
+            "Do not use overly dark backgrounds or neon colors that reduce food-card readability.",
+            "Do not add large foreground objects that dominate the app panel.",
+            "Do not flatten the paper curl into a simple triangle; retain visible three-dimensional folding.",
+            "Do not add unrequested people, scenery or unrelated decorative themes."
+          ],
+          "may_vary": [
+            "App title, subtitle and marketing copy.",
+            "Exact pastel palette based on the app's branding.",
+            "Food category names and card imagery.",
+            "Mascot species, pose and color treatment.",
+            "Sticker selection and placement.",
+            "Halftone density and abstract background shapes.",
+            "Number and placement of secondary paper curls.",
+            "Optional fashion model appearance, clothing, hairstyle and pose.",
+            "Brush-stroke shape, typography style and title alignment."
+          ],
+          "must_remain_consistent": [
+            "Portrait ratio close to 0.46:1.",
+            "One dominant tall rounded app presentation panel.",
+            "Food-discovery and local-flavor editorial theme.",
+            "Large expressive title zone above the main UI content.",
+            "Pastel cream, peach, coral and soft yellow visual family.",
+            "Upper-left three-dimensional white page-peel as a recurring signature.",
+            "Rounded category cards arranged in a compact two-column grid.",
+            "Playful illustrated food elements mixed with realistic food photography.",
+            "High UI legibility and preservation of the supplied screenshot content."
+          ]
+        },
+        "initial_prompt": "Create a premium 1290x2796 portrait App Store promotional screenshot based on the reference. Use a single tall rounded-rectangle food-discovery app presentation panel centered on a warm cream, peach and coral-pink editorial background. Preserve the supplied app screenshot's exact UI content, food imagery, category cards, typography hierarchy, navigation bar, proportions and legibility without redesigning the interface. Recreate the large dark retro brush-script title 'Explore' over an irregular coral-orange painted brush stroke, with the smaller handwritten subtitle 'New Flavors' beneath it. Include the two-column category grid with food photography and illustrated food tiles, the location pin, dashed route line, botanical detail and the green cartoon food mascot near the upper-right of the panel. Add subtle halftone dots, paper grain, white hand-drawn sparkle accents and a soft shadow beneath the main panel. Preserve the distinctive three-dimensional white paper page-peel in the upper-left corner, including a visible gray paper underside, folded edge, natural crease, ambient occlusion and directional shadow. Keep the composition clean, playful, food-focused and highly legible. Use a premium editorial magazine collage aesthetic with pastel Y2K-inspired graphics, but do not add unnecessary devices, extra text, people or unrelated objects."
+      },
+      "config": {
+        "bg_prompt": "Generate a 1290x2796 portrait background only for a food-discovery App Store screenshot. Use a warm cream base with coordinated peach, coral-pink and soft yellow gradient areas, leaving a calm central region for a tall rounded app UI panel. Add subtle halftone dots concentrated around the upper-middle area, delicate paper grain, faint translucent organic shapes, soft atmospheric lighting and restrained hand-drawn graphic texture. Maintain generous negative space and a premium editorial magazine feel. The palette should feel cheerful, warm, appetizing and contemporary, inspired by fresh food, local markets and playful restaurant branding. No devices, no UI, no screenshots, no people, no stickers, no paper folds and no text.",
+        "decor_prompt": "Create an isolated decoration and model layer on a pure chroma green background. Include one large realistic white paper page-peel overlay for the upper-left corner and 3 to 5 smaller curled-paper corner overlays for selected lower or side corners. Each fold must show a clean white curled surface, gray underside, folded edge, natural crease, ambient occlusion and a soft directional shadow. Add approximately 6 to 10 food-themed decorative elements: a green cartoon rabbit or vegetable mascot, pink sparkle stars, small hand-drawn white accent strokes, a location pin, a tiny botanical sprig, a bowl illustration, a cooking utensil, a tomato or flavor icon and small glossy food-themed stickers. Keep all elements as clean independent cutouts. Human models are optional and should only be included if needed: use one realistic female half-body lifestyle model with a clean silhouette, contemporary casual outfit and natural expression, positioned outside the app UI area. Do not add scenery, gradients, devices, phone frames, UI screenshots, environmental backgrounds or any text.",
+        "frame_style_id": "auto",
+        "has_model": false,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "prompt": "Create a premium 1290x2796 portrait App Store promotional screenshot based on the reference. Use a single tall rounded-rectangle food-discovery app presentation panel centered on a warm cream, peach and coral-pink editorial background. Preserve the supplied app screenshot's exact UI content, food imagery, category cards, typography hierarchy, navigation bar, proportions and legibility without redesigning the interface. Recreate the large dark retro brush-script title 'Explore' over an irregular coral-orange painted brush stroke, with the smaller handwritten subtitle 'New Flavors' beneath it. Include the two-column category grid with food photography and illustrated food tiles, the location pin, dashed route line, botanical detail and the green cartoon food mascot near the upper-right of the panel. Add subtle halftone dots, paper grain, white hand-drawn sparkle accents and a soft shadow beneath the main panel. Preserve the distinctive three-dimensional white paper page-peel in the upper-left corner, including a visible gray paper underside, folded edge, natural crease, ambient occlusion and directional shadow. Keep the composition clean, playful, food-focused and highly legible. Use a premium editorial magazine collage aesthetic with pastel Y2K-inspired graphics, but do not add unnecessary devices, extra text, people or unrelated objects.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p3.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_style": "comic_pop_bw",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 169.3,
+      "gen_url": "/api/designer/assets/2c9d207a-294e-4197-9892-b53722407ca6/generated_3.png",
+      "generated_image": "generated_3.png",
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 3,
+      "intermediate_url": null,
+      "ref_image": "ref_p3.png",
+      "ref_url": "/api/designer/assets/2c9d207a-294e-4197-9892-b53722407ca6/ref_p3.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n\n## Targeted edits to make\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA 1290x2796 vertical backdrop designed for an artisanal baking journal app screenshot. The base features a warm, comforting palette of soft unbleached flour ivory, warm golden honey, toasted sourdough wheat, and gentle pastel butter cream, blended in smooth organic gradient washes. A calm, clean, uncluttered open space is preserved in the center and lower-middle region to accommodate a tall rounded mobile UI card. Delicate culinary atmosphere details accent the edges and upper quadrant: faint dusting of powdered sugar and flour specks, a subtle artisanal parchment paper fiber texture, and faint translucent hand-drawn contour illustrations of a balloon whisk, a wooden rolling pin, scoring lame blade lines, vanilla pods, wheat stalks, and a ceramic mixing bowl. The lighting is soft morning sunlight diffused through a bakery window, with a sophisticated culinary magazine aesthetic, completely free of devices, screens, hands, people, or text.\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Do NOT include any text/title — title will be composited later.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    },
+    {
+      "analysis": {
+        "ANALYSIS": {
+          "color_scheme": {
+            "accents": [
+              {
+                "hex": "#EF6594",
+                "name": "珊瑚粉"
+              },
+              {
+                "hex": "#8651E9",
+                "name": "亮紫色"
+              },
+              {
+                "hex": "#2DBD35",
+                "name": "草绿色"
+              },
+              {
+                "hex": "#FF541B",
+                "name": "橙红色"
+              },
+              {
+                "hex": "#FFD63F",
+                "name": "柠檬黄"
+              }
+            ],
+            "background": [
+              {
+                "hex": "#FBE6BC",
+                "name": "暖奶油色"
+              },
+              {
+                "hex": "#F8D6B0",
+                "name": "浅蜜桃色"
+              },
+              {
+                "hex": "#F5BB45",
+                "name": "柔和金黄色"
+              }
+            ],
+            "interface": [
+              {
+                "hex": "#F8F2E8",
+                "name": "象牙白"
+              },
+              {
+                "hex": "#1D1412",
+                "name": "深巧克力棕"
+              }
+            ],
+            "overall_temperature": "温暖、甜美、轻复古"
+          },
+          "decorations": {
+            "estimated_count": 9,
+            "items": [
+              {
+                "element": "黄色粗笔刷",
+                "position": "标题 Save 后方",
+                "style": "不规则干刷纹理"
+              },
+              {
+                "element": "粉色半色调圆点",
+                "position": "顶部左右区域",
+                "style": "渐隐网点"
+              },
+              {
+                "element": "粉色四角星光",
+                "position": "顶部和副标题两侧",
+                "style": "扁平亮色图形"
+              },
+              {
+                "element": "白色虚线涂鸦",
+                "position": "画面左右边缘",
+                "style": "手绘不规则路径"
+              },
+              {
+                "element": "紫色茄子角色",
+                "position": "右上方，部分覆盖 UI 面板",
+                "style": "粗描边卡通贴纸，带绿色叶片和可爱表情"
+              },
+              {
+                "element": "橙色甜甜圈角色",
+                "position": "右下角",
+                "style": "拟人卡通贴纸，带糖霜、糖粒和细小四肢"
+              },
+              {
+                "element": "柠檬切片",
+                "position": "UI 中部右侧",
+                "style": "黄色扁平插画贴纸"
+              },
+              {
+                "element": "小型香草叶片",
+                "position": "头像和卡片附近",
+                "style": "绿色微型装饰"
+              },
+              {
+                "element": "底部食物图标",
+                "position": "UI 底部导航区域",
+                "style": "小型手绘食物插画"
+              }
+            ]
+          },
+          "human_models": {
+            "present": false,
+            "recommendation": "若适配其他主题，可增加一名半身女性模特，但不得遮挡主标题和关键 UI；若要严格复刻当前参考图，则应继续省略独立模特。",
+            "replacement_visual": "应用界面内部使用圆形真人头像，但没有独立的半身人物剪影。"
+          },
+          "layout_structure": {
+            "alignment": "整体以居中对齐为主，装饰元素采用不对称分布。",
+            "bottom_area": "应用界面继续展示列表内容，右下角由大型卷纸效果覆盖，并叠加甜甜圈角色装饰。",
+            "center_area": "主体为一张大型奶油白色圆角应用界面卡片，接近满宽并向下延伸。",
+            "composition_type": "单列纵向编辑拼贴",
+            "depth_layers": [
+              "暖色渐变与纸张纹理背景",
+              "半色调圆点、笔刷和手绘线条",
+              "顶部营销标题",
+              "居中的应用 UI 卡片",
+              "贴纸角色与小型装饰",
+              "右下角立体卷纸前景"
+            ],
+            "module_count": 1,
+            "top_area": "顶部约四分之一为营销标题区，包含手绘颜料笔刷、主标题、副标题、星光和虚线涂鸦。"
+          },
+          "main_visual": {
+            "corner_radius": "约 18–24 px，按原图尺寸估算",
+            "height_ratio": 0.71,
+            "position": "画面中下部居中",
+            "shadow": "柔和的米灰色外投影，主要向下和向右扩散",
+            "surface_color": "温暖象牙白",
+            "type": "圆角应用 UI 展示面板",
+            "ui_preservation": "界面中的头像、文字、按钮、图标、列表卡片和底部导航需保持原始比例与清晰度，不进行重新设计。",
+            "visible_ui_content": [
+              "Cerame Me",
+              "圆形用户头像",
+              "Guest Taster",
+              "4 saved companions",
+              "Kitchen Wallet",
+              "0 coins",
+              "Top up",
+              "Taste Preferences",
+              "Saved Companions",
+              "Kitchen Notes"
+            ],
+            "width_ratio": 0.88
+          },
+          "paper_effects": {
+            "depth_characteristics": [
+              "弧形高光",
+              "灰色纸张背面",
+              "清晰折叠边缘",
+              "大范围柔和投影",
+              "与 UI 面板和背景发生前后遮挡"
+            ],
+            "front_surface": "白色至浅灰色",
+            "importance": "这是该商店图最具识别度的立体视觉特征，后续变化中必须保留。",
+            "lighting": "卷边顶部较亮，纸张下方具有浓度渐变的灰色遮挡阴影",
+            "present": true,
+            "primary_location": "右下角",
+            "shape": "从右侧边缘向左下方卷起，形成明显的弧形翻页边缘和尖锐三角折面",
+            "type": "大型页面翻卷与三角形纸张剥离",
+            "underside": "中灰色纸张背面"
+          },
+          "reference_dimensions": {
+            "aspect_ratio": "约 0.43:1",
+            "height": 654,
+            "orientation": "竖版",
+            "width": 281
+          },
+          "style_keywords": [
+            "高级编辑拼贴",
+            "甜美 Y2K",
+            "复古手账",
+            "奶油色应用界面",
+            "卡通食物贴纸",
+            "立体卷纸",
+            "柔和半色调",
+            "温暖生活方式",
+            "俏皮女性化",
+            "杂志广告版式"
+          ],
+          "typography": {
+            "primary_title": {
+              "alignment": "顶部居中",
+              "color": "深灰褐色",
+              "effects": "浅奶油色描边和轻微右下投影",
+              "style": "高对比粗衬线斜体",
+              "text": "Save"
+            },
+            "secondary_title": {
+              "alignment": "居中并略微倾斜",
+              "effects": "下方搭配黄色手绘斜线",
+              "style": "黑色手写或书法字体",
+              "text": "Your Picks"
+            },
+            "ui_typography": {
+              "contrast": "标题粗黑，辅助说明为浅灰或棕灰色",
+              "style": "复古衬线字体与简洁小字号正文混合"
+            }
+          },
+          "visual_hierarchy": [
+            {
+              "description": "顶部最大字号的深灰色衬线斜体标题，带浅色描边或投影。",
+              "element": "Save",
+              "level": 1
+            },
+            {
+              "description": "占据主要视觉面积，是核心信息载体。",
+              "element": "应用 UI 面板",
+              "level": 2
+            },
+            {
+              "description": "手写风格副标题，配合黄色斜线强化编辑感。",
+              "element": "Your Picks",
+              "level": 3
+            },
+            {
+              "description": "分别位于右上和右下，用于形成趣味视觉锚点。",
+              "element": "紫色茄子和橙色甜甜圈角色",
+              "level": 4
+            },
+            {
+              "description": "增强层次、动势和手账拼贴氛围。",
+              "element": "纸张卷角、星光、虚线和半色调纹理",
+              "level": 5
+            }
+          ]
+        },
+        "BG_PROMPT": "生成一张 1290×2796 的竖版纯背景。根据应用的主题和品牌视觉自动选择协调色板；参考构图可使用暖奶油色、浅蜜桃色、柔和金黄色与少量珊瑚粉形成细腻渐变。顶部与四周加入柔和环境光，中部保持明亮、干净且具有充足负空间，以便后续放置标题和大型应用 UI 面板。融合细腻纸张颗粒、低对比度半色调圆点、轻微喷绘纹理、半透明抽象几何图形和少量不规则手绘线条，使背景具有高级编辑杂志与复古手账质感。纹理应在边缘略丰富，在中央区域逐渐减弱，避免影响前景信息可读性。不得出现设备、手机框、应用 UI、截图、人物、贴纸、卷纸、页面折角、可识别图标、品牌标志或任何文字。",
+        "DECOR_PROMPT": "仅生成前景装饰与可选人物图层，画布尺寸为 1290×2796，背景必须为纯净且均匀的高饱和色度绿，便于抠图。创建 4–6 个彼此独立的真实白色三维纸张卷曲覆盖物，其中最主要的卷纸位于右下角：形成大型弧形页面翻卷，露出灰色纸张背面、清晰折边、自然褶皱、边缘高光、环境遮蔽和向左下或下方延伸的柔和阴影；其余较小卷角可选择性放置在上方或侧边，但不得让所有角落完全对称。所有纸张必须像真实实体纸张从平面上剥离，而不是简单的白色三角图形。添加约 6–10 个与应用主题相关的独立装饰贴纸，不对称分布在左上、右上、两侧中部和下方角落。贴纸可包含拟人化主题角色、食物或功能图标、四角星光、微型植物、粗描边小插画和少量手绘符号；采用鲜明主题色、清晰深色描边、局部高光和轻微立体投影。参考风格可加入一个紫色茄子角色和一个橙色甜甜圈角色，但应根据实际应用主题替换为更相关的对象。若应用主题适合，可加入一名真实女性半身模特，从头部到髋部完整可见，使用现代时尚穿搭、自然表情、真实皮肤纹理和干净独立轮廓；模特应位于侧边，姿态自然，并预留中央 UI 区域。若不适合则省略人物，以保持参考图的纯 UI 加卡通贴纸结构。所有元素之间需留出足够间距以便独立抠图。不得出现背景场景、渐变、设备、手机框、应用界面、截图、标题、文字、数字、水印或品牌标志。",
+        "DYNAMIC_CUSTOMIZATION_RULES": {
+          "decoration_rules": {
+            "avoid": [
+              "平均等距排列",
+              "装饰数量过多",
+              "遮挡文字和按钮",
+              "与 UI 配色严重冲突",
+              "使用不可授权的知名角色"
+            ],
+            "count": "约 6–10 个",
+            "distribution": "采用不对称布局，重点放在右上、两侧中部和右下角，并保持中央信息区域相对干净。",
+            "scale": "大多数贴纸应小于画布宽度的 12%，仅允许 1–2 个角色贴纸达到约 15%–20%。",
+            "theme_adaptation": "装饰对象必须对应应用功能、内容类别或品牌个性。"
+          },
+          "may_change": [
+            "营销标题文案和副标题文案",
+            "标题字体、字重、行数、对齐方式、颜色、描边和阴影",
+            "背景渐变色板与强调色",
+            "干刷笔触的颜色、长度和形状",
+            "贴纸主题、角色造型、颜色和位置",
+            "半色调图案和手绘线条的分布",
+            "UI 面板的轻微位置与尺寸调整",
+            "卷纸的具体角度、曲率和覆盖范围",
+            "是否加入女性半身模特",
+            "模特的外貌、发型、服装、姿势和左右位置"
+          ],
+          "model_rules": {
+            "avoid": [
+              "遮挡主要标题",
+              "遮挡关键 UI 信息",
+              "不自然的手指或肢体",
+              "过度磨皮",
+              "复杂环境背景",
+              "与应用主题无关的服装或姿态"
+            ],
+            "crop": "若使用人物，应从头部完整展示至髋部附近。",
+            "maximum_count": 1,
+            "placement": "优先位于左侧或右侧边缘，并与 UI 产生自然遮挡。",
+            "required": false
+          },
+          "must_remain_consistent": [
+            "1290×2796 竖版输出比例",
+            "顶部营销标题、中下部大型 UI 面板的单列纵向结构",
+            "真实应用截图的内容、比例、文字和界面细节必须完整保留",
+            "大型圆角奶油色或主题适配色 UI 展示面板",
+            "不对称的编辑拼贴层级",
+            "至少一个清晰可辨的三维白色页面翻卷效果",
+            "卷纸必须包含灰色背面、折边、弧形高光、环境遮蔽和方向性阴影",
+            "柔和渐变、纸张颗粒与半色调纹理",
+            "标题、UI、贴纸和卷纸之间明确的前后遮挡关系",
+            "商业宣传图所需的高可读性和视觉聚焦"
+          ],
+          "negative_constraints": [
+            "不要生成手机硬件外框或设备模型",
+            "不要改写应用截图中的任何文字",
+            "不要把 UI 变成透视倾斜的屏幕",
+            "不要使用沉重黑色背景破坏轻盈感",
+            "不要让纹理覆盖关键内容",
+            "不要添加水印、二维码或无关品牌标志",
+            "不要生成低清晰度、乱码或伪造界面",
+            "不要让卷纸效果缺少真实阴影和纸张背面"
+          ],
+          "paper_curl_rules": {
+            "avoid": [
+              "简单白色三角形",
+              "没有背面的扁平折角",
+              "阴影方向不一致",
+              "塑料或金属材质",
+              "完全对称的四角卷曲"
+            ],
+            "count": "主合成中建议保留 1 个大型卷纸和 0–2 个辅助小卷角；独立装饰素材层可生成 4–6 个备选卷角。",
+            "mandatory": true,
+            "overlap": "卷纸需同时跨越至少两个视觉层，例如 UI 面板与背景，以强化页面剥离感。",
+            "physical_accuracy": "纸张正面、背面、厚度、曲率、高光、折痕和投影方向必须一致。",
+            "recommended_primary_position": "右下角"
+          },
+          "title_rules": {
+            "content": "根据应用核心功能生成 2–5 个英文单词或 4–10 个中文字符的简洁利益点标题。",
+            "placement": "优先放置在顶部 8%–22% 区域，避免与 UI 顶部和贴纸冲突。",
+            "readability": "标题与背景必须具有足够对比度，可使用浅色描边、深色投影或背后笔刷增强识别。",
+            "restriction": "不得固定使用 Save 或 Your Picks，除非实际营销主题与收藏、保存或选择相关。"
+          },
+          "ui_rules": {
+            "distortion": "禁止拉伸、透视扭曲、重绘、替换文字或生成虚假界面内容。",
+            "occlusion": "装饰可轻微覆盖面板外缘，但不得遮挡核心按钮、产品名称、主要功能或关键数据。",
+            "resolution": "截图需以高分辨率嵌入，并保证小字号界面文字仍可辨认。",
+            "safe_margin": "应用面板左右至少保留画布宽度 5% 的安全边距。"
+          }
+        },
+        "INITIAL_PROMPT": "创建一张 1290×2796 的竖版 App Store 宣传图，采用高级编辑杂志拼贴、甜美 Y2K 与复古手账相结合的视觉风格。整体使用单列纵向构图：顶部约 22%–26% 设置营销标题区，中下部放置一张占画面宽度约 86%–90% 的大型圆角应用界面面板。将用户提供的真实应用截图完整放入奶油白色圆角展示卡片内，严格保留原始 UI 的文字、图标、头像、按钮、列表结构、比例和清晰度，不得重新设计界面。根据应用主题自动生成简短有力的营销主标题，使用富有表现力的粗衬线斜体、手写字体或编辑杂志字体，可采用多行排版、描边、阴影和轻微倾斜；在主标题后方增加一条不规则金黄色或主题色干刷笔触，并搭配较小的手写副标题与细长手绘下划线。背景采用与应用品牌协调的暖色或主题色渐变，融合柔和灯光、纸张颗粒、渐隐半色调圆点、半透明几何图形和不规则虚线涂鸦。围绕主面板不对称分布约 6–10 个与应用功能相关的小型贴纸，可混合粗描边卡通插画、食物或生活方式图标、星光和微型植物元素。当前参考构图不强制加入独立人物；若主题适合，可加入最多一名从头部到髋部的真实女性时尚模特剪影，放在侧边并自然覆盖面板边缘，但不得遮挡关键 UI。必须在右下角制作一个醒目的三维白色页面翻卷效果：纸面从右侧向左下方卷起，显示灰色背面、弯曲边缘、自然折痕、环境遮蔽和大范围柔和方向性阴影，并明显覆盖应用面板与背景。整体保持温暖、趣味、精致、具有物理纸张层次和清晰商业可读性。"
+      },
+      "config": {
+        "bg_prompt": "# GPT Image – Universal App Store Screenshot Design Prompt\n\nYou are a professional App Store visual designer and creative director. Your task is to transform the uploaded reference image into a premium, visually striking App Store promotional screenshot for my application.\n\n## 1. INPUT IMAGES\n\n**Image 1 – Reference Image**\nUse this image strictly as the visual and layout reference. Preserve its recognizable editorial collage composition, spatial hierarchy, layered arrangement, visual proportions and distinctive three-dimensional paper-folding effects.\n\nDo not copy its original app content, text, branding, colors, models or theme-specific decorations.\n\n**Image 2 – My App Screenshot**\nThis is the actual UI of my application. Use it as the primary interface content in the generated promotional image.\n\nPreserve the original UI as accurately as possible, including layout, typography, icons, buttons, colors and interface details. Do not invent or redesign interface elements.\n\n## 2. AUTOMATIC APP THEME ADAPTATION\n\nFirst, visually analyze my uploaded app screenshot and identify its overall visual identity, design language and application theme.\n\nAutomatically generate a matching promotional visual direction, including:\n\n* Background colors and gradient combinations.\n* Appropriate decorative graphic elements.\n* Female model appearance, hairstyle, clothing and pose.\n* Overall lighting, atmosphere and visual texture.\n* Title wording and typography style.\n\nEvery new application must have its own unique visual identity. Do not reuse the original reference image's specific theme or decorative objects.\n\n## 3. LAYOUT AND COMPOSITION\n\nCreate a premium 1290×2796 vertical App Store promotional image.\n\nMaintain the reference image's distinctive editorial collage style:\n\n* Large, visually prominent app UI presentation panels.\n* Rounded rectangular interface cards with realistic depth and subtle shadows.\n* Layered overlapping graphic elements.\n* Balanced foreground, midground and background.\n* Dynamic magazine-style composition with rich visual hierarchy.\n* Clean spacing and carefully controlled visual density.\n\nKeep the overall structural proportions and recognizable composition consistent with the reference.\n\n## 4. SIGNATURE 3D PAPER-FOLD EFFECTS – MUST PRESERVE\n\nThis is one of the most important visual characteristics of the reference image.\n\nReproduce the distinctive realistic white paper-curl and page-peel effects.\n\nInclude:\n\n* Large curled white paper corners.\n* Clearly visible folded paper edges.\n* Realistic gray or darker paper undersides.\n* Natural paper creases and curved surfaces.\n* Soft directional shadows and ambient occlusion.\n* Convincing three-dimensional paper peeling and page-turn effects.\n\nPlace these folded-paper effects around selected upper and lower corners of the composition, naturally overlapping the UI presentation panels.\n\nThe paper-folding effects must remain prominent and recognizable in every new generation. Do not replace them with simple triangular shapes, flat white stickers or ordinary shadows.\n\n## 5. DYNAMIC TITLE DESIGN\n\nGenerate the title according to the supplied App's theme and promotional direction.\n\nThe title is fully customizable:\n\n* Freely generate suitable English promotional wording.\n* Freely change font styles, typography, size and weight.\n* Use creative multi-line or single-line arrangements.\n*\n",
+        "frame_style_id": "auto",
+        "has_model": false,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "prompt": "# GPT Image – Universal App Store Screenshot Design Prompt\n\nYou are a professional App Store visual designer and creative director. Your task is to transform the uploaded reference image into a premium, visually striking App Store promotional screenshot for my application.\n\n## 1. INPUT IMAGES\n\n**Image 1 – Reference Image**\nUse this image strictly as the visual and layout reference. Preserve its recognizable editorial collage composition, spatial hierarchy, layered arrangement, visual proportions and distinctive three-dimensional paper-folding effects.\n\nDo not copy its original app content, text, branding, colors, models or theme-specific decorations.\n\n**Image 2 – My App Screenshot**\nThis is the actual UI of my application. Use it as the primary interface content in the generated promotional image.\n\nPreserve the original UI as accurately as possible, including layout, typography, icons, buttons, colors and interface details. Do not invent or redesign interface elements.\n\n## 2. AUTOMATIC APP THEME ADAPTATION\n\nFirst, visually analyze my uploaded app screenshot and identify its overall visual identity, design language and application theme.\n\nAutomatically generate a matching promotional visual direction, including:\n\n* Background colors and gradient combinations.\n* Appropriate decorative graphic elements.\n* Female model appearance, hairstyle, clothing and pose.\n* Overall lighting, atmosphere and visual texture.\n* Title wording and typography style.\n\nEvery new application must have its own unique visual identity. Do not reuse the original reference image's specific theme or decorative objects.\n\n## 3. LAYOUT AND COMPOSITION\n\nCreate a premium 1290×2796 vertical App Store promotional image.\n\nMaintain the reference image's distinctive editorial collage style:\n\n* Large, visually prominent app UI presentation panels.\n* Rounded rectangular interface cards with realistic depth and subtle shadows.\n* Layered overlapping graphic elements.\n* Balanced foreground, midground and background.\n* Dynamic magazine-style composition with rich visual hierarchy.\n* Clean spacing and carefully controlled visual density.\n\nKeep the overall structural proportions and recognizable composition consistent with the reference.\n\n## 4. SIGNATURE 3D PAPER-FOLD EFFECTS – MUST PRESERVE\n\nThis is one of the most important visual characteristics of the reference image.\n\nReproduce the distinctive realistic white paper-curl and page-peel effects.\n\nInclude:\n\n* Large curled white paper corners.\n* Clearly visible folded paper edges.\n* Realistic gray or darker paper undersides.\n* Natural paper creases and curved surfaces.\n* Soft directional shadows and ambient occlusion.\n* Convincing three-dimensional paper peeling and page-turn effects.\n\nPlace these folded-paper effects around selected upper and lower corners of the composition, naturally overlapping the UI presentation panels.\n\nThe paper-folding effects must remain prominent and recognizable in every new generation. Do not replace them with simple triangular shapes, flat white stickers or ordinary shadows.\n\n## 5. DYNAMIC TITLE DESIGN\n\nGenerate the title according to the supplied App's theme and promotional direction.\n\nThe title is fully customizable:\n\n* Freely generate suitable English promotional wording.\n* Freely change font styles, typography, size and weight.\n* Use creative multi-line or single-line arrangements.\n*\n",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p4.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_style": "comic_pop_bw",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0,
+        "title_mode": "separate"
+      },
+      "elapsed_sec": 110.8,
+      "gen_url": "/api/designer/assets/2c9d207a-294e-4197-9892-b53722407ca6/generated_4.png",
+      "generated_image": "generated_4.png",
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 4,
+      "intermediate_url": null,
+      "ref_image": "ref_p4.png",
+      "ref_url": "/api/designer/assets/2c9d207a-294e-4197-9892-b53722407ca6/ref_p4.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n\n## Targeted edits to make\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA warm, artisanal editorial collage background in 1290x2796 vertical format, bathed in soft morning sunlight. The canvas features a gentle, textured parchment gradient shifting from a creamy warm off-white (#F4EFE6) in the center to a rich, warm terracotta baked clay tone (#B75434) across the outer edges and subtle vignetted corners. Dramatic 3D papercraft and torn baking-journal page elements anchor the composition: large, ultra-realistic peeled recipe-card corners curled upwards with soft drop shadows, revealing faint warm craft-paper textures underneath. Floating organically across the midground and edges are tactile baking-themed decorative props: a delicate dusting of fine flour particles, scattered golden toasted oats, a rustic wooden dough whisk, a botanical sprig of fresh rosemary, a vintage metal measuring spoon with raw brown sugar, and a few artisanal vanilla beans. Elegant handwritten recipe notes and subtle geometric measurement line-art decorate the open perimeter areas, framing the central presentation space with a cozy, sophisticated culinary magazine aesthetic.\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Do NOT include any text/title — title will be composited later.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    }
+  ],
+  "published_as": "Template 8",
+  "product_doc": "一、产品概述\n═══════════════════════════════════\n1. 产品名称与概念\n产品名称：Baking\nBaking 是一款以成品照片为入口的个人烘焙记录工具，帮助用户关联配方来源、本次调整、制作过程与口感评价，并通过历史版本快速复做满意作品，同时将日常烘焙成果整理成可分享的个人作品集。\n2. 目标用户\n3. 核心价值\nBaking 将\"成品照片、配方来源、实际调整和品尝结果\"集中在同一张作品卡中，让用户从照片即可找回对应做法。它不仅保存配方，更记录每次制作的差异和经验，帮助用户持续优化作品、轻松复做成功成品，并沉淀为具有个人风格的烘焙作品集。\n二、App Store 商店信息（英文）\n═══════════════════════════════════\nApp Name\nBaking Journal\nSubtitle\nBake, Remember, Improve\nDescription\nTurn every loaf, cake, and cookie into a bake you can make again. Baking Journal connects finished photos with recipes, changes, and tasting notes, keeping successful results and useful lessons ready for next time.\nKeywords\nbaking,bake journal,recipe organizer,recipe notes,bread,cake,cookies,photo cookbook",
+  "product_doc_url": "https://uag96dwdynp.feishu.cn/docx/R75zdCtWBo3NbaxlckWcQLrSnxh?from=from_copylink",
+  "original_image": "ScreenShot_2026-10-29_151215_837.png"
+}

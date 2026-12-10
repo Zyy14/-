@@ -1,0 +1,20 @@
+{
+  "id": "seed_f22e9b0e5f8d670c",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Pavo', featuring thick, rounded, bubble-like lowercase letterforms with a glossy highlight on the top left of each letter. The letters should have a soft vertical gradient from warm orange-yellow to a deeper orange-red, outlined by a thick, solid fuchsia-purple border. The background should be a vibrant radial swirl pattern in shades of pink and fuchsia, with small white four-pointed star and plus-sign sparkles scattered around. The wordmark should be slightly angled upwards from left to right and centrally placed. Square canvas, no rounded corners, no circular crop. Clean typography-focused design, conveying a playful, sweet, and energetic brand personality.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 37
+  },
+  "created_at": "2026-09-10T11:43:46.736408+00:00",
+  "updated_at": "2026-09-10T11:43:46.736408+00:00"
+}

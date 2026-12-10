@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>collage_poster demo 画廊</title>
+<style>
+  :root { --gap: 12px; --border: #ddd; --err: #c0392b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.5 -apple-system, "PingFang SC", sans-serif; color: #222; background: #fafafa; }
+  header { position: sticky; top: 0; background: #fff; border-bottom: 1px solid var(--border);
+           padding: 12px 16px; display: flex; gap: var(--gap); align-items: center; flex-wrap: wrap; z-index: 5; }
+  header .note { color: #888; font-size: 12px; margin-left: auto; }
+  select, input, button { font: inherit; padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px; }
+  button { background: #2d6cdf; color: #fff; border-color: #2d6cdf; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  .template-peek { display: flex; align-items: center; gap: 8px; }
+  .template-peek-thumb { width: 38px; height: 48px; display: grid; place-items: center; overflow: hidden;
+                         border: 1px solid var(--border); border-radius: 6px; background: #f2f2f2;
+                         color: #888; font-size: 9px; text-align: center; }
+  .template-peek-thumb img { width: 100%; height: 100%; object-fit: contain; }
+  .template-preview-modal { position: fixed; inset: 0; z-index: 40; display: grid; place-items: center;
+                            padding: 20px; background: rgba(8,10,16,.88); }
+  .template-preview-dialog { width: min(1040px, 96vw); height: min(860px, 94vh); display: grid;
+                             grid-template-rows: auto minmax(0,1fr) auto; overflow: hidden;
+                             border: 1px solid rgba(255,255,255,.2); border-radius: 8px;
+                             background: #17191f; color: #fff; }
+  .template-preview-head, .template-preview-foot { min-height: 52px; padding: 10px 16px; display: flex;
+                                                    align-items: center; justify-content: space-between; gap: 16px; }
+  .template-preview-head { border-bottom: 1px solid rgba(255,255,255,.14); }
+  .template-preview-head h2 { margin: 0; font-size: 17px; letter-spacing: 0; }
+  .template-preview-foot { border-top: 1px solid rgba(255,255,255,.14); color: rgba(255,255,255,.78); }
+  .template-preview-stage { position: relative; min-height: 0; display: grid; place-items: center;
+                            overflow: hidden; padding: 16px 64px; }
+  .template-preview-stage img { position: absolute; inset: 16px 64px; width: calc(100% - 128px);
+                                height: calc(100% - 32px); object-fit: contain; border-radius: 6px; }
+  .template-preview-close, .template-preview-nav { width: 40px; height: 40px; padding: 0; border: 0;
+                                                   border-radius: 6px; background: rgba(255,255,255,.12);
+                                                   color: #fff; font-size: 28px; }
+  .template-preview-nav { position: absolute; top: 50%; transform: translateY(-50%); }
+  .template-preview-prev { left: 12px; }
+  .template-preview-next { right: 12px; }
+  .template-preview-error { color: #fff; }
+  @media (max-width: 600px) {
+    .template-preview-modal { padding: 8px; }
+    .template-preview-dialog { width: 100%; height: min(760px, 96vh); }
+    .template-preview-stage { padding: 10px 46px; }
+    .template-preview-stage img { inset: 10px 46px; width: calc(100% - 92px); height: calc(100% - 20px); }
+    .template-preview-nav { width: 34px; height: 38px; }
+    .template-preview-prev { left: 6px; }
+    .template-preview-next { right: 6px; }
+  }
+  main { padding: 16px; }
+  /* 截图选择区：项目截图池缩略图，按点击顺序打序号角标，选够 need 张才放行生成 */
+  #shotsBar { position: sticky; top: 49px; background: #fff; border-bottom: 1px solid var(--border);
+              padding: 10px 16px; z-index: 4; }
+  .shot-hint { font-size: 13px; color: #666; display: block; margin-bottom: 8px; }
+  .shot-hint.ready { color: #2d8a4e; font-weight: 600; }
+  .shots { display: flex; gap: 10px; flex-wrap: wrap; }
+  .shot { position: relative; width: 72px; border: 2px solid var(--border); border-radius: 8px;
+          overflow: hidden; cursor: pointer; background: #eee; }
+  .shot.sel { border-color: #2d6cdf; }
+  .shot img { width: 100%; display: block; aspect-ratio: 1284/2778; object-fit: cover; }
+  .shot .seq { position: absolute; top: 3px; left: 3px; min-width: 20px; height: 20px; padding: 0 5px;
+               border-radius: 10px; background: #2d6cdf; color: #fff; font-size: 12px; font-weight: 600;
+               display: none; align-items: center; justify-content: center; }
+  .shot.sel .seq { display: inline-flex; }
+  .batch { margin-bottom: 28px; }
+  .batch h3 { margin: 0 0 8px; font-size: 14px; color: #555; font-weight: 600; }
+  .runs { display: flex; gap: var(--gap); flex-wrap: wrap; }
+  .card { width: 150px; border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+          background: #fff; cursor: pointer; }
+  .card.err { border-color: var(--err); }
+  .card img { width: 100%; display: block; background: #eee; aspect-ratio: 1284/2778; object-fit: cover; }
+  .card .cap { padding: 4px 6px; font-size: 12px; color: #666; display: flex; justify-content: space-between; }
+  .card.err .cap { color: var(--err); font-weight: 600; }
+  .placeholder { width: 100%; aspect-ratio: 1284/2778; display: flex; align-items: center;
+                 justify-content: center; color: #aaa; font-size: 12px; text-align: center; padding: 8px; }
+  /* 宽画布产物（tiles 模板的整幅宽图，如 5160×2796，落盘为 dbg_*.png）：
+     上面那条写死的 1284/2778 竖图比例会把它压成一条，故按真实比例显示、不裁切。
+     class 由 markWide() 按 naturalWidth>naturalHeight 实测加上，不靠文件名猜。 */
+  .card img.wide { aspect-ratio: auto; object-fit: contain; }
+  /* lightbox */
+  #lb { position: fixed; inset: 0; background: rgba(0,0,0,.85); display: none;
+        align-items: center; justify-content: center; z-index: 20; padding: 20px; }
+  #lb.show { display: flex; }
+  #lb .steps { display: flex; gap: 16px; max-height: 92vh; max-width: 96vw; overflow-x: auto; }
+  #lb figure { margin: 0; display: flex; flex-direction: column; align-items: center; color: #fff; flex: 0 0 auto; }
+  #lb figcaption { margin-bottom: 6px; font-size: 13px; }
+  #lb img { max-height: 82vh; max-width: 22vw; border-radius: 6px; background: #222; }
+  /* 宽图在 lightbox 里放开横向上限：22vw 会把 5160 全幅缩成窄条，看不清拼接。
+     .steps 本就 overflow-x:auto，宽图占满一屏宽也不影响其余图横向翻看。 */
+  #lb img.wide { max-width: 92vw; }
+  #lb .err-txt { color: #ff9b9b; max-width: 30vw; white-space: pre-wrap; font-size: 12px; align-self: center; }
+  #lb .close { position: absolute; top: 14px; right: 20px; font-size: 28px; color: #fff; cursor: pointer; }
+  /* 新建项目弹窗 */
+  .hidden { display: none !important; }
+  .modal { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: flex;
+           align-items: center; justify-content: center; z-index: 30; padding: 20px; }
+  .modal-card { position: relative; background: #fff; border-radius: 10px; padding: 24px;
+                width: 420px; max-width: 92vw; box-shadow: 0 8px 40px rgba(0,0,0,.25); }
+  .modal-card .close { position: absolute; top: 10px; right: 16px; font-size: 26px; color: #999; cursor: pointer; }
+  .modal-card .fld { display: block; margin-bottom: 14px; font-size: 13px; color: #555; }
+  .modal-card .fld input { display: block; width: 100%; margin-top: 5px; }
+  .modal-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 18px; }
+  .np-loading { display: flex; align-items: center; gap: 12px; padding: 12px 0; color: #555; font-size: 13px; }
+  .np-error { color: var(--err); font-size: 13px; padding: 8px 0; white-space: pre-wrap; }
+  .spinner { width: 22px; height: 22px; border: 3px solid #ddd; border-top-color: #2d6cdf;
+             border-radius: 50%; animation: spin .8s linear infinite; flex: 0 0 auto; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<header>
+  <label>风格 <select id="pack"></select></label>
+  <div class="template-peek">
+    <div class="template-peek-thumb" aria-hidden="true">
+      <img id="templatePreviewThumb" class="hidden" alt="">
+      <span id="templatePreviewEmpty">暂无参考图</span>
+    </div>
+    <button id="templatePreviewTrigger" type="button" disabled>查看效果</button>
+  </div>
+  <button id="newProject" style="background:#2d8a4e;border-color:#2d8a4e">+ 新建项目</button>
+  <label>项目 <select id="project"></select></label>
+  <label>跑几套 <input id="count" type="number" min="1" max="4" value="1" style="width:60px"></label>
+  <label title="拼贴网格用真人模特（女:男≈3:1），关闭则由AI按主题生成照片"><input id="personGrid" type="checkbox"> 模特网格</label>
+  <label title="并行执行互不依赖的模板步骤，默认关闭"><input id="parallelSteps" type="checkbox"> 并行步骤</label>
+  <label title="并行步骤的最大 worker 数">并发 <input id="parallelWorkers" type="number" min="1" max="6" value="3" style="width:52px"></label>
+  <button id="gen">生成</button>
+  <button id="refresh" style="background:#eee;color:#333;border-color:#ccc">刷新画廊</button>
+  <span id="status"></span>
+  <span class="note">仅本机 127.0.0.1 · 无鉴权 · 勿公网暴露</span>
+</header>
+<div id="shotsBar">
+  <span id="shotHint" class="shot-hint"></span>
+  <div id="shots" class="shots"></div>
+</div>
+<main id="gallery"><p style="color:#999">加载中…</p></main>
+
+<div id="lb"><span class="close" id="lbClose">×</span><div class="steps" id="lbSteps"></div></div>
+
+<div id="templatePreviewModal" class="template-preview-modal hidden" role="dialog" aria-modal="true"
+     aria-labelledby="templatePreviewTitle">
+  <div class="template-preview-dialog">
+    <div class="template-preview-head">
+      <h2 id="templatePreviewTitle">模板效果</h2>
+      <button id="templatePreviewClose" class="template-preview-close" type="button" aria-label="关闭">×</button>
+    </div>
+    <div class="template-preview-stage">
+      <button id="templatePreviewPrev" class="template-preview-nav template-preview-prev" type="button" aria-label="上一张">‹</button>
+      <img id="templatePreviewImage" alt="">
+      <div id="templatePreviewError" class="template-preview-error hidden" role="status">参考图加载失败</div>
+      <button id="templatePreviewNext" class="template-preview-nav template-preview-next" type="button" aria-label="下一张">›</button>
+    </div>
+    <div class="template-preview-foot">
+      <span id="templatePreviewCaption"></span>
+      <span id="templatePreviewCount"></span>
+    </div>
+  </div>
+</div>
+
+<!-- 新建项目弹窗：飞书文档链接 + 项目名 + 多选截图 → POST /api/projects/create（同步等待建项目） -->
+<div id="npModal" class="modal hidden">
+  <div class="modal-card">
+    <span class="close" id="npClose">×</span>
+    <h2 style="margin:0 0 16px;font-size:16px">新建项目</h2>
+    <form id="npForm">
+      <label class="fld">飞书文档链接
+        <input id="npDocx" type="text" required placeholder="https://...feishu.cn/wiki/... 或 /docx/...">
+      </label>
+      <label class="fld">项目名
+        <input id="npName" type="text" required placeholder="例如：约会正能量">
+      </label>
+      <label class="fld">截图（可多选，png / jpeg）
+        <input id="npFiles" type="file" multiple accept="image/png,image/jpeg" required>
+      </label>
+      <div class="modal-actions">
+        <button type="button" id="npCancel" style="background:#eee;color:#333;border-color:#ccc">取消</button>
+        <button type="submit" id="npSubmit">提交</button>
+      </div>
+    </form>
+    <div id="npLoading" class="np-loading hidden">
+      <div class="spinner"></div>
+      <span>正在解析文档与生成文案，请稍候（约 10–30 秒）...</span>
+    </div>
+    <div id="npError" class="np-error hidden"></div>
+  </div>
+</div>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const statusEl = $("#status");
+
+// 内存态：项目截图池、模板需图数、当前按序选中的截图相对路径
+const projectPools = {};   // project_id -> [相对路径, ...]
+const templateNeed = {};   // template_id -> need（张数）
+const templateCatalog = {}; // template_id -> 完整模板目录项（含参考图）
+let selected = [];         // 按点击顺序的截图相对路径
+let templatePreviewIndex = 0;
+let templatePreviewReturnFocus = null;
+
+async function loadTemplates() {
+  const r = await fetch("/templates");
+  const { templates } = await r.json();
+  const sel = $("#pack");
+  sel.innerHTML = templates.map(t => `<option value="${t.id}">${t.label}</option>`).join("");
+  templates.forEach(t => {
+    templateNeed[t.id] = t.need || 0;
+    templateCatalog[t.id] = t;
+  });
+  renderTemplatePreview();
+}
+
+async function loadProjects() {
+  const r = await fetch("/projects");
+  const { projects } = await r.json();
+  const sel = $("#project");
+  sel.innerHTML = projects.map(p => `<option value="${p.id}">${p.label}</option>`).join("");
+  projects.forEach(p => { projectPools[p.id] = p.screenshots || []; });
+}
+
+// 当前模板需图数
+function currentNeed() {
+  return templateNeed[$("#pack").value] || 0;
+}
+
+function currentTemplate() {
+  return templateCatalog[$("#pack").value] || null;
+}
+
+function templatePreviewState(images, requestedIndex) {
+  const items = Array.isArray(images) ? images : [];
+  if (!items.length) return { index: 0, total: 0, current: null, hasNavigation: false };
+  const index = ((Math.trunc(Number(requestedIndex) || 0) % items.length) + items.length) % items.length;
+  return { index, total: items.length, current: items[index], hasNavigation: items.length > 1 };
+}
+
+function renderTemplatePreview() {
+  const previews = currentTemplate()?.preview_images || [];
+  const current = templatePreviewState(previews, 0).current;
+  const thumb = $("#templatePreviewThumb");
+  thumb.classList.toggle("hidden", !current);
+  $("#templatePreviewEmpty").classList.toggle("hidden", Boolean(current));
+  $("#templatePreviewTrigger").disabled = !current;
+  thumb.src = current?.url || "";
+}
+
+function showTemplatePreview(index) {
+  const template = currentTemplate();
+  const state = templatePreviewState(template?.preview_images || [], index);
+  if (!state.current) return;
+  templatePreviewIndex = state.index;
+  const image = $("#templatePreviewImage");
+  image.classList.remove("hidden");
+  $("#templatePreviewError").classList.add("hidden");
+  image.alt = state.current.label || template.label;
+  image.src = state.current.url;
+  $("#templatePreviewCaption").textContent = state.current.label || template.label;
+  $("#templatePreviewCount").textContent = `${state.index + 1} / ${state.total}`;
+  $("#templatePreviewPrev").classList.toggle("hidden", !state.hasNavigation);
+  $("#templatePreviewNext").classList.toggle("hidden", !state.hasNavigation);
+}
+
+function openTemplatePreview() {
+  const template = currentTemplate();
+  if (!template?.preview_images?.length) return;
+  templatePreviewReturnFocus = document.activeElement;
+  $("#templatePreviewTitle").textContent = template.label;
+  $("#templatePreviewModal").classList.remove("hidden");
+  showTemplatePreview(0);
+  $("#templatePreviewClose").focus();
+}
+
+function closeTemplatePreview() {
+  $("#templatePreviewModal").classList.add("hidden");
+  $("#templatePreviewImage").src = "";
+  templatePreviewReturnFocus?.focus?.();
+  templatePreviewReturnFocus = null;
+}
+
+// 按当前项目截图池铺缩略图；点击切换选中并维护有序 selected[]
+function renderShots() {
+  const pool = projectPools[$("#project").value] || [];
+  const box = $("#shots");
+  box.innerHTML = pool.map(rel => {
+    const i = selected.indexOf(rel);
+    const seq = i >= 0 ? i + 1 : "";
+    return `<div class="shot ${i >= 0 ? "sel" : ""}" data-rel="${rel}">
+      <span class="seq">${seq}</span>
+      <img src="/assets/${rel}" loading="lazy">
+    </div>`;
+  }).join("");
+  box.querySelectorAll(".shot").forEach(el =>
+    el.addEventListener("click", () => toggleShot(el.dataset.rel)));
+  updateGenState();
+}
+
+// 点选/取消一张截图：取消时后续序号自动前移（selected 是有序数组）
+function toggleShot(rel) {
+  const i = selected.indexOf(rel);
+  if (i >= 0) selected.splice(i, 1);
+  else selected.push(rel);
+  renderShots();
+}
+
+// 项目/模板变化：清空已选、重渲重算
+function resetShots() {
+  selected = [];
+  renderShots();
+}
+
+// 按 selected.length === need 决定生成按钮可用，并更新提示文本
+function updateGenState() {
+  const need = currentNeed();
+  const m = selected.length;
+  const ready = m === need;
+  $("#gen").disabled = !ready;
+  const hint = $("#shotHint");
+  if (need === 0) {
+    hint.textContent = "本模板不需要截图，可直接生成。";
+  } else if (ready) {
+    hint.textContent = `已选 ${m} / ${need} 张，可以生成。`;
+  } else if (m < need) {
+    hint.textContent = `需 ${need} 张截图，已选 ${m} 张（还需 ${need - m} 张，按点击顺序排序）。`;
+  } else {
+    hint.textContent = `已选 ${m} 张，超过所需 ${need} 张，请取消多余的。`;
+  }
+  hint.classList.toggle("ready", ready);
+}
+
+// 宽图（横向比竖向长，即 tiles 模板的整幅宽图）实测标记，供 CSS 放开写死的竖图比例。
+// 按 naturalWidth/naturalHeight 判定而非猜文件名：不管落盘叫 dbg_ 还是别的都对。
+function markWide(img) {
+  if (img.naturalWidth > img.naturalHeight) img.classList.add("wide");
+}
+
+function cardImg(run) {
+  // 缩略优先第一张交付图（outputs[0]）；无图则占位
+  const src = (run.images && run.images[0]) || null;
+  if (src) return `<img src="${src}" loading="lazy" onload="markWide(this)">`;
+  return `<div class="placeholder">${run.error ? "生成失败" : "生成中…"}</div>`;
+}
+
+function renderGallery(batches) {
+  const g = $("#gallery");
+  if (!batches.length) { g.innerHTML = `<p style="color:#999">还没有产物，点上方「生成」跑一批。</p>`; return; }
+  g.innerHTML = batches.map(b => `
+    <section class="batch">
+      <h3>${b.template_id} · ${b.ts}</h3>
+      <div class="runs">
+        ${b.runs.map(run => `
+          <div class="card ${run.error ? "err" : ""}" data-run='${JSON.stringify(run)}'>
+            ${cardImg(run)}
+            <div class="cap"><span>套#${run.set_no}</span><span>${run.error ? "✕ 失败" : ((run.images && run.images.length) ? "✓ " + run.images.length + " 张" : "…")}</span></div>
+          </div>`).join("")}
+      </div>
+    </section>`).join("");
+  g.querySelectorAll(".card").forEach(c =>
+    c.addEventListener("click", () => openLightbox(JSON.parse(c.dataset.run))));
+}
+
+function openLightbox(run) {
+  // 按 outputs 顺序平铺展示这一套的全部交付图（文件名 NN_<id>.png，NN 即顺序）
+  const imgs = run.images || [];
+  let html = imgs.map((src, i) => {
+    const label = decodeURIComponent(src.split("/").pop().replace(/\.png$/, ""));
+    return `<figure><figcaption>${label}</figcaption><img src="${src}" onload="markWide(this)"></figure>`;
+  }).join("");
+  if (!imgs.length) html += `<div class="err-txt">（这一套暂无交付图）</div>`;
+  if (run.error) html += `<div class="err-txt">此套有 .error.txt（生成失败/部分失败）</div>`;
+  $("#lbSteps").innerHTML = html;
+  $("#lb").classList.add("show");
+}
+
+async function refresh() {
+  const r = await fetch("/gallery");
+  const { batches } = await r.json();
+  renderGallery(batches);
+}
+
+$("#gen").addEventListener("click", async () => {
+  const template_id = $("#pack").value;
+  const project_id = $("#project").value;
+  const count = parseInt($("#count").value, 10) || 1;
+  const person_grid = $("#personGrid").checked;
+  const parallel_screen_replace = $("#parallelSteps").checked;
+  const max_workers = Math.max(1, Math.min(6, parseInt($("#parallelWorkers").value, 10) || 3));
+  if (selected.length !== currentNeed()) { updateGenState(); return; }
+  const screenshots = selected.slice();
+  $("#gen").disabled = true;
+  statusEl.textContent = "已提交，后台生成中…";
+  try {
+    const r = await fetch("/generate", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ template_id, project_id, screenshots, count, person_grid,
+        parallel_screen_replace, max_workers }),
+    });
+    const d = await r.json();
+    if (!d.ok) { statusEl.textContent = "提交失败：" + d.error; return; }
+    statusEl.textContent = `批次 ${d.batch}（${d.count} 套）生成中，稍后自动刷新…`;
+    // AI 出图慢，轮询几轮画廊
+    let n = 0;
+    const timer = setInterval(async () => { await refresh(); if (++n >= 30) clearInterval(timer); }, 5000);
+  } finally {
+    updateGenState();  // 恢复按钮可用性依当前选择而定，不无脑启用
+  }
+});
+
+$("#refresh").addEventListener("click", refresh);
+$("#pack").addEventListener("change", () => { resetShots(); renderTemplatePreview(); });
+$("#project").addEventListener("change", resetShots);
+$("#lbClose").addEventListener("click", () => $("#lb").classList.remove("show"));
+$("#lb").addEventListener("click", (e) => { if (e.target.id === "lb") $("#lb").classList.remove("show"); });
+$("#templatePreviewTrigger").addEventListener("click", openTemplatePreview);
+$("#templatePreviewClose").addEventListener("click", closeTemplatePreview);
+$("#templatePreviewPrev").addEventListener("click", () => showTemplatePreview(templatePreviewIndex - 1));
+$("#templatePreviewNext").addEventListener("click", () => showTemplatePreview(templatePreviewIndex + 1));
+$("#templatePreviewModal").addEventListener("click", (e) => {
+  if (e.target.id === "templatePreviewModal") closeTemplatePreview();
+});
+$("#templatePreviewThumb").addEventListener("error", () => {
+  $("#templatePreviewThumb").classList.add("hidden");
+  $("#templatePreviewEmpty").classList.remove("hidden");
+});
+$("#templatePreviewImage").addEventListener("error", () => {
+  $("#templatePreviewImage").classList.add("hidden");
+  $("#templatePreviewError").classList.remove("hidden");
+});
+document.addEventListener("keydown", (e) => {
+  if ($("#templatePreviewModal").classList.contains("hidden")) return;
+  if (e.key === "Escape") closeTemplatePreview();
+  else if (e.key === "ArrowLeft") showTemplatePreview(templatePreviewIndex - 1);
+  else if (e.key === "ArrowRight") showTemplatePreview(templatePreviewIndex + 1);
+});
+
+// ---- 新建项目弹窗 ----
+function openNewProject() {
+  $("#npForm").reset();
+  $("#npForm").classList.remove("hidden");
+  $("#npLoading").classList.add("hidden");
+  $("#npError").classList.add("hidden");
+  $("#npError").textContent = "";
+  $("#npSubmit").disabled = false;
+  $("#npModal").classList.remove("hidden");
+}
+function closeNewProject() { $("#npModal").classList.add("hidden"); }
+
+$("#newProject").addEventListener("click", openNewProject);
+$("#npClose").addEventListener("click", closeNewProject);
+$("#npCancel").addEventListener("click", closeNewProject);
+$("#npModal").addEventListener("click", (e) => { if (e.target.id === "npModal") closeNewProject(); });
+
+$("#npForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const files = $("#npFiles").files;
+  if (!files || !files.length) {   // HTML5 required 之外再兜一层 JS 校验
+    $("#npError").textContent = "请至少选择一张截图。";
+    $("#npError").classList.remove("hidden");
+    return;
+  }
+  const fd = new FormData();
+  fd.append("docx_url", $("#npDocx").value.trim());
+  fd.append("project_name", $("#npName").value.trim());
+  for (const f of files) fd.append("files", f);
+
+  $("#npForm").classList.add("hidden");
+  $("#npError").classList.add("hidden");
+  $("#npLoading").classList.remove("hidden");
+  $("#npSubmit").disabled = true;   // 防重复提交
+  try {
+    const r = await fetch("/api/projects/create", { method: "POST", body: fd });
+    const d = await r.json();
+    if (!d.ok) {
+      $("#npError").textContent = d.error || "创建失败";
+      $("#npError").classList.remove("hidden");
+      return;
+    }
+    await loadProjects();                     // 刷新项目列表
+    $("#project").value = d.project_id;        // 选中新项目
+    resetShots();                              // 按新项目重铺截图区
+    closeNewProject();
+    statusEl.textContent = d.message || "项目创建成功";
+  } catch (err) {
+    $("#npError").textContent = "请求失败：" + err;
+    $("#npError").classList.remove("hidden");
+  } finally {
+    $("#npForm").classList.remove("hidden");   // 恢复表单可再次提交
+    $("#npLoading").classList.add("hidden");
+    $("#npSubmit").disabled = false;
+  }
+});
+
+Promise.all([loadTemplates(), loadProjects()]).then(() => { resetShots(); refresh(); });
+</script>
+</body>
+</html>

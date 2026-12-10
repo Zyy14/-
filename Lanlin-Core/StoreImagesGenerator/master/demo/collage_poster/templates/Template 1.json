@@ -1,0 +1,265 @@
+{
+  "id": "Template 1",
+  "label": "模版1：（阶梯矩形绿）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 5,
+  "source_draft": "f8e60ead-291f-48b6-8de0-91ed1f32da53",
+  "preview_images": [
+    {
+      "path": "references/Template 1/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 1/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 1/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 1/evidence/page_3.png",
+      "label": "效果图 4"
+    },
+    {
+      "path": "references/Template 1/evidence/page_4.png",
+      "label": "效果图 5"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Use the reference image as the modification base for a second-pass edit of the middle image, adding or replacing foreground elements only. Do not describe or alter the background. There is no phone in the reference, so do not add one. Preserve the top app-function region exactly in position, size, and structure: one larger horizontal rounded card above three smaller stacked horizontal rows, with the same relative thumbnail areas, list/text areas, right-side circular action areas, spacing, and alignment. Remove all original interface details and keep these as replaceable zones for the user’s screenshots. Preserve the large central-lower person region, approximate scale, and head-to-lower-torso crop. Restyle the same woman in a pearl satin outfit, place a small perfume bottle near her chest, and give her a poised fragrance-testing gesture. Preserve the one-line centered headline region near the bottom and replace its copy with “Scent No. 1.” Preserve the two diagonal pill-shaped callout regions at middle left and middle right, replacing their copy with “Note Journey” and “Scent Wardrobe.” Keep every decoration in its original position, scale, tilt, attachment, and pointing relationship, but redesign it for a fragrance brand: the three tilted inset portrait cards must still depict the same central woman and now coordinate with the same perfume product she holds; the circular icon above her head becomes a rose-gold perfume atomizer; the upper-right and lower-left stickers become fragrance-themed illustrated emblems; and the ornaments flanking the bottom headline become delicate botanical sprigs. Replace the original brand colors with deep plum, warm apricot, pearl cream, and metallic rose gold.",
+      "decor_prompt": "Create a foreground overlay on a solid pure chroma-green background. Do not draw any background scene, phone, app interface, screen region, or title lettering. Keep the same large central-lower person region, approximate scale, and head-to-lower-torso crop as the reference. Use the same woman consistently across all related elements, but restyle her in a pearl satin outfit and have her hold a small perfume bottle near her chest in a poised fragrance-testing gesture. Preserve the positions, sizes, tilts, and overlaps of the three inset portrait cards around her; update all three cards together so they feature this same woman and the same perfume concept, never an unrelated product. Keep the circular decoration above her head but replace its imagery with a rose-gold perfume atomizer icon. Preserve the upper-right and lower-left sticker positions, replacing them with distinct fragrance-themed illustrated emblems in plum, apricot, pearl, and rose gold. Preserve the two diagonal pill-shaped callout containers but leave them blank with no text. Keep the symmetrical ornaments flanking the lower headline area, changing them into delicate rose-gold botanical sprigs; preserve the small accent marks beneath the headline area but recolor and restyle them to match. Use clean cutout edges and no shadows or spill outside the overlay elements.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\nThis reference has no phone or device frame. Do not add one.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nThis page has no phone. Do not place a device frame or a screenshot on it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nThis page has no phone.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 1/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Modify the reference image by adding or replacing only its foreground content. Keep the phone's position, size, and angle unchanged: a large smartphone tilted diagonally from upper left toward lower right. Preserve the screen's functional regions and arrangement: one large image area above a vertical list of entries with thumbnails and text areas; leave the specific interface content open for the user's screenshots. Keep the title area in its original top position, size, single-line layout, and left alignment, but replace the wording with “Garden Notes”. Keep the same woman in the same lower-screen portrait areas, crops, and approximate scale, while changing her outfit to modern gardener clothing, her pose and props, including a small seedling. Keep decorative elements in their original positions and sizes, with their existing relationships to the person and her held object; redraw them as botanical pruning shears, a seed packet, and a matching seedling close-up callout tied to the same woman and seedling. Change the brand colors to coral, mint, and white. Do not describe or alter the background.",
+      "decor_prompt": "Pure green background. Recreate only the people and overlaid decorations in their reference positions, sizes, crops, and relationships. Keep the same woman in the repeated portrait areas, with a new modern greenhouse-gardener outfit, holding a small seedling in one portrait. Replace the small attached product-detail callout with a matching close-up of that same seedling, keeping its connection to her and its placement. Replace the small scissors and spool motifs with botanical pruning shears and a seed packet in corresponding positions. Use coral, mint, and white accents. Do not include a background scene, phone, screen, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 1/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Edit the middle artwork from the supplied reference; do not create a new composition. Add only the foreground components while leaving the background unspecified. Preserve both overlapping smartphones exactly: the dominant phone across the center and lower-right and the partially cropped secondary phone entering from the left, including their positions, dimensions, rotations, overlap order, and crops. Preserve the screen architecture without reproducing the original interface content: retain the dominant screen’s large portrait-image region, surrounding compact controls, and lower information/list area, and retain the secondary screen’s stacked content cards and bottom navigation. Keep the large single-line centered title region at the top at the same size and alignment, remove the original wording, and replace it with “Glow in One Tap.” Keep the person in the same dominant-screen portrait region with the same approximate head-and-upper-torso scale and crop, but change the same person to a coral athletic jacket, holding a small aqua skincare applicator and making a confident presentation gesture. Preserve every decoration’s exact position, size, attachment, and pointing relationship, including the small title-adjacent accent and the line-art accent attached near the dominant phone’s upper-right area; redraw them as coral shell, aqua droplet, and deep navy wave-line motifs. Apply a new coral, deep navy, aqua, and warm ivory brand palette. Do not add elements absent from the reference and do not describe or generate the background.",
+      "decor_prompt": "Create a pure chroma-key green overlay layer only. Preserve the person in the exact same region inside the dominant phone’s large portrait-image opening, with the same approximate head-and-upper-torso scale, frontal orientation, and crop. Restyle the same person in a coral athletic jacket, holding a small aqua skincare applicator and making a confident presentation gesture. Preserve every overlay decoration’s exact position, size, attachment, overlap, and target relationship from the reference: keep the tiny accent beside the top title region and the small line-art accent attached near the dominant phone’s upper-right interface area, but redraw them as a coral shell symbol and an aqua droplet-and-wave doodle, with any remaining framing accents converted to deep navy wave lines. The person, held product, and any corresponding product-focused accent must represent the same new skincare product and must not become unrelated objects. Add no other person or decoration. Do not draw the background, either phone, any screen region, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+      "lock_layout": true,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 1/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Vertical 1290×2796 App Store promotional layout. Background: deep dark green radial gradient, darker at the edges and slightly brighter toward the center, with a neon lime glow rising from the bottom; add subtle particle glow and side diagonal stripe textures for energy. Top 12–15%: reserve a clear centered title area using a wide rounded rectangular plaque, bright neon fill, high-contrast bold rounded headline style; keep this zone clean for later text replacement. Main visual area: place one upright device frame centered horizontally in the middle-lower 75% of the canvas, occupying about 70–75% of frame height and 75–80% of frame width; use a thick light outer border, rounded corners, and a strong soft drop shadow to separate it from the background. Inside the device, show a generic app UI screenshot placeholder with modular cards, image blocks, text rows, and button areas only, without implying any specific app category. Decorative layer: scatter 4–6 abstract glossy 3D decorative elements around the top-right, side edges, and lower corners; keep them partially cropped and asymmetrically placed, never covering the main UI. Add thin diagonal graphic stripes along one or both side edges behind the device. Maintain a bold, playful, modern, high-contrast mood with bright neon accents and clean foreground readability.",
+      "decor_prompt": "",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nWhen model.png is supplied, preserve only the person's facial identity. Generate clothing, hairstyle styling, pose, activity and accessories according to the current Product document.\n\nDo not inherit previous model styling.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nModel image determines facial identity only.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 1/evidence/page_3.png"
+    },
+    {
+      "index": 4,
+      "prompt": "Create a portrait 1290x2796 App Store promotional layout using a bold neon editorial style. Upper and middle area: place one upright white device frame centered horizontally, spanning approximately 82% of the canvas width and 75% of the canvas height, extending close to the top edge with a softly rounded lower corner treatment and minimal perspective distortion. Inside the device, show a generic high-fidelity mobile interface composed only of stacked rounded content cards, compact information modules, thumbnail modules, and abstract line-based visualization components; keep all interface content non-specific and replaceable. Device treatment: matte white shell, crisp black and white interface contrast, rounded internal panels, subtle edge definition, and a restrained soft shadow for separation. Surrounding background: use a vivid chartreuse-to-deep-green vertical gradient with dark green outer framing, high-contrast angular diagonal bands cropped along the far left and right edges, and sparse soft glowing particles concentrated around the lower third. Bottom area: reserve approximately 12% of the canvas for a centered title overlay, with a vivid fluorescent yellow-green rounded rectangle occupying about 80% of the canvas width and 9–10% of the canvas height; leave the wording unspecified for later compositing and style it with large bold rounded black display lettering plus one small playful abstract accent. Maintain strong vertical alignment, generous separation between the device and title block, sharp contrast, and a bold modern playful premium atmosphere.",
+      "decor_prompt": "",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit the current reference.png into a 1290×2796 App Store screenshot.\n\n**1. REFERENCE = LAYOUT ONLY**\n\nPreserve the original composition, layout, element positions, proportions, cropping, spatial relationships and visual hierarchy.\n\nDo not invent a new layout or add elements absent from the reference.\n\nThis reference is one upright device and a bottom title plaque, with no person. Do not add a person.\n\n**2. PRODUCT DOCUMENT = ONLY CREATIVE SOURCE**\n\nAutomatically analyze the current Product document to determine the product identity, features, target audience, visual direction and appropriate imagery.\n\nGenerate all new visual content exclusively from the current Product document.\n\nDo not introduce predefined themes, unrelated concepts or content from previous products.\n\n**3. COMPLETE VISUAL REDESIGN**\n\nCompletely recreate the background, color palette, visual atmosphere, textures, lighting, materials and decorative artwork.\n\nDo not preserve, imitate or simply recolor the original background or visual style.\n\nAllow creative freedom to develop a fresh visual concept that communicates the current product identity.\n\n**4. SCREENSHOT = ACTUAL UI**\n\nReplace the entire device screen with screenshot.png when supplied. Preserve the actual UI, text, icons, images and proportions unchanged. Do not redraw or redesign it.\n\n**5. MODEL = FACE IDENTITY ONLY**\n\nThis page has no person. Do not add a person, portrait, or lifestyle figure.\n\n**6. TITLE = POSITION LOCK**\n\nUse the title copy supplied for the current task. Preserve the original title position, line count, alignment, scale and hierarchy. Redesign typography to match the new visual identity without moving the title.\n\n**FINAL RULE**\n\nReference determines layout only.\nProduct document determines all creative content.\nScreenshot determines actual UI.\nThis page has no person.\n\nPreserve the composition while independently reinventing the visual design for every new product. Never inherit previous generation themes, prompts or visual concepts.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 1/evidence/page_4.png"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_20f022580df5ea61",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo for CherryPop, featuring two stylized cherries with a glossy, translucent, candy-like finish. The cherries are a vibrant, saturated pink with subtle purple and light pink reflections, giving them a soft 3D appearance. They are connected by a smooth, bright teal-green stem that branches into a single, similarly glossy leaf. The background is a smooth gradient transitioning from a deep magenta-purple to a bright cyan-blue. The overall style is playful, vibrant, and energetic, with a clean, polished look. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 26
+  },
+  "created_at": "2026-09-10T11:43:48.283776+00:00",
+  "updated_at": "2026-09-10T11:43:48.283776+00:00"
+}

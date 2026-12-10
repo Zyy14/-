@@ -1,0 +1,20 @@
+{
+  "id": "seed_e196bc873cd92880",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Weoo', featuring stylized, bold, and rounded 3D extruded typography. The letters are a vibrant, glossy red with subtle gradients, appearing to be made of a jelly-like material. The two 'o's are distinct; the first is a perfect circle, and the second is an infinity symbol with a small, playful heart attached to its upper right curve. The background is a deep, dark maroon, providing strong contrast. Scattered around the letters are sparkling starbursts and tiny dots, adding a magical and energetic touch. The overall composition is dynamic, with the word slightly angled, conveying a friendly, passionate, and engaging brand personality. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 60
+  },
+  "created_at": "2026-09-10T11:43:46.743458+00:00",
+  "updated_at": "2026-09-10T11:43:46.743458+00:00"
+}

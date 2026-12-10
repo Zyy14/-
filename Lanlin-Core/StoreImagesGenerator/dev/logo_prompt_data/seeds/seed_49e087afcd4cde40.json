@@ -1,0 +1,20 @@
+{
+  "id": "seed_49e087afcd4cde40",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character with long, flowing dark brown hair with warm orange and red highlights. She has large, expressive eyes, a playful wink, and a bright red smile. She wears large hoop earrings and a simple dark top, extending her arm as if taking a selfie. The character is framed within a glowing, warm orange circle, set against a vibrant gradient background transitioning from bright orange to deep pink/fuchsia. Small white sparkles are scattered around. The overall style is a gradient glow illustration, conveying a warm, energetic, and glamorous mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 44
+  },
+  "created_at": "2026-09-10T11:43:47.532260+00:00",
+  "updated_at": "2026-09-10T11:43:47.532260+00:00"
+}

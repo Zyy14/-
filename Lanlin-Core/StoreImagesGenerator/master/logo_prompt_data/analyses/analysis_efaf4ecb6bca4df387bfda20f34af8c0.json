@@ -1,0 +1,64 @@
+{
+  "analysis_id": "analysis_efaf4ecb6bca4df387bfda20f34af8c0",
+  "theme": "beauty",
+  "asset_id": "asset_9dda4a2f8a69319d0adb5cc958c19909",
+  "mode": "rediscover",
+  "status": "completed",
+  "dimensions": [
+    {
+      "id": "style_direction",
+      "name_zh": "风格方向",
+      "observation_zh": "色彩鲜艳、光影丰富的现代日系动漫/韩漫插画风格，人物刻画细腻，线条柔和。",
+      "prompt_fragment": "modern anime illustration style, vibrant colors, detailed line art, soft shading, cheerful and inviting mood",
+      "visible_evidence": "The woman has large expressive eyes, detailed golden hair, and a smooth, stylized facial feature set characteristic of modern anime or manhwa illustrations.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "color_palette",
+      "name_zh": "色彩搭配",
+      "observation_zh": "暖黄色、淡紫色、绿色的自然色调，搭配红白格野餐垫和深紫色带金边的艺术字体。",
+      "prompt_fragment": "warm gold, lavender purple, lush green, reddish-pink plaid, and rich purple and gold typography",
+      "visible_evidence": "The woman wears a lavender top, has golden hair, and sits on a red-and-white checkered blanket. The background has green trees, and the logo text 'Picnix' is golden yellow with a purple outline.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "background_style",
+      "name_zh": "背景样式",
+      "observation_zh": "阳光斑驳的公园绿地，绿树成荫，阳光穿过树叶形成柔和的光斑和星芒，背景微弱可见远处的城市轮廓。",
+      "prompt_fragment": "sun-dappled park background, lush green trees, sparkling sunlight bokeh, soft blue sky",
+      "visible_evidence": "Sunlight filters through the green canopy above, creating starbursts of light and soft bokeh on a bright, clear day in a grassy park setting.",
+      "confidence": 0.9,
+      "action": "review"
+    },
+    {
+      "id": "decorative_elements",
+      "name_zh": "装饰元素",
+      "observation_zh": "野餐篮、法棍面包、薰衣草和雏菊、草莓水果碗、柠檬水壶、复古相机和一本写着野餐计划的笔记本。",
+      "prompt_fragment": "wicker picnic basket, French baguettes, lavender and daisy flowers, a bowl of fresh strawberries, a lemonade pitcher, a vintage camera, and a spiral notebook titled 'Picnic Plan'",
+      "visible_evidence": "Behind the woman is a large picnic basket containing bread and flowers. Next to her is a bowl of strawberries, a pitcher of lemonade, a retro camera, and she is holding a notebook with checklist items like 'food', 'drinks', etc.",
+      "confidence": 0.98,
+      "action": "review"
+    },
+    {
+      "id": "figure_style",
+      "name_zh": "人物形象",
+      "observation_zh": "一位美丽的年轻金发女性，拥有波浪长发，身穿紫色针织开衫，带着金色耳环和项链，面带微笑地记着笔记。",
+      "prompt_fragment": "beautiful young blonde woman with wavy long hair, wearing a lavender cardigan, gold hoop earrings and necklace, smiling warmly while writing with a pen",
+      "visible_evidence": "The central character is a young blonde woman with a warm expression, dressed in a lavender-colored knitted top, holding a black pen and writing in her notebook.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "beauty_mood",
+      "name_zh": "美学氛围",
+      "observation_zh": "温馨、惬意、阳光明媚的午后休闲野餐氛围，充满活力与精致感。",
+      "prompt_fragment": "warm, cozy, and sunny afternoon picnic vibe, bright, cheerful, lifestyle-focused aesthetic",
+      "visible_evidence": "The combinations of sparkling light effects, fresh fruits, colorful flowers, and the woman's relaxed smiling posture convey a pleasant and cozy outdoor leisure vibe.",
+      "confidence": 0.9,
+      "action": "review"
+    }
+  ],
+  "created_at": "2026-09-16T06:13:04.452185+00:00"
+}

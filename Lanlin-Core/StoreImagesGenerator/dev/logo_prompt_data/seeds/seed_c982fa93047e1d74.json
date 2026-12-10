@@ -1,0 +1,20 @@
+{
+  "id": "seed_c982fa93047e1d74",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character with long, flowing blonde hair and a serene expression. She is depicted in a graceful pose, with one hand gently supporting her chin, exuding elegance and sophistication. The character should have delicate facial features, defined eyelashes, and soft pink lips. The background is a dreamy, dynamic gradient of vibrant purple and soft pink, with subtle swirling patterns and scattered white dots, creating a cosmic or ethereal atmosphere. The overall design should be a flat illustration with clean lines and a polished finish. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 52
+  },
+  "created_at": "2026-09-10T11:43:47.534422+00:00",
+  "updated_at": "2026-09-10T11:43:47.534422+00:00"
+}

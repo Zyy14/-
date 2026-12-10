@@ -1,0 +1,293 @@
+"""背景 prompt 池：把背景描述与产品主题解耦，做成可下拉、可扩充、可管理的片段库。
+
+与 core/text_style.py / core/model_spec.py 同构（frozen dataclass + 预设 +
+get_/list_ 查找），但多一层「内置 + 用户合并」：
+
+- 内置条目写在代码（_BUILTIN），与主题无关的通用背景描述，第一条即全局默认。
+- 用户条目由「上传背景图反推」或「管理页手动/批量录入」产生，原子追加进
+  OUTPUT_DIR/bg_prompts.json，支持增删改。
+
+约定：
+- 本模块只依赖标准库 + config（用其 OUTPUT_DIR 定位 JSON），不 import PIL /
+  image_utils，保持纯数据抽象。
+- fragment 是塞进背景 prompt「可变描述」槽位的英文片段——只描述底板色彩 / 光效 /
+  氛围，不含手机 / UI / 文字 / 人物（那些由结构铁律与 PIL 合成负责）。
+- 内置条目只读：update/delete 仅作用于用户条目，命中内置 id 抛 ValueError。
+"""
+
+from __future__ import annotations
+
+import json
+import logging
+from dataclasses import dataclass
+from datetime import datetime
+from pathlib import Path
+
+import config
+
+logger = logging.getLogger(__name__)
+
+# fragment 入池上限，防超长 prompt。
+_MAX_FRAGMENT_LEN = 800
+_MAX_LABEL_LEN = 40
+
+
+@dataclass(frozen=True)
+class BgPrompt:
+    id: str                   # 稳定标识；下拉 value、meta 快照都存它
+    label: str                # 中文下拉显示名
+    fragment: str             # 塞进背景 prompt「可变描述」槽位的英文片段
+    source: str = "builtin"   # "builtin" | "user"，仅用于前端分组/标识
+
+
+# ---- 内置条目：与主题无关的通用背景描述。第一条即全局默认 ----
+# 均不含手机/UI/文字描述，只描述底板色彩与光效氛围。
+_BUILTIN: list[BgPrompt] = [
+    BgPrompt(
+        id="clean_gradient",
+        label="纯净渐变（默认）",
+        fragment=(
+            "A smooth, continuous, ultra-clean vibrant gradient field with no 3D "
+            "decorations. Soft studio-quality ambient light, the center area kept "
+            "beautifully simple and uncluttered. High-saturation modern social-media "
+            "color energy with no muddy or low-contrast tones."
+        ),
+    ),
+    BgPrompt(
+        id="warm_pink",
+        label="暖粉星芒",
+        fragment=(
+            "A warm pink to champagne-gold soft-glow gradient with delicate scattered "
+            "starlight glints. Premium, dreamy, high-fashion ambient lighting; gentle "
+            "luminous highlights, clean center, no heavy decorations."
+        ),
+    ),
+    BgPrompt(
+        id="cool_minimal",
+        label="冷调极简",
+        fragment=(
+            "A cool, minimal, low-saturation blue-gray gradient with soft studio "
+            "lighting. Calm, refined, premium and uncluttered; subtle smooth tonal "
+            "transitions, no busy decorations, clean negative space in the center."
+        ),
+    ),
+    BgPrompt(
+        id="lux_gray",
+        label="高级灰",
+        fragment=(
+            "A premium luxury-gray studio backdrop with a soft warm light halo. "
+            "Elegant, high-end editorial feel; smooth seamless gradient, gentle "
+            "ambient glow, refined and minimal with a clean simple center."
+        ),
+    ),
+]
+
+_BUILTIN_BY_ID = {b.id: b for b in _BUILTIN}
+
+
+def _json_path() -> Path:
+    """用户条目持久化路径（与 layers_store 同盘，outputs/ 已被 .gitignore 覆盖）。"""
+    return config.OUTPUT_DIR / "bg_prompts.json"
+
+
+def _read_user_raw() -> list[dict]:
+    """读用户池原始 list（仅做 dict 过滤）；文件缺失/损坏/非 list 一律视作空，不抛。"""
+    p = _json_path()
+    if not p.exists():
+        return []
+    try:
+        raw = json.loads(p.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return []
+    if not isinstance(raw, list):
+        return []
+    return [it for it in raw if isinstance(it, dict)]
+
+
+def _write_user_raw(items: list[dict]) -> None:
+    """原子写用户池（.tmp → replace，仿 layers_store.save_meta）。"""
+    p = _json_path()
+    p.parent.mkdir(parents=True, exist_ok=True)
+    tmp = p.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp.replace(p)
+
+
+def _load_user() -> list[BgPrompt]:
+    """读用户池并校验为 BgPrompt 列表（缺字段的条目跳过）。"""
+    items: list[BgPrompt] = []
+    for it in _read_user_raw():
+        iid = str(it.get("id") or "").strip()
+        label = str(it.get("label") or "").strip()
+        fragment = str(it.get("fragment") or "").strip()
+        if not iid or not label or not fragment:
+            continue
+        items.append(BgPrompt(id=iid, label=label, fragment=fragment, source="user"))
+    return items
+
+
+def _gen_id(index: int = 0) -> str:
+    """用户条目 id：时间戳（含微秒）天然唯一且不撞内置；批量时附 index 防同毫秒碰撞。"""
+    base = f"user_{datetime.now().strftime('%Y%m%d_%H%M%S%f')}"
+    return f"{base}_{index}" if index else base
+
+
+def _clean(label: str, fragment: str) -> tuple[str, str]:
+    """去空白 + 截断；任一为空抛 ValueError。"""
+    label = (label or "").strip()[:_MAX_LABEL_LEN]
+    fragment = (fragment or "").strip()[:_MAX_FRAGMENT_LEN]
+    if not label or not fragment:
+        raise ValueError("label 与 fragment 去空白后均不可为空")
+    return label, fragment
+
+
+# ---- 读取 / 查找 ----
+
+def list_bg_prompts() -> list[dict]:
+    """内置 + 用户，顺序：内置在前、用户在后（按入池时间）。
+
+    返回 [{"id","label","source"}, ...]（不含 fragment，下拉无需）。
+    """
+    out = [{"id": b.id, "label": b.label, "source": b.source} for b in _BUILTIN]
+    for u in _load_user():
+        out.append({"id": u.id, "label": u.label, "source": u.source})
+    return out
+
+
+def list_bg_prompts_full() -> list[dict]:
+    """同 list_bg_prompts 但带 fragment，供管理页编辑用。"""
+    out = [
+        {"id": b.id, "label": b.label, "fragment": b.fragment, "source": b.source}
+        for b in _BUILTIN
+    ]
+    for u in _load_user():
+        out.append(
+            {"id": u.id, "label": u.label, "fragment": u.fragment, "source": u.source}
+        )
+    return out
+
+
+def get_bg_prompt(bg_prompt_id: str | None) -> dict | None:
+    """按 id 取完整条目 {"id","label","fragment","source"}；未知返回 None。"""
+    sid = (bg_prompt_id or "").strip()
+    if not sid:
+        return None
+    b = _BUILTIN_BY_ID.get(sid)
+    if b:
+        return {"id": b.id, "label": b.label, "fragment": b.fragment, "source": b.source}
+    for u in _load_user():
+        if u.id == sid:
+            return {"id": u.id, "label": u.label, "fragment": u.fragment, "source": u.source}
+    return None
+
+
+def get_bg_fragment(bg_prompt_id: str | None) -> str:
+    """按 id 取 fragment（先查内置再查用户）；None/空/未知 → _BUILTIN[0].fragment。"""
+    sid = (bg_prompt_id or "").strip()
+    if sid:
+        b = _BUILTIN_BY_ID.get(sid)
+        if b:
+            return b.fragment
+        for u in _load_user():
+            if u.id == sid:
+                return u.fragment
+    return _BUILTIN[0].fragment
+
+
+def get_default_id() -> str:
+    """_BUILTIN[0].id，供前端/快照需要显式默认时取用。"""
+    return _BUILTIN[0].id
+
+
+# ---- 写入 / 修改 / 删除（仅作用于用户条目）----
+
+def add_user_bg_prompt(label: str, fragment: str) -> dict:
+    """原子追加一条用户条目。自动生成 id；返回 {"id","label","source":"user"}。
+
+    label / fragment 去空白后非空才入池，fragment 截断到合理上限。
+    """
+    label, fragment = _clean(label, fragment)
+    new_id = _gen_id()
+    existing = _read_user_raw()
+    existing.append({"id": new_id, "label": label, "fragment": fragment})
+    _write_user_raw(existing)
+    logger.info(f"背景 prompt 入池: id={new_id} label={label}")
+    return {"id": new_id, "label": label, "source": "user"}
+
+
+def add_user_bg_prompts_bulk(items: list[dict]) -> list[dict]:
+    """批量追加用户条目（一次原子写）。
+
+    items: [{"label","fragment"}, ...]。逐条校验，跳过 label/fragment 任一为空者。
+    返回成功入池的条目 [{"id","label","source":"user"}, ...]。
+    """
+    existing = _read_user_raw()
+    created: list[dict] = []
+    for i, it in enumerate(items or []):
+        try:
+            label, fragment = _clean(
+                str((it or {}).get("label") or ""),
+                str((it or {}).get("fragment") or ""),
+            )
+        except ValueError:
+            continue
+        new_id = _gen_id(i + 1)
+        existing.append({"id": new_id, "label": label, "fragment": fragment})
+        created.append({"id": new_id, "label": label, "source": "user"})
+    if created:
+        _write_user_raw(existing)
+        logger.info(f"批量入池背景 prompt: {len(created)} 条")
+    return created
+
+
+def update_user_bg_prompt(bg_prompt_id: str, label: str, fragment: str) -> dict:
+    """改一条用户条目（id 不变）。命中内置或不存在抛 ValueError。"""
+    sid = (bg_prompt_id or "").strip()
+    if sid in _BUILTIN_BY_ID:
+        raise ValueError("内置背景描述不可修改")
+    label, fragment = _clean(label, fragment)
+    existing = _read_user_raw()
+    hit = False
+    for it in existing:
+        if str(it.get("id") or "").strip() == sid:
+            it["label"] = label
+            it["fragment"] = fragment
+            hit = True
+            break
+    if not hit:
+        raise ValueError("未找到该背景描述")
+    _write_user_raw(existing)
+    logger.info(f"背景 prompt 更新: id={sid} label={label}")
+    return {"id": sid, "label": label, "source": "user"}
+
+
+def delete_user_bg_prompt(bg_prompt_id: str) -> bool:
+    """删一条用户条目。命中内置抛 ValueError；不存在返回 False（幂等）。"""
+    sid = (bg_prompt_id or "").strip()
+    if sid in _BUILTIN_BY_ID:
+        raise ValueError("内置背景描述不可删除")
+    existing = _read_user_raw()
+    kept = [it for it in existing if str(it.get("id") or "").strip() != sid]
+    if len(kept) == len(existing):
+        return False
+    _write_user_raw(kept)
+    logger.info(f"背景 prompt 删除: id={sid}")
+    return True
+
+
+def parse_bulk_text(text: str) -> list[dict]:
+    """解析批量导入文本 → [{"label","fragment"}, ...]。
+
+    每行一条，格式 `label | fragment`（首个竖线分隔）；空行 / 无分隔符行跳过。
+    label 与 fragment 两侧空白被去掉。供管理页「批量导入」粘贴用。
+    """
+    out: list[dict] = []
+    for line in (text or "").splitlines():
+        line = line.strip()
+        if not line or "|" not in line:
+            continue
+        label, _, fragment = line.partition("|")
+        label, fragment = label.strip(), fragment.strip()
+        if label and fragment:
+            out.append({"label": label, "fragment": fragment})
+    return out

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>标题风格库</title>
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}" />
+  <style>
+    :root {
+      --bg: #0f1117; --panel: #1a1d27; --panel2: #232735; --line: #2e3344;
+      --text: #e6e8ef; --muted: #9aa0b4; --accent: #6c8cff; --accent2: #4b6bff;
+      --danger: #ff5d6c; --ok: #35c98a; --radius: 10px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Microsoft YaHei", sans-serif; font-size: 14px; line-height: 1.5;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 24px; border-bottom: 1px solid var(--line); background: var(--panel);
+    }
+    .topbar h1 { font-size: 18px; margin: 0; }
+    .topbar .sub { color: var(--muted); font-size: 12px; margin: 2px 0 0; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 24px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 18px; margin-bottom: 18px;
+    }
+    .card h2 { font-size: 15px; margin: 0 0 10px; }
+    .hint { color: var(--muted); font-size: 12px; margin: 4px 0 12px; }
+    label.field { display: block; margin-bottom: 10px; font-size: 13px; color: var(--muted); }
+    input[type="text"], input[type="number"], textarea {
+      width: 100%; margin-top: 4px; padding: 8px 10px; background: var(--panel2);
+      border: 1px solid var(--line); border-radius: 8px; color: var(--text);
+      font-size: 13px; font-family: inherit;
+    }
+    textarea { resize: vertical; min-height: 72px; }
+    .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+    .row > .grow { flex: 1; min-width: 180px; }
+    button {
+      padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px;
+      background: var(--panel2); color: var(--text); cursor: pointer; font-size: 13px;
+    }
+    button:hover { border-color: var(--accent); }
+    button.primary { background: var(--accent2); border-color: var(--accent2); color: #fff; }
+    button.danger { color: var(--danger); }
+    button.small { padding: 4px 9px; font-size: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+    .tile {
+      background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+    }
+    .tile img { display: block; width: 100%; height: 120px; object-fit: contain; background: #111; }
+    .tile .body { padding: 10px 12px; }
+    .tile h3 { margin: 0 0 4px; font-size: 14px; }
+    .tile .id { color: var(--muted); font-size: 11px; }
+    .tile .frag { color: var(--muted); font-size: 12px; max-height: 4.5em; overflow: auto; margin: 8px 0; }
+    .tag { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 11px; background: #25402f; color: #7fe0b0; }
+    .actions { display: flex; gap: 6px; flex-wrap: wrap; }
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
+      background: var(--panel2); border: 1px solid var(--line); color: var(--text);
+      padding: 10px 18px; border-radius: 8px; opacity: 0; transition: opacity .2s;
+      pointer-events: none; z-index: 50;
+    }
+    .toast.show { opacity: 1; }
+    .toast.err { border-color: var(--danger); color: var(--danger); }
+    .toast.ok { border-color: var(--ok); }
+    .overlay {
+      position: fixed; inset: 0; background: rgba(0,0,0,.6); display: none;
+      align-items: center; justify-content: center; z-index: 40;
+    }
+    .overlay.show { display: flex; }
+    .modal {
+      background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 22px; width: min(560px, 92vw); max-height: 88vh; overflow: auto;
+    }
+    .modal h3 { margin: 0 0 14px; font-size: 16px; }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>✏️ 标题风格库</h1>
+      <p class="sub">以参考图为主维护 AI 艺术字风格。生成器下拉会读同一份库。</p>
+    </div>
+    <a href="/">← 返回生成器</a>
+  </header>
+  <div class="wrap">
+    <section class="card">
+      <h2>新增风格</h2>
+      <p class="hint">必须上传一张艺术字参考图。可点「从参考图反推描述」自动填名称和英文风格片段，失败仍可手填后保存。</p>
+      <label class="field">参考图
+        <input type="file" id="add-image" accept=".png,.jpg,.jpeg,.webp" />
+      </label>
+      <div class="row">
+        <label class="field grow">中文名
+          <input type="text" id="add-label" placeholder="如：粉泡字" />
+        </label>
+        <label class="field grow">风格 id（可选，英文）
+          <input type="text" id="add-id" placeholder="留空自动生成" />
+        </label>
+      </div>
+      <label class="field">风格描述（英文，喂给图像模型）
+        <textarea id="add-frag" placeholder="follow the reference image style exactly: ..."></textarea>
+      </label>
+      <div class="row">
+        <label class="field">主标题词数
+          <input type="number" id="add-words" min="1" max="8" value="1" />
+        </label>
+        <label class="field">画面占比 fill_frac
+          <input type="number" id="add-fill" min="0.1" max="1" step="0.01" value="0.82" />
+        </label>
+      </div>
+      <div class="row">
+        <button type="button" id="infer-btn">🖼 从参考图反推描述</button>
+        <button type="button" class="primary" id="add-btn">保存入库</button>
+      </div>
+    </section>
+    <section class="card">
+      <h2>已有风格 <span class="hint" id="count"></span></h2>
+      <div class="grid" id="grid"></div>
+    </section>
+  </div>
+  <div class="overlay" id="edit-overlay">
+    <div class="modal">
+      <h3>编辑风格</h3>
+      <input type="hidden" id="edit-id" />
+      <label class="field">中文名 <input type="text" id="edit-label" /></label>
+      <label class="field">风格描述 <textarea id="edit-frag"></textarea></label>
+      <div class="row">
+        <label class="field grow">主标题词数 <input type="number" id="edit-words" min="0" max="8" /></label>
+        <label class="field grow">fill_frac <input type="number" id="edit-fill" min="0.1" max="1" step="0.01" /></label>
+      </div>
+      <div class="modal-actions">
+        <button type="button" id="edit-cancel">取消</button>
+        <button type="button" class="primary" id="edit-save">保存</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script>
+    const toastEl = document.getElementById('toast');
+    function toast(msg, ok) {
+      toastEl.textContent = msg;
+      toastEl.className = 'toast show ' + (ok ? 'ok' : 'err');
+      setTimeout(() => { toastEl.className = 'toast'; }, 2400);
+    }
+    function refUrl(name) {
+      return '/api/title_styles/ref/' + encodeURIComponent(name);
+    }
+    async function reload() {
+      const r = await fetch('/api/title_styles/full');
+      const data = await r.json();
+      const styles = data.styles || [];
+      document.getElementById('count').textContent = '(' + styles.length + ')';
+      const grid = document.getElementById('grid');
+      if (!styles.length) {
+        grid.innerHTML = '<p class="hint">库是空的。</p>';
+        return;
+      }
+      grid.innerHTML = styles.map((s) => `
+        <div class="tile">
+          <img src="${s.ref_image ? refUrl(s.ref_image) : ''}" alt="${s.label_cn}" />
+          <div class="body">
+            <h3>${s.label_cn} ${s.is_default ? '<span class="tag">默认</span>' : ''}</h3>
+            <div class="id">${s.id} · words=${s.main_words ?? '-'} · fill=${s.fill_frac ?? '-'}</div>
+            <div class="frag">${s.prompt_fragment || ''}</div>
+            <div class="actions">
+              ${s.is_default ? '' : `<button class="small" data-default="${s.id}">设为默认</button>`}
+              <button class="small" data-edit='${JSON.stringify(s).replace(/'/g, '&#39;')}'>编辑</button>
+              <button class="small danger" data-del="${s.id}">删除</button>
+            </div>
+          </div>
+        </div>`).join('');
+    }
+    document.getElementById('infer-btn').addEventListener('click', async () => {
+      const f = document.getElementById('add-image').files[0];
+      if (!f) { toast('请先选择参考图', false); return; }
+      const fd = new FormData();
+      fd.append('image', f);
+      const r = await fetch('/api/title_styles/infer', { method: 'POST', body: fd });
+      const body = await r.json();
+      if (!r.ok) { toast(body.error || '反推失败', false); return; }
+      document.getElementById('add-label').value = body.label_cn || '';
+      document.getElementById('add-frag').value = body.prompt_fragment || '';
+      toast('已填入反推结果，确认后保存', true);
+    });
+    document.getElementById('add-btn').addEventListener('click', async () => {
+      const f = document.getElementById('add-image').files[0];
+      if (!f) { toast('必须上传参考图', false); return; }
+      const fd = new FormData();
+      fd.append('image', f);
+      fd.append('label_cn', document.getElementById('add-label').value);
+      fd.append('prompt_fragment', document.getElementById('add-frag').value);
+      fd.append('style_id', document.getElementById('add-id').value);
+      fd.append('main_words', document.getElementById('add-words').value);
+      fd.append('fill_frac', document.getElementById('add-fill').value);
+      const r = await fetch('/api/title_styles/add', { method: 'POST', body: fd });
+      const body = await r.json();
+      if (!r.ok) { toast(body.error || '保存失败', false); return; }
+      document.getElementById('add-image').value = '';
+      document.getElementById('add-label').value = '';
+      document.getElementById('add-frag').value = '';
+      document.getElementById('add-id').value = '';
+      toast('已入库', true);
+      await reload();
+    });
+    document.getElementById('grid').addEventListener('click', async (ev) => {
+      const del = ev.target.closest('[data-del]');
+      if (del) {
+        if (!confirm('删除风格 ' + del.getAttribute('data-del') + '？')) return;
+        const r = await fetch('/api/title_styles/delete', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ id: del.getAttribute('data-del') }),
+        });
+        const body = await r.json();
+        if (!r.ok) { toast(body.error || '删除失败', false); return; }
+        toast('已删除', true);
+        await reload();
+        return;
+      }
+      const def = ev.target.closest('[data-default]');
+      if (def) {
+        const r = await fetch('/api/title_styles/set_default', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ id: def.getAttribute('data-default') }),
+        });
+        const body = await r.json();
+        if (!r.ok) { toast(body.error || '设置失败', false); return; }
+        toast('已设为默认', true);
+        await reload();
+        return;
+      }
+      const ed = ev.target.closest('[data-edit]');
+      if (ed) {
+        const s = JSON.parse(ed.getAttribute('data-edit'));
+        document.getElementById('edit-id').value = s.id;
+        document.getElementById('edit-label').value = s.label_cn || '';
+        document.getElementById('edit-frag').value = s.prompt_fragment || '';
+        document.getElementById('edit-words').value = s.main_words ?? 1;
+        document.getElementById('edit-fill').value = s.fill_frac ?? 0.82;
+        document.getElementById('edit-overlay').classList.add('show');
+      }
+    });
+    document.getElementById('edit-cancel').addEventListener('click', () => {
+      document.getElementById('edit-overlay').classList.remove('show');
+    });
+    document.getElementById('edit-save').addEventListener('click', async () => {
+      const r = await fetch('/api/title_styles/update', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          id: document.getElementById('edit-id').value,
+          label_cn: document.getElementById('edit-label').value,
+          prompt_fragment: document.getElementById('edit-frag').value,
+          main_words: Number(document.getElementById('edit-words').value),
+          fill_frac: Number(document.getElementById('edit-fill').value),
+        }),
+      });
+      const body = await r.json();
+      if (!r.ok) { toast(body.error || '保存失败', false); return; }
+      document.getElementById('edit-overlay').classList.remove('show');
+      toast('已更新', true);
+      await reload();
+    });
+    reload().catch((e) => toast(String(e), false));
+  </script>
+</body>
+</html>

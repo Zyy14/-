@@ -1,0 +1,454 @@
+{
+  "id": "wide-canvas",
+  "label": "宽画布四联全景",
+  "toolflow_enabled": true,
+  "preview_images": [
+    {"path": "references/wide-canvas/preview/01.jpg", "label": "效果图 1"},
+    {"path": "references/wide-canvas/preview/02.jpg", "label": "效果图 2"},
+    {"path": "references/wide-canvas/preview/03.jpg", "label": "效果图 3"},
+    {"path": "references/wide-canvas/preview/04.jpg", "label": "效果图 4"}
+  ],
+  "_doc": [
+    "宽画布分格出图（tiles）的端到端样例：整套只构一幅 4×1290=5160 宽的图，最后 slice_tiles 切成 4 张上架图。",
+    "编排刻意与其它模板不同——不是「一张图一条链」，而是「一幅宽图上依次叠元素」：",
+    "  bg(整幅) → tile0 的 AI 层叠手机簇 → tile1 的主题贴纸层 → tile2/3 两台手机(按 tile 摆) → 4 句标题(按 tile 摆) → wide_final → tiles(切片)。",
+    "标题一律排在全部手机与贴纸之后，故文字永不被机身/贴纸盖住。",
+    "四张截图加载后先各自挑选不同的女性模特执行 replace_screen_photo；主题分析、背景参考、截图堆叠与手机合成都只消费换人后的 screen1~screen4。",
+    "",
+    "== tile0 为何走 gen_layer + overlay_layer，而不是 place_phone ==",
+    "第一格要的是「4 个屏幕层叠错开」的一簇（最左带机身、其余 3 张无边框屏幕卡片），",
+    "这种版式 place_phone 摆不出来（它只摆单台）。故：references/wide-canvas/phones.png 当版式示意图，",
+    "连同 4 张截图一起喂 gen_layer —— AI 只负责把示意图里每屏的界面换成真截图、版式一字不改，",
+    "出绿幕 → 抠绿 → 缩到 out_size=[2051,2516]，产出一张透明层；再 overlay_layer(anchor=bottom-left) 原尺寸贴上。",
+    "gen_layer 不选 overlay_foreground 是因为后者内部 _fit_cover 会把前景摊满整幅 5160 宽；",
+    "也不选 gen_cards 是因为它按连通域裁紧后归一，示意图给定的错开间距会丢。",
+    "层宽 2051 > 格宽 1290 是**有意**的：贴在左下角后占 x[0,2051] y[280,2796]，",
+    "跨过 x=1290 接缝压进第 2 格 761px —— 这是本模板「元素跨图」的实证之一（另两处：tile1 的贴纸层、tile2 的手机）。",
+    "因此 tile1 不单独摆手机（原 p1/shot2 那步已去掉），第 2 格由「层压过来的右半簇 + 主题贴纸层」承担，",
+    "g1 保留只为算第 2 句标题的位置。",
+    "",
+    "== tile1 的主题贴纸层（sticker）==",
+    "第二格不摆手机，改放一层「多个与 App 主题相关的可爱贴纸、错落散布」。走 gen_layer + foreground（纯 prompt，",
+    "不给参考图）：AI 在绿幕上一次画好 6~8 个错落的主题小贴纸（题材由 prompt 让模型按 App 主题自选，如宠物→小狗小猫），",
+    "抠绿 → 缩到 out_size=[1548,2237]（宽=1.2 格、高=0.8 全高、底部对齐）→ overlay_layer(anchor=bottom-left, offset=[1290,0]) 贴到 tile1 左缘。",
+    "层宽 1548 > 格宽 1290：占 x[1290,2838]，右缘越过 x=2580 压进第 3 格 258px（贴纸多为小图形+透明空隙，压一点无碍），",
+    "左缘与 tile0 手机层右缘 2051 重叠 761px —— 贴纸层后合成、盖在手机层上，属预期的轻装饰叠放。",
+    "选纯 prompt 而非示意图：贴纸本就该随机错落，不需要钉死每个的位置。",
+    "贴纸层顶部约 30% 高度由 prompt 约束留空、不画贴纸——那条上带要留给 tile1 的标题（title_center y=0.11），",
+    "免得贴纸与标题在上带打架；贴纸只落在层的下 70%。",
+    "",
+    "== 几何为何这样选（全部经离线像素实测，非估算）==",
+    "tile2/3 用**内联布局**（resolve_layout 的 params.layout，不注册命名预设、不进主工具下拉框）：",
+    "吸顶正放 + 右移 phone_h_shift=0.225 格、phone_height_frac=0.797、不溢出 → 外框局部左缘 frac=0.300、宽 1095≈0.849 格。",
+    "  · tile2 绝对外框 x[2967,4062]，跨 x=3870 压进第 4 格 192px；",
+    "  · tile3 复用同布局，绝对外框 x[4257,5352]，与 tile2 手机间距恰 195px=0.151 格（用户指定 0.15），",
+    "    右缘超出整幅 192px 由 slice_tiles 丢弃（右侧无第 5 格可接）——这是「元素跨图」的第三处实证。",
+    "吸顶 top=0.18 → 上方留 469px 空白带，手机占 y[469,2765]，四句标题(块高≤426)在上带内居中，与机身天然分离。",
+    "g1 仍解 phone_bottom_extend_tilt_left（该布局的手机本身不再摆出），只取它的 headline_center=(1935,374) 给第 2 句标题用。",
+    "",
+    "== 标题样式为何四格统一 block_caps ==",
+    "四句标题文案由各 gen_title 的 params.slogan_index (0~3) 从项目 slogans 按序取（未配则回落全局 slogan）；",
+    "样式则四格一律用 block_caps，视觉统一、彼此不打架。",
+    "  block_caps 半宽约 555px < 645（半格宽），四句都居中于各自格、落同一条上带，",
+    "  相邻标题半宽相加 1110 < 1290，故任意两栏标题都不会横向相撞，也不跨缝伸进隔壁图。",
+    "  （早期版本曾让 tile1 用 yellow_pill_magenta_shadow 做「宽到跨缝」的实证；现按需求统一成",
+    "  block_caps，放弃那处跨缝效果，换来四格一致的观感。）",
+    "",
+    "块高方面：block_caps 块高约 396px，装进上带无压力（tile0/2/3 用 centered_top_bleed 把手机",
+    "压到 y>=589，让出足够上带；换 phone_bottom 会让块底擦到机身约 1208px，实测过，故选 bleed）。",
+    "实测本组文案下：标题×手机 0px、标题×标题 0px、手机互压仅 tile1/tile2 那处有意的叠放。",
+    "换 slogan/文案会改变这些宽度，人眼在画廊复核即可。"
+  ],
+  "tiles": 4,
+  "steps": [
+    {
+      "id": "shot1",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 0
+      }
+    },
+    {
+      "id": "shot2",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 1
+      }
+    },
+    {
+      "id": "shot3",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 2
+      }
+    },
+    {
+      "id": "shot4",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 3
+      }
+    },
+    {
+      "id": "screen_model1",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "distinct_group": "wide-canvas-screen-models",
+        "index": 0
+      }
+    },
+    {
+      "id": "screen_model2",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "distinct_group": "wide-canvas-screen-models",
+        "index": 1
+      }
+    },
+    {
+      "id": "screen_model3",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "distinct_group": "wide-canvas-screen-models",
+        "index": 2
+      }
+    },
+    {
+      "id": "screen_model4",
+      "type": "pick_person",
+      "params": {
+        "gender": "female",
+        "distinct_group": "wide-canvas-screen-models",
+        "index": 3
+      }
+    },
+    {
+      "id": "screen1",
+      "type": "replace_screen_photo",
+      "inputs": ["shot1", "screen_model1"],
+      "params": {"min_area_frac": 0.05, "safe_top_frac": 0.08, "corner_radius_frac": 0.04}
+    },
+    {
+      "id": "screen2",
+      "type": "replace_screen_photo",
+      "inputs": ["shot2", "screen_model2"],
+      "params": {"min_area_frac": 0.05, "safe_top_frac": 0.08, "corner_radius_frac": 0.04}
+    },
+    {
+      "id": "screen3",
+      "type": "replace_screen_photo",
+      "inputs": ["shot3", "screen_model3"],
+      "params": {"min_area_frac": 0.05, "safe_top_frac": 0.08, "corner_radius_frac": 0.04}
+    },
+    {
+      "id": "screen4",
+      "type": "replace_screen_photo",
+      "inputs": ["shot4", "screen_model4"],
+      "params": {"min_area_frac": 0.05, "safe_top_frac": 0.08, "corner_radius_frac": 0.04}
+    },
+    {
+      "id": "ref_phones",
+      "type": "load_asset",
+      "params": {
+        "path": "references/wide-canvas/phones.png"
+      }
+    },
+    {
+      "id": "theme",
+      "type": "analyze_theme",
+      "inputs": [
+        "screen1",
+        "screen2",
+        "screen3",
+        "screen4"
+      ]
+    },
+    {
+      "id": "bg_prompt",
+      "type": "build_prompt",
+      "params": {
+        "template": "clash_bg"
+      }
+    },
+    {
+      "id": "bg",
+      "type": "ai_image",
+      "inputs": [
+        "bg_prompt",
+        "screen1",
+        "screen2",
+        "screen3",
+        "screen4"
+      ],
+      "params": {
+        "size": "1k"
+      }
+    },
+    {
+      "id": "sticker_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "foreground",
+        "content": "画一组**与这款 App 主题相关的可爱贴纸**，随机错落地散布在画面里，像一层漂浮的装饰。贴纸的题材要贴合 App 的主题母题（例如宠物类 App 就画小狗、小猫、爪印、骨头、毛线球等；健身类就画哑铃、奖杯、运动鞋、能量闪电；美食类就画甜甜圈、咖啡杯、水果等——请依据主题自行选取 6~8 个契合的可爱元素）。每个贴纸都是独立的小图形，风格统一：光泽感 3D 或扁平圆润卡通均可，饱和明快、带柔和高光，**完全不要任何投影、阴影或落地阴影**，贴纸边缘干净利落，像贴上去的平面贴纸。贴纸配色必须丰富多样：以 App 主题主色作为少量视觉锚点，再大胆搭配 3~5 种彼此协调且有明显色相差异的明快辅助色；不同贴纸要有不同主色，避免整组都落在单一主题色或同一色相里。可从珊瑚橙、柠檬黄、天蓝、薰衣草紫、玫红等高饱和色中，按主题气质选择合适组合，并保留少量主题色串联整体。它们**大小差异明显、角度完全随机（各个方向倾斜 0-60 度）、位置毫无规律**地分布——密集堆叠在一起、有的大幅重叠遮挡、有的只露出一角、有的完整可见，彻底打破网格感，像随手撒落的一堆贴纸自然堆在一起。贴纸可以大胆重叠、交错压叠，前后层次丰富。绝不排成整齐的行列或对称布局，要有真实的混乱感和拼贴质感。**所有贴纸必须完整落在画面内，不要被画布边缘截断，确保每个贴纸都完整可见**。不要画手机、卡片、App 界面、人物、手，也不要写任何文字或字母。"
+      }
+    },
+    {
+      "id": "sticker",
+      "type": "gen_layer",
+      "inputs": [
+        "sticker_prompt"
+      ],
+      "params": {
+        "out_size": [
+          1548,
+          2237
+        ],
+        "keep_debug_layers": true
+      }
+    },
+    {
+      "id": "bg1",
+      "type": "overlay_layer",
+      "inputs": [
+        "bg",
+        "sticker"
+      ],
+      "params": {
+        "anchor": "bottom-left",
+        "offset": [
+          1400,
+          0
+        ]
+      }
+    },
+    {
+      "id": "stack_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "foreground",
+        "content": "我给你 5 个文件：第 1 个是**版式示意图**，其余 4 个是要展示的 App 截图。示意图里有 4 个手机屏幕层叠错开排列——最左后方那台带完整的深色手机机身外壳（可见机身边框、侧边按键、屏幕圆角），其余 3 张是**没有机身外壳的纯屏幕圆角卡片**，自左后向右前依次错开叠放、每张都比前一张更靠右且更靠上，最右前方那张最完整、压在最上层，每张卡片带柔和投影形成层次。请把这套版式当作最终版式，严格保持每个屏幕的位置、大小、倾斜角度、彼此的错开间距与偏移量、前后层叠顺序、以及整簇在画面中的位置与四周留白**完全不变**，不要重新编排、缩放或旋转整簇。\n你的唯一任务：把示意图里每个屏幕上原有的占位界面，替换成对应编号的 App 截图。**逐屏一一对应，严格照下面的清单，不要错位、不要漏屏、不要多画屏幕**：\n· 最右前方（最上层、最完整）那个屏幕 ← 第 1 张截图；\n· 其右前方数第二靠前的屏幕 ← 第 2 张截图；\n· 再往左后一层的屏幕 ← 第 3 张截图；\n· 最左后方那台带机身外壳的屏幕 ← 第 4 张截图。\n每个屏幕里显示的内容，必须是对应那张 App 截图的**逐像素照抄**：把截图当作一张照片整体贴进屏幕区，只做贴合屏幕所需的整体缩放/裁切/透视，**绝不重绘、绝不重排版、绝不重新录入或改写其中任何文字、图标、按钮、配色与布局，也不要美化、简化或补全**。屏幕里出现什么，就 100% 是那张截图里的像素。**不要照抄示意图屏幕上原有的占位界面内容**（那只是示意，不是要展示的界面）。\n最左那台必须保留它自带的深色手机机身外壳；另外 3 张必须保持无机身外壳的纯屏幕圆角卡片形态，不要给它们补机身边框，也不要去掉最左那台的机身。画面中有且只有这 4 个屏幕，不要多画或少画，不要画手、不要画任何背景装饰。"
+      }
+    },
+    {
+      "id": "stack",
+      "type": "gen_layer",
+      "inputs": [
+        "stack_prompt",
+        "ref_phones",
+        "screen1",
+        "screen2",
+        "screen3",
+        "screen4"
+      ],
+      "params": {
+        "out_size": [
+          2051,
+          2516
+        ],
+        "backend": "gemini",
+        "model": "gemini-3.1-flash-image",
+        "temperature": 0.2,
+        "keep_debug_layers": true
+      }
+    },
+    {
+      "id": "bg2",
+      "type": "overlay_layer",
+      "inputs": [
+        "bg1",
+        "stack"
+      ],
+      "params": {
+        "anchor": "bottom-left"
+      }
+    },
+    {
+      "id": "g0",
+      "type": "resolve_layout",
+      "inputs": [
+        "screen1"
+      ],
+      "params": {
+        "layout_id": "centered_top_bleed",
+        "tile": 0
+      }
+    },
+    {
+      "id": "g1",
+      "type": "resolve_layout",
+      "inputs": [
+        "screen2"
+      ],
+      "params": {
+        "tile": 1,
+        "layout": {
+          "phone_anchor": "top",
+          "phone_top_frac": 0.24,
+          "phone_overflow": false,
+          "phone_height_frac": 0.8,
+          "tilt_angles": [
+            -8,
+            8
+          ],
+          "title_center": [
+            0.5,
+            0.11
+          ]
+        }
+      }
+    },
+    {
+      "id": "g2",
+      "type": "resolve_layout",
+      "inputs": [
+        "screen3"
+      ],
+      "params": {
+        "tile": 2,
+        "layout": {
+          "phone_anchor": "top",
+          "phone_top_frac": 0.24,
+          "phone_overflow": false,
+          "phone_height_frac": 0.797,
+          "phone_h_shift": 0.225,
+          "title_center": [
+            0.5,
+            0.11
+          ]
+        }
+      }
+    },
+    {
+      "id": "g3",
+      "type": "resolve_layout",
+      "inputs": [
+        "screen4"
+      ],
+      "params": {
+        "tile": 3,
+        "layout": {
+          "phone_anchor": "top",
+          "phone_top_frac": 0.24,
+          "phone_overflow": false,
+          "phone_height_frac": 0.797,
+          "phone_h_shift": 0.225,
+          "title_center": [
+            0.5,
+            0.11
+          ]
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "type": "place_phone",
+      "inputs": [
+        "bg2",
+        "screen3",
+        "g2"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "p3",
+      "type": "place_phone",
+      "inputs": [
+        "p2",
+        "screen4",
+        "g3"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "t0",
+      "type": "gen_title",
+      "inputs": [
+        "p3",
+        "g0",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "block_caps",
+        "slogan_index": 0
+      }
+    },
+    {
+      "id": "t1",
+      "type": "gen_title",
+      "inputs": [
+        "t0",
+        "g1",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "block_caps",
+        "slogan_index": 1
+      }
+    },
+    {
+      "id": "t2",
+      "type": "gen_title",
+      "inputs": [
+        "t1",
+        "g2",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "block_caps",
+        "slogan_index": 2
+      }
+    },
+    {
+      "id": "wide_final",
+      "type": "gen_title",
+      "inputs": [
+        "t2",
+        "g3",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "block_caps",
+        "slogan_index": 3
+      }
+    },
+    {
+      "id": "tiles",
+      "type": "slice_tiles",
+      "inputs": [
+        "wide_final"
+      ]
+    }
+  ],
+  "outputs": [
+    "tiles"
+  ],
+  "debug_outputs": [
+    "bg",
+    "stack",
+    "bg1",
+    "sticker",
+    "bg2",
+    "wide_final"
+  ]
+}

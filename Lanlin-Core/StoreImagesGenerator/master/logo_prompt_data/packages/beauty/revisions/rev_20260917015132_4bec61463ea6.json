@@ -1,0 +1,1044 @@
+{
+  "revision_id": "rev_20260917015132_4bec61463ea6",
+  "theme": "beauty",
+  "package": {
+    "theme": "beauty",
+    "base_prompt": "Create a polished app logo.",
+    "dimensions": [
+      {
+        "id": "style_direction",
+        "name_zh": "风格方向",
+        "options": [
+          {
+            "id": "style_direction-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A high-quality 3D app icon illustration in C4D style, featuring a glossy clay material finish. Vibrant and saturated colors with soft studio lighting, rim lights, and floating 3D elements surrounding the character. Clean, smooth surfaces with a playful yet premium commercial aesthetic",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-c5803489",
+            "name_zh": "备选 1",
+            "prompt_fragment": "A modern flat vector illustration style with bold outlines and solid color blocks. High-saturation pop art color palette, clean geometric shapes, and simplified facial features. A graphic design aesthetic suitable for mobile app branding, focusing on clarity and visual impact without realistic textures",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-4ac62b99",
+            "name_zh": "备选 2",
+            "prompt_fragment": "A glossy pop-art aesthetic featuring dynamic composition and vivid colors. Bright neon gradients, shiny metallic accents, and a plastic-like texture. The style emphasizes a fun, youthful energy with exaggerated lighting and a clean, digital art finish suitable for beauty apps",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-dce5e278",
+            "name_zh": "备选 3",
+            "prompt_fragment": "A sophisticated minimalist logo design featuring ultra-fine line art and negative space. Monochromatic or dual-tone color scheme with elegant curves. A clean, high-end editorial look that focuses on the silhouette and essential features, avoiding complex shading for a timeless brand identity",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "color_palette",
+        "name_zh": "色彩方案",
+        "options": [
+          {
+            "id": "color_palette-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A luxurious color palette of rich burgundy and sparkling champagne, accented with radiant golden-orange and sleek black-gold. This combination delivers a sophisticated, high-end beauty aesthetic with soft metallic luster and deep, elegant contrast",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-d614de79",
+            "name_zh": "酒红奢金",
+            "prompt_fragment": "A luxurious color palette of rich burgundy and sparkling champagne, accented with radiant golden-orange and sleek black-gold. This combination delivers a sophisticated, high-end beauty aesthetic with soft metallic luster and deep, elegant contrast.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-51a2bb3d",
+            "name_zh": "霓虹幻彩",
+            "prompt_fragment": "A striking neon palette featuring electric blue, vivid cyan, deep purple, and soft pink, blending into seamless, glowing gradients with a modern, high-fashion aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-dafa4c74",
+            "name_zh": "五色幻彩",
+            "prompt_fragment": "A vibrant and harmonious gradient spectrum blending soft pink, warm orange, radiant yellow, crisp cyan, and serene blue. This multi-colored palette creates a luminous, modern, and energetic beauty aesthetic with smooth transitions and a fresh, youthful glow.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2311a03f",
+            "name_zh": "森绿金辉",
+            "prompt_fragment": "An organic, high-end palette of deep forest green and fresh teal, accented with warm golden-orange highlights and a soft cream-white background, evoking botanical luxury and natural elegance.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-82cc9157",
+            "name_zh": "魅夜流光",
+            "prompt_fragment": "A luxurious color scheme of deep velvet black accented by rich burgundy, royal purple, and metallic gold-orange, or a striking contrast of midnight black with vibrant cyan and electric blue highlights, creating a mysterious, high-end beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b9d93ca5",
+            "name_zh": "随机幻彩",
+            "prompt_fragment": "A dynamically shifting color palette featuring a randomized spectrum of contrasting primary and accent hues, enriched by fluid gradients that constantly change direction and light-dark intensity. The visual composition boasts unpredictable color ratios and bold tonal contrasts, ensuring a unique and non-repetitive chromatic experience.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "background_style",
+        "name_zh": "背景风格",
+        "options": [
+          {
+            "id": "background_style-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A fluid background of multi-colored liquid gradients, seamlessly blending soft pastel hues with gentle, flowing transitions. Subtle play of dynamic light and soft shadows creates a luminous, multi-layered depth that radiates elegance.",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-985a81e8",
+            "name_zh": "幻彩流光",
+            "prompt_fragment": "A fluid background of multi-colored liquid gradients, seamlessly blending soft pastel hues with gentle, flowing transitions. Subtle play of dynamic light and soft shadows creates a luminous, multi-layered depth that radiates elegance.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d56cf700",
+            "name_zh": "柔光幻雾",
+            "prompt_fragment": "A soft, ethereal background composed of delicate luminous mist and translucent, overlapping pastel color washes. Subtle chiaroscuro creates hazy, dreamlike shadows, accented by gentle localized highlights for a refined, premium beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-52c232ae",
+            "name_zh": "摩登几何叠彩",
+            "prompt_fragment": "An avant-garde modern graphic design background featuring asymmetric compositions of overlapping irregular color blocks and sleek geometric layers in a chic, refined color palette.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1f97cde6",
+            "name_zh": "深邃暗调",
+            "prompt_fragment": "A sophisticated low-key atmosphere featuring a deep, velvety dark gradient background, accented by focused local highlights and rich, dramatic shadows that create an elegant sense of depth.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7f6e9d31",
+            "name_zh": "魅紫霓光",
+            "prompt_fragment": "A vibrant neon purple radial gradient background featuring a glowing magenta backlight at the center, softly fading into deep dark violet edges, adorned with subtle shimmering sparkles and a luminous aura for a high-end beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b3a0f836",
+            "name_zh": "魅夜霓红",
+            "prompt_fragment": "A rich, high-contrast background featuring a seamless gradient of deep crimson and dark burgundy, illuminated by a brilliant ruby-red central spotlight. A subtle dark vignette frames the scene, enhanced by a sultry, glowing neon halo that casts a dramatic, high-fashion aura.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-be526530",
+            "name_zh": "琥珀流金",
+            "prompt_fragment": "A luxurious background of a seamless warm amber and rich gold gradient, centered with soft radiating sunburst light. Delicate, glowing bokeh particles float softly, bordered by a subtle warm-brown vignette for depth and elegance.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-255b2ff2",
+            "name_zh": "霓幻魅紫",
+            "prompt_fragment": "A dynamic dual-tone background seamlessly blending electric pink and deep purple with fluid gradients. Illuminated by soft neon halos and delicate floating light specks, this backdrop radiates a chic, high-energy nightlife vibe.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d453d6db",
+            "name_zh": "霓粉波普",
+            "prompt_fragment": "A vibrant radial gradient background transitioning from hot pink to deep magenta, illuminated by an intense central glow. Subtle retro pop-art halftone dot patterns and dramatic vignette edges add stylish depth and contrast.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-dbb8e727",
+            "name_zh": "幻紫星云",
+            "prompt_fragment": "An elegant cosmic backdrop in deep violet and midnight indigo, illuminated by a glowing central nebula effect, delicate translucent light rings, and a subtle dusting of soft, shimmering starry bokeh.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9857ab08",
+            "name_zh": "暖金珊瑚",
+            "prompt_fragment": "A luxurious soft-gradient backdrop blending warm coral peach and radiant sunset orange, bathed in ethereal, dreamy light rays with delicate, shimmering golden dust particles suspended in the air.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-fd6b7b96",
+            "name_zh": "赛博霓虹",
+            "prompt_fragment": "A sleek, high-tech cyberpunk background featuring a deep magenta and dark purple gradient, dynamically contrasted by vibrant, glowing cyan neon highlights and subtle digital textures.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-97462a96",
+            "name_zh": "炽热流光",
+            "prompt_fragment": "A passionate, flame-inspired backdrop blending molten orange, fiery yellow, and rich crimson. Sweeping dynamic light trails and delicate, glowing warm particles create an energetic and luxurious atmosphere.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-814d4883",
+            "name_zh": "柔雾粉晕",
+            "prompt_fragment": "An ethereal and minimalist beauty background featuring a soft, glowing aura of pastel pink and creamy white. A subtle backlight halo and gentle luminous mist create a clean, high-end, and sophisticated aesthetic with a pristine glow.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-915fa3ed",
+            "name_zh": "奢雅紫金",
+            "prompt_fragment": "A luxurious, velvety deep-purple gradient background illuminated by a soft central spotlight with sophisticated dark vignetting. Delicate, shimmering golden bokeh accents float subtly, creating an elegant and glamorous atmosphere.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-31295648",
+            "name_zh": "魅紫双环",
+            "prompt_fragment": "A sleek, deep purple gradient backdrop centered around glowing double concentric neon rings in vibrant magenta and violet, creating a dramatic and elegant circular framing effect with a luminous modern glow.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-80a98bdb",
+            "name_zh": "玫瑰粉金微光",
+            "prompt_fragment": "A premium luxury background featuring a smooth gradient of chic rose gold and dusty pink. Delicate shimmering particles and soft, elegant light reflections create a high-end, sophisticated aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-0b74e5d1",
+            "name_zh": "魅夜幻紫",
+            "prompt_fragment": "A luxurious gradient background shifting from deep midnight blue to electric violet, accented by delicate, glowing bokeh particles. The atmosphere is moody and low-key, featuring soft, dramatic lighting that creates a mysterious and premium aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-8c790279",
+            "name_zh": "魅夜霓光",
+            "prompt_fragment": "An ultra-saturated backdrop of electric violet and deep plum, framed by dramatic, dark vignetting. Sharp neon contour lighting casts intense, glowing outlines, creating a striking, high-contrast atmospheric glow.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2a171e30",
+            "name_zh": "复古勃艮第金",
+            "prompt_fragment": "An opulent gradient background of deep, dark burgundy and vintage metallic gold, enhanced by warm theatrical chiaroscuro lighting that casts soft shadow depth and a classic luxury glow.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-23d14f81",
+            "name_zh": "备选 21",
+            "prompt_fragment": "A high-energy fluorescent pink merging into warm coral orange, featuring dynamic radial light rays and lively shimmering highlights.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9c9d6941",
+            "name_zh": "暗夜霓光",
+            "prompt_fragment": "A minimalist pitch-black backdrop framed by a sharp, vibrant perimeter backlight glow in neon pink and electric purple, creating a sleek, high-contrast futuristic aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1c655b1d",
+            "name_zh": "璀璨粉紫",
+            "prompt_fragment": "A luxurious, radiant background in deep magenta and opulent violet gradients, accented with shimmering fine glitter textures and brilliant lens flare glints. A soft, luminous central spotlight illuminates the backdrop, creating a glamorous, high-end beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-4cb8b0ec",
+            "name_zh": "酸性电光",
+            "prompt_fragment": "An ultra-saturated gradient background transitioning from acid lime green to electric cyan, illuminated by high-intensity neon backlighting and energetic, dynamic light rays. The atmosphere is enhanced by delicate, floating glowing particles for a high-energy futuristic vibe.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f208b7e0",
+            "name_zh": "霓光暖橙",
+            "prompt_fragment": "A vibrant radial gradient background of high-octane neon yellow and vivid tangerine orange, illuminated by a blinding central glow. Energetic warm lighting and soft radial bursts create a dynamic, high-fashion beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-5b22428f",
+            "name_zh": "钴蓝霓粉",
+            "prompt_fragment": "An intense electric cobalt blue backdrop contrasted by a radiant, blinding hot-pink neon core. Dynamic light halos and delicate, shimmering dust particles orbit the center, creating a high-contrast, luminous cosmetic glow.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f6375d00",
+            "name_zh": "霓彩碧蓝",
+            "prompt_fragment": "A luminous background featuring an ultra-bright neon turquoise and electric aqua gradient, illuminated by a powerful central spotlight. Vibrant cyan lens flares and shimmering aquatic bokeh evoke a radiant, high-fashion beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-07662870",
+            "name_zh": "电光水绿",
+            "prompt_fragment": "An ultra-bright gradient backdrop of neon turquoise and electric aqua, dramatically illuminated by a powerful central spotlight. Shimmering aquatic bokeh and vibrant cyan lens flares create a high-contrast, ethereal glow.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-31f48001",
+            "name_zh": "炫光霓彩",
+            "prompt_fragment": "A vibrant, hyper-saturated radial gradient background blending electric violet, hot magenta, and fiery neon orange, featuring luminous light leaks, an energetic neon glow, and crisp dimensional depth.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-aacd1141",
+            "name_zh": "备选 30",
+            "prompt_fragment": "A vibrant neon yellow and hot pink radial gradient background, featuring an ultra-bright central aura, subtle golden light rays, and floating shimmering particles",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3b97b977",
+            "name_zh": "备选 31",
+            "prompt_fragment": "An ultra-saturated electric pink blending seamlessly into luminous lemon yellow, with soft radial glow, dynamic light reflections, and a high-energy pop background",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-350f9403",
+            "name_zh": "霓耀粉黄",
+            "prompt_fragment": "A striking high-contrast gradient shifting from intense neon magenta-pink to brilliant canary yellow, anchored by a dazzling central backlight halo. Organic light leaks and a delicate dusting of shimmering, vibrant floating particles create a luminous, high-energy atmosphere.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1d54ac26",
+            "name_zh": "霓幻玫粉",
+            "prompt_fragment": "A luxurious backdrop with a seamless gradient shifting from deep magenta to vivid coral-pink, illuminated by a brilliant central spotlight. A soft, glowing aura and delicate, shimmering bokeh particles create an atmosphere of modern glamour.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7c572518",
+            "name_zh": "莹耀霓光洋红",
+            "prompt_fragment": "A vivid, hyper-saturated magenta radial gradient backdrop featuring an intense glowing hot-pink center. Framed by deep magenta edge vignetting and dusted with fine, shimmering glitter particles for a glamorous, high-fashion beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "decorative_elements",
+        "name_zh": "装饰点缀",
+        "options": [
+          {
+            "id": "decorative_elements-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A delicate scattering of shimmering golden stardust, ethereal sparkling particles, and faint twinkling micro-stars, creating a soft, magical glow and elegant luminosity",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-713a316d",
+            "name_zh": "璀璨星尘",
+            "prompt_fragment": "A delicate scattering of shimmering golden stardust, ethereal sparkling particles, and faint twinkling micro-stars, creating a soft, magical glow and elegant luminosity.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ffbea97d",
+            "name_zh": "流光溢彩",
+            "prompt_fragment": "An elegant embellishment of iridescent bokeh and fluid, pearlescent liquid luster, complemented by soft flowing light rays and gentle glowing streaks that create a luminous, ethereal aura.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-953abc35",
+            "name_zh": "抽象几何",
+            "prompt_fragment": "Delicate geometric fragments and elegant abstract lines layered with soft translucent shapes, minimalist color blocks, and fine vector lines for a chic, modern aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-5291c21e",
+            "name_zh": "花叶蝶影",
+            "prompt_fragment": "Accented with a delicate scattering of soft flower petals, tender green leaves, slender branches, and whispering butterflies, accompanied by glowing organic particles and micro-botanical fragments for a whimsical, natural elegance.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "figure_style",
+        "name_zh": "人物风格",
+        "options": [
+          {
+            "id": "figure_style-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A vibrant 2.5D digital avatar of a 24-year-old Scandinavian woman, platinum blonde hair with high volume, striking icy-blue eyes, smooth refined jawline, subtle gentle expression, vibrant 2.5D style",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-2c31ebf3",
+            "name_zh": "经典欧美熟女",
+            "prompt_fragment": "A portrait of an elegant, mature Western woman with a highly defined, sculpted bone structure, featuring a prominent high-bridged nose, luminous bright eyes, and naturally plump lips. Her silky, soft golden-blonde hair frames her face, radiating a sophisticated and timeless grace.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9b6c9357",
+            "name_zh": "立体西欧",
+            "prompt_fragment": "A sophisticated portrait of an adult Western European woman, showcasing a sculpted facial structure with elegant high cheekbones, deep-set expressive eyes, and a refined high nose bridge. Her elongated oval visage is balanced by naturally full, softly textured lips, rendered in exquisite, classic proportions.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a263403c",
+            "name_zh": "2.5D雅致欧风",
+            "prompt_fragment": "A sleek 2.5D vector portrait of a refined European woman with an oval face and long, wavy light-brown hair. It features detailed hazel eyes, a gentle smile, and soft gradient shading, set within a minimalist, clean-lined neutral frame.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-099964db",
+            "name_zh": "2.5D立体英气",
+            "prompt_fragment": "A sleek, high-contrast 2.5D vector portrait of a confident Western woman, featuring defined dark eyebrows, rich chestnut-brown hair with soft gradients, and deep almond-shaped eyes. Her strong, elegant jawline and self-assured expression are rendered with clean lines, sharp geometry, and a sophisticated minimalist aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-eaf86bfd",
+            "name_zh": "红发绿眸2.5D",
+            "prompt_fragment": "A radiant 2.5D digital illustration of a young woman with flowing auburn wavy hair, striking emerald green eyes, and a light dusting of delicate freckles. Her warm, approachable smile is rendered in a clean, modern aesthetic with soft volumetric lighting and vibrant gradients.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b7cf69f6",
+            "name_zh": "冷艳超模",
+            "prompt_fragment": "A sophisticated 2.5D digital portrait of a chic Western woman, featuring sharp, sculpted facial contours and striking steel-grey eyes. Her slicked-back ash blonde hair has a satin sheen, complementing her serene, high-fashion neutral gaze under soft, dramatic editorial lighting.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9a233de7",
+            "name_zh": "甜美微立体",
+            "prompt_fragment": "A vibrant 2.5D vector illustration of a young woman, featuring voluminous honey-blonde ringlets and striking cobalt blue eyes. The design uses smooth volumetric gradients, clean outlines, and a cheerful dimpled smile to create a sweet, modern semi-realistic portrait.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-977bea78",
+            "name_zh": "摩登2.5D",
+            "prompt_fragment": "A sleek 2.5D vector portrait of a modern European woman, featuring a sharp, jet-black chin-length bob and striking dark-grey eyes with a poised, calm expression. The design employs clean lines, soft gradient shading, and high-contrast facial contours suitable for a sophisticated beauty logo.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-93691c3a",
+            "name_zh": "2.5D暖金风",
+            "prompt_fragment": "A radiant 2.5D vector avatar of a young woman with sun-kissed golden skin, featuring flowing caramel-brown wavy hair, luminous amber-brown eyes, and a warm, inviting smile. The design utilizes clean vector lines, soft gradients, and gentle highlights to create a polished, modern beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e30bf5d4",
+            "name_zh": "柔美2.5D",
+            "prompt_fragment": "A gentle 2.5D digital illustration of a young woman with a delicate oval face, framed by soft, layered dirty blonde hair. Her expressive, moss-green eyes and a subtle rosy blush are rendered with smooth textures and delicate volumetric lighting for a soft, ethereal aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7f51d960",
+            "name_zh": "2.5D知性",
+            "prompt_fragment": "A sophisticated 2.5D vector portrait of an elegant Western woman, featuring defined facial contours and deep indigo eyes. Her rich dark chocolate hair is styled in a sleek, polished low bun, rendered with smooth gradients and clean minimalist curves for a timeless, premium aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-906554f4",
+            "name_zh": "俏皮红发少女",
+            "prompt_fragment": "A vibrant 2.5D stylized character avatar of a young woman featuring voluminous, shoulder-length waves of brilliant copper-red hair. Her expressive hazel-green eyes and a light dusting of natural freckles are rendered with clean gradients and a confident, playful expression.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-64be9bae",
+            "name_zh": "2.5D静雅欧美",
+            "prompt_fragment": "A sleek and minimalist 2.5D vector portrait of a serene young Western woman, showcasing clean geometric lines and soft gradient shading for a subtle sense of depth. Her straight, silky ash-brown hair, gentle grey-blue eyes, and natural, muted lip tone convey a sophisticated, modern, and tranquil elegance.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f94340c9",
+            "name_zh": "明艳南欧",
+            "prompt_fragment": "A striking 2.5D graphic portrait of a Southern European woman, featuring high-contrast features with glossy, voluminous black wavy hair, captivating deep hazel eyes, and defined plump lips, rendered in smooth vector gradients and sharp outlines.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-8cf09be5",
+            "name_zh": "复古金发丽人",
+            "prompt_fragment": "A glamorous 2.5D digital vector portrait of a chic young woman with voluminous, golden-blonde retro curls. Her face features striking, rare violet-blue eyes framed by elegantly arched brows, projecting a captivating, charismatic allure under soft studio illumination.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-17da1cf5",
+            "name_zh": "摩登香槟金",
+            "prompt_fragment": "A crisp 2.5D vector portrait of a modern woman with a sharp, angular jawline and pin-straight champagne blonde hair. The sleek, minimalist design features striking bright-blue eyes, clean geometric lines, and smooth gradient shading.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2b449457",
+            "name_zh": "备选 17",
+            "prompt_fragment": "A refined 2.5D illustration of a 30-year-old Western woman, espresso dark brown hair tied in a neat low ponytail, warm dark brown eyes, sculpted cheeks, poised look",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e00270f4",
+            "name_zh": "备选 18",
+            "prompt_fragment": "A natural 2.5D vector avatar of a 23-year-old woman, messy-chic light brown wavy hair, unique teal-green eyes, soft natural glow, friendly gaze.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-4486cc4f",
+            "name_zh": "备选 19",
+            "prompt_fragment": "A trendy 2.5D digital portrait of a 21-year-old woman, blonde hair with subtle rose-gold highlights, luminous turquoise eyes, cute button nose, youthful aura.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-faf0d829",
+            "name_zh": "备选 20",
+            "prompt_fragment": "A powerful 2.5D vector illustration of a 28-year-old European woman, strong structured jawline, dark blonde wavy hair, intense dark blue eyes, confident facial posture.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-952d2a4c",
+            "name_zh": "备选 21",
+            "prompt_fragment": "A high-contrast 2.5D portrait of a 25-year-old Western woman, porcelain pale skin, raven black hair, vivid icy-green eyes, refined delicate features.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "beauty_mood",
+        "name_zh": "美女氛围",
+        "options": [
+          {
+            "id": "beauty_mood-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A candid and effortless portrait bathed in soft, diffused natural sunlight, showcasing warm earthy tones and gentle pastel colors. The atmosphere is relaxed and intimate, featuring organic textures, approachable expressions, and a soft-focus background that radiates gentle warmth.",
+            "enabled": false,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-6b1227c2",
+            "name_zh": "奢雅香槟",
+            "prompt_fragment": "A sophisticated 2.5D vector portrait of an elegant mature Western woman with sleek champagne-blonde hair and striking icy-blue eyes. The scene is illuminated by soft, warm champagne-gold lighting that highlights polished facial contours against a deep, minimalist dark background.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9cf5089e",
+            "name_zh": "温婉蜜金",
+            "prompt_fragment": "A gentle 2.5D vector illustration of a friendly Caucasian woman with soft honey-blonde waves, radiant amber eyes, and a warm dimpled smile. Softly enveloped in a diffused golden radial backlight, casting a warm, inviting, and effortlessly glowing ambiance.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6954ae05",
+            "name_zh": "幽紫魅影",
+            "prompt_fragment": "A captivating 2.5D stylized portrait of a European woman featuring glossy, ink-black hair and vivid hazel eyes, enveloped in deep violet shadows. Dramatic low-key rim lighting highlights her features, creating a high-contrast, mysterious atmosphere with a cinematic, elegant chiaroscuro effect.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-59eb9053",
+            "name_zh": "北欧霓光",
+            "prompt_fragment": "A striking 2.5D vector portrait of a Scandinavian woman with voluminous platinum blonde hair and deep blue eyes, highlighted by high-contrast hot-pink and violet rim lighting against a dark gradient backdrop.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9cf528b0",
+            "name_zh": "暖金佳人",
+            "prompt_fragment": "A vibrant 2.5D digital illustration of a cheerful young blonde woman with wavy beach-style hair and glowing hazel eyes, set against a warm golden-orange radial backlight that creates soft, luminous skin highlights.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9ad8ba9c",
+            "name_zh": "香槟冷雅",
+            "prompt_fragment": "A chic 2.5D vector-style illustration of a sophisticated European woman, featuring sleek ash-blonde hair, a sharply contoured jawline, and piercing steel-grey eyes. High-fashion studio lighting casts cool champagne accents across her polished silhouette, creating a serene and ultra-modern aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2363a578",
+            "name_zh": "魅夜霓虹",
+            "prompt_fragment": "A captivating 2.5D vector illustration of a young brunette with cascading chestnut curls, smoky espresso eyes, and high-shine glossy lips, illuminated by a sultry magenta glow and delicate, shimmering bokeh particles to evoke a sophisticated nightlife ambiance.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e61c3680",
+            "name_zh": "霓虹魅影",
+            "prompt_fragment": "A stylized 2.5D portrait of a young Western woman with a glossy jet-black bob and striking cyan eyes, rendered with pristine porcelain skin. High-contrast dual-tone neon lighting in electric magenta and vivid cyan wraps her face, creating sharp rim highlights and a futuristic glow.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-5a556478",
+            "name_zh": "复古名伶",
+            "prompt_fragment": "A sophisticated 2.5D digital portrait of an elegant Anglo-Saxon woman featuring sculpted golden-blonde retro waves and striking sapphire-blue eyes. The subject is set against a deep burgundy gradient background, illuminated by a soft golden rim light that casts a subtle halo effect.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3c2019b5",
+            "name_zh": "流光赤发",
+            "prompt_fragment": "A vibrant 2.5D vector illustration of a young woman with cascading copper-red waves, luminous emerald eyes, and subtle freckles. The portrait is illuminated by dynamic warm amber backlighting, with soft, floating magical spark particles creating a lively, glowing atmosphere.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-dadfd480",
+            "name_zh": "梦幻粉黛",
+            "prompt_fragment": "An ethereal 2.5D portrait of a young blonde woman with delicate, soft-layered hair and clear sea-blue eyes, enveloped in a gentle pink and cream pastel aura with a luminous, soft-focus halo.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-52dfed00",
+            "name_zh": "靛蓝矢量",
+            "prompt_fragment": "A sleek, modern 2.5D vector portrait of a sophisticated young woman with straight dark chocolate hair, sharp nose contours, and dark grey eyes, set against a deep indigo backlight. Clean, minimalist vector paths and smooth gradients define her silhouette, creating a polished, high-contrast digital art aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-cc24478d",
+            "name_zh": "元气霓虹",
+            "prompt_fragment": "A vibrant 2.5D vector-style avatar of a radiant young woman with a tousled golden bun and striking turquoise eyes, featuring a cheerful dimpled smile. The portrait is backlit by a high-saturation magenta and vivid yellow neon glow, creating a dynamic, playful, and high-energy atmosphere with clean, stylized rendering.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "text_form",
+        "name_zh": "文字造型",
+        "options": [
+          {
+            "id": "text_form-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Playful and bold rounded English typography in a Y2K aesthetic, featuring subtly distorted bubble letterforms with organic curves. The text exudes a lively energy with smooth glossy textures and soft pastel gradients",
+            "enabled": false,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-3aafa3f7",
+            "name_zh": "雅致斜体连笔",
+            "prompt_fragment": "A delicate, slightly italicized cursive script positioned gracefully at the base, featuring fluid hand-written English typography with elegant ligatures and a soft, refined stroke finish.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "text_effect",
+        "name_zh": "文字效果",
+        "options": [
+          {
+            "id": "text_effect-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "The typography features a translucent, glossy finish with a soft iridescent gradient of pastel pink, peach, and lavender, enhanced by gentle specular highlights and a liquid glass texture.",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-ca617f2d",
+            "name_zh": "立体金属",
+            "prompt_fragment": "Polished metallic typography with sleek chrome highlights and a subtle 3D bevel gradient. Features elegant metallic reflections and a soft, luxurious luster with a clean, high-end cosmetic aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-cff83260",
+            "name_zh": "莹润幻彩",
+            "prompt_fragment": "The typography features a translucent, glossy finish with a soft iridescent gradient of pastel pink, peach, and lavender, enhanced by gentle specular highlights and a liquid glass texture.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-224ae3e3",
+            "name_zh": "高反差极简",
+            "prompt_fragment": "A minimalist wordmark with razor-sharp edges and high-contrast solid color, displaying ultra-clean vector lines. The typography is elegant and sophisticated, utilizing stark silhouettes against a pristine background for a modern, high-end beauty brand identity.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-38917180",
+            "name_zh": "微光霓虹",
+            "prompt_fragment": "Elegant typography illuminated by a delicate, soft-focus pastel halo and a whisper of neon outlining, casting a faint, warm outer glow that radiates a gentle beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "character_type",
+        "name_zh": "角色类型",
+        "options": [
+          {
+            "id": "character_type-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "An elegant, singular Caucasian woman's silhouette as the central focal point, rendered in minimalist vector line art with soft rose gold and ivory tones. Her graceful posture and delicate facial profile evoke a sense of modern luxury, sophistication, and clean beauty aesthe",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-a95a0cd5",
+            "name_zh": "欧美佳人",
+            "prompt_fragment": "An elegant, singular Caucasian woman's silhouette as the central focal point, rendered in minimalist vector line art with soft rose gold and ivory tones. Her graceful posture and delicate facial profile evoke a sense of modern luxury, sophistication, and clean beauty aesthetics.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-8a4fd884",
+            "name_zh": "互动丽人",
+            "prompt_fragment": "An elegant female bust rendered in minimalist, flowing lines, gracefully interacting with organic botanical elements and soft glowing cosmetics, utilizing a refined pastel color palette for a sophisticated beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d51dcf28",
+            "name_zh": "优雅动姿",
+            "prompt_fragment": "An elegant female silhouette in a dynamic, expressive pose, featuring graceful hand gestures and fluid, sweeping contours that convey movement and vitality. The design uses minimalist vector lines and soft gradients to create a sense of refined beauty and flow.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "expression",
+        "name_zh": "表情动态",
+        "options": [
+          {
+            "id": "expression-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A soft, subtle smile paired with warm, natural eyes looking forward, exuding a gentle and approachable elegance. This expression is captured through minimalist contours and delicate, warm-toned highlights that foster an inviting connection.",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-d85fb765",
+            "name_zh": "自信直视",
+            "prompt_fragment": "A serene subject with a direct, confident gaze looking into the camera, exhibiting a subtle, sophisticated micro-expression. The soft lighting emphasizes refined facial details and an elegant aura of calm composure.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7bc9289d",
+            "name_zh": "灵动神态",
+            "prompt_fragment": "A captivating, candid portrait displaying a fleeting and natural expression, like a subtle glance over the shoulder, a gentle half-smile, or a pensive gaze, highlighted by soft, delicate studio lighting.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2893b63b",
+            "name_zh": "神态流转",
+            "prompt_fragment": "A dynamic synchronization of evolving facial expressions and fluid hand gestures, showcasing a non-repeating sequence of elegant emotions and graceful postures with soft, luminous transitions.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "framing",
+        "name_zh": "取景构图",
+        "options": [
+          {
+            "id": "framing-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A perfectly centered, symmetrical front-facing portrait framed with balanced, stable geometry. Clean minimalist lines and soft, elegant shading create a harmonious and iconic beauty emblem.",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-34bd84e5",
+            "name_zh": "居中对称肖像",
+            "prompt_fragment": "A perfectly centered, symmetrical front-facing portrait framed with balanced, stable geometry. Clean minimalist lines and soft, elegant shading create a harmonious and iconic beauty emblem.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-42d88296",
+            "name_zh": "非对称留白",
+            "prompt_fragment": "An elegant off-center portrait featuring an asymmetrical composition, where the subject is positioned to one side to create a sophisticated, minimalist negative space with breathing room and artistic balance.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c1139a61",
+            "name_zh": "动态回眸",
+            "prompt_fragment": "An elegant, asymmetrical composition featuring a subtle head tilt and a captivating three-quarter profile looking back. Dynamic, fluid lines and off-center balance create a sophisticated, motion-filled visual flow with clean vector contours.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "template": [
+      "product_context",
+      "base_prompt",
+      "dimensions",
+      "rules",
+      "logo_requirement"
+    ],
+    "candidate_batch_id": "batch_60a4f8254be9470093e97156cbe60274",
+    "candidate_version": 234
+  },
+  "package_hash": "8b1f589c29aabc3b6a4b5757282ee2d2e494b831e6d2dc79e54298ac69429067",
+  "publisher": "舒鹏",
+  "change_note": "所有修改",
+  "published_at": "2026-09-17T01:51:32.907053+00:00"
+}

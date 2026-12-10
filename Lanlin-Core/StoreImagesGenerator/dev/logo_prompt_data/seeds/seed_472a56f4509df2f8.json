@@ -1,0 +1,20 @@
+{
+  "id": "seed_472a56f4509df2f8",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Coro', featuring stylized, rounded, and bubbly sans-serif typography. The letters have a thick white outline and a subtle drop shadow, creating a playful 3D effect. The text 'Coro' uses a vibrant horizontal gradient from a rich purple to a bright pink. The background is a deep purple with scattered white speckles resembling stars and soft, white cloud-like shapes at the bottom. A small, rounded square icon with a similar purple-to-pink gradient and white outline, containing a simplified abstract image icon, is positioned above and to the right of the wordmark. The overall design should evoke a dreamy, whimsical, and creative atmosphere. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 2
+  },
+  "created_at": "2026-09-10T11:43:46.724016+00:00",
+  "updated_at": "2026-09-10T11:43:46.724016+00:00"
+}

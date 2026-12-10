@@ -1,0 +1,127 @@
+{
+  "revision_id": "rev_20260916063119_519eb68354a5",
+  "theme": "beauty",
+  "package": {
+    "theme": "beauty",
+    "base_prompt": "Create a polished app logo.",
+    "dimensions": [
+      {
+        "id": "style_direction",
+        "name_zh": "风格方向",
+        "options": [
+          {
+            "id": "style_direction-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Elegant editorial lifestyle illustration featuring delicate 2D vector line art with soft, sophisticated gradient shading. A chic and luxurious aesthetic with pastel tones and clean, minimalist silhouettes reminiscent of a high-end fashion magazine.",
+            "enabled": true,
+            "sources": [
+              "analysis"
+            ]
+          },
+          {
+            "id": "opt-c7beb666",
+            "name_zh": "轻奢杂志风",
+            "prompt_fragment": "Elegant editorial lifestyle illustration featuring delicate 2D vector line art with soft, sophisticated gradient shading. A chic and luxurious aesthetic with pastel tones and clean, minimalist silhouettes reminiscent of a high-end fashion magazine.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "color_palette",
+        "name_zh": "色彩搭配",
+        "options": [
+          {
+            "id": "color_palette-default",
+            "name_zh": "默认表达",
+            "prompt_fragment": "A sophisticated warm-toned gradient blending creamy blush pink, radiant champagne gold, and soft orange, with a subtle touch of deep burgundy. This elegant palette features smooth, velvety transitions and a luxurious metallic glow.",
+            "enabled": true,
+            "sources": [
+              "analysis",
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "background_style",
+        "name_zh": "背景样式",
+        "options": [
+          {
+            "id": "background_style-default",
+            "name_zh": "默认表达",
+            "prompt_fragment": "Bathed in soft morning sunlight with gentle window-pane shadows cast across a clean, minimalist surface. A shallow depth of field creates a beautiful, soft-focus background, evoking a serene and airy lifestyle aesthetic.",
+            "enabled": true,
+            "sources": [
+              "analysis",
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "decorative_elements",
+        "name_zh": "装饰元素",
+        "options": [
+          {
+            "id": "decorative_elements-default",
+            "name_zh": "默认表达",
+            "prompt_fragment": "A graceful arrangement of delicate perfume bottles, sleek skincare containers, and elegant vanity accessories, surrounded by a magical aura of shimmering starlight, glittering dust particles, and soft-focus glowing fragments.",
+            "enabled": true,
+            "sources": [
+              "analysis",
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "figure_style",
+        "name_zh": "人物形象",
+        "options": [
+          {
+            "id": "figure_style-default",
+            "name_zh": "默认表达",
+            "prompt_fragment": "A sophisticated Western woman with a refined, sculpted facial structure and luminous pearlescent skin. Her striking bright blue eyes and soft golden-blonde hair frame a gentle, confident smile of effortless elegance.",
+            "enabled": true,
+            "sources": [
+              "analysis",
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "beauty_mood",
+        "name_zh": "美学氛围",
+        "options": [
+          {
+            "id": "beauty_mood-default",
+            "name_zh": "默认表达",
+            "prompt_fragment": "warm, cozy, and sunny afternoon picnic vibe, bright, cheerful, lifestyle-focused aesthetic",
+            "enabled": true,
+            "sources": [
+              "analysis"
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "template": [
+      "product_context",
+      "base_prompt",
+      "dimensions",
+      "rules",
+      "logo_requirement"
+    ],
+    "candidate_batch_id": "batch_60a4f8254be9470093e97156cbe60274",
+    "candidate_version": 8
+  },
+  "package_hash": "05b488592bf1fb202e3f0594fbb9e18d755578fae0d7aef2a92474ff81b2cf97",
+  "publisher": "舒鹏",
+  "change_note": "全部修改",
+  "published_at": "2026-09-16T06:31:19.557799+00:00"
+}

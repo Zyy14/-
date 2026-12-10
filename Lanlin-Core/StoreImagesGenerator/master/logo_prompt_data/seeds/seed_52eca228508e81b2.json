@@ -1,0 +1,20 @@
+{
+  "id": "seed_52eca228508e81b2",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female silhouette with long, wavy hair, leaning casually on a bar or counter. The silhouette should have a bright, glowing orange outline against a vibrant gradient background of deep purple and warm pink/orange, creating a neon, atmospheric mood. The overall style should be a gradient glow, emphasizing elegance and allure. The composition should be balanced, with the figure dominating the left and center. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 22
+  },
+  "created_at": "2026-09-10T11:43:47.526118+00:00",
+  "updated_at": "2026-09-10T11:43:47.526118+00:00"
+}

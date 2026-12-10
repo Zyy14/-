@@ -1,0 +1,12 @@
+{
+  "blocking_conflicts": 1,
+  "conflicts": [
+    {
+      "scene": "background",
+      "field": "continuity",
+      "draft": "one warm off-white field with dark chocolate organic support masses continuing across all four tiles",
+      "review": "a single warm-white editorial canvas joined by dark brown organic masses across four scenes",
+      "blocking": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "default": "glossy_3d",
+  "styles": [
+    {
+      "id": "glossy_3d",
+      "label_cn": "光泽3D",
+      "prompt_fragment": "a cute glossy 3D-rendered icon with soft studio reflections, smooth rim lighting, premium app-marketing sticker style, vibrant saturated colors"
+    },
+    {
+      "id": "sticker_outline",
+      "label_cn": "描边贴纸",
+      "prompt_fragment": "a die-cut sticker with a thick white outline/border around it, bold flat colors, slight drop shadow inside the white border, playful cartoon sticker style"
+    }
+  ]
+}

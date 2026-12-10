@@ -1,0 +1,20 @@
+{
+  "id": "seed_408f7d660fa0bd9f",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Livia', featuring stylized, bold, and rounded letterforms with a playful, slightly bubbly aesthetic. Each letter should have a prominent 3D extrusion effect, creating depth. The front surfaces of the letters should be a vibrant light blue with a subtle halftone dot pattern, outlined by thin yellow lines. The 3D extrusion should be a rich purple, with a neon pink outer stroke. The 'i' dots should be circular and share the same 3D and color treatment. The wordmark should be slightly angled upwards from left to right, centered on a square canvas. The background should be a soft, blurred gradient of light blue and white, creating an ethereal and dreamy mood. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 23
+  },
+  "created_at": "2026-09-10T11:43:46.730780+00:00",
+  "updated_at": "2026-09-10T11:43:46.730780+00:00"
+}

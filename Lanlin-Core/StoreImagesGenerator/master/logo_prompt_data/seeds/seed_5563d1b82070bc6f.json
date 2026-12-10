@@ -1,0 +1,20 @@
+{
+  "id": "seed_5563d1b82070bc6f",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo, featuring a stylized red apple rendered with a soft, glossy 3D effect. The apple is depicted from a rear-view perspective, emphasizing two prominent, rounded lobes, giving it a playful and slightly suggestive anthropomorphic quality. Include a short brown stem and a single green leaf at the top. Add several small, shiny yellow highlights and water-like droplets scattered across its surface to enhance juiciness and freshness. The apple should have a thin, dark outline. The background is a vibrant gradient from bright magenta to a deeper purple-pink. The overall mood is playful, energetic, and inviting. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 3
+  },
+  "created_at": "2026-09-10T11:43:48.275517+00:00",
+  "updated_at": "2026-09-10T11:43:48.275517+00:00"
+}

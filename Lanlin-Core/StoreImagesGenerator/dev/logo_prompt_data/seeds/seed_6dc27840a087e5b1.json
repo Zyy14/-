@@ -1,0 +1,20 @@
+{
+  "id": "seed_6dc27840a087e5b1",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Ploa', featuring highly stylized, bubbly, and rounded lowercase letterforms. The typography should have a glossy, liquid-like gradient fill transitioning from bright yellow to orange, with a thick, dark purple outline. Integrate a small, sharp yellow lightning bolt graphic above the 'o' and scatter subtle white starbursts and tiny dots around the text for an energetic and playful feel. The background should be a vibrant gradient from bright yellow-orange at the top to a rich purple at the bottom. The overall composition should be dynamic and eye-catching, conveying a fun and energetic brand personality. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 38
+  },
+  "created_at": "2026-09-10T11:43:46.736806+00:00",
+  "updated_at": "2026-09-10T11:43:46.736806+00:00"
+}

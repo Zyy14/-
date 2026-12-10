@@ -1,0 +1,36 @@
+{
+  "id": "black_pill_rounded",
+  "label": "黑圆角胶囊（白字+白描边黑副标题）",
+  "font_id": "Jellee-Bold",
+  "emphasis_mode": "first_n",
+  "emphasis_n": 1,
+  "main_size_frac": 0.135,
+  "sub_size_frac": 0.11,
+  "line_gap_frac": 0.35,
+  "block_rotate_deg": 3.0,
+  "effects": [
+    {
+      "type": "decor", "source": "shape", "shape": "pill", "mode": "band",
+      "which": "emphasis", "z": -30,
+      "fill": [20, 20, 22, 255],
+      "quad_offsets": [[0.0, -0.12], [0.0, 0.2], [0.0, -0.1], [0.0, 0]],
+      "corner_radii": [0.4, 0.35, 0.35, 0.4],
+      "pad_left_frac": 0.6, "pad_right_frac": 0.6,
+      "pad_top_frac": 0.2, "pad_bottom_frac": 0.6,
+      "shadow_blur": 20, "shadow_alpha": 70
+    },
+    {
+      "type": "fill", "z": 20, "kind": "solid", "which": "main",
+      "color": [255, 255, 255]
+    },
+    {
+      "type": "stroke", "z": 10, "width_frac": 0.08, "which": "sub",
+      "color": [255, 255, 255, 255]
+    },
+    {
+      "type": "fill", "z": 20, "kind": "solid", "which": "sub",
+      "color": [20, 20, 22]
+    }
+  ],
+  "enabled": true
+}

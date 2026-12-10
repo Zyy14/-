@@ -1,0 +1,20 @@
+{
+  "id": "seed_0e9061042c9f1dc1",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female silhouette. The character is depicted from the chest up, with long, flowing wavy hair and elegant hoop earrings. Her face is featureless, emphasizing the mysterious and alluring silhouette. The silhouette is outlined with a vibrant, glowing gradient that transitions from warm orange to soft pink. The background is a cosmic gradient from deep purple at the top to bright fuchsia at the bottom, adorned with scattered, sparkling star-like light flares. The overall aesthetic is sleek, energetic, and sophisticated, conveying a sense of modern femininity and allure. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 30
+  },
+  "created_at": "2026-09-10T11:43:47.528207+00:00",
+  "updated_at": "2026-09-10T11:43:47.528207+00:00"
+}

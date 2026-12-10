@@ -1,0 +1,100 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Environment variables
+.env
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+
+# Outputs & uploads (generated at runtime)
+outputs/
+uploads/
+logo_jobs/
+
+# Scratch / temp
+scratch/
+
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json
+
+# Superpowers brainstorm scratch
+.superpowers/
+.worktrees/
+
+# Reference screenshots (visual baseline, not source)
+StoreImages/
+
+# Plan runner state & logs (generated at runtime)
+plans/.state.json
+plans/logs/
+
+# 模特工坊运行时存储
+model_uploads/
+model_outputs/
+
+# 飞书导入运行期台账（导入去重 / slogan 动词台账，不入 git）
+core/feishu_import/_state/
+
+# 页面上的中转站覆盖（含完整 API Key，不进版本控制，交付时与 .env 一样排除）
+relay_overrides.json
+relay_overrides.json.lock
+relay_overrides.json.tmp
+
+# 模特黑名单 / 采用计数：纯本地运行时统计，不共享、不进版本控制
+# （见 docs/superpowers/specs/2026-09-17-仓库资源治理-design.md）
+assets/model_blacklist.json
+assets/model_usage.json
+# 迁移脚本（如 scripts/migrate_model_ref_paths.py）落盘前的一次性安全备份
+assets/*.bak.*
+
+# Logo Prompt V2 候选批次的历史版本快照（versions/，undo/redo 用，见 candidates.py
+# _prune_versions 保留策略）：只增不减、不共享，不进版本控制。
+# 注意：current.json（当前编辑状态）与 workspaces/*.json（主题→批次指针）**不**在
+# 此列——这两个是活跃编辑状态，本仓库 dev/master 分支间有真实的合并同步；2026-09-17
+# 曾把它们一并 ignore，导致 dev/master 合并时被当成"一边删除一边未改动"直接从工作区
+# 抹掉，正在编辑的 Logo 维度随之消失（现象：设计台维度全部回退到已发布状态）。
+# 详见 docs/superpowers/specs/2026-09-17-仓库资源治理-design.md 事故复盘。
+logo_prompt_data/candidate-batches/*/versions/
+
+# Logo Prompt 模型生成图（生产页出图、设计台候选预览），只增不减，不进版本控制。
+# 人手动上传的示例图仍在 logo_prompt_data/assets/asset_*.{png,json}，继续走 git。
+# 见 docs/superpowers/specs/2026-09-17-仓库资源治理-design.md。
+logo_prompt_data/assets/generated/
+
+# Logo Prompt 生产任务（queued → completed 的本机执行记录），只增不减，不共享。
+# 同类：designer_drafts/tasks/。原子写入残留的 .*.tmp 也绝不能进 git。
+logo_prompt_data/generation-jobs/
+# Logo 生产 fair_draw 维度的跨次抽签计数，本机状态，不共享。
+logo_prompt_data/draw-stats/
+logo_prompt_data/**/*.tmp
+
+# 设计草稿工坊：tasks/*.json 是异步生成任务执行记录（已有 14 天保留策略，见
+# task_store.py _cleanup_expired_tasks），不共享。顶层 <draft_id>.json（草稿本身：
+# 布局/文案选择等）继续跟踪，防止被合并抹掉。
+# assets/ 里参考图（ref_p*）和原始上传图要跨机器看，走 git。生成图和试生成截图
+# 只增不减，按代码里的文件名前缀留在本机。原图文件名不固定（含 ScreenShot_*.png），
+# 所以不能只放行 ref_，也不能用 screenshot_* 这种过宽规则。
+designer_drafts/tasks/
+designer_drafts/assets/*/generated_*
+designer_drafts/assets/*/intermediate_*
+designer_drafts/assets/*/greenscreen_*
+designer_drafts/assets/*/screenshot_p*
+designer_drafts/assets/*/task_screenshot*

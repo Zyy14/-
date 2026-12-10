@@ -1,0 +1,64 @@
+{
+  "analysis_id": "analysis_38c71e9a0e4f4c54b13fb0288764d424",
+  "theme": "cartoon",
+  "asset_id": "asset_c5c86eee178f98500e3138ffd9b70df9",
+  "mode": "rediscover",
+  "status": "completed",
+  "dimensions": [
+    {
+      "id": "style_direction",
+      "name_zh": "视觉风格",
+      "observation_zh": "3D卡通微黏土风格，具有平滑的粘土质感和柔和的阴影。",
+      "prompt_fragment": "cute 3D cartoon clay style, soft rendering, smooth matte texture",
+      "visible_evidence": "The rabbit's body, ears, and paws have a soft, rounded, 3D volumetric appearance with gentle gradients and shadows.",
+      "confidence": 1.0,
+      "action": "review"
+    },
+    {
+      "id": "color_palette",
+      "name_zh": "色彩搭配",
+      "observation_zh": "以粉色和白色为主，搭配鲜艳的黄色和红色点缀，整体明亮活泼。",
+      "prompt_fragment": "vibrant color palette of pink, white, sunny yellow, and accent red",
+      "visible_evidence": "Pink gradient background, pure white rabbit, bright yellow text, and a red heart nose.",
+      "confidence": 1.0,
+      "action": "review"
+    },
+    {
+      "id": "background_style",
+      "name_zh": "背景样式",
+      "observation_zh": "粉色至橙红色的渐变背景，带有浅浅的圆形和三角形几何图案。",
+      "prompt_fragment": "warm pink to coral gradient background with faint geometric shapes like circles and triangles",
+      "visible_evidence": "The background transitions from orange-pink at the top to deep pink at the bottom with translucent shapes scattered.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "character_type",
+      "name_zh": "角色类型",
+      "observation_zh": "一只可爱的白色拟人化小兔子，露出两只小爪子。",
+      "prompt_fragment": "adorable anthropomorphic white bunny character with floppy ears and small paws peeking up",
+      "visible_evidence": "The central character is a white rabbit with long ears and two soft paws at the bottom.",
+      "confidence": 1.0,
+      "action": "review"
+    },
+    {
+      "id": "expression",
+      "name_zh": "面部表情",
+      "observation_zh": "单眼眨眼，张嘴大笑，鼻子呈红色爱心形状，显得非常俏皮可爱。",
+      "prompt_fragment": "playful expression, winking eye, happy open-mouthed smile, red heart-shaped nose, rosy cheeks",
+      "visible_evidence": "The rabbit has one circular shiny eye, one winking arrow eye, an open mouth showing its tongue, and pink blushing cheeks.",
+      "confidence": 1.0,
+      "action": "review"
+    },
+    {
+      "id": "decorative_elements",
+      "name_zh": "装饰元素",
+      "observation_zh": "带有一句“Hi~”的对话框，左侧有白色的动感线条，角色边缘有白色贴纸描边。",
+      "prompt_fragment": "speech bubble with yellow text 'Hi~', white excitement spark lines, thick white sticker outline contouring the character",
+      "visible_evidence": "A comic speech bubble on the top right, action marks on the left, and a prominent white outline wrapping the entire rabbit graphic.",
+      "confidence": 0.95,
+      "action": "review"
+    }
+  ],
+  "created_at": "2026-09-11T08:05:28.378946+00:00"
+}

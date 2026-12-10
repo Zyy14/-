@@ -1,0 +1,20 @@
+{
+  "id": "seed_93a0ef5ce1ae9550",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character. She has long, flowing blonde hair, bright blue eyes, and a warm, inviting smile. She is wearing a chic black spaghetti strap top and delicately holding a vintage-style camera. The character is depicted in a dynamic, engaging pose with a slight head tilt. The background is a vibrant gradient of fuchsia and soft pink, adorned with sparkling light effects and small, scattered heart shapes, creating a dreamy and energetic atmosphere. The overall style is a clean, polished illustration with subtle gradient glows, emphasizing beauty, youthfulness, and a friendly femininity. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 12
+  },
+  "created_at": "2026-09-10T11:43:47.523325+00:00",
+  "updated_at": "2026-09-10T11:43:47.523325+00:00"
+}

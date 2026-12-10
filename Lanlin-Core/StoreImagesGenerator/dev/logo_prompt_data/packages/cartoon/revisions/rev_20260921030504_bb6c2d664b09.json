@@ -1,0 +1,1561 @@
+{
+  "revision_id": "rev_20260921030504_bb6c2d664b09",
+  "theme": "cartoon",
+  "package": {
+    "theme": "cartoon",
+    "base_prompt": "Create a polished app logo.",
+    "dimensions": [
+      {
+        "id": "material-render-style",
+        "name_zh": "核心材质与画风",
+        "options": [
+          {
+            "id": "material-render-style-default",
+            "name_zh": ".5D光泽矢量插画，粗深色轮廓线",
+            "prompt_fragment": "2.5D glossy vector illustration with bold dark outline",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-bc1b8dee",
+            "name_zh": "光滑2.5D珐琅质感，双重描边",
+            "prompt_fragment": "Smooth 2.5D enamel style with double stroke",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-53bb5336",
+            "name_zh": "日系波普矢量，干脆利落线条",
+            "prompt_fragment": "Kawaii pop vector art with crisp clean lines",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e4b7e502",
+            "name_zh": "光泽凝胶树脂，厚重轮廓描边",
+            "prompt_fragment": "Glossy resin gel finish with thick contour stroke",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e8087488",
+            "name_zh": "干净2.5D塑料矢量，亮高光点）",
+            "prompt_fragment": "Clean 2.5D plastic vector with bright highlight spots",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-5592a7ad",
+            "name_zh": "平涂矢量搭配平滑渐变阴影",
+            "prompt_fragment": "Flat color vector with smooth gradient shading",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-78f9d930",
+            "name_zh": "2.5D波普贴纸风，清晰边缘",
+            "prompt_fragment": "2.5D pop art sticker style with sharp distinct edges",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-86970ea7",
+            "name_zh": "高光胶质矢量，带外阴影描边",
+            "prompt_fragment": "High-gloss vinyl vector style with outer shadow outline",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2b23cfb1",
+            "name_zh": "清晰线稿日系矢量，鲜艳填充",
+            "prompt_fragment": "Crisp lineart kawaii vector with vibrant fills",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-57e408c1",
+            "name_zh": "2.5D扁平微渐变矢量",
+            "prompt_fragment": "2.5D flat vector with inner gradient",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-03bfc164",
+            "name_zh": "光滑果冻涂层矢量图形",
+            "prompt_fragment": "Smooth jelly-coated vector graphic",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1a92d051",
+            "name_zh": "2.5D等大光泽徽章渲染",
+            "prompt_fragment": "2.5D isometric glossy badge render",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-27c1a30b",
+            "name_zh": "新波普矢量模板风，粗轮廓",
+            "prompt_fragment": "Neo-pop vector stencil style with thick outlines",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b603aab1",
+            "name_zh": "复古糖果涂层矢量艺术",
+            "prompt_fragment": "Retro candy-coated vector art style",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d9f49da2",
+            "name_zh": "哑光陶瓷公仔质感",
+            "prompt_fragment": "Matte ceramic vector hybrid with glossy highlights",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d747ac32",
+            "name_zh": "超洁净App吉祥物矢量风",
+            "prompt_fragment": "Ultra-clean app mascot vector style",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subject-action",
+        "name_zh": "主体与动作",
+        "options": [
+          {
+            "id": "subject-action-default",
+            "name_zh": "拥抱星星",
+            "prompt_fragment": "3D glossy rendered chibi purple devil with tiny horns, wearing glowing visor sunglasses, winking and waving hello",
+            "enabled": true,
+            "sources": [
+              "imported",
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-0cd88cac",
+            "name_zh": "双色发光果冻精灵",
+            "prompt_fragment": "Two glowing jelly blob spirits leaning together warmly",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a60f0f06",
+            "name_zh": "胖乎乎水滴/洋葱团子",
+            "prompt_fragment": "Chubby water-drop blob mascot with a cute topknot and big shiny eyes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-37f08652",
+            "name_zh": "可爱白胖海豹吉祥物",
+            "prompt_fragment": "Cute white chubby seal mascot wearing pink headphones",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7f021692",
+            "name_zh": "从礼盒探头的俏皮小狐狸",
+            "prompt_fragment": "Playful fox peeking out from a wrapped box",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a42ca8ad",
+            "name_zh": "小怪兽",
+            "prompt_fragment": "Cute pink gaming monster mascot holding a game controller with XO buttons",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-506429bd",
+            "name_zh": "拿着巨大棒棒糖的胖嘟嘟幽灵",
+            "prompt_fragment": "Cute chubby ghost holding a giant lollipop",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-dd45b21b",
+            "name_zh": "极简白独角兽团子",
+            "prompt_fragment": "Minimalist white unicorn blob with a rainbow horn and audio wave icons",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-5d83a5a9",
+            "name_zh": "萌版小鲸鱼",
+            "prompt_fragment": "Spouting baby whale floating with tiny angel wings",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-689c97c6",
+            "name_zh": "交叉双臂生气冒气的小魔王",
+            "prompt_fragment": "Pouting little devil cross-armed with steam",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3016932b",
+            "name_zh": "抱住小星星的双人南瓜",
+            "prompt_fragment": "Smiling pumpkin hugging a mini star duo",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-971fa885",
+            "name_zh": "黑白对话框幽灵怪兽",
+            "prompt_fragment": "Cute black and white speech bubble ghost monster wearing cool glasses",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7bdeedc5",
+            "name_zh": "吸血鬼蝙蝠幽灵",
+            "prompt_fragment": "Chubby vampire bat ghost mascot holding a glowing yellow star",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-5dc32bdb",
+            "name_zh": "插着吸管眨眼的可爱的奶茶杯",
+            "prompt_fragment": "Y2K pop cel-shaded retro flip phone mascot peeking from the side with thick dark outlines, holding a pixel heart badge",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e0ff0c89",
+            "name_zh": "抱紧大瓜子的圆滚滚仓鼠",
+            "prompt_fragment": "Soft 3D translucent astronaut kitten holding a glowing crystal star bubble, making a finger heart gesture",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2767de6d",
+            "name_zh": "可爱黄小鸡",
+            "prompt_fragment": "Cute yellow chick mascot wearing purple headphones and winking",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-faf7376c",
+            "name_zh": "电竞耳机的可爱白猫",
+            "prompt_fragment": "Cute white cat mascot wearing a backward baseball cap and gaming headset",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3f9f07b8",
+            "name_zh": "两只马卡龙猫咪剪影CP",
+            "prompt_fragment": "Pop cel-shaded cute duo of a glossy gummy bear and a smiling sticker sun leaning closely together",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-bc3038f7",
+            "name_zh": "双色果冻团子怪物",
+            "prompt_fragment": "Two colorful blob monsters popping up happily side-by-side",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ff388c85",
+            "name_zh": "可爱土星吉祥物",
+            "prompt_fragment": "Cute Saturn planet mascot with a glowing ring hugging a mini pink ball",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-37079e61",
+            "name_zh": "彩果冻火焰团子组合",
+            "prompt_fragment": "Trio of colorful jelly flame blobs popping up with playful facial expressions",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-344446d5",
+            "name_zh": "极简白猫糯米团",
+            "prompt_fragment": "Minimalist white cat blob leaning into the frame with big cheeks",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-43eb52fe",
+            "name_zh": "极简棉花糖社交团子",
+            "prompt_fragment": "Minimalist white marshmallow puff mascot with pink blush and tiny feet",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-5bac7eb0",
+            "name_zh": "胖嘟嘟赛博电竞兔",
+            "prompt_fragment": "Chubby cyber neon bunny wearing futuristic glowing VR visor glasses",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a74e4ad9",
+            "name_zh": "极简圆胖熊猫团子",
+            "prompt_fragment": "Minimalist round panda blob holding a 3D heart-shaped chat badge",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b6d6821e",
+            "name_zh": "赛博彩虹独角兽",
+            "prompt_fragment": "Chubby 2.5D vector unicorn art-toy, glowing neon horn, pixel heart sunglasses, holographic angel wings",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a7092f06",
+            "name_zh": "心形果冻社交吉祥物",
+            "prompt_fragment": "Living heart-shaped jelly mascot character with cute shiny eyes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-bcbb0a7d",
+            "name_zh": "柴犬团子",
+            "prompt_fragment": "3D glossy rainbow crystal octopus popping out from a gift box, holding a glowing flower and winking",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a097bf66",
+            "name_zh": "黄小鸭团子",
+            "prompt_fragment": "Glossy 3D vinyl record mascot with cute cat ears, wearing neon gaming headphones, singing with tongue out",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ceed300c",
+            "name_zh": "爱蓝色小怪兽团子",
+            "prompt_fragment": "Cute chubby blue monster blob wearing neon pink flame-shaped sunglasses",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-585de749",
+            "name_zh": "连体风镜/面罩墨镜",
+            "prompt_fragment": "Minimalist white rabbit blob wearing iridescent Y2K visor shield sunglasses",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-cccb4591",
+            "name_zh": "恶魔小蝙蝠喵",
+            "prompt_fragment": "Trendy 2.5D vampire cat mascot, purple devil wings, star-shaped sunglasses, holding a glossy heart chat badge",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7ed929cf",
+            "name_zh": "Y2K 荧光小魔王",
+            "prompt_fragment": "Minimalist chubby devil blob, glowing horns, Y2K shield visor sunglasses, holding a glossy 3D chat bubble",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-4769bf76",
+            "name_zh": "马卡龙天使粉兔",
+            "prompt_fragment": "Chubby pastel rabbit art toy, floating glowing halo, translucent heart sunglasses, tiny angel wings",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-cf84638a",
+            "name_zh": "蒸汽波火焰水滴",
+            "prompt_fragment": "Glossy 2.5D waterdrop blob art toy, cute topknot, neon pink flame-shaped sunglasses",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-44abeaf6",
+            "name_zh": "飞吻与害羞",
+            "prompt_fragment": "Duo 2.5D glossy speech-bubble blobs, one with starry eyes blowing a 3D heart kiss, one blushing with flustered eyes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1637146c",
+            "name_zh": "傲娇嘟嘴与委屈巴拉",
+            "prompt_fragment": "Two rounded jelly bubbles, one pouting with puffed cheeks, the other pleading with teary puppy-dog eyes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-602ead04",
+            "name_zh": "悄悄话与震惊",
+            "prompt_fragment": "Interactive duo bubble mascots, one whispering with a mischievous grin, the other with wide shocked O-eyes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-708922bf",
+            "name_zh": "打瞌睡与恶作剧",
+            "prompt_fragment": "Two chubby bubble friends, one sleeping with drool and Zzz, the other smiling mischievously while poking its cheek",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-06c1baa2",
+            "name_zh": "挤脸贴贴与晕乎乎",
+            "prompt_fragment": "Duo kawaii vector bubbles, one squishing its cheek against the other warmly, the other squished with funny dizzy spiral eyes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f9d5b44a",
+            "name_zh": "打招呼与嗨翻天",
+            "prompt_fragment": "Two glossy vector bubbles, one holding a 'HI!' chat badge with a cute smile, the other cheering with open-mouth joy",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-37bbc082",
+            "name_zh": "恶作剧吓人与萌翻",
+            "prompt_fragment": "Two ghost bubble characters, one playfully scaring with \"BOO!\" expression, the other surprised with floating mini hearts",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3bcee688",
+            "name_zh": "戴耳机的电竞 CP",
+            "prompt_fragment": "Duo gaming speech-bubble mascots, one focused and smirking with purple headphones, the other cheering excitedly holding a game controller",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f04e7f18",
+            "name_zh": "备选 43",
+            "prompt_fragment": "Y2K thick outline pop vector of a cute grinning toast slice mascot holding up a pink \"LIKE\" heart badge",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a346e5d8",
+            "name_zh": "备选 44",
+            "prompt_fragment": "Glossy 3D cool white ghost wearing dark sunglasses, sipping a neon energy drink, giving a peace sign",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f3138f3a",
+            "name_zh": "备选 45",
+            "prompt_fragment": "Cel-shaded vibrant Saturn planet spirit with a ring, giving a finger heart gesture with pop-art style",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-0bb79086",
+            "name_zh": "备选 46",
+            "prompt_fragment": "Y2K bold outline pop vector of a cute orange cyber fox resting on a retro game controller, winking",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-4f676726",
+            "name_zh": "备选 47",
+            "prompt_fragment": "Softly lit chubby pink unicorn mascot holding a glowing message bubble badge, pouting with shiny eyes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-8cd1c7d8",
+            "name_zh": "备选 48",
+            "prompt_fragment": "Y2K pop bold outlined cassette tape monster mascot hugging a giant glowing neon music note",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-fdb5ac23",
+            "name_zh": "备选 49",
+            "prompt_fragment": "Cyberpunk Y2K style cat-eared AI blob mascot popping up with a glowing \"Match!\" heart speech bubble",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-20f12f0c",
+            "name_zh": "备选 50",
+            "prompt_fragment": "Translucent 3D glass water-drop mascot singing passionately into a golden microphone with music note lighting",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f76a0c45",
+            "name_zh": "备选 51",
+            "prompt_fragment": "Y2K bold outline glowing speech bubble mascot with cute face and tiny arms, popping up with a glowing \"Hi\" badge",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-91d63378",
+            "name_zh": "备选 52",
+            "prompt_fragment": "Cel-shaded cute dual speech bubble mascots, pink and blue, bumping together with \"Match!\" heart sparks",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-398a1f9e",
+            "name_zh": "备选 53",
+            "prompt_fragment": "Soft glossy 3D translucent glass chat bubble spirit wearing pink sunglasses, blowing a \"Hello\" heart kiss",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b26a814d",
+            "name_zh": "备选 54",
+            "prompt_fragment": "Cyberpunk Y2K neon purple speech bubble monster with cute devil horns, shouting \"HEY!\" with glowing audio waves",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-de9a22f3",
+            "name_zh": "备选 55",
+            "prompt_fragment": "Pop art cel-shaded duo of a square speech bubble and a round thought bubble peeking at each other with \"Chat?\" badge",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c7a52c2e",
+            "name_zh": "备选 56",
+            "prompt_fragment": "Glossy 3D pink heart-shaped speech bubble mascot with winking eyes, holding up a glowing \"Love\" badge",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7afc73fa",
+            "name_zh": "备选 57",
+            "prompt_fragment": "Soft 3D translucent aurora jellyfish-ghost spirit with tiny glowing angel wings and rosy cheeks, relaxing on a fluffy cotton-candy cloud, wearing glowing neon wireless earbuds",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-006f98a2",
+            "name_zh": "备选 58",
+            "prompt_fragment": "Soft 3D glossy holographic water-drop starlet with a tiny glowing meteor tail and angel wings, lounging on a fluffy pastel gradient cloud, wearing glowing wireless earbuds",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "layout",
+        "name_zh": "文字与排版",
+        "options": [
+          {
+            "id": "layout-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "3D puffy bubble font arched over character",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-d91bb282",
+            "name_zh": "作为底座的厚重圆润粗体",
+            "prompt_fragment": "Heavy chunky sans-serif acting as a base platform",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7022d9f5",
+            "name_zh": "带双层描边和投影的贴纸文字",
+            "prompt_fragment": "Double-outlined sticker text with drop shadow",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-35c395c4",
+            "name_zh": "重叠在底部的俏皮涂鸦喷漆字",
+            "prompt_fragment": "Playful graffiti spray font overlapping bottom",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-63667cf6",
+            "name_zh": "糖果棒条纹3D立体字",
+            "prompt_fragment": "Candy-cane striped 3D typography",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-80a984a6",
+            "name_zh": "徽章内的发光霓虹灯管字",
+            "prompt_fragment": "Glowing neon tube text inside a badge",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-edfee6a9",
+            "name_zh": "弧形复古街机3D标题",
+            "prompt_fragment": "Arc-shaped retro arcade 3D title",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c0d24e59",
+            "name_zh": "柔和果冻半透明字体",
+            "prompt_fragment": "Soft jelly translucent lettering",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c62fe8ec",
+            "name_zh": "浮雕金属箔压印标题",
+            "prompt_fragment": "Embossed metallic foil title text",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1edf4085",
+            "name_zh": "斜向蹦出的3D字母积木",
+            "prompt_fragment": "Diagonal pop-out letter blocks",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-60cd72c8",
+            "name_zh": "带有印刷标题的弯曲丝带横幅",
+            "prompt_fragment": "Curved ribbon banner with printed title",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e46f6d95",
+            "name_zh": "带粗黑边的美漫动感标题",
+            "prompt_fragment": "Comic book action title with thick stroke",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-0f437ce6",
+            "name_zh": "悬浮的独立3D字母珠",
+            "prompt_fragment": "Floating individual 3D letter beads",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a25ce212",
+            "name_zh": "圆润融化芝士滴流字",
+            "prompt_fragment": "Rounded molten cheese drip font",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3ebcede4",
+            "name_zh": "带星星点缀的现代圆体",
+            "prompt_fragment": "Clean modern rounded typography with star dot",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-908e754f",
+            "name_zh": "new1",
+            "prompt_fragment": "3D puffy bubble font arched over character",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b7d78538",
+            "name_zh": "new2",
+            "prompt_fragment": "Heavy chunky sans-serif acting as a base platform",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "color-palette",
+        "name_zh": "配色方案",
+        "options": [
+          {
+            "id": "color-palette-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Sweet bubblegum pink and cyan blue",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-585da301",
+            "name_zh": "赛博朋克紫与高亮电光黄",
+            "prompt_fragment": "Cyberpunk purple and electric yellow",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7b0b7f7f",
+            "name_zh": "清新薄荷绿与柠檬黄",
+            "prompt_fragment": "Fresh mint green and lemon yellow",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a8e2b5a3",
+            "name_zh": "日落渐变橙与洋红",
+            "prompt_fragment": "Sunset gradient orange and magenta",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-0e4f54c0",
+            "name_zh": "柔和薰衣草紫与蜜桃奶白",
+            "prompt_fragment": "Pastel lavender and peach cream",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9f421ecd",
+            "name_zh": "高对比度波普三原色",
+            "prompt_fragment": "High-contrast pop art primary colors",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6667ed68",
+            "name_zh": "浓郁紫罗兰与暖金",
+            "prompt_fragment": "Rich violet and warm gold",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3d201f82",
+            "name_zh": "热带绿松石绿与暖珊瑚粉",
+            "prompt_fragment": "Tropical teal and warm coral pink",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d0ba59d2",
+            "name_zh": "冰蓝与光泽银",
+            "prompt_fragment": "Ice blue and glossy metallic silver",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ae6a563d",
+            "name_zh": "草莓牛奶白与柔粉",
+            "prompt_fragment": "Strawberry milk white and soft rose",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b5109f02",
+            "name_zh": "Y2K千禧镭射幻彩光泽",
+            "prompt_fragment": "Y2K holographic iridescent sheen",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ea9299cf",
+            "name_zh": "深空海军蓝与霓虹粉",
+            "prompt_fragment": "Deep space navy and neon pink",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2b40984c",
+            "name_zh": "暖秋焦糖与奶油色",
+            "prompt_fragment": "Warm autumn caramel and cream",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-dd534637",
+            "name_zh": "荧光酸性绿与炭黑",
+            "prompt_fragment": "Acid green and charcoal black",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ebf0b127",
+            "name_zh": "糖果彩虹全光谱渐变",
+            "prompt_fragment": "Candy rainbow full-spectrum gradient",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fx-accents",
+        "name_zh": "特效与点缀",
+        "options": [
+          {
+            "id": "fx-accents-default",
+            "name_zh": "浮动的光泽半透明泡泡",
+            "prompt_fragment": "Soft lavender-pink gradient backdrop, floating translucent bubbles, minimal glowing 4-point cross sparkles",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-da75099d",
+            "name_zh": "闪烁的四角十字星",
+            "prompt_fragment": "Deep indigo to neon violet dark gradient backdrop, glowing music note icons, minimal audio equalizer light bars",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-800ee6f9",
+            "name_zh": "鲜艳黄色的电光闪电",
+            "prompt_fragment": "Vibrant tangerine orange gradient background, subtle clean radial sunburst lines, minimal cross sparkle badges",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d16fa88a",
+            "name_zh": "浮动的音符与波形图",
+            "prompt_fragment": "Luminous sky blue and cyan duo-tone gradient, subtle translucent water droplets, soft glowing bokeh orbs",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-0953c832",
+            "name_zh": "浮动的粉色爱心与微型火花",
+            "prompt_fragment": "Sweet peach pink to pastel yellow radial gradient backdrop, subtle glowing crystal stars, gentle ambient shine",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c1aa331a",
+            "name_zh": "版本 A (Hi)",
+            "prompt_fragment": "Comic book speed lines and a stylized speech bubble badge with \"Hi\"",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-21bdd2f5",
+            "name_zh": "浮动的金币与宝石粒子",
+            "prompt_fragment": "Deep dark magenta vignette gradient background, minimal glowing neon bubbles, sleek outer rim light",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-0a3a421d",
+            "name_zh": "彩碎与五彩缤纷的彩带",
+            "prompt_fragment": "Electric cyan and hot pink contrast gradient backdrop, subtle glowing heart pulse line, micro stardust trail",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d7caf5cb",
+            "name_zh": "发光水晶星与镜头光晕",
+            "prompt_fragment": "Warm champagne gold monochromatic gradient, minimal soft-focus bokeh light orbs, subtle radiant halo ring",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-4ffe04f1",
+            "name_zh": "浮动的糖针与饼干屑",
+            "prompt_fragment": "Dark obsidian teal gradient backdrop, subtle translucent glowing grid matrix, minimal spark particles",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-75e6742b",
+            "name_zh": "魔法星尘轨迹与光环",
+            "prompt_fragment": "Soft pastel lilac monochrome gradient background, subtle glowing stardust particle trail, gentle backlight",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-213e6b7d",
+            "name_zh": "浮动的游戏手柄与像素心",
+            "prompt_fragment": "Floating gaming d-pad and pixel hearts",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-47e373fe",
+            "name_zh": "小巧挥动的翅膀与羽毛",
+            "prompt_fragment": "Tiny fluttering wings and soft feathers",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3f4ae4c5",
+            "name_zh": "发光霓虹火花与光轨道",
+            "prompt_fragment": "Glowing neon sparks and light orbits",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c8163e2c",
+            "name_zh": "缠绕包围的彩虹飘带",
+            "prompt_fragment": "Vibrant coral pink to golden yellow gradient, subtle floating 3D geometric diamond sparkles, ultra-clean texture",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-959116bd",
+            "name_zh": "版本 B (Hello)",
+            "prompt_fragment": "Comic book speed lines and a stylized message bubble badge with \"Hello\"",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7814e385",
+            "name_zh": "版本 C (Hey)",
+            "prompt_fragment": "Comic book speed lines and a stylized chat bubble badge with \"Hey\"",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6fdda5d3",
+            "name_zh": "备选 17",
+            "prompt_fragment": "Deep velvet purple gradient background, subtle glowing circular ring aura, minimal micro-sparkles",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b1542b30",
+            "name_zh": "备选 18",
+            "prompt_fragment": "Fresh mint green and soft lemon yellow duo-tone backdrop, minimal translucent droplet orbs, clean smooth polish",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-5d9da935",
+            "name_zh": "备选 19",
+            "prompt_fragment": "Rich crimson red and midnight black contrast gradient, subtle glowing edge outline accents, sleek dark depth",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-9f017f84",
+            "name_zh": "备选 20",
+            "prompt_fragment": "Luminous electric violet gradient background, minimal glowing neon ring halo, subtle cute starbursts",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ambient-lighting",
+        "name_zh": "背景与光影",
+        "options": [
+          {
+            "id": "ambient-lighting-default",
+            "name_zh": "洋红与青蓝撞色 + 闪光点",
+            "prompt_fragment": "Vibrant magenta and cyan dual-tone gradient background with a few subtle sparkle dots",
+            "enabled": true,
+            "sources": [
+              "imported",
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b0392ac9",
+            "name_zh": "爆热粉与明黄撞色 + 单颗四角星",
+            "prompt_fragment": "Hot pink and bright yellow two-color split gradient with a single floating 4-point star",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-da4d3d3d",
+            "name_zh": "深紫与电光洋红 + 月亮星光",
+            "prompt_fragment": "Deep violet and electric magenta radial gradient background with subtle crescent moon line",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f22db2ea",
+            "name_zh": "淡色柔和棋盘格网格背景",
+            "prompt_fragment": "Pastel checkerboard grid pattern",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-187ddbdf",
+            "name_zh": "青柠黄与青蓝 + 极简音波",
+            "prompt_fragment": "Bright lime yellow and clean cyan dual-color gradient with subtle audio wave bars",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-019ed357",
+            "name_zh": "柔粉与薄荷绿 + 飘浮小爱心",
+            "prompt_fragment": "Soft pastel pink and mint green two-color gradient with a tiny floating heart accent",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-bdd122c4",
+            "name_zh": "皇家蓝与薰衣草紫 + 微光发光圈",
+            "prompt_fragment": "Royal blue and lavender dual-tone gradient background with subtle aura glow behind mascot",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-4ee45701",
+            "name_zh": "深蓝与紫罗兰 + 像素点阵星",
+            "prompt_fragment": "Deep space midnight blue and violet gradient with a subtle minimalist pixel star grid",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-26a3e85e",
+            "name_zh": "青蓝与泡泡糖粉 + 发光气泡",
+            "prompt_fragment": "Pastel cyan and bubblegum pink duo-gradient background with floating translucent bubbles",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c34118c8",
+            "name_zh": "电光紫与洋红 + 浮动音符",
+            "prompt_fragment": "Electric purple and bright magenta two-color gradient with subtle floating music note icons",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1a3560cd",
+            "name_zh": "日落橙与深红 + 飘落白色爱心",
+            "prompt_fragment": "Sunset orange and deep red two-color gradient with tiny white floating hearts",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-506b0f78",
+            "name_zh": "暖金黄与洋红 + 极简星环",
+            "prompt_fragment": "Warm golden yellow and magenta dual-color radial gradient with a subtle planet ring line",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ea9c980f",
+            "name_zh": "蜜桃粉与奶油白 + 极简淡色网格",
+            "prompt_fragment": "Pastel peach and cream white dual-tone gradient background with subtle retro grid lines",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3e332206",
+            "name_zh": "赛博紫与酸性绿 + 像素块",
+            "prompt_fragment": "Cyberpunk neon purple and acid green contrast gradient with subtle pixel block accents",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b3c081d0",
+            "name_zh": "冰蓝与薰衣草紫 + 干净轮廓柔光",
+            "prompt_fragment": "Ice blue and soft lavender two-color gradient background with clean studio rim lighting",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6460e883",
+            "name_zh": "珊瑚粉与电光蓝 + 爆破闪光",
+            "prompt_fragment": "Coral pink and electric blue dual-tone split gradient with a single floating pop sparkle",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-adbd3753",
+            "name_zh": "高亮霓虹黄与钴蓝 + 隐约对话框",
+            "prompt_fragment": "Bright neon yellow and cobalt blue contrast gradient with a subtle speech bubble outline",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a6731a15",
+            "name_zh": "淡紫与柠檬黄 + 发光粒子",
+            "prompt_fragment": "Pastel lavender and lemon yellow duo-gradient background with tiny floating sparkle particles",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d824fd0e",
+            "name_zh": "浓郁紫罗兰与暖蜜桃 + 柔和中心光晕",
+            "prompt_fragment": "Rich violet and warm peach two-color gradient with a subtle soft halo glowing in center",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-8ef775fe",
+            "name_zh": "青绿与洋红 + 像素爱心",
+            "prompt_fragment": "Teal green and bright magenta dual-tone gradient background with subtle pixel heart accents",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3c054fb4",
+            "name_zh": "活力亮橙与薄荷绿 + 极简底部投影",
+            "prompt_fragment": "Vibrant orange and soft mint two-color contrast gradient background with clean studio floor shadow",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "layering",
+        "name_zh": "外框与构图层次",
+        "options": [
+          {
+            "id": "layering-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Full-bleed 1:1 square canvas, 3D title text arched at top, centered character below",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-3c531132",
+            "name_zh": "外框与构图层次1",
+            "prompt_fragment": "Full-bleed 1:1 square canvas, 3D title text arched at top, centered character below",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a1994e26",
+            "name_zh": "外框与构图层次2",
+            "prompt_fragment": "Full-bleed 1:1 layout, character sitting directly on heavy 3D title text at bottom",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-fa9122ee",
+            "name_zh": "外框与构图层次3",
+            "prompt_fragment": "Full-bleed 1:1 square canvas, character popping out from center, large text overlapping lower body",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3155c916",
+            "name_zh": "外框与构图层次4",
+            "prompt_fragment": "Full-bleed 1:1 framing, diagonal tilt composition, top-left text with bottom-right character action",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-fd0f529a",
+            "name_zh": "外框与构图层次5",
+            "prompt_fragment": "Full-bleed 1:1 background, symmetrical centered layout, title floating directly above character head",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e9edf39a",
+            "name_zh": "外框与构图层次6",
+            "prompt_fragment": "Full-bleed 1:1 square layout, 3D title text anchored at bottom with character holding it",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b498dd01",
+            "name_zh": "外框与构图层次7",
+            "prompt_fragment": "Full-bleed 1:1 composition, close-up character face center-stage, arched title spanning across top",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-daba6e6a",
+            "name_zh": "外框与构图层次8",
+            "prompt_fragment": "Full-bleed 1:1 layout, low-angle dynamic shot, mascot jumping forward breaking front plane",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f08de170",
+            "name_zh": "外框与构图层次9",
+            "prompt_fragment": "Full-bleed 1:1 square canvas, dual characters interacting in center, title text floating above",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-170e624c",
+            "name_zh": "外框与构图层次10",
+            "prompt_fragment": "Full-bleed 1:1 framing, 3D text title wrapped around character torso in midground",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1431f72e",
+            "name_zh": "外框与构图层次11",
+            "prompt_fragment": "Full-bleed 1:1 layout, character emerging from lower-third, top text with mini speech bubble",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-044de3db",
+            "name_zh": "外框与构图层次12",
+            "prompt_fragment": "Full-bleed 1:1 composition, centered focus, background ambient lights filling all four corners",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6747b8cc",
+            "name_zh": "外框与构图层次13",
+            "prompt_fragment": "Full-bleed 1:1 square canvas, 3D depth layer with blurred particle FX in extreme foreground",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ff6b150a",
+            "name_zh": "外框与构图层次14",
+            "prompt_fragment": "Full-bleed 1:1 layout, mascot centered holding a text badge, full-frame gradient texture",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "format",
+        "name_zh": "格式",
+        "options": [
+          {
+            "id": "format-default",
+            "name_zh": "默认表达",
+            "prompt_fragment": "1:1, 1024 x 1024 px, fully opaque background, no transparency, no transparent layers.",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "negative_constraints": "Sharp square corners, no rounded corners, no rounded-rectangle app-icon frame, no circular crop.",
+    "template": [
+      "product_context",
+      "base_prompt",
+      "dimensions",
+      "rules",
+      "logo_requirement",
+      "negative_constraints"
+    ],
+    "candidate_batch_id": "batch_fc81cecedbd34f309415f0156c0eca97",
+    "candidate_version": 337
+  },
+  "package_hash": "9b77445c4fc9d811e0a7fede42f32f434500a5fe6d91f352a9257983fc797133",
+  "publisher": " 舒鹏",
+  "change_note": "新增方向",
+  "published_at": "2026-09-21T03:05:04.087754+00:00"
+}

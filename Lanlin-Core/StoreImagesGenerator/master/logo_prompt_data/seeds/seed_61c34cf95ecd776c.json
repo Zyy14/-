@@ -1,0 +1,20 @@
+{
+  "id": "seed_61c34cf95ecd776c",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Luxen', featuring highly stylized, rounded, bubble-like letterforms with a playful, fluid aesthetic. The 'L' has a drip-like extension, the 'x' is a stylized cross, and all letters maintain a soft, inflated appearance. Each letter is filled with a vibrant, smooth gradient: pink for 'L', light blue for 'u', yellow for 'x', purple for 'e', and green for 'n'. The wordmark has a thick, clean black outline. Small, scattered pastel-colored bubbles and two sparkling yellow stars are placed around the letters to enhance the whimsical feel. The background is a soft, dreamy gradient from light purple to white. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 25
+  },
+  "created_at": "2026-09-10T11:43:46.731593+00:00",
+  "updated_at": "2026-09-10T11:43:46.731593+00:00"
+}

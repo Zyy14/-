@@ -1,0 +1,259 @@
+{
+  "id": "Template 9",
+  "label": "模版9：（ 粉红上下标题）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 5,
+  "source_draft": "3552b3e3-eff5-4cc8-88cf-9a967c61b925",
+  "preview_images": [
+    {
+      "path": "references/Template 9/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 9/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 9/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 9/evidence/page_3.png",
+      "label": "效果图 4"
+    },
+    {
+      "path": "references/Template 9/evidence/page_4.png",
+      "label": "效果图 5"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Using the reference image as the edit target, add or revise only the foreground elements. Keep the central red phone-like device's position, size, and angle, and preserve its screen layout: one large photo area filling most of the screen, with no list area. Preserve the title area's lower-left position, size, two-line arrangement, and alignment, but replace the original wording with new title copy. Preserve the foreground woman's lower-right region, crop, and approximate scale, and the smaller people shown within the screen and inset photo card. Keep the inset card in its original position and preserve its correspondence to the same depicted person. Keep all decorative elements in their existing positions and sizes, including their attachment and pointing relationships, but redraw them as new picnic-themed objects in a distinct brand palette. Change the people's clothing, props, and actions. Do not describe or change the background.",
+      "decor_prompt": "On a pure green background, recreate only the people and decorative overlays in their reference regions and relative sizes: a foreground woman cropped at the lower right from upper body to thigh; the person shown within the small photo card above and right of the central device; and the smaller person within the device's main screen area. Keep their identities and the card-to-person correspondence consistent, while changing clothing, props, and actions to fit a fresh picnic theme. Redraw the existing decorative overlays in their same positions, sizes, and attachment or pointing relationships, replacing them with new picnic-themed objects and a distinct brand palette. The small photo card must still depict the same person and that person's corresponding new picnic activity or product, not an unrelated item. Do not include a background scene, phone, screen, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit the current reference image into a 1290×2796 App Store screenshot.\n\n**LAYOUT PRESERVATION**\nUse the reference image strictly as a structural template. Preserve its exact composition, layout, element positions, proportions, cropping and visual hierarchy. Do not add, remove or rearrange layout elements.\n\n**COMPLETE VISUAL RECREATION**\nRecreate the entire visual design from scratch using exclusively the current Product document.\n\nReplace the original background, color scheme, visual atmosphere, imagery, objects, props, clothing, illustrations, textures and decorative artwork.\n\nDo not preserve any original visual styling. Do not simply recolor, reskin or make minor adjustments to the reference.\n\n**CREATIVE BACKGROUND**\nInvent a new background concept that communicates the current product's identity. Redesign its environment, visual layers, lighting, colors, materials and decorative details. Integrate the background naturally with all foreground elements.\n\n**SUBJECT REDESIGN**\nGenerate all people, clothing, poses, accessories and supporting imagery according to the current Product document. Preserve facial identity only when model.png is supplied. Do not inherit previous styling.\n\n**TITLE**\nGenerate new product-specific wording. Preserve the reference title's position and hierarchy.\n\n**FINAL RESULT**\nSame composition, completely different visual identity. The new image must look like an original campaign designed specifically for the current product, not a modified version of the previous theme.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 9/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Edit the middle artwork of the supplied reference; add or replace only its foreground content and do not describe or generate the background. Preserve the single upright smartphone centered in the lower two-thirds at exactly the same position, size, straight-on angle, rounded shape, and overlap order. Preserve only the screen’s functional zoning: a narrow top bar, vertically stacked large rounded image cards with compact text rows below them, and a slim bottom navigation bar; remove all reference-specific interface content so these zones can later receive the user’s screenshots. Preserve the title layout as two separate large, centered, single-line regions: one full-width band immediately above the phone and one band near the bottom edge. Replace the text with “Capture Your” in the upper region and “Night” in the lower region, without retaining any original words. Preserve the same woman’s center-right foreground region, approximate proportion, and crop from head through upper thighs, but change her styling to a reflective silver bomber jacket, black utility trousers, and cobalt beanie; pose her energetically holding a compact instant camera outward. Keep all decorations in their exact existing positions, scales, angles, attachments, overlap order, and pointing relationships: the tilted wide top feature card and its attached small labels, the upper-right comic burst crossing the feature-card/title area, the mid-left comic burst touching the phone edge, the small lower-left illustrated object, and the geometric accents. Redesign them as a neon city-photo feature card, flash-shaped comic bursts, a film-canister illustration, and angular light-trail accents in midnight navy, electric cyan, ultraviolet, and warm amber. Any close-up or callout that isolates the held product must continue to feature this same woman and the same compact instant camera. Add no extra phone, person, card, label, or decoration.",
+      "decor_prompt": "Create only the green-screen overlay layer on a perfectly uniform pure chroma green background. Preserve the same woman in the center-right foreground at the same scale and crop from head through upper thighs, with the same overlap relationship to the centered phone area. Restyle her in a reflective silver bomber jacket, black utility trousers, and a cobalt beanie; give her a lively night-photography pose while holding a compact instant camera outward. Keep every decorative overlay in its reference position, size, orientation, attachment, and overlap: the tilted wide feature card across the top with its attached small labels, the comic burst at upper right overlapping the feature-card/title boundary, the comic burst at mid-left overlapping the phone edge, the small illustrated object at lower left, and the existing geometric accent locations. Redesign those overlays as a neon city-photo feature card, flash-shaped cyan and amber comic bursts, a small film-canister illustration, and ultraviolet/cyan angular light-trail accents. If any callout or close-up isolates what the woman is holding, it must show the same compact instant camera held by that same woman, not an unrelated product. Do not draw the background, smartphone, screen UI, or any title text; do not add extra people or decorations.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit the current reference image into a 1290×2796 App Store screenshot.\n\n**LAYOUT PRESERVATION**\nUse the reference image strictly as a structural template. Preserve its exact composition, layout, element positions, proportions, cropping and visual hierarchy. Do not add, remove or rearrange layout elements.\n\n**COMPLETE VISUAL RECREATION**\nRecreate the entire visual design from scratch using exclusively the current Product document.\n\nReplace the original background, color scheme, visual atmosphere, imagery, objects, props, clothing, illustrations, textures and decorative artwork.\n\nDo not preserve any original visual styling. Do not simply recolor, reskin or make minor adjustments to the reference.\n\n**CREATIVE BACKGROUND**\nInvent a new background concept that communicates the current product's identity. Redesign its environment, visual layers, lighting, colors, materials and decorative details. Integrate the background naturally with all foreground elements.\n\n**SUBJECT REDESIGN**\nGenerate all people, clothing, poses, accessories and supporting imagery according to the current Product document. Preserve facial identity only when model.png is supplied. Do not inherit previous styling.\n\n**TITLE**\nGenerate new product-specific wording. Preserve the reference title's position and hierarchy.\n\n**FINAL RESULT**\nSame composition, completely different visual identity. The new image must look like an original campaign designed specifically for the current product, not a modified version of the previous theme.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 9/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Using the reference image as the edit target, add or revise only the foreground elements. Keep the phone absent. Preserve the central vertical screen-function layout, with image areas on the left and list-information areas to their right, without retaining the original interface content. Keep the upper-middle-left title area in the same position, size, single-line layout, and alignment, and keep the separate lower title area in its same position, size, and alignment; replace the original wording with new botanical field-guide copy. Keep the same woman in the lower-right with the same crop and approximate scale, changing her outfit to a coral field jacket, her prop to a botanical specimen pouch, and her pose to relaxed standing. Keep all decorations in their original positions, sizes, and relationships, but redraw them as botanical field-guide motifs in coral, leaf green, and white. Any callout highlighting the woman or her prop must still correspond to that same woman and pouch. Do not describe or alter the background.",
+      "decor_prompt": "On a pure green background, recreate only the overlaid person and decorative elements in their reference positions, sizes, crop, and relationships. Keep the same woman in the lower-right area, at the same approximate scale and crop, but change her clothing to a coral field jacket, give her a compact botanical specimen pouch as her prop, and use a relaxed standing pose. Replace the upper-right comic burst, the small angled callout beside the upper title, the lower-left burst sticker, and the small basket near the lower-left with new botanical field-guide themed decorations in fresh coral, leaf green, and white. Preserve each decoration's placement and direction. If a callout or close-up decoration highlights the woman or her held prop, make it highlight this same woman and her specimen pouch, not an unrelated object. Do not include a background, phone, screen, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit the current reference image into a 1290×2796 App Store screenshot.\n\n**LAYOUT PRESERVATION**\nUse the reference image strictly as a structural template. Preserve its exact composition, layout, element positions, proportions, cropping and visual hierarchy. Do not add, remove or rearrange layout elements.\n\n**COMPLETE VISUAL RECREATION**\nRecreate the entire visual design from scratch using exclusively the current Product document.\n\nReplace the original background, color scheme, visual atmosphere, imagery, objects, props, clothing, illustrations, textures and decorative artwork.\n\nDo not preserve any original visual styling. Do not simply recolor, reskin or make minor adjustments to the reference.\n\n**CREATIVE BACKGROUND**\nInvent a new background concept that communicates the current product's identity. Redesign its environment, visual layers, lighting, colors, materials and decorative details. Integrate the background naturally with all foreground elements.\n\n**SUBJECT REDESIGN**\nGenerate all people, clothing, poses, accessories and supporting imagery according to the current Product document. Preserve facial identity only when model.png is supplied. Do not inherit previous styling.\n\n**TITLE**\nGenerate new product-specific wording. Preserve the reference title's position and hierarchy.\n\n**FINAL RESULT**\nSame composition, completely different visual identity. The new image must look like an original campaign designed specifically for the current product, not a modified version of the previous theme.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 9/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Modify the supplied reference image rather than creating a new composition, and add only the revised foreground. Keep the tall portrait phone centered in the same middle-to-lower position with exactly the same dimensions, slight perspective angle, rounded shape, and overlaps. Preserve only its functional screen zoning: a large image region across the top, a rounded information panel directly below, and a lower section with two stacked horizontal list cards; leave these as replaceable screenshot regions and do not reproduce the current interface content. Keep the upper one-line title banner and lower one-line title banner in their exact original positions, sizes, and centered alignment, but replace the text with “Chase The” above and “Stars” below. Retain one person in the right half of the upper image region with the same seated head-to-lap crop and approximate scale; change her styling to a cobalt windbreaker, black trousers, and orange beanie, holding compact binoculars near one shoulder while steadying a folded star chart with the other hand. Keep all decoration footprints and overlap relationships unchanged: replace the small upper-left accent with a crescent-and-orbit motif, the large top-right sticker with a silver and coral comet-burst emblem, the right-edge accents with electric-cyan star-ray shards, and the lower-left overlapping object cluster with a compact telescope, lantern, and rolled star map. Change all foreground branding to midnight navy, deep violet, electric cyan, coral orange, and silver-white. Do not describe or generate the background.",
+      "decor_prompt": "Produce a chroma-key overlay on a perfectly uniform pure green background (#00FF00). Add one person only in the same upper-middle image-area placement as the reference: positioned primarily on the right side, seated, shown at the same approximate scale with a head-to-lap crop. Restyle her in a cobalt windbreaker, black trousers, and an orange beanie; change the action so she holds compact binoculars near one shoulder while her other hand steadies a folded star chart. Preserve the original decoration footprints and attachment relationships while replacing their designs: place a small crescent-and-orbit accent at the upper-left location; place a large silver-white and coral comet-burst emblem in the top-right footprint, maintaining the same overlap with the upper foreground area; place electric-cyan star-ray shards at the same right-edge positions; and place a compact illustrated telescope, lantern, and rolled star-map cluster at lower left with the same size and overlap relationship to the central foreground area. Do not draw any background, phone, device frame, interface, screen panel, title banner, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit the current reference image into a 1290×2796 App Store screenshot.\n\n**LAYOUT PRESERVATION**\nUse the reference image strictly as a structural template. Preserve its exact composition, layout, element positions, proportions, cropping and visual hierarchy. Do not add, remove or rearrange layout elements.\n\n**COMPLETE VISUAL RECREATION**\nRecreate the entire visual design from scratch using exclusively the current Product document.\n\nReplace the original background, color scheme, visual atmosphere, imagery, objects, props, clothing, illustrations, textures and decorative artwork.\n\nDo not preserve any original visual styling. Do not simply recolor, reskin or make minor adjustments to the reference.\n\n**CREATIVE BACKGROUND**\nInvent a new background concept that communicates the current product's identity. Redesign its environment, visual layers, lighting, colors, materials and decorative details. Integrate the background naturally with all foreground elements.\n\n**SUBJECT REDESIGN**\nGenerate all people, clothing, poses, accessories and supporting imagery according to the current Product document. Preserve facial identity only when model.png is supplied. Do not inherit previous styling.\n\n**TITLE**\nGenerate new product-specific wording. Preserve the reference title's position and hierarchy.\n\n**FINAL RESULT**\nSame composition, completely different visual identity. The new image must look like an original campaign designed specifically for the current product, not a modified version of the previous theme.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 9/evidence/page_3.png"
+    },
+    {
+      "index": 4,
+      "prompt": "Modify the middle/foreground content of the supplied reference, adding only the elements that must be replaced. Preserve the single phone centered in the middle-to-lower area with exactly the same size, slight perspective angle, rounded silhouette, and crop. Preserve the screen’s functional zoning: a large edge-to-edge image region at the top, followed by a vertically stacked information area containing a heading block, short metadata lines, one full-width rounded list row, and open space below; do not reproduce the reference interface content, as these zones will receive the user’s own screenshot. Preserve the two-line title area, with one large centered line above the phone and one large centered line near the bottom, using the same placement, dimensions, and alignment; remove the original words and set the lines to “Plan Your” and “Escape.” Preserve the same person on the right side of the upper image region with the same waist-up/profile crop and approximate proportion, but change their styling to a cobalt windbreaker and coral cap, holding a reusable travel cup in a relaxed seated pose. Preserve the decorative placements and attachment relationships: replace the small upper-right burst that overlaps the upper title area with a coral-and-cream “GO!” badge, and replace the large lower-left foreground prop that is partly cropped and overlaps the phone’s lower-left vicinity with a compact cobalt picnic cooler and folded coral blanket. Change the brand palette to cobalt blue, coral, warm cream, and mint. Do not describe or generate the background, and do not add any unreferenced elements.",
+      "decor_prompt": "Create only the removable overlay layer on a pure chroma green background. Preserve the reference placement and scale relationships: keep the same person on the right side of the upper screen-image region, with the same waist-up/profile crop and approximate proportion; restyle them in a cobalt windbreaker and coral cap, holding a reusable travel cup in a relaxed seated pose. Keep a small comic burst at the upper right in the same size and overlap relationship to the title area, but redraw it as a coral-and-cream “GO!” badge. Keep a larger prop at the lower left, partially cut by the canvas and overlapping the phone’s lower-left vicinity, but replace it with a compact cobalt picnic cooler and folded coral blanket. Use cobalt, coral, cream, and mint accents. Add no other people or decorations. Do not draw the background, phone, screen interface, title bands, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit the current reference image into a 1290×2796 App Store screenshot.\n\n**LAYOUT PRESERVATION**\nUse the reference image strictly as a structural template. Preserve its exact composition, layout, element positions, proportions, cropping and visual hierarchy. Do not add, remove or rearrange layout elements.\n\n**COMPLETE VISUAL RECREATION**\nRecreate the entire visual design from scratch using exclusively the current Product document.\n\nReplace the original background, color scheme, visual atmosphere, imagery, objects, props, clothing, illustrations, textures and decorative artwork.\n\nDo not preserve any original visual styling. Do not simply recolor, reskin or make minor adjustments to the reference.\n\n**CREATIVE BACKGROUND**\nInvent a new background concept that communicates the current product's identity. Redesign its environment, visual layers, lighting, colors, materials and decorative details. Integrate the background naturally with all foreground elements.\n\n**SUBJECT REDESIGN**\nGenerate all people, clothing, poses, accessories and supporting imagery according to the current Product document. Preserve facial identity only when model.png is supplied. Do not inherit previous styling.\n\n**TITLE**\nGenerate new product-specific wording. Preserve the reference title's position and hierarchy.\n\n**FINAL RESULT**\nSame composition, completely different visual identity. The new image must look like an original campaign designed specifically for the current product, not a modified version of the previous theme.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 9/evidence/page_4.png"
+    }
+  ]
+}

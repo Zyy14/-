@@ -1,0 +1,20 @@
+{
+  "id": "seed_04f7d81bfb2b8351",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character with long, flowing hair, glowing with vibrant pink and purple light. The character is depicted from the chest up, with her head tilted slightly upwards and eyes closed, conveying serenity and elegance. She wears a simple top. The background is a deep violet with sparkling stars and subtle glowing concentric rings, creating an ethereal and enchanting atmosphere. The overall design should have a gradient glow style, with vibrant pink and lighter purple highlights against the deep violet. The composition should be balanced, with the character as the focal point. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 16
+  },
+  "created_at": "2026-09-10T11:43:47.524466+00:00",
+  "updated_at": "2026-09-10T11:43:47.524466+00:00"
+}

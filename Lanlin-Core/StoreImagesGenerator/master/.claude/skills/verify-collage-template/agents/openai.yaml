@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify Collage Template"
+  short_description: "Manually validate generated collage template visuals"
+  default_prompt: "Use $verify-collage-template to validate this collage template output against its reference."

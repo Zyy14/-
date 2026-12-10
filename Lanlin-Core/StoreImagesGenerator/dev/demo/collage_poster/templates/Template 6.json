@@ -1,0 +1,116 @@
+{
+  "id": "Template 6",
+  "label": "模版6：（夹子纸张海洋蓝）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 4,
+  "source_draft": "d3b5e34c-4139-424d-8b47-bdd3aded1e07",
+  "preview_images": [
+    {
+      "path": "references/Template 6/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 6/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 6/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 6/evidence/page_3.png",
+      "label": "效果图 4"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Create a vertical 1290x2796 app-store promotional composition using a playful editorial scrapbook layout.\n\n- Background: full-bleed saturated blue and cyan abstract fluid texture, with a gentle vertical color transition from brighter blue in the upper area to deeper teal-blue near the lower edges, plus subtle ripple distortion and glossy light reflections.\n- Central midground layer: one large irregular white organic scalloped cutout, centered vertically and spanning approximately 78% of the canvas height and 84% of the canvas width. Keep its edges soft and slightly dimensional with a restrained ambient shadow.\n- Main visual area: three large rounded rectangular photographic image panels with thick white borders. Arrange them in a loose diagonal stack: one medium panel in the upper-right quadrant, one smaller panel overlapping from the left side around the middle, and one dominant panel in the lower-center area. Together they occupy approximately 70% of the canvas height and 82% of the canvas width.\n- Panel treatment: vary the rotation subtly between approximately -6° and +5°, create clear overlaps, use realistic paper or coated-card surfaces, rounded corners, crisp inner image areas, and soft layered shadows that lift each panel from the white cutout.\n- Decorative layer: add 3–5 small solid circular accent shapes in blue, plus 2–3 small red circular fastener-like details attached near the corners of selected panels. Keep the accents generic, glossy, and asymmetrically distributed.\n- Typography-safe areas: reserve the upper-left quadrant, approximately 27% of the canvas width and 24% of the canvas height, as clear white negative space for a primary title overlay. Reserve a second smaller clear area in the middle-right region, approximately 24% of the canvas width and 12% of the canvas height, for secondary text. Do not place panels directly over these areas.\n- Text styling reference: use dark navy handwritten brush-style typography with strong contrast and generous line spacing; the actual copy will be composited later.\n- Layering: maintain a clear foreground of overlapping image panels, a unified white organic midground shape, and a bright textured blue background. Use soft shadows and slight edge highlights to create a tactile printed-collage feel.\n- Overall atmosphere: fresh, playful, energetic, editorial, and handcrafted. Do not specify the subject matter inside the image panels; leave their visual content adaptable to any product category.",
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a vertical 1290x2796 abstract background only. Use a saturated blue-to-cyan fluid gradient, transitioning from vivid medium blue near the upper center to deeper teal-blue toward the lower edges. Add soft translucent wave bands, subtle watery ripple distortions, and scattered glossy caustic highlights without forming any recognizable objects or scenery. Place a large irregular white organic scalloped silhouette in the central vertical area, extending from approximately 12% to 91% of the canvas height and leaving a narrow blue border around the composition. Keep the white shape clean and mostly flat with very soft ambient shading at its edges. Maintain a bright, fresh, playful editorial mood. No text, no people, no devices, no image panels, no icons, no logos, and no business-specific imagery.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 6/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Create a 1290x2796 vertical App Store promotional composition using a clean editorial split-panel layout. Left panel: reserve approximately 52% of the canvas width for a pale cool off-white background with subtle paper texture. Right panel: use approximately 48% of the canvas width for a vivid cyan-to-deep-blue fluid-textured background with soft natural highlights and sparse atmospheric particles. Main visual area: place a vertical column of 3–4 device frames in the left half, aligned close to the center of the panel, collectively occupying about 43% of the canvas width and extending from roughly 16% to 100% of the canvas height. Stack the devices with small vertical offsets and mild overlap; allow the lowest frame to be partially cropped by the bottom edge. Render the device frames with clean rounded corners, realistic glass and bezel materials, soft contact shadows, and consistent perspective. The displayed screens should remain generic app-interface layouts without specifying any content, category, imagery, or business context. Foreground layer: place one large full-body-to-three-quarter human model on the right side, occupying approximately 48% of the canvas width and extending from around 43% of the height to the bottom edge. Crop the figure naturally at the lower edge, with the head and shoulders clearly visible, a friendly relaxed expression, and a sporty casual commercial styling. Let the figure overlap the right edge of the device column by approximately 5–10% to create depth. Upper title zone: reserve the top 15% of the canvas for later headline compositing, keeping the central upper area readable and relatively uncluttered. Use a large handwritten brush-script title treatment spanning from the upper-left toward the upper-right, with dark lettering on the light panel and white lettering with a subtle dark outline or shadow on the blue panel. Decorative layer: add 8–12 small flat blue rectangular accents distributed vertically along the inner and outer margins of the left panel, using consistent spacing and alternating heights. Include one small abstract line-art accent near the upper-left corner. Keep all decorative elements secondary, geometric, and content-neutral. Overall atmosphere: fresh, energetic, playful, lifestyle-oriented, and high-contrast.",
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a vertical 1290x2796 background with a clean split-panel composition. The left 52% should be a pale cool off-white field in #F4F5F2 with a very subtle paper-like texture and faint cool-gray edge shading in #DCE2E3. The right 48% should transition through a vivid cyan-blue vertical gradient, from #2B9FE3 near the upper area to #1788C9 and #0D527D toward the lower area. Add a soft, high-resolution fluid natural texture on the right panel: layered translucent blue tonal waves, delicate white foam-like highlights near the lower-middle region, and sparse tiny light particles. Keep the composition bright, airy, and energetic, with no foreground objects, no devices, no people, no typography, and no identifiable thematic symbols. Preserve broad uncluttered areas for later compositing.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 6/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "On a large scalloped paper sheet, keep this layout:\n- The app screenshot sits in the center of the paper as one rounded card. No separate phone frame.\n- Exactly two sticker cards sit on the same paper: one above the screenshot and one below it. Each sticker has a border, a slight tilt, a soft shadow, and one small pin.\n- The paper stays centered, with a narrow margin of background around it.\n- Leave the upper-left of the paper clear for a handwritten title.\n\nColors, background scenery, and any extra decoration follow the app theme.",
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Vertical 1290x2796 background only, visible as a narrow margin around a large central paper sheet. Soft full-bleed gradient and gentle texture. No paper, stickers, pins, devices, people, UI, or text. Do not lock a specific palette or scene; match the product.",
+      "lock_layout": true,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 6/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Keep a clipped memo:\n- One large sticky-note sheet, centered, with a soft shadow and one curled corner.\n- The face of the note is the app screenshot. No separate phone frame.\n- A horizontal cord crosses the top of the note, held by 3 clothespin clips that pin the note to the cord.\n- Leave the bottom center clear for a handwritten title.\n\nColors, background scenery, and any extra decoration follow the app theme.",
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Vertical 1290x2796 background only, visible around a large central paper note. Soft full-bleed gradient with gentle blur and a few luminous patches toward the lower area. No paper, clips, cord, devices, people, UI, or text. Do not lock a specific palette or scene; match the product.",
+      "lock_layout": true,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 6/evidence/page_3.png"
+    }
+  ]
+}

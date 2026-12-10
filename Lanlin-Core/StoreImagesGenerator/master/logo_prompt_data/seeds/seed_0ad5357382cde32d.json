@@ -1,0 +1,20 @@
+{
+  "id": "seed_0ad5357382cde32d",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo for Peach Sparkle, featuring a stylized peach rendered in a neon glow style. The peach should have a glossy, liquid-like texture, transitioning smoothly from a light orange-pink to a vibrant fuchsia pink. A distinct, soft cleft should be visible. The outline of the peach should emit a bright, glowing light pink. Two small, four-pointed white stars should be positioned above and to the left of the peach, adding a sparkling effect. The background should be a deep, rich purple with a subtle, soft grid pattern. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 13
+  },
+  "created_at": "2026-09-10T11:43:48.278989+00:00",
+  "updated_at": "2026-09-10T11:43:48.278989+00:00"
+}

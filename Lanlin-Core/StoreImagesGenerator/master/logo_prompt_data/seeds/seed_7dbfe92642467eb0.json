@@ -1,0 +1,20 @@
+{
+  "id": "seed_7dbfe92642467eb0",
+  "name": "logo_prompts_word",
+  "prompt": "A modern, playful wordmark logo for 'Glam'. The typography should be a bold, rounded sans-serif with a vibrant orange gradient fill, transitioning from light orange at the top to a deeper orange at the bottom of each letter. Each letter should have a clean white outline. A small, stylized lipstick icon, black with a pink tip, should be placed playfully above and to the right of the 'm'. The background is a soft, warm yellow-orange gradient with subtle white speckles. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 14
+  },
+  "created_at": "2026-09-10T11:43:46.728317+00:00",
+  "updated_at": "2026-09-10T11:43:46.728317+00:00"
+}

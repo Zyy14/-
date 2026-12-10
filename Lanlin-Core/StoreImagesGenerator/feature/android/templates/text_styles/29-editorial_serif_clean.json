@@ -1,0 +1,17 @@
+{
+  "id": "editorial_serif_clean",
+  "label": "编辑式白色衬线标题",
+  "font_candidates": [
+    "/System/Library/Fonts/Supplemental/Georgia Bold.ttf",
+    "/System/Library/Fonts/Times.ttc"
+  ],
+  "emphasis_mode": "uniform",
+  "main_size_frac": 0.085,
+  "main_stroke_frac": 0.0,
+  "sub_stroke_frac": 0.0,
+  "line_gap_frac": 0.16,
+  "side_margin_frac": 0.2,
+  "shadow_alpha": 64,
+  "shadow_blur": 7,
+  "shadow_offsets": [[0, 3]]
+}

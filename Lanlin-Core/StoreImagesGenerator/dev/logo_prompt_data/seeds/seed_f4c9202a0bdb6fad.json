@@ -1,0 +1,20 @@
+{
+  "id": "seed_f4c9202a0bdb6fad",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Huma', featuring a stylized script typography with a vibrant neon glow effect. The letters are fluid and connected, rendered in bright white with a soft pinkish-red inner glow, creating a volumetric 3D appearance. The background is a rich, energetic red with subtle light rays. Small, multi-colored star-like sparkles are scattered around the wordmark, adding a playful and magical touch. A small, simple 3D spiral-bound notepad icon is placed in the top right corner. The composition is dynamic and balanced, with the wordmark as the central focus. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 18
+  },
+  "created_at": "2026-09-10T11:43:46.729451+00:00",
+  "updated_at": "2026-09-10T11:43:46.729451+00:00"
+}

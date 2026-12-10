@@ -1,0 +1,20 @@
+{
+  "id": "seed_5837606a98fdde11",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Vori', featuring stylized, playful, and rounded bubble-like typography. The letters are in a bold, lowercase style, with a clean white front face and a prominent 3D extruded effect in a vibrant magenta-pink color. The extrusion casts a subtle shadow, adding depth. The background is a soft gradient transitioning from light purple to pink, adorned with scattered white and pink bokeh lights and subtle diagonal light streaks, creating a dreamy and energetic atmosphere. The wordmark is slightly angled upwards from left to right, centered on the canvas. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 58
+  },
+  "created_at": "2026-09-10T11:43:46.742949+00:00",
+  "updated_at": "2026-09-10T11:43:46.742949+00:00"
+}

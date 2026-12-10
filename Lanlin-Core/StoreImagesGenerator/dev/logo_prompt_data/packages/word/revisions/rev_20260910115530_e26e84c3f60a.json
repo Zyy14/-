@@ -1,0 +1,52 @@
+{
+  "revision_id": "rev_20260910115530_e26e84c3f60a",
+  "theme": "word",
+  "package": {
+    "theme": "word",
+    "base_prompt": "Create a polished app logo.",
+    "dimensions": [
+      {
+        "id": "text_form",
+        "name_zh": "文字造型",
+        "options": [
+          {
+            "id": "text_form-default",
+            "prompt_fragment": "rounded bubbly sans-serif wordmark lettering with a soft pastel gradient fill and a thin white outline",
+            "enabled": true,
+            "sources": [
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "id": "background_style",
+        "name_zh": "背景风格",
+        "options": [
+          {
+            "id": "background_style-default",
+            "prompt_fragment": "soft gradient background from light peach to pale pink, subtle scattered stars",
+            "enabled": true,
+            "sources": [
+              null
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "template": [
+      "product_context",
+      "base_prompt",
+      "dimensions",
+      "rules",
+      "logo_requirement"
+    ],
+    "candidate_batch_id": "batch_2452ad00f0ee4150b80cdc73839ea287",
+    "candidate_version": 1
+  },
+  "package_hash": "a95256123036b06f43fb03a8f5a67d457ee9f249d46d9ee6f8207b930488607c",
+  "publisher": "controller",
+  "change_note": "首个可用生产版本：文字造型 + 背景风格两个维度",
+  "published_at": "2026-09-10T11:55:30.839332+00:00"
+}

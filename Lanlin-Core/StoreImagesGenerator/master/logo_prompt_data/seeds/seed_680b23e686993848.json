@@ -1,0 +1,20 @@
+{
+  "id": "seed_680b23e686993848",
+  "name": "logo_prompts_word",
+  "prompt": "A playful and vibrant wordmark logo for 'Mera'. The typography should feature bold, rounded, bubbly sans-serif letterforms with a soft, slightly inflated appearance. The text should have a fuchsia pink gradient fill, lightening towards the top-left, and be outlined in white. The wordmark is placed on a slightly angled, horizontal rounded-rectangle shape with a subtle white border. The background is a smooth gradient transitioning from bright pink at the top to rich purple at the bottom. Scatter small, four-pointed star-like sparkles around the wordmark to enhance the whimsical and energetic feel. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 29
+  },
+  "created_at": "2026-09-10T11:43:46.733276+00:00",
+  "updated_at": "2026-09-10T11:43:46.733276+00:00"
+}

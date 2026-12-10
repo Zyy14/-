@@ -1,0 +1,20 @@
+{
+  "id": "seed_8c4fe1e979467164",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Nkoa', featuring stylized, bubbly, and rounded custom typography. The letters are thick, with a soft, organic flow and subtle connections between them. Each letter has a prominent white outline, followed by a thicker, darker blue-purple outline, creating a sticker-like, dimensional effect. The letters themselves have a subtle blue-purple gradient fill. The background is a vibrant gradient transitioning from bright pink to warm orange-pink, with a subtle halftone dot pattern overlay. The overall aesthetic is playful, energetic, and friendly. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 34
+  },
+  "created_at": "2026-09-10T11:43:46.734899+00:00",
+  "updated_at": "2026-09-10T11:43:46.734899+00:00"
+}

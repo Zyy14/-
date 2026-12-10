@@ -1,0 +1,20 @@
+{
+  "id": "seed_2d5ffba2e8883595",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Suni', featuring stylized, bold, and rounded script typography with a playful, retro-inspired aesthetic. The letters are filled with a vibrant yellow (#FDD835), outlined in a light blue (#81D4FA), and have a prominent deep purple (#673AB7) 3D extrusion/shadow. The wordmark is slightly angled upwards from left to right. Scattered white and yellow starbursts and dots surround the text, adding a sparkling effect. The background features a dynamic, wavy striped pattern in varying shades of yellow. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 55
+  },
+  "created_at": "2026-09-10T11:43:46.742256+00:00",
+  "updated_at": "2026-09-10T11:43:46.742256+00:00"
+}

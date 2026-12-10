@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "template_id": "arched-window",
+  "reference_images": ["demo/collage_poster/references/arched-window/hero.jpeg"],
+  "background": {
+    "fixed_structure": {"continuity":"five coordinated warm-paper portrait panels separated by narrow gutters","safe_zones":"titles alternate between top and bottom while the center remains available to photos or phones","density_map":"thin dark top and bottom rules, a repeated shallow canopy at the top, sparse edge ornaments","contrast_role":"quiet cream field supports dark brown type and orange accents"},
+    "creative_direction": ["derive canopy motifs, paper tint, and accent icons from the current App while retaining the restrained handmade editorial rhythm"],
+    "forbidden": ["photographic full-canvas background", "busy center texture", "random modern grids or corporate abstract waves", "people, phones, UI, or readable text in the background"],
+    "evidence": [{"asset":"evidence/overview.png","observation":"all five panels repeat cream paper, brown boundary rules, a shallow top canopy, and sparse orange-brown accents"}],
+    "confidence": {"score":0.98,"uncertain":[]}
+  },
+  "scenes": [
+    {"id":"tile-0","evidence_asset":"evidence/tile-0.png","groups":[
+      {"id":"hero-window-stack","priority":"P0","elements":[
+        {"id":"title","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.04,0.08,0.91,0.20],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]},
+        {"id":"hero-window","type":"photo","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.10,0.30,0.78,0.40],"rotation_deg_visual":0,"z_order":2,"overflow_edges":[]},
+        {"id":"small-photos","type":"decoration","count":3,"visible_fragment_count":3,"identity_basis":"direct_visual_evidence","bbox_norm":[-0.01,0.29,1.00,0.52],"rotation_deg_visual":-5,"z_order":4,"overflow_edges":["left","right"]},
+        {"id":"ranking-seal","type":"badge","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.05,0.82,0.67,0.14],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]}
+      ],"relations":[{"type":"above","source":"title","target":"hero-window"},{"type":"overlaps","source":"small-photos","target":"hero-window"},{"type":"below","source":"ranking-seal","target":"hero-window"}],
+      "fixed_structure":["two-line top title, one dominant centered framed photo, three smaller orbiting photos, and one large lower-left ranking seal"],
+      "creative_direction":["reinterpret the photo subject, opening shape, labels, and small props for the current App"],
+      "forbidden":["small off-center hero photo", "full-bleed scene", "more than three support photos", "support photos covering the title or ranking seal"],
+      "evidence":[{"asset":"evidence/tile-0-grid.png","observation":"the dominant window is centered at x≈.49 and occupies y≈.30-.70; title and seal form clear top and bottom bands"}],
+      "confidence":{"score":0.97,"uncertain":[]}}
+    ]},
+    {"id":"tile-1","evidence_asset":"evidence/tile-1.png","groups":[
+      {"id":"proof-scene-and-perspective-phone","priority":"P0","elements":[
+        {"id":"proof-title","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.06,0.08,0.90,0.16],"rotation_deg_visual":0,"z_order":6,"overflow_edges":[]},
+        {"id":"scene-window","type":"photo","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.18,0.23,0.70,0.35],"rotation_deg_visual":0,"z_order":1,"overflow_edges":[]},
+        {"id":"phone","type":"phone","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.00,0.48,1.00,0.52],"rotation_deg_visual":0,"z_order":4,"overflow_edges":["left","right","bottom"]},
+        {"id":"photo-bubbles","type":"decoration","count":3,"visible_fragment_count":3,"identity_basis":"direct_visual_evidence","bbox_norm":[0.02,0.30,0.96,0.22],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]}
+      ],"relations":[{"type":"above","source":"proof-title","target":"scene-window"},{"type":"overlaps","source":"phone","target":"scene-window"},{"type":"overlaps","source":"photo-bubbles","target":"scene-window"}],
+      "fixed_structure":["proof title fills the upper fifth, a contained centered scene sits below, and a foreshortened phone rises from the bottom half"],
+      "creative_direction":["derive proof wording, scene, and bubble photos from the current App"],
+      "forbidden":["full-bleed scene background", "missing proof title", "phone covering the title", "many repeated snapshot stickers"],
+      "evidence":[{"asset":"evidence/tile-1-grid.png","observation":"title ends near y=.24, scene stays within y=.23-.58, and phone begins near y=.48"}],
+      "confidence":{"score":0.98,"uncertain":[]}}
+    ]},
+    {"id":"tile-2","evidence_asset":"evidence/tile-2.png","groups":[
+      {"id":"social-card-and-hanging-strip","priority":"P0","elements":[
+        {"id":"social-card","type":"card_group","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.00,0.00,1.00,0.70],"rotation_deg_visual":0,"z_order":2,"overflow_edges":["top","left","right"]},
+        {"id":"hanging-photos","type":"decoration","count":4,"visible_fragment_count":4,"identity_basis":"direct_visual_evidence","bbox_norm":[0.00,0.67,1.00,0.17],"rotation_deg_visual":0,"z_order":4,"overflow_edges":["left","right"]},
+        {"id":"bottom-title","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.04,0.81,0.92,0.16],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]}
+      ],"relations":[{"type":"below","source":"hanging-photos","target":"social-card"},{"type":"below","source":"bottom-title","target":"hanging-photos"}],
+      "fixed_structure":["one large post-like card dominates the top two thirds, four hanging snapshots bridge into a centered bottom title"],
+      "creative_direction":["use real current-App screenshot pixels for the card and theme-related scenes for hanging photos"],
+      "forbidden":["phone chrome around the main card", "hanging strip at mid-card", "title overlapping the card", "duplicate hanging images"],
+      "evidence":[{"asset":"evidence/tile-2-grid.png","observation":"the hanging line sits around y=.70 and separates the large card from the bottom title"}],
+      "confidence":{"score":0.96,"uncertain":[]}}
+    ]},
+    {"id":"tile-3","evidence_asset":"evidence/tile-3.png","groups":[
+      {"id":"top-title-over-phone","priority":"P0","elements":[
+        {"id":"title","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.08,0.08,0.84,0.18],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]},
+        {"id":"phone","type":"phone","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.04,0.29,0.92,0.71],"rotation_deg_visual":0,"z_order":2,"overflow_edges":["bottom"]}
+      ],"relations":[{"type":"above","source":"title","target":"phone"}],
+      "fixed_structure":["large two-line title occupies the upper quarter and one upright phone fills the remainder, bleeding through bottom"],
+      "creative_direction":["use the current App screenshot and its corresponding runtime slogan"],
+      "forbidden":["extra scene decorations", "tilted phone", "phone covering title", "bottom title"],
+      "evidence":[{"asset":"evidence/tile-3-grid.png","observation":"the phone starts near y=.29 below a centered title and remains dominant to the bottom edge"}],
+      "confidence":{"score":0.99,"uncertain":[]}}
+    ]},
+    {"id":"tile-4","evidence_asset":"evidence/tile-4.png","groups":[
+      {"id":"phone-over-bottom-title","priority":"P0","elements":[
+        {"id":"phone","type":"phone","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.04,-0.01,0.92,0.74],"rotation_deg_visual":0,"z_order":2,"overflow_edges":["top"]},
+        {"id":"bottom-title","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.10,0.78,0.83,0.17],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]}
+      ],"relations":[{"type":"above","source":"phone","target":"bottom-title"}],
+      "fixed_structure":["one upright phone fills the upper three quarters and one centered two-line title fills the bottom fifth"],
+      "creative_direction":["use the current App screenshot and its corresponding runtime slogan"],
+      "forbidden":["extra scene photos", "tilted phone", "top title", "phone overlapping bottom title"],
+      "evidence":[{"asset":"evidence/tile-4-grid.png","observation":"phone ends near y=.73 and a clean title band occupies y≈.78-.95"}],
+      "confidence":{"score":0.99,"uncertain":[]}}
+    ]}
+  ]
+}

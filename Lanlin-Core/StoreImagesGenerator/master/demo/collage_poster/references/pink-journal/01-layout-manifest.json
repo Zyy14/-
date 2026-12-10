@@ -1,0 +1,29 @@
+{
+  "template_id": "pink-journal",
+  "scenes": [
+    {"id":"tile-0","canvas":{"w":1290,"h":2796},"elements":[
+      {"id":"top_hero","label":"Local-model hero with PIL top and bottom alpha fade","role":"P0","kind":"ai_region","rect_norm":[0.08,0.18,0.84,0.52],"fade_edges":["top","bottom"],"z_order":2},
+      {"id":"lower_decor","label":"Lower generative decoration layer; no visible text","role":"P1","kind":"ai_region","rect_norm":[0.04,0.62,0.92,0.30],"z_order":3},
+      {"id":"lower_description","label":"PIL explanatory copy over the overlapping lower layer","role":"P1","kind":"title_zone","rect_norm":[0.10,0.72,0.80,0.12],"slogan_index":1,"z_order":4},
+      {"id":"title","label":"Top title","role":"P1","kind":"title_zone","rect_norm":[0.05,0.02,0.90,0.16],"headline_center":[645,234],"z_order":5}
+    ]},
+    {"id":"tile-1","canvas":{"w":1290,"h":2796},"elements":[
+      {"id":"phone","label":"Straight log phone, shifted right with 20% width overflow","role":"P0","kind":"frame","rect":[465,503,1031,2236],"layout_id":"centered_top","visual_direction":"straight","right_overflow_phone_width_frac":0.20,"z_order":1},
+      {"id":"progress_cards","label":"Three separated green record cards in one left-side vertical stack, clear of phone","role":"P1","kind":"group","rect_norm":[0.04,0.30,0.30,0.55],"centers":[[0.18,0.40],[0.18,0.59],[0.18,0.78]],"angles":[0,0,0],"z_order":4},
+      {"id":"title","label":"Top title","role":"P1","kind":"title_zone","rect_norm":[0.05,0.02,0.90,0.16],"headline_center":[1935,234],"z_order":6}
+    ]},
+    {"id":"tile-2","canvas":{"w":1290,"h":2796},"elements":[
+      {"id":"phone","label":"Top-overflow time review phone, right tilted 8 degrees","role":"P0","kind":"frame","rect":[129,0,1031,2236],"top_bleed_px":336,"layout_id":"top_overflow_tilt_right","visual_direction":"top-right","resolve_layout_tilt_deg":-8,"z_order":1},
+      {"id":"badge","label":"No.1 laurel badge at lower right","role":"P0","kind":"region","rect":[700,2320,520,360],"z_order":6}
+    ]},
+    {"id":"tile-3","canvas":{"w":1290,"h":2796},"elements":[
+      {"id":"wrap_phone","label":"One deterministic phone wraps from the bottom edge to the top edge","role":"P0","kind":"frame","rect":[129,1509,1031,2236],"bottom_bleed_px":949,"wrap_axes":["y"],"z_order":1},
+      {"id":"middle_title","label":"Middle title in the gap between the wrapped phone sections","role":"P1","kind":"title_zone","rect_norm":[0.05,0.34,0.90,0.16],"headline_center":[4515,1174],"z_order":4}
+    ]},
+    {"id":"tile-4","canvas":{"w":1290,"h":2796},"elements":[
+      {"id":"feed_phone","label":"Vertical content-library phone","role":"P0","kind":"frame","rect":[129,503,1031,2236],"layout_id":"centered_top","z_order":1},
+      {"id":"content_flow","label":"Downward content-card rhythm inside phone","role":"P1","kind":"region","rect_norm":[0.18,0.33,0.64,0.49],"z_order":2},
+      {"id":"title","label":"Top title","role":"P1","kind":"title_zone","rect_norm":[0.05,0.02,0.90,0.16],"headline_center":[5805,234],"z_order":5}
+    ]}
+  ]
+}

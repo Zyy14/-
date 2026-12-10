@@ -1,0 +1,20 @@
+{
+  "id": "seed_91198e2d495e45ad",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Quis', featuring highly stylized, playful, and rounded bubble-like typography. The letters 'Q', 'u', 'i', 's' are interconnected with a soft, voluminous appearance, as if inflated. Each letter has a glossy gradient fill, transitioning from a light, almost white-pink at the top to a vibrant orange-pink at the bottom. The background features a smooth gradient from bright orange at the top to a deep magenta at the bottom. Include subtle decorative elements like small, glossy bubbles and a delicate starburst near the 's' to enhance the playful and energetic mood. The overall design should be clean, friendly, and inviting. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 39
+  },
+  "created_at": "2026-09-10T11:43:46.737288+00:00",
+  "updated_at": "2026-09-10T11:43:46.737288+00:00"
+}

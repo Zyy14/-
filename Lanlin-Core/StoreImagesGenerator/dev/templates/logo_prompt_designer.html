@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logo Prompt 设计台</title>
+  <link rel="stylesheet" href="/static/logo_prompt_designer.css">
+</head>
+<body>
+<main class="designer">
+  <header class="page-header">
+    <div>
+      <h1>Logo Prompt 设计台</h1>
+      <p>上传 Logo 示例，逐步分析设计维度，测试生成效果。</p>
+    </div>
+    <a class="back-link" href="/">← 返回首页</a>
+  </header>
+
+  <nav class="wizard-nav" id="wizard-nav">
+    <button class="wizard-step active" data-step="1"><span class="step-num">1</span>上传 &amp; 分析</button>
+    <span class="wizard-arrow">›</span>
+    <button class="wizard-step" data-step="2"><span class="step-num">2</span>编辑维度</button>
+    <span class="wizard-arrow">›</span>
+    <button class="wizard-step" data-step="3"><span class="step-num">3</span>测试 &amp; 发布</button>
+  </nav>
+
+  <!-- ======== Step 1: Upload & Analyze ======== -->
+  <section id="step-1" class="wizard-panel active">
+    <h2>上传 Logo 示例并分析</h2>
+
+    <div class="form-group">
+      <label for="theme-select">主题</label>
+      <div class="theme-select-row">
+        <select id="theme-select">
+          <option value="" disabled selected>加载中…</option>
+        </select>
+        <button type="button" id="new-theme-btn" class="btn-secondary">+ 新建主题</button>
+      </div>
+      <div id="new-theme-row" class="new-theme-row" hidden>
+        <input id="new-theme-input" placeholder="输入新主题 ID（小写英文，如 food / game）" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false">
+        <button type="button" id="confirm-new-theme" class="btn-primary">确认</button>
+        <button type="button" id="cancel-new-theme" class="btn-secondary">取消</button>
+      </div>
+      <p id="theme-format-hint" class="field-note warn" hidden>主题只能包含小写字母、数字、下划线、连字符，且以小写字母开头</p>
+      <p id="existing-theme-info" class="field-note info" hidden></p>
+    </div>
+
+    <form id="analysis-form" class="upload-section">
+      <label class="file-drop" id="file-drop">
+        <input name="file" type="file" accept="image/png,image/jpeg,image/webp">
+        <span class="file-drop-icon">🖼</span>
+        <span class="file-drop-text">点击或拖拽上传 Logo 图片</span>
+      </label>
+      <div id="upload-preview" class="upload-preview" hidden>
+        <img id="preview-image" alt="已选图片预览">
+        <button type="button" id="clear-file" class="btn-quiet" title="移除图片">✕</button>
+      </div>
+      <button type="submit" id="analyze-btn" class="btn-primary" disabled>开始分析</button>
+    </form>
+    <p id="analysis-status" class="status-msg" role="status" aria-live="polite"></p>
+
+    <details id="seed-section" class="collapsible">
+      <summary>优质 Prompt 参考 <span class="muted">（可选，仅作溯源标记）</span></summary>
+      <div id="seed-list" class="seed-list"><p class="empty-state">加载中…</p></div>
+    </details>
+
+    <div class="step-actions">
+      <span class="muted" style="font-size:13px">已有预设？可跳过分析直接编辑维度</span>
+      <button type="button" id="next-to-2" class="btn-primary" disabled>编辑维度 →</button>
+    </div>
+  </section>
+
+  <!-- ======== Step 2: Edit Dimensions ======== -->
+  <section id="step-2" class="wizard-panel">
+    <h2>编辑设计维度</h2>
+    <p class="muted">分析出的维度可自由增删改，确认后进入测试步骤。</p>
+    <p id="dimension-status" class="status-msg" role="status" aria-live="polite"></p>
+
+    <div id="template-suggestions" class="template-panel" hidden>
+      <div class="template-header">
+        <h3>📋 可用维度模板</h3>
+        <p class="muted">点击添加到工作区，也可以自己新建维度。</p>
+      </div>
+      <div id="template-list" class="template-list"></div>
+      <div class="template-ai-row">
+        <button type="button" id="ai-suggest-btn" class="btn-secondary btn-ai">🤖 AI 推荐新维度</button>
+        <label class="btn-secondary btn-ai-upload" title="上传示意图让 AI 基于图片推荐">
+          🖼 附图
+          <input type="file" id="ai-ref-file" accept="image/png,image/jpeg,image/webp" hidden>
+        </label>
+        <span id="ai-ref-name" class="ai-ref-name"></span>
+        <span id="ai-suggest-status" class="status-msg"></span>
+      </div>
+      <div id="ai-suggestions" class="ai-suggestions" hidden></div>
+    </div>
+
+    <div id="dimension-list" class="dimension-list">
+      <p class="empty-state">请先完成第 1 步的分析，或从上方模板添加维度。</p>
+    </div>
+
+    <div class="step-actions">
+      <button type="button" id="back-to-1" class="btn-secondary">← 返回上传</button>
+      <div class="step-actions-right">
+        <button type="button" id="add-dimension-btn" class="btn-secondary" hidden>+ 自定义维度</button>
+        <button type="button" id="next-to-3" class="btn-primary" disabled>下一步：测试效果 →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Step 3: Test & Publish ======== -->
+  <section id="step-3" class="wizard-panel">
+    <h2>测试效果 &amp; 发布</h2>
+
+    <div id="combo-panel" class="combo-panel" hidden>
+      <div class="combo-header">
+        <h3>🎛 选择维度组合</h3>
+        <button type="button" id="randomize-btn" class="btn-secondary">🎲 随机组合</button>
+      </div>
+      <p class="muted" style="font-size:12px;margin:0 0 10px">每个维度选一个选项来编译 Prompt；不选则按下方顺序默认取第一个启用项。</p>
+      <div id="combo-list" class="combo-list"></div>
+    </div>
+
+    <form id="preview-form" class="test-form">
+      <label>App 名称<input name="app_name" placeholder="例如：Momo"></label>
+      <label>产品描述<input name="description" placeholder="一句话描述产品气质"></label>
+      <label>Logo 要求<input name="logo_requirement" placeholder="例如：适合小尺寸图标使用"></label>
+      <div class="form-actions">
+        <button type="submit" class="btn-secondary">预览 Prompt</button>
+        <button type="button" id="generate-btn" class="btn-primary">🎨 生成 Logo 预览</button>
+      </div>
+    </form>
+
+    <div id="prompt-preview" class="result-block" hidden>
+      <h3>编译后的 Prompt</h3>
+      <pre id="preview-output" class="preview-output"></pre>
+    </div>
+
+    <div id="generation-preview" class="result-block" hidden>
+      <h3>Logo 生成预览</h3>
+      <p id="generation-status" class="status-msg" role="status"></p>
+      <div id="generated-images" class="generated-images"></div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="publish-section">
+      <h3>发布为生产版本</h3>
+      <form id="publish-form" class="publish-form">
+        <label>发布人<input name="publisher" placeholder="你的名字" required></label>
+        <label>变更说明<input name="change_note" placeholder="这次改了什么" required></label>
+        <button type="submit" class="btn-primary">发布</button>
+      </form>
+      <p id="publish-status" class="status-msg" role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="step-actions">
+      <button type="button" id="back-to-2" class="btn-secondary">← 返回编辑维度</button>
+      <span></span>
+    </div>
+  </section>
+</main>
+<script src="/static/logo_prompt_designer.js"></script>
+</body>
+</html>

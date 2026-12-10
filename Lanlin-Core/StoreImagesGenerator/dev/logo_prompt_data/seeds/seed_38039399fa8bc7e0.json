@@ -1,0 +1,20 @@
+{
+  "id": "seed_38039399fa8bc7e0",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character with a confident pose, one hand raised to her head, the other on her hip. She has long, flowing white hair with a center part. Her body is a dark silhouette outlined by a vibrant neon pink glow. She wears a one-piece swimsuit or bodysuit with a luminous gradient from purple to pink to light blue. The background is a smooth gradient from vibrant purple to bright blue, with small, sparkling starbursts scattered throughout. The overall aesthetic is futuristic, glamorous, and energetic, emphasizing glowing outlines and vibrant colors. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 7
+  },
+  "created_at": "2026-09-10T11:43:47.522113+00:00",
+  "updated_at": "2026-09-10T11:43:47.522113+00:00"
+}

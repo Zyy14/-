@@ -1,0 +1,1183 @@
+{
+  "id": "fc785433-7631-4990-9443-5f300fa879b4",
+  "name": "模版10：（ H形大色块粉）",
+  "version": 89,
+  "created_at": "2026-11-04T12:16:38.494789+00:00",
+  "updated_at": "2026-11-09T08:26:30.945711+00:00",
+  "updated_by": "",
+  "status": "published",
+  "split_points": [
+    0,
+    406,
+    830,
+    1256,
+    1670
+  ],
+  "analysis_config": "default",
+  "pages": [
+    {
+      "analysis": {
+        "analysis": {
+          "reference_image": {
+            "canvas": {
+              "display_ratio": "约 0.48:1",
+              "target_size": "1290x2796",
+              "visible_artboard": "白色竖版商店截图画布，四周留有浅灰色展示背景"
+            },
+            "color_palette": {
+              "background": "#FFFFFF",
+              "contrast_strategy": "高饱和粉色主卡搭配纯白信息卡与白色大标题，黄色仅作为礼物和标签的强调色",
+              "primary": [
+                "#F72591",
+                "#FF238D",
+                "#E8177F"
+              ],
+              "secondary": [
+                "#FFFFFF",
+                "#FFF7F8",
+                "#FFD33D",
+                "#F7A9D4",
+                "#64204C"
+              ]
+            },
+            "decorative_elements": [
+              "粉色立体礼物盒",
+              "白色爆炸形纸片",
+              "小型礼物图标",
+              "白色箭头",
+              "顶部五角星评分图标",
+              "圆形人物光环",
+              "右侧高光星芒",
+              "底部粉色心形或装饰形状",
+              "黄色Hi胶囊标签",
+              "弧形深紫色文字"
+            ],
+            "depth_and_materials": {
+              "card_effects": "圆角卡片、白色描边、柔和投影、立体贴纸感",
+              "lighting": "正面柔光为主，人物和礼物盒增加局部高光，圆形肖像周围使用粉白环形光晕",
+              "paper_effects": "左下白色区域呈现页面覆盖或纸张剥离感；边缘有轻微阴影和层叠关系",
+              "texture": "整体干净明亮，纸张纹理和颗粒感较弱，适合强化为高级编辑杂志拼贴质感"
+            },
+            "human_models": {
+              "count": 3,
+              "presentation": [
+                "右上小型女性半身人物，黑色长发，白色上衣，手持粉色礼物或装饰物",
+                "中下部金发女性近距离圆形肖像，直视镜头，形成主要人物焦点",
+                "右下小型双人女性头像，放置在白色描边胶囊框中"
+              ],
+              "style": "真实商业摄影、自然表情、年轻时尚女性、干净抠图、人物边缘带柔和白色描边或光晕"
+            },
+            "layout_structure": {
+              "composition": "单张竖向主视觉卡片，采用不对称编辑拼贴布局",
+              "main_card": {
+                "approximate_ratio": "约 0.46:1",
+                "color": "高饱和霓虹粉红至洋红渐变",
+                "edges": "圆角边缘，底部与右侧带有白色切角和叠层遮罩效果",
+                "position": "画布中央偏右",
+                "shape": "高比例圆角矩形"
+              },
+              "zones": [
+                {
+                  "area": "左上区域",
+                  "content": "粉色背景中的立体礼物盒、蝴蝶结、白色爆炸形纸片和小礼物图标"
+                },
+                {
+                  "area": "右上区域",
+                  "content": "白色圆角评分卡，包含五颗粉色星星、4.8评分数字和12K Ratings文字"
+                },
+                {
+                  "area": "中央区域",
+                  "content": "大字号白色英文标题，分三行排列，并带有粉紫色厚重投影"
+                },
+                {
+                  "area": "右上至中部",
+                  "content": "女性人物小型半身切图，置于白色描边的圆角胶囊或圆形相框中，配有Hello标签"
+                },
+                {
+                  "area": "中下区域",
+                  "content": "金发女性圆形肖像，外围叠加多层粉白圆环、柔光、镜面高光和闪光效果"
+                },
+                {
+                  "area": "左下区域",
+                  "content": "白色纸张或页面剥离形状，配有环形弧形文字和黄色礼物本图标"
+                },
+                {
+                  "area": "右下区域",
+                  "content": "小型女性双人头像胶囊卡片，底部叠加黄色Hi标签"
+                }
+              ]
+            },
+            "typography": {
+              "headline": {
+                "content": "Mark Important Days!",
+                "style": "粗重无衬线展示字体，窄体或高字面比例，白色填充",
+                "treatment": "多行左对齐，带粉紫色立体偏移阴影、柔和外发光和轻微挤压感"
+              },
+              "rating": {
+                "content": "4.8",
+                "style": "超粗无衬线数字，洋红色，右上白色圆角卡片内居中偏左"
+              },
+              "supporting_text": {
+                "content": [
+                  "12K Ratings",
+                  "Hello",
+                  "Hi",
+                  "Remember Birthdays Gift"
+                ],
+                "style": "粗体无衬线或手写弧形字体，使用洋红、深紫和黄色进行区分"
+              }
+            },
+            "visual_hierarchy": [
+              "最大视觉焦点为中央的Mark Important Days!标题",
+              "第二焦点为右上评分信息卡",
+              "第三焦点为中下方带光环的女性圆形肖像",
+              "礼物盒、人物头像和装饰图标作为主题强化元素",
+              "白色纸张切角与圆角卡片形成强烈的粉白对比"
+            ]
+          }
+        },
+        "bg_prompt": {
+          "prompt": "Generate a portrait background only for a premium App Store promotional composition. Use a clean white and very pale blush base with subtle hot-pink atmospheric gradients concentrated around the center-right and lower areas. Add extremely soft magenta glow, delicate paper grain, restrained halftone dot textures, translucent rounded geometric forms and faint editorial print-registration details. Preserve generous negative space for a dominant pink UI card, large typography, realistic female cutouts and white paper overlays. The background should feel like a polished birthday reminder and celebration app advertisement: cheerful, feminine, modern and sophisticated. No devices, no UI, no screenshots, no people, no stickers, no paper folds and no text.",
+          "size": "1290x2796"
+        },
+        "decor_prompt": {
+          "background": "pure chroma green #00FF00",
+          "prompt": "Create an isolated decoration and model layer on a pure chroma green background. Include 4–6 realistic three-dimensional white paper-curl corner overlays suitable for a pink vertical app card. Show curled white paper surfaces, folded edges, subtle gray undersides, natural creases, ambient occlusion and soft directional shadows. Add 6–10 asymmetrically arranged glossy birthday-themed stickers: a pink gift box with ribbon, small wrapped presents, stars, sparkles, hearts, a white arrow, yellow gift tags and playful outlined celebration symbols. Include three cleanly isolated realistic female cutouts: a brunette half-body fashion model in a white top holding a small celebration prop, a blonde close-up portrait intended for a circular frame, and a small two-person female portrait suitable for a rounded capsule. Use contemporary styling, natural expressions, detailed skin and clothing, clean silhouettes, subtle white outlines and soft shadows. Do not include environmental scenery, gradients, devices, phone frames, app UI, screenshots or any text."
+        },
+        "dynamic_customization_rules": {
+          "can_vary": [
+            "主色可根据应用主题调整为珊瑚粉、紫色、橙色或蓝粉渐变",
+            "标题文案、字体、字重、对齐方式、阴影颜色和行数可变化",
+            "女性模特的发型、肤色、服装、姿势和人物数量可变化",
+            "评分卡位置可在右上或左上区域之间调整",
+            "礼物、星星、心形、日历、蛋糕和气球等主题贴纸可替换",
+            "纸张折叠角的数量、方向、位置和阴影强度可变化",
+            "背景可增加或减少半调网点、纸张颗粒和透明几何纹理"
+          ],
+          "must_remain_consistent": [
+            "保持1290x2796竖版比例",
+            "保留中央偏右的高比例圆角主卡片",
+            "保留粉色主视觉与白色高对比信息层",
+            "保留大标题、评分卡、人物肖像和庆祝主题装饰的层级关系",
+            "至少保留一个明显的白色页面剥离或纸张折叠角",
+            "保留人物与UI面板之间的前后叠放关系",
+            "保证真实人物、礼物贴纸和UI文字均清晰可读"
+          ],
+          "negative_constraints": [
+            "不要破坏原始应用截图的比例、排版和界面细节",
+            "不要让人物遮挡评分数字或主标题的关键笔画",
+            "不要使用过度复杂的背景导致UI失去可读性",
+            "不要将纸张折叠效果做成简单白色三角形，必须体现卷曲表面、折痕、灰色背面和投影",
+            "不要加入手机设备边框、环境场景、无关品牌Logo或额外大段文字",
+            "避免人物面部畸形、手部错误、贴纸边缘模糊和不自然的光源方向"
+          ]
+        },
+        "initial_prompt": {
+          "prompt": "Create a premium portrait App Store promotional screenshot inspired by a playful pink birthday and important-days reminder app. Use a tall asymmetrical editorial collage layout with one dominant neon pink rounded rectangular app presentation card centered slightly to the right on a clean white background. Preserve the supplied app screenshot and its actual interface content inside the main rounded panel without redesigning or distorting the UI. Add a large three-line white headline reading \"Mark Important Days!\" in an extra-bold condensed sans-serif display font, with dimensional magenta-purple offset shadows and soft highlights. Place a white rounded rating card in the upper-right area containing five pink stars, a large magenta \"4.8\" and \"12K Ratings\". Include realistic female fashion-photo cutouts: a small brunette half-body figure near the upper-right with a Hello label, a close-up blonde female portrait in a circular lower-center frame surrounded by layered pink-white rings and a bright star flare, and a small two-person female portrait in a lower-right capsule with a yellow Hi label. Add approximately 6–10 birthday and celebration decorations, including glossy gift boxes, ribbons, stars, hearts, arrows, sparkles, small gift icons and playful outlined stickers. Use a white page-peel or folded-paper corner at the lower-left and selected upper or lower corners, with visible folded edges, gray paper undersides, realistic creases, ambient occlusion and directional shadows. Maintain a premium editorial magazine collage, playful Y2K-inspired graphic design, realistic photography, dimensional stickers and clear visual hierarchy. Keep the palette dominated by hot pink, white, soft blush, deep plum and warm yellow.",
+          "size": "1290x2796"
+        }
+      },
+      "config": {
+        "ai_prompt": "",
+        "bg_prompt": "Create a premium vertical App Store promotional poster background, strictly following the original reference template's composition, layout proportions, and visual hierarchy. The design must remain a reusable universal template for ANY app category or theme.\n\nCORE DESIGN STRUCTURE — KEEP FIXED:\n\n1. Main Background:\nUse a clean, elegant background with a dominant theme color derived dynamically from the original app theme. Create a sophisticated combination of the primary theme color, white, and subtle complementary gradients. Maintain a polished, vibrant, modern promotional aesthetic. Do not default to pink.\n\n2. Upper Decorative Area:\nAt the upper-left area, create a prominent white starburst or radial decorative shape. Place one large, recognizable hero object representing the app's core theme directly inside this white starburst area. The object must be visually connected to the app theme, such as themed icons, objects, gifts, flowers, coffee cups, travel elements, lifestyle items, or other relevant thematic materials.\n\nAt the upper-right white area, preserve a clear app rating module with five small stars, a prominent numerical rating such as 4.8, and a short ratings label such as \"12K Ratings\". Keep this rating section visually distinct and easy to recognize.\n\n3. Main Content Area:\nCreate a large, vertically oriented rounded rectangle or soft organic color panel occupying the central-left area. This is the main visual information zone.\n\nPlace a large, bold, high-contrast promotional headline inside this area. The headline should dynamically adapt to the app's theme and primary selling point. Use short, impactful words with strong typography.\n\nSmall decorative theme-related icons or circular labels may be placed around the headline, but avoid excessive text or complicated lettering.\n\n4. Lower Decorative Area:\nNear the lower section, create one prominent circular portrait-style element or circular thematic illustration. If realistic human portraits are difficult to generate consistently, use clean circular frames with female portraits or theme-related illustrations instead.\n\nAdd one or two smaller circular decorative elements around this area, using the same app theme.\n\n5. Visual Consistency:\nUse rounded shapes, white borders, subtle shadows, layered stickers, soft highlights, and delicate decorative details to create a premium App Store marketing appearance.\n\nIMPORTANT LAYOUT RULES:\n- Preserve the original template's overall composition and element positioning.\n- The upper-left starburst must contain a recognizable theme-related hero object.\n- The upper-right rating module must always remain visible.\n- The main headline must remain the dominant text element.\n- Circular elements must remain circular and must not become irregular cutout collages.\n- Use the app's actual theme and color identity rather than copying the reference image's pink palette.\n- Keep all major elements inside the canvas with sufficient spacing.\n\nOUTPUT:\nA polished, visually rich, vertical App Store promotional composition with a fixed layout but dynamically adaptable theme, colors, decorative objects, and marketing content.\n\nAvoid completely redesigning the composition. Do not replace the original layout with a generic poster, a full-screen photograph, or an unrelated illustration.",
+        "decor_prompt": "Create an isolated decoration and model layer on a pure chroma green background. Include 4–6 realistic three-dimensional white paper-curl corner overlays suitable for a pink vertical app card. Show curled white paper surfaces, folded edges, subtle gray undersides, natural creases, ambient occlusion and soft directional shadows. Add 6–10 asymmetrically arranged glossy birthday-themed stickers: a pink gift box with ribbon, small wrapped presents, stars, sparkles, hearts, a white arrow, yellow gift tags and playful outlined celebration symbols. Include three cleanly isolated realistic female cutouts: a brunette half-body fashion model in a white top holding a small celebration prop, a blonde close-up portrait intended for a circular frame, and a small two-person female portrait suitable for a rounded capsule. Use contemporary styling, natural expressions, detailed skin and clothing, clean silhouettes, subtle white outlines and soft shadows. Do not include environmental scenery, gradients, devices, phone frames, app UI, screenshots or any text.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": false,
+        "layout_id": "",
+        "main_title": "",
+        "model_gender": "female",
+        "prompt": "Create a premium portrait App Store promotional screenshot inspired by a playful pink birthday and important-days reminder app. Use a tall asymmetrical editorial collage layout with one dominant neon pink rounded rectangular app presentation card centered slightly to the right on a clean white background. Preserve the supplied app screenshot and its actual interface content inside the main rounded panel without redesigning or distorting the UI. Add a large three-line white headline reading \"Mark Important Days!\" in an extra-bold condensed sans-serif display font, with dimensional magenta-purple offset shadows and soft highlights. Place a white rounded rating card in the upper-right area containing five pink stars, a large magenta \"4.8\" and \"12K Ratings\". Include realistic female fashion-photo cutouts: a small brunette half-body figure near the upper-right with a Hello label, a close-up blonde female portrait in a circular lower-center frame surrounded by layered pink-white rings and a bright star flare, and a small two-person female portrait in a lower-right capsule with a yellow Hi label. Add approximately 6–10 birthday and celebration decorations, including glossy gift boxes, ribbons, stars, hearts, arrows, sparkles, small gift icons and playful outlined stickers. Use a white page-peel or folded-paper corner at the lower-left and selected upper or lower corners, with visible folded edges, gray paper undersides, realistic creases, ambient occlusion and directional shadows. Maintain a premium editorial magazine collage, playful Y2K-inspired graphic design, realistic photography, dimensional stickers and clear visual hierarchy. Keep the palette dominated by hot pink, white, soft blush, deep plum and warm yellow.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p0.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "subtitle": "",
+        "title_mode": "ai_integrated",
+        "title_placements": [
+          {
+            "scale": 1,
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "title_style": "random",
+        "title_style_source": "ai_mimic_reference",
+        "title_x": 0,
+        "title_y": 0,
+        "titles": [
+          {
+            "scale": 1,
+            "text": "",
+            "x": 0,
+            "y": 0
+          }
+        ]
+      },
+      "elapsed_sec": 126.8,
+      "gen_url": "/api/designer/assets/fc785433-7631-4990-9443-5f300fa879b4/generated_0.png",
+      "generated_image": "generated_0.png",
+      "generation_scene": {
+        "execution": {
+          "status": "done",
+          "elapsed_sec": 126.8,
+          "title_note": "第 1 条 AI 生成标题文案：「The Poolside Community」",
+          "model_used": "model_03.png",
+          "error": ""
+        },
+        "final_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — A screenshot of MY app, provided only for understanding MY app's visual identity, color scheme and content theme. reference.png has no phone/device frame in this layout, so do NOT add one — keep the illustrative, visual-driven composition.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: She wears a sleek cobalt-blue athletic one-piece swimsuit, standing relaxed with one hand on her hip while holding swim goggles in the other.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA premium vertical App Store promotional poster background designed for a poolside community and swimming meetup app. The overall canvas features an energetic, sun-drenched gradient blending primary brand aqua teal (#35BDB9) with crisp white sunlit caustic reflections and subtle warm coral (#E5754E) ambient glows. At the upper-left, a prominent glossy white starburst radial shape frames a bold 3D hero composition: a pair of sleek coral-orange (#E5754E) competitive swim goggles with mirrored lenses resting over a vibrant aqua kickboard with glistening translucent water droplets. At the upper-right, a floating rounded-rectangle frosted glass badge displays five warm coral-golden stars, a bold '4.9' rating, and a refined caption '18K Swimmer Reviews'. Occupying the central-left area is a large vertical panel with smooth rounded corners, rendered in a translucent frosted teal glassmorphism with a delicate white outline, containing a bold, high-contrast promotional headline: 'LIVE POOL INTEL & SESSIONS'. Floating gracefully around this panel are mini 3D sticker badges: a turquoise pool location pin, an energetic coral 'Invite' tag chip, a striped inflatable pool float ring, and a silicone swim cap icon. In the lower area, a prominent circular white-framed illustration element displays a swimmer gliding through crystalline lane waters, accompanied by two smaller circular floating badges featuring a poolside lounge cabana scene and a waterproof digital lap timer with a coral strap. Layered shadows, soft light refractions, and glossy pool-surface details create a clean, modern, and refreshing aesthetic throughout.\n\n\n## Title copy for MY app\nMain headline: \"The Poolside Community\"\n\n\n## CRITICAL rules\n\n- Create original visual elements that represent MY app's theme and features.\n- Do NOT insert a phone frame — the reference style is illustration-driven.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Replace every readable eyebrow, brand name, and headline in reference.png with the main headline \"The Poolside Community\". Do not keep any original words from reference.png. The text content MUST be exactly \"The Poolside Community\".\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\nNatant\n给常去泳池的人看别人怎么玩、哪家水怎么样、自己有局时把附近的人叫来。发帖用同一套载体：图、文字、位置。用 tag 区分这条内容是在传情报、在邀约，还是在分享讨论。\n界面语言：全英文。面向海外。\n打开即可用，默认账户已在会话中，不提供登录 / 注册页。\nApp Store\n描述：\nNatant is the poolside community for people who spend time in the water — public pools, neighborhood clubs, hotel pools, and backyard parties.\nSee what is happening near you. Swimmers share live intel from the deck: how busy the lanes feel, how the water looks, locker-room and parking notes, and whether today is right for kids or a gathering. When you are hosting, post an invite with a place and a start time so people nearby can join.\nIntel & Invites keeps tips and gatherings in one place. Browse pools around you or look by city. Switch between intel and invites. Open any post for photos, the spot on a map, and replies from people who actually go there.\nDiscuss is for what you bring to the water. Share swimwear, goggles and caps, floats and toys, lights and party setups, towels and speakers. Pair every story with photos; crop swimwear shots so the look stays on the suit.\nPost from one place: a photo, a short note, a tag, and a location. Search a pool by name or address and pin it. Invites include a date and time so the gathering is clear.\nYour profile holds swimming habits — indoor or outdoor, easy swims or lane work — and the posts you have shared. Open another swimmer’s page to see their posts and start a conversation. Reply on the thread, and report or block when something does not belong.\nFind a better hour at your usual pool. Open the backyard when it is ready. Show what actually works in the water.\nkeyword：\npool,swim,swimming,swimmer,lanes,invite,party,nearby,swimsuit,goggles,float,backyard,hotel,lap,tips\n给谁用\n去公共泳池、小区池、自家后院池、派对泳池的人。\n资料里只保留和游泳相关的：常去室内还是室外、随便游还是有泳道习惯。用来把帖子推近一点，不当个人主页。\n发帖载体\n一条帖子固定这几样，一个发帖器发完：\n- 位置（搜地点，贴上坐标，帖子上带一张小地图）\n- tag（必选一个）\n回帖不强制带图，但没图的排后面。\n没有「装备帖」这种独立帖种。泳装、装备、玩具、布置是分享讨论里的内容，靠 tag 表达即可。\nTag（界面英文，必选一个）\nTag\n英文 UI\n出现在哪个板块\n分享情报\nIntel\nIntel & Invites\n邀约\nInvite\nIntel & Invites\n泳装\nSwimwear\nDiscuss\n装备\nGear\nDiscuss\n玩具\nToys\nDiscuss\n布置\nSetup\nDiscuss\n其他池边\nOther\nDiscuss\nIntel / Invite 必须钉位置。Invite 另须带开始时间（独立字段，日期 + 可选时段）。Discuss 类 tag 位置选填；要带图。穿着类图引导裁到不露正脸。\n位置：轻量地图，够用就行\n发帖时要能搜一个地点（泳池名、地址、自家附近），得到：\n帖子详情里展示这张小地图和地点名称。情报贴位置，是为了让人知道说的是哪家池；邀约贴位置，是为了让附近的人能判断去不去。\n用系统地图搜地点、钉点、看小地图。第一版能搜、能钉、能看。不要路线规划、不要室内地图、不要自己维护一份泳池库。\nTag：Intel\n把现场信息传出去。概念就是「我知道的，你可能用得上」，不限于开放时间这一条。\n可以发的例如：\n每条情报钉上对应泳池位置，方便按地点看，也方便别人搜到同一家池下的帖。\nTag：Invite\n载体和情报一样，tag 换成 Invite。不是产品里单独做一套「约人」「匹配泳伴」。\n可以发的例如：\n谁想来在帖下回复即可。产品里不做私信、不做配对、不做「按配速找人」。约成了用用户自己的通讯方式，社区只负责把信息发出去。过期邀约仍可打开，附近列表默认不展示。\nTag：Swimwear / Gear / Toys / Setup / Other\n用来晒和讨论「池边用得上的东西」。和某家池强相关（例如某馆只许某种浮板）时，可以顺手钉位置。\n讨论范围例如：\n- Swimwear：滑肩、胸垫、裤腿勒不勒、尺码\n- Gear：镜、帽、耳塞、浮板\n- Toys：泳圈、水枪、漂浮物、儿童玩具\n- Setup：灯、气球、浮排、派对现场怎么摆\n- Other：毛巾、防水袋、音响、遮阳，用户愿意分享就行\n这是分享和讨论，不是商城，不给购买链接当主路径。\n页面结构\n底部是一个 tab bar：左边三个板块 + 右边一个发布按钮（发布不是第四个列表页，点开就是发帖器）。\n位置\n英文 UI\n做什么\nTab 1\nIntel & Invites\n情报和邀约。可按附近 / 按地点看带位置的帖，可按 Intel / Invite 筛\nTab 2\nDiscuss\n分享和讨论。按 Swimwear / Gear / Toys / Setup / Other 筛\nTab 3\nProfile\n个人页：游泳习惯、我的帖、已拉黑列表\n右侧按钮\nPost\n同一套发帖器，选一个 tag 发出去，帖子进对应板块\n另外需要：帖子详情（小地图 + 回复）、地点搜索、发帖时的穿着类裁切引导。\n拉黑、举报、删除\n协议正文后续再写。功能第一版就要做完整，不是占位。\n- Delete：作者可删自己的帖和回复；删了之后列表、详情、个人页都不再出现\n- Report：对他人的帖 / 回复可举报。须选理由（至少包括：更衣室偷拍、可辨认陌生人正脸、垃圾广告、其他）。提交后这条对当前用户隐藏，并留下举报记录\n- Block：拉黑作者后，其帖子和回复从两个板块、详情、回复里消失。个人页可查看已拉黑列表并解除\n禁止偷拍更衣，禁止可辨认的陌生人正脸。穿着类图引导裁到不露正脸。\n社区里就这些\n单独约人、配对、私信、关注流不做。\n先做什么\n先不做什么\n怎样算做对了",
+        "flow": [
+          {
+            "text": "背景 Prompt 有主题信息就先重写。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、截图和模特（若勾选）与拼好的 Prompt 一起交给模型。页面生成 Prompt 默认不在这份文案里。",
+            "title": "一次出图"
+          },
+          {
+            "text": "标题按参考图和主题信息另写，再由模型直接画上。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "本次抽到 model_03.png",
+            "name": "模特",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "有主题信息，会先重写再进入",
+            "tag": "背景 Prompt",
+            "text": "Create a premium vertical App Store promotional poster background, strictly following the original reference template's composition, layout proportions, and visual hierarchy. The design must remain a reusable universal template for ANY app category or theme.\n\nCORE DESIGN STRUCTURE — KEEP FIXED:\n\n1. Main Background:\nUse a clean, elegant background with a dominant theme color derived dynamically from the original app theme. Create a sophisticated combination of the primary theme color, white, and subtle complementary gradients. Maintain a polished, vibrant, modern promotional aesthetic. Do not default to pink.\n\n2. Upper Decorative Area:\nAt the upper-left area, create a prominent white starburst or radial decorative shape. Place one large, recognizable hero object representing the app's core theme directly inside this white starburst area. The object must be visually connected to the app theme, such as themed icons, objects, gifts, flowers, coffee cups, travel elements, lifestyle items, or other relevant thematic materials.\n\nAt the upper-right white area, preserve a clear app rating module with five small stars, a prominent numerical rating such as 4.8, and a short ratings label such as \"12K Ratings\". Keep this rating section visually distinct and easy to recognize.\n\n3. Main Content Area:\nCreate a large, vertically oriented rounded rectangle or soft organic color panel occupying the central-left area. This is the main visual information zone.\n\nPlace a large, bold, high-contrast promotional headline inside this area. The headline should dynamically adapt to the app's theme and primary selling point. Use short, impactful words with strong typography.\n\nSmall decorative theme-related icons or circular labels may be placed around the headline, but avoid excessive text or complicated lettering.\n\n4. Lower Decorative Area:\nNear the lower section, create one prominent circular portrait-style element or circular thematic illustration. If realistic human portraits are difficult to generate consistently, use clean circular frames with female portraits or theme-related illustrations instead.\n\nAdd one or two smaller circular decorative elements around this area, using the same app theme.\n\n5. Visual Consistency:\nUse rounded shapes, white borders, subtle shadows, layered stickers, soft highlights, and delicate decorative details to create a premium App Store marketing appearance.\n\nIMPORTANT LAYOUT RULES:\n- Preserve the original template's overall composition and element positioning.\n- The upper-left starburst must contain a recognizable theme-related hero object.\n- The upper-right rating module must always remain visible.\n- The main headline must remain the dominant text element.\n- Circular elements must remain circular and must not become irregular cutout collages.\n- Use the app's actual theme and color identity rather than copying the reference image's pink palette.\n- Keep all major elements inside the canvas with sufficient spacing.\n\nOUTPUT:\nA polished, visually rich, vertical App Store promotional composition with a fixed layout but dynamically adaptable theme, colors, decorative objects, and marketing content.\n\nAvoid completely redesigning the composition. Do not replace the original layout with a generic poster, a full-screen photograph, or an unrelated illustration.",
+            "used": true,
+            "where": "背景 + 装饰方向"
+          },
+          {
+            "note": "标题由 AI 写且单独合成时，才拿它写 slogan",
+            "tag": "页面生成 Prompt",
+            "text": "Create a premium portrait App Store promotional screenshot inspired by a playful pink birthday and important-days reminder app. Use a tall asymmetrical editorial collage layout with one dominant neon pink rounded rectangular app presentation card centered slightly to the right on a clean white background. Preserve the supplied app screenshot and its actual interface content inside the main rounded panel without redesigning or distorting the UI. Add a large three-line white headline reading \"Mark Important Days!\" in an extra-bold condensed sans-serif display font, with dimensional magenta-purple offset shadows and soft highlights. Place a white rounded rating card in the upper-right area containing five pink stars, a large magenta \"4.8\" and \"12K Ratings\". Include realistic female fashion-photo cutouts: a small brunette half-body figure near the upper-right with a Hello label, a close-up blonde female portrait in a circular lower-center frame surrounded by layered pink-white rings and a bright star flare, and a small two-person female portrait in a lower-right capsule with a yellow Hi label. Add approximately 6–10 birthday and celebration decorations, including glossy gift boxes, ribbons, stars, hearts, arrows, sparkles, small gift icons and playful outlined stickers. Use a white page-peel or folded-paper corner at the lower-left and selected upper or lower corners, with visible folded edges, gray paper undersides, realistic creases, ambient occlusion and directional shadows. Maintain a premium editorial magazine collage, playful Y2K-inspired graphic design, realistic photography, dimensional stickers and clear visual hierarchy. Keep the palette dominated by hot pink, white, soft blush, deep plum and warm yellow.",
+            "used": false,
+            "where": "不进入出图文案"
+          }
+        ],
+        "ref": {
+          "name": "ref_p0.png",
+          "url": "/api/designer/assets/fc785433-7631-4990-9443-5f300fa879b4/ref_p0.png"
+        },
+        "title_note": "每一条标题都由 AI 写。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 0,
+      "intermediate_url": null,
+      "ref_image": "ref_p0.png",
+      "ref_url": "/api/designer/assets/fc785433-7631-4990-9443-5f300fa879b4/ref_p0.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — A screenshot of MY app, provided only for understanding MY app's visual identity, color scheme and content theme. reference.png has no phone/device frame in this layout, so do NOT add one — keep the illustrative, visual-driven composition.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: She wears a sleek cobalt-blue athletic one-piece swimsuit, standing relaxed with one hand on her hip while holding swim goggles in the other.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA premium vertical App Store promotional poster background designed for a poolside community and swimming meetup app. The overall canvas features an energetic, sun-drenched gradient blending primary brand aqua teal (#35BDB9) with crisp white sunlit caustic reflections and subtle warm coral (#E5754E) ambient glows. At the upper-left, a prominent glossy white starburst radial shape frames a bold 3D hero composition: a pair of sleek coral-orange (#E5754E) competitive swim goggles with mirrored lenses resting over a vibrant aqua kickboard with glistening translucent water droplets. At the upper-right, a floating rounded-rectangle frosted glass badge displays five warm coral-golden stars, a bold '4.9' rating, and a refined caption '18K Swimmer Reviews'. Occupying the central-left area is a large vertical panel with smooth rounded corners, rendered in a translucent frosted teal glassmorphism with a delicate white outline, containing a bold, high-contrast promotional headline: 'LIVE POOL INTEL & SESSIONS'. Floating gracefully around this panel are mini 3D sticker badges: a turquoise pool location pin, an energetic coral 'Invite' tag chip, a striped inflatable pool float ring, and a silicone swim cap icon. In the lower area, a prominent circular white-framed illustration element displays a swimmer gliding through crystalline lane waters, accompanied by two smaller circular floating badges featuring a poolside lounge cabana scene and a waterproof digital lap timer with a coral strap. Layered shadows, soft light refractions, and glossy pool-surface details create a clean, modern, and refreshing aesthetic throughout.\n\n\n## Title copy for MY app\nMain headline: \"The Poolside Community\"\n\n\n## CRITICAL rules\n\n- Create original visual elements that represent MY app's theme and features.\n- Do NOT insert a phone frame — the reference style is illustration-driven.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Replace every readable eyebrow, brand name, and headline in reference.png with the main headline \"The Poolside Community\". Do not keep any original words from reference.png. The text content MUST be exactly \"The Poolside Community\".\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\nNatant\n给常去泳池的人看别人怎么玩、哪家水怎么样、自己有局时把附近的人叫来。发帖用同一套载体：图、文字、位置。用 tag 区分这条内容是在传情报、在邀约，还是在分享讨论。\n界面语言：全英文。面向海外。\n打开即可用，默认账户已在会话中，不提供登录 / 注册页。\nApp Store\n描述：\nNatant is the poolside community for people who spend time in the water — public pools, neighborhood clubs, hotel pools, and backyard parties.\nSee what is happening near you. Swimmers share live intel from the deck: how busy the lanes feel, how the water looks, locker-room and parking notes, and whether today is right for kids or a gathering. When you are hosting, post an invite with a place and a start time so people nearby can join.\nIntel & Invites keeps tips and gatherings in one place. Browse pools around you or look by city. Switch between intel and invites. Open any post for photos, the spot on a map, and replies from people who actually go there.\nDiscuss is for what you bring to the water. Share swimwear, goggles and caps, floats and toys, lights and party setups, towels and speakers. Pair every story with photos; crop swimwear shots so the look stays on the suit.\nPost from one place: a photo, a short note, a tag, and a location. Search a pool by name or address and pin it. Invites include a date and time so the gathering is clear.\nYour profile holds swimming habits — indoor or outdoor, easy swims or lane work — and the posts you have shared. Open another swimmer’s page to see their posts and start a conversation. Reply on the thread, and report or block when something does not belong.\nFind a better hour at your usual pool. Open the backyard when it is ready. Show what actually works in the water.\nkeyword：\npool,swim,swimming,swimmer,lanes,invite,party,nearby,swimsuit,goggles,float,backyard,hotel,lap,tips\n给谁用\n去公共泳池、小区池、自家后院池、派对泳池的人。\n资料里只保留和游泳相关的：常去室内还是室外、随便游还是有泳道习惯。用来把帖子推近一点，不当个人主页。\n发帖载体\n一条帖子固定这几样，一个发帖器发完：\n- 位置（搜地点，贴上坐标，帖子上带一张小地图）\n- tag（必选一个）\n回帖不强制带图，但没图的排后面。\n没有「装备帖」这种独立帖种。泳装、装备、玩具、布置是分享讨论里的内容，靠 tag 表达即可。\nTag（界面英文，必选一个）\nTag\n英文 UI\n出现在哪个板块\n分享情报\nIntel\nIntel & Invites\n邀约\nInvite\nIntel & Invites\n泳装\nSwimwear\nDiscuss\n装备\nGear\nDiscuss\n玩具\nToys\nDiscuss\n布置\nSetup\nDiscuss\n其他池边\nOther\nDiscuss\nIntel / Invite 必须钉位置。Invite 另须带开始时间（独立字段，日期 + 可选时段）。Discuss 类 tag 位置选填；要带图。穿着类图引导裁到不露正脸。\n位置：轻量地图，够用就行\n发帖时要能搜一个地点（泳池名、地址、自家附近），得到：\n帖子详情里展示这张小地图和地点名称。情报贴位置，是为了让人知道说的是哪家池；邀约贴位置，是为了让附近的人能判断去不去。\n用系统地图搜地点、钉点、看小地图。第一版能搜、能钉、能看。不要路线规划、不要室内地图、不要自己维护一份泳池库。\nTag：Intel\n把现场信息传出去。概念就是「我知道的，你可能用得上」，不限于开放时间这一条。\n可以发的例如：\n每条情报钉上对应泳池位置，方便按地点看，也方便别人搜到同一家池下的帖。\nTag：Invite\n载体和情报一样，tag 换成 Invite。不是产品里单独做一套「约人」「匹配泳伴」。\n可以发的例如：\n谁想来在帖下回复即可。产品里不做私信、不做配对、不做「按配速找人」。约成了用用户自己的通讯方式，社区只负责把信息发出去。过期邀约仍可打开，附近列表默认不展示。\nTag：Swimwear / Gear / Toys / Setup / Other\n用来晒和讨论「池边用得上的东西」。和某家池强相关（例如某馆只许某种浮板）时，可以顺手钉位置。\n讨论范围例如：\n- Swimwear：滑肩、胸垫、裤腿勒不勒、尺码\n- Gear：镜、帽、耳塞、浮板\n- Toys：泳圈、水枪、漂浮物、儿童玩具\n- Setup：灯、气球、浮排、派对现场怎么摆\n- Other：毛巾、防水袋、音响、遮阳，用户愿意分享就行\n这是分享和讨论，不是商城，不给购买链接当主路径。\n页面结构\n底部是一个 tab bar：左边三个板块 + 右边一个发布按钮（发布不是第四个列表页，点开就是发帖器）。\n位置\n英文 UI\n做什么\nTab 1\nIntel & Invites\n情报和邀约。可按附近 / 按地点看带位置的帖，可按 Intel / Invite 筛\nTab 2\nDiscuss\n分享和讨论。按 Swimwear / Gear / Toys / Setup / Other 筛\nTab 3\nProfile\n个人页：游泳习惯、我的帖、已拉黑列表\n右侧按钮\nPost\n同一套发帖器，选一个 tag 发出去，帖子进对应板块\n另外需要：帖子详情（小地图 + 回复）、地点搜索、发帖时的穿着类裁切引导。\n拉黑、举报、删除\n协议正文后续再写。功能第一版就要做完整，不是占位。\n- Delete：作者可删自己的帖和回复；删了之后列表、详情、个人页都不再出现\n- Report：对他人的帖 / 回复可举报。须选理由（至少包括：更衣室偷拍、可辨认陌生人正脸、垃圾广告、其他）。提交后这条对当前用户隐藏，并留下举报记录\n- Block：拉黑作者后，其帖子和回复从两个板块、详情、回复里消失。个人页可查看已拉黑列表并解除\n禁止偷拍更衣，禁止可辨认的陌生人正脸。穿着类图引导裁到不露正脸。\n社区里就这些\n单独约人、配对、私信、关注流不做。\n先做什么\n先不做什么\n怎样算做对了"
+    },
+    {
+      "analysis": {
+        "bg_prompt": "Generate a 1290x2796 portrait background only for a premium gift-themed App Store promotional poster. Use a warm ivory and very pale cream base palette, approximately #F3F0EC, with extremely subtle peach-pink tonal transitions. Create a clean editorial magazine atmosphere with soft diffuse lighting, delicate paper grain, faint halftone dots, barely visible translucent rounded geometric forms and restrained fine graphic texture. Preserve substantial negative space in the upper center for a bold headline, a large central rounded showcase panel and two lower feature cards. Keep the background calm, bright and low contrast so black typography, pink accents, realistic people and gift imagery remain dominant. No devices, no UI, no screenshots, no people, no stickers, no arrows, no paper folds and no text.",
+        "decor_prompt": "Create an isolated decoration and model layer on a pure chroma green background, #00FF00, for removal in post-production. Include one realistic female half-body fashion model, visible from head to hips, with long dark hair, natural makeup, a warm gentle smile, a soft pink short-sleeve top and one hand holding a small pink wrapped gift box near her face. Include one smaller independent female portrait cutout making peace-sign gestures, suitable for a lower feature card. Add 4 to 6 realistic white three-dimensional paper-curl overlays at selected upper and lower corners, showing curled paper surfaces, folded edges, pale gray undersides, creases, ambient occlusion and soft directional shadows. Add approximately 6 to 10 small glossy gift-themed decorations, including pink hearts, ribbons, bows, sparkles and celebration accents, distributed asymmetrically around the edges. Include two independent hand-drawn pink directional arrows with white outlines, one curving toward the lower-left card and one toward the lower-right card. Keep every subject as a clean independent cutout. Do not add environmental scenery, gradients, devices, phone frames, UI, screenshots or any text. The green background must remain flat and uniform.",
+        "dynamic_customization_rules": {
+          "app_theme_mapping": {
+            "beauty_or_fashion": "Use soft rose, mauve, champagne and pearl accents with elegant beauty-related stickers",
+            "finance_or_productivity": "Use navy, cobalt, mint or gold with reduced sticker density and a more structured editorial layout",
+            "fitness_or_wellness": "Use mint, sky blue, peach or energetic coral while retaining rounded cards and soft shadows",
+            "food_or_lifestyle": "Use warm peach, butter yellow, strawberry pink and appetizing illustrated accents",
+            "gift_or_shopping": "Use blush pink, coral, cream, ribbon, bow, heart and wrapped-gift motifs"
+          },
+          "content_preservation": [
+            "If an actual app screenshot is supplied, preserve its UI content, typography, proportions and interface details exactly inside the designated presentation panel",
+            "Do not replace supplied app screenshots with invented interface elements",
+            "Do not let decorative folds cover important UI controls, text, faces or product imagery"
+          ],
+          "may_change": [
+            "Headline wording, font family, weight, color, alignment and line breaks",
+            "Model appearance, hairstyle, clothing, pose, expression and ethnicity",
+            "App-specific image or screenshot content inside the cards",
+            "Background gradient and accent palette",
+            "Sticker subject matter, quantity and placement",
+            "Arrow style, direction and color",
+            "Number and exact placement of paper curls",
+            "Main panel and lower-card content proportions when required by the app",
+            "Decorative texture density and halftone intensity"
+          ],
+          "must_remain_consistent": [
+            "Portrait 1290x2796 output",
+            "Centered editorial collage composition",
+            "One dominant large rounded showcase panel in the upper-middle area",
+            "Two smaller rounded feature cards arranged horizontally below",
+            "Strong headline area above the main panel",
+            "Soft ivory or app-adapted light background",
+            "Realistic lifestyle model photography when the app theme supports it",
+            "Rounded white card treatment with subtle diffuse shadows",
+            "Clear hierarchy from headline to primary showcase to secondary cards",
+            "Recognizable three-dimensional paper-curl/page-peel signature"
+          ],
+          "quality_constraints": [
+            "Maintain clean silhouettes around human cutouts",
+            "Avoid distorted hands, duplicated fingers, malformed gift ribbons or asymmetrical facial features",
+            "Keep headline highly legible at App Store thumbnail size",
+            "Use shadows consistently according to a single soft studio-light direction",
+            "Keep paper folds physically believable rather than decorative flat triangles",
+            "Avoid excessive stickers, visual clutter or low-contrast typography"
+          ]
+        },
+        "image_analysis": {
+          "background": {
+            "approximate_color": "#F3F0EC",
+            "base_color": "Warm pale cream or ivory",
+            "outer_margin": "Light gray surrounding area visible in the supplied preview, likely presentation framing rather than part of the final artwork",
+            "treatment": "Mostly flat, clean and low-contrast with subtle tonal variation"
+          },
+          "canvas": {
+            "orientation": "portrait",
+            "reference_aspect_ratio": "approximately 1:2",
+            "reference_preview_size": "424x846",
+            "target_size": "1290x2796"
+          },
+          "decorative_elements": [
+            {
+              "colors": [
+                "#FF2F84",
+                "#FF4B68"
+              ],
+              "details": "White heart icon, slight rotation, soft shadow and dimensional gradient",
+              "position": "Upper-right corner of the main panel",
+              "type": "Glossy rounded-square heart sticker"
+            },
+            {
+              "color": "#F52C72",
+              "details": "White outline with pink interior, curved upward direction",
+              "position": "Between main panel and lower-left card",
+              "type": "Hand-drawn directional arrow"
+            },
+            {
+              "color": "#F52C72",
+              "details": "White outline with pink interior, curved upward direction",
+              "position": "Between main panel and lower-right card",
+              "type": "Hand-drawn directional arrow"
+            },
+            {
+              "details": "Pink ribbon and dimensional bow",
+              "palette": [
+                "#D9A78B",
+                "#E7C2B3",
+                "#F4A6B4",
+                "#FFF0E8"
+              ],
+              "position": "Main model's hand and lower-right card",
+              "type": "Wrapped gift box"
+            }
+          ],
+          "layout_structure": {
+            "composition": "Minimal editorial promotional poster with one dominant upper showcase and two smaller lower feature cards",
+            "content_alignment": "Centered, symmetrical, with softly rounded rectangular cards",
+            "lower_panels": {
+              "count": 2,
+              "layout": "Two equal-width cards arranged horizontally with a moderate central gap",
+              "left_card_content": "Smaller female portrait making peace-sign gestures",
+              "position": "Lower section beneath the main panel",
+              "relative_bounds": {
+                "left_card": {
+                  "height": "17%",
+                  "left": "13%",
+                  "top": "77%",
+                  "width": "35%"
+                },
+                "right_card": {
+                  "height": "17%",
+                  "left": "53%",
+                  "top": "77%",
+                  "width": "35%"
+                }
+              },
+              "right_card_content": "Gift box illustration or product image"
+            },
+            "main_panel": {
+              "content": "Half-body female model holding a wrapped gift box",
+              "position": "Upper-middle area",
+              "relative_bounds": {
+                "height": "52%",
+                "left": "12%",
+                "top": "22%",
+                "width": "76%"
+              },
+              "shape": "Large white rounded rectangle with very soft corners",
+              "visual_role": "Primary emotional and functional showcase"
+            },
+            "top_margin": "Approximately 8% of canvas height"
+          },
+          "observed_signature_effects": {
+            "paper_curls_present_in_reference": false,
+            "paper_curls_required_by_template": true,
+            "recommended_adaptation": "Add restrained realistic white page-peel corners to selected panel edges without obscuring the headline, model face or lower cards"
+          },
+          "photography_and_models": {
+            "main_model": {
+              "clothing": "Soft pink short-sleeve top",
+              "cutout_treatment": "Clean silhouette integrated into the rounded white panel",
+              "expression": "Warm, confident, gentle smile",
+              "framing": "Head to approximately hips",
+              "gender_presentation": "Female",
+              "hair": "Long, dark, loose hair",
+              "lighting": "Soft studio lighting with clean facial detail and subtle shadows",
+              "pose": "Facing camera in a slight three-quarter pose while holding a small wrapped gift near the face"
+            },
+            "secondary_model": {
+              "framing": "Small cropped portrait",
+              "pose": "Both hands raised with peace signs",
+              "role": "Secondary feature illustration",
+              "styling": "Consistent dark hair and feminine lifestyle presentation"
+            }
+          },
+          "surface_and_depth": {
+            "card_style": "Soft white cards with diffuse gray shadows",
+            "corner_radius": "Large, approximately 7% to 10% of card width",
+            "overall_depth": "Clean dimensional card collage rather than a highly layered paper collage",
+            "shadow_style": "Subtle ambient occlusion, low-contrast, broad feathered shadow"
+          },
+          "typography": {
+            "alignment": "Centered",
+            "approximate_color": "#08080B",
+            "case": "All caps",
+            "color": "Near-black",
+            "line_count": 1,
+            "position": "Upper center",
+            "style": "Heavy condensed sans-serif display font",
+            "text": "GIFT MOMENTS",
+            "tracking": "Tight to moderate"
+          },
+          "visual_hierarchy": [
+            "Large black condensed headline at the top",
+            "Large central female lifestyle image",
+            "Bright pink heart/favorite sticker in the upper-right of the main panel",
+            "Two smaller feature cards at the bottom",
+            "Pink hand-drawn arrows connecting the main showcase to the lower cards"
+          ]
+        },
+        "initial_prompt": "Create a premium 1290x2796 portrait App Store promotional screenshot based on a clean editorial gift-themed collage. Use a warm pale ivory background and a centered composition. Place a large bold condensed black all-caps headline reading GIFT MOMENTS near the top. Below it, place one dominant large rounded white presentation panel containing a realistic attractive female fashion model shown from head to hips, with long dark hair, a soft pink short-sleeve top, a warm natural smile, and one hand holding a small pink wrapped gift box close to her face. Add a glossy pink rounded-square sticker with a white heart near the upper-right corner of the main panel. Beneath the main panel, arrange two smaller white rounded cards in a horizontal row: the left card contains a smaller female portrait making peace signs, and the right card contains a dimensional wrapped gift box with a pink ribbon. Connect the lower cards to the main showcase using two playful hand-drawn pink arrows with white outlines. Preserve a premium lifestyle-photography look, clean silhouettes, soft studio lighting, realistic skin and hair detail, rounded white cards, gentle diffuse shadows and generous negative space. Add 4 to 6 subtle realistic white three-dimensional paper-curl or page-peel effects at selected panel corners, with visible folded edges, pale gray undersides, natural creases, ambient occlusion and directional shadows. Keep the paper folds restrained and ensure they do not cover the title, faces or key gift imagery. Use approximately 6 to 10 small gift, heart, ribbon or celebration-themed glossy stickers around the composition only where they improve balance. No device frame, no app interface redesign, no extra text beyond the supplied headline."
+      },
+      "config": {
+        "bg_prompt": "Generate a 1290x2796 portrait background only for a premium gift-themed App Store promotional poster. Use a warm ivory and very pale cream base palette, approximately #F3F0EC, with extremely subtle peach-pink tonal transitions. Create a clean editorial magazine atmosphere with soft diffuse lighting, delicate paper grain, faint halftone dots, barely visible translucent rounded geometric forms and restrained fine graphic texture. Preserve substantial negative space in the upper center for a bold headline, a large central rounded showcase panel and two lower feature cards. Keep the background calm, bright and low contrast so black typography, pink accents, realistic people and gift imagery remain dominant. No devices, no UI, no screenshots, no people, no stickers, no arrows, no paper folds and no text.",
+        "decor_prompt": "Create an isolated decoration and model layer on a pure chroma green background, #00FF00, for removal in post-production. Include one realistic female half-body fashion model, visible from head to hips, with long dark hair, natural makeup, a warm gentle smile, a soft pink short-sleeve top and one hand holding a small pink wrapped gift box near her face. Include one smaller independent female portrait cutout making peace-sign gestures, suitable for a lower feature card. Add 4 to 6 realistic white three-dimensional paper-curl overlays at selected upper and lower corners, showing curled paper surfaces, folded edges, pale gray undersides, creases, ambient occlusion and soft directional shadows. Add approximately 6 to 10 small glossy gift-themed decorations, including pink hearts, ribbons, bows, sparkles and celebration accents, distributed asymmetrically around the edges. Include two independent hand-drawn pink directional arrows with white outlines, one curving toward the lower-left card and one toward the lower-right card. Keep every subject as a clean independent cutout. Do not add environmental scenery, gradients, devices, phone frames, UI, screenshots or any text. The green background must remain flat and uniform.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": false,
+        "layout_id": "",
+        "model_gender": "female",
+        "prompt": "Create a premium 1290x2796 portrait App Store promotional screenshot based on a clean editorial gift-themed collage. Use a warm pale ivory background and a centered composition. Place a large bold condensed black all-caps headline reading GIFT MOMENTS near the top. Below it, place one dominant large rounded white presentation panel containing a realistic attractive female fashion model shown from head to hips, with long dark hair, a soft pink short-sleeve top, a warm natural smile, and one hand holding a small pink wrapped gift box close to her face. Add a glossy pink rounded-square sticker with a white heart near the upper-right corner of the main panel. Beneath the main panel, arrange two smaller white rounded cards in a horizontal row: the left card contains a smaller female portrait making peace signs, and the right card contains a dimensional wrapped gift box with a pink ribbon. Connect the lower cards to the main showcase using two playful hand-drawn pink arrows with white outlines. Preserve a premium lifestyle-photography look, clean silhouettes, soft studio lighting, realistic skin and hair detail, rounded white cards, gentle diffuse shadows and generous negative space. Add 4 to 6 subtle realistic white three-dimensional paper-curl or page-peel effects at selected panel corners, with visible folded edges, pale gray undersides, natural creases, ambient occlusion and directional shadows. Keep the paper folds restrained and ensure they do not cover the title, faces or key gift imagery. Use approximately 6 to 10 small gift, heart, ribbon or celebration-themed glossy stickers around the composition only where they improve balance. No device frame, no app interface redesign, no extra text beyond the supplied headline.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p1.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "ai_mimic_reference",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 88.7,
+      "gen_url": "/api/designer/assets/fc785433-7631-4990-9443-5f300fa879b4/generated_1.png",
+      "generated_image": "generated_1.png",
+      "generation_scene": {
+        "execution": {
+          "status": "done",
+          "elapsed_sec": 88.7,
+          "title_note": "AI 直出模式：AI 生成标题文案失败，图中不含标题",
+          "model_used": "6ab882b97626e25d5f1ded44c74e26a9.jpg",
+          "error": ""
+        },
+        "final_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — A screenshot of MY app, provided only for understanding MY app's visual identity, color scheme and content theme. reference.png has no phone/device frame in this layout, so do NOT add one — keep the illustrative, visual-driven composition.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: She wears a sleek cobalt-blue athletic one-piece swimsuit, standing relaxed with one hand on her hip while holding swim goggles in the other.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nGenerate a 1290x2796 portrait background tailored for a premium poolside community and swimming app. The composition features an airy, sun-drenched aquatic ambiance using a base of luminous pale water-tinted white (#F2FAF9) and soft diffused pool turquoise (#35BDB9) with delicate, warm sun-kissed coral (#E5754E) ambient glows along the perimeter. Incorporate subtle, sophisticated poolside textures: faint sun-dappled water caustics, gentle translucent concentric ripples, delicate stylized floating lane-rope markers, and barely visible ghosted geometric silhouettes of swimming goggles, pool floats, and ladder rungs. Maintain a clean, bright, and low-contrast surface with extensive negative space: reserve the upper center for a bold headline, keep a vast unobstructed open zone across the middle for a large rounded showcase panel, and maintain two soft, quiet clearings in the lower third for feature cards. Ensure no devices, no mobile UI, no screenshots, no people, no stickers, no arrows, and no text.\n\n\n## CRITICAL rules\n\n- Create original visual elements that represent MY app's theme and features.\n- Do NOT insert a phone frame — the reference style is illustration-driven.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Do NOT include any text/title — title will be composited later.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\nNatant\n给常去泳池的人看别人怎么玩、哪家水怎么样、自己有局时把附近的人叫来。发帖用同一套载体：图、文字、位置。用 tag 区分这条内容是在传情报、在邀约，还是在分享讨论。\n界面语言：全英文。面向海外。\n打开即可用，默认账户已在会话中，不提供登录 / 注册页。\nApp Store\n描述：\nNatant is the poolside community for people who spend time in the water — public pools, neighborhood clubs, hotel pools, and backyard parties.\nSee what is happening near you. Swimmers share live intel from the deck: how busy the lanes feel, how the water looks, locker-room and parking notes, and whether today is right for kids or a gathering. When you are hosting, post an invite with a place and a start time so people nearby can join.\nIntel & Invites keeps tips and gatherings in one place. Browse pools around you or look by city. Switch between intel and invites. Open any post for photos, the spot on a map, and replies from people who actually go there.\nDiscuss is for what you bring to the water. Share swimwear, goggles and caps, floats and toys, lights and party setups, towels and speakers. Pair every story with photos; crop swimwear shots so the look stays on the suit.\nPost from one place: a photo, a short note, a tag, and a location. Search a pool by name or address and pin it. Invites include a date and time so the gathering is clear.\nYour profile holds swimming habits — indoor or outdoor, easy swims or lane work — and the posts you have shared. Open another swimmer’s page to see their posts and start a conversation. Reply on the thread, and report or block when something does not belong.\nFind a better hour at your usual pool. Open the backyard when it is ready. Show what actually works in the water.\nkeyword：\npool,swim,swimming,swimmer,lanes,invite,party,nearby,swimsuit,goggles,float,backyard,hotel,lap,tips\n给谁用\n去公共泳池、小区池、自家后院池、派对泳池的人。\n资料里只保留和游泳相关的：常去室内还是室外、随便游还是有泳道习惯。用来把帖子推近一点，不当个人主页。\n发帖载体\n一条帖子固定这几样，一个发帖器发完：\n- 位置（搜地点，贴上坐标，帖子上带一张小地图）\n- tag（必选一个）\n回帖不强制带图，但没图的排后面。\n没有「装备帖」这种独立帖种。泳装、装备、玩具、布置是分享讨论里的内容，靠 tag 表达即可。\nTag（界面英文，必选一个）\nTag\n英文 UI\n出现在哪个板块\n分享情报\nIntel\nIntel & Invites\n邀约\nInvite\nIntel & Invites\n泳装\nSwimwear\nDiscuss\n装备\nGear\nDiscuss\n玩具\nToys\nDiscuss\n布置\nSetup\nDiscuss\n其他池边\nOther\nDiscuss\nIntel / Invite 必须钉位置。Invite 另须带开始时间（独立字段，日期 + 可选时段）。Discuss 类 tag 位置选填；要带图。穿着类图引导裁到不露正脸。\n位置：轻量地图，够用就行\n发帖时要能搜一个地点（泳池名、地址、自家附近），得到：\n帖子详情里展示这张小地图和地点名称。情报贴位置，是为了让人知道说的是哪家池；邀约贴位置，是为了让附近的人能判断去不去。\n用系统地图搜地点、钉点、看小地图。第一版能搜、能钉、能看。不要路线规划、不要室内地图、不要自己维护一份泳池库。\nTag：Intel\n把现场信息传出去。概念就是「我知道的，你可能用得上」，不限于开放时间这一条。\n可以发的例如：\n每条情报钉上对应泳池位置，方便按地点看，也方便别人搜到同一家池下的帖。\nTag：Invite\n载体和情报一样，tag 换成 Invite。不是产品里单独做一套「约人」「匹配泳伴」。\n可以发的例如：\n谁想来在帖下回复即可。产品里不做私信、不做配对、不做「按配速找人」。约成了用用户自己的通讯方式，社区只负责把信息发出去。过期邀约仍可打开，附近列表默认不展示。\nTag：Swimwear / Gear / Toys / Setup / Other\n用来晒和讨论「池边用得上的东西」。和某家池强相关（例如某馆只许某种浮板）时，可以顺手钉位置。\n讨论范围例如：\n- Swimwear：滑肩、胸垫、裤腿勒不勒、尺码\n- Gear：镜、帽、耳塞、浮板\n- Toys：泳圈、水枪、漂浮物、儿童玩具\n- Setup：灯、气球、浮排、派对现场怎么摆\n- Other：毛巾、防水袋、音响、遮阳，用户愿意分享就行\n这是分享和讨论，不是商城，不给购买链接当主路径。\n页面结构\n底部是一个 tab bar：左边三个板块 + 右边一个发布按钮（发布不是第四个列表页，点开就是发帖器）。\n位置\n英文 UI\n做什么\nTab 1\nIntel & Invites\n情报和邀约。可按附近 / 按地点看带位置的帖，可按 Intel / Invite 筛\nTab 2\nDiscuss\n分享和讨论。按 Swimwear / Gear / Toys / Setup / Other 筛\nTab 3\nProfile\n个人页：游泳习惯、我的帖、已拉黑列表\n右侧按钮\nPost\n同一套发帖器，选一个 tag 发出去，帖子进对应板块\n另外需要：帖子详情（小地图 + 回复）、地点搜索、发帖时的穿着类裁切引导。\n拉黑、举报、删除\n协议正文后续再写。功能第一版就要做完整，不是占位。\n- Delete：作者可删自己的帖和回复；删了之后列表、详情、个人页都不再出现\n- Report：对他人的帖 / 回复可举报。须选理由（至少包括：更衣室偷拍、可辨认陌生人正脸、垃圾广告、其他）。提交后这条对当前用户隐藏，并留下举报记录\n- Block：拉黑作者后，其帖子和回复从两个板块、详情、回复里消失。个人页可查看已拉黑列表并解除\n禁止偷拍更衣，禁止可辨认的陌生人正脸。穿着类图引导裁到不露正脸。\n社区里就这些\n单独约人、配对、私信、关注流不做。\n先做什么\n先不做什么\n怎样算做对了",
+        "flow": [
+          {
+            "text": "背景 Prompt 有主题信息就先重写。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、截图和模特（若勾选）与拼好的 Prompt 一起交给模型。页面生成 Prompt 默认不在这份文案里。",
+            "title": "一次出图"
+          },
+          {
+            "text": "标题已经写在出图文案里，由模型直接画上。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "本次抽到 6ab882b97626e25d5f1ded44c74e26a9.jpg",
+            "name": "模特",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "有主题信息，会先重写再进入",
+            "tag": "背景 Prompt",
+            "text": "Generate a 1290x2796 portrait background only for a premium gift-themed App Store promotional poster. Use a warm ivory and very pale cream base palette, approximately #F3F0EC, with extremely subtle peach-pink tonal transitions. Create a clean editorial magazine atmosphere with soft diffuse lighting, delicate paper grain, faint halftone dots, barely visible translucent rounded geometric forms and restrained fine graphic texture. Preserve substantial negative space in the upper center for a bold headline, a large central rounded showcase panel and two lower feature cards. Keep the background calm, bright and low contrast so black typography, pink accents, realistic people and gift imagery remain dominant. No devices, no UI, no screenshots, no people, no stickers, no arrows, no paper folds and no text.",
+            "used": true,
+            "where": "背景 + 装饰方向"
+          },
+          {
+            "note": "标题由 AI 写且单独合成时，才拿它写 slogan",
+            "tag": "页面生成 Prompt",
+            "text": "Create a premium 1290x2796 portrait App Store promotional screenshot based on a clean editorial gift-themed collage. Use a warm pale ivory background and a centered composition. Place a large bold condensed black all-caps headline reading GIFT MOMENTS near the top. Below it, place one dominant large rounded white presentation panel containing a realistic attractive female fashion model shown from head to hips, with long dark hair, a soft pink short-sleeve top, a warm natural smile, and one hand holding a small pink wrapped gift box close to her face. Add a glossy pink rounded-square sticker with a white heart near the upper-right corner of the main panel. Beneath the main panel, arrange two smaller white rounded cards in a horizontal row: the left card contains a smaller female portrait making peace signs, and the right card contains a dimensional wrapped gift box with a pink ribbon. Connect the lower cards to the main showcase using two playful hand-drawn pink arrows with white outlines. Preserve a premium lifestyle-photography look, clean silhouettes, soft studio lighting, realistic skin and hair detail, rounded white cards, gentle diffuse shadows and generous negative space. Add 4 to 6 subtle realistic white three-dimensional paper-curl or page-peel effects at selected panel corners, with visible folded edges, pale gray undersides, natural creases, ambient occlusion and directional shadows. Keep the paper folds restrained and ensure they do not cover the title, faces or key gift imagery. Use approximately 6 to 10 small gift, heart, ribbon or celebration-themed glossy stickers around the composition only where they improve balance. No device frame, no app interface redesign, no extra text beyond the supplied headline.",
+            "used": false,
+            "where": "不进入出图文案"
+          }
+        ],
+        "ref": {
+          "name": "ref_p1.png",
+          "url": "/api/designer/assets/fc785433-7631-4990-9443-5f300fa879b4/ref_p1.png"
+        },
+        "title_note": "标题会按参考图和主题信息另写，再接进出图文案。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 1,
+      "intermediate_url": null,
+      "ref_image": "ref_p1.png",
+      "ref_url": "/api/designer/assets/fc785433-7631-4990-9443-5f300fa879b4/ref_p1.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — A screenshot of MY app, provided only for understanding MY app's visual identity, color scheme and content theme. reference.png has no phone/device frame in this layout, so do NOT add one — keep the illustrative, visual-driven composition.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: She wears a sleek cobalt-blue athletic one-piece swimsuit, standing relaxed with one hand on her hip while holding swim goggles in the other.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nGenerate a 1290x2796 portrait background tailored for a premium poolside community and swimming app. The composition features an airy, sun-drenched aquatic ambiance using a base of luminous pale water-tinted white (#F2FAF9) and soft diffused pool turquoise (#35BDB9) with delicate, warm sun-kissed coral (#E5754E) ambient glows along the perimeter. Incorporate subtle, sophisticated poolside textures: faint sun-dappled water caustics, gentle translucent concentric ripples, delicate stylized floating lane-rope markers, and barely visible ghosted geometric silhouettes of swimming goggles, pool floats, and ladder rungs. Maintain a clean, bright, and low-contrast surface with extensive negative space: reserve the upper center for a bold headline, keep a vast unobstructed open zone across the middle for a large rounded showcase panel, and maintain two soft, quiet clearings in the lower third for feature cards. Ensure no devices, no mobile UI, no screenshots, no people, no stickers, no arrows, and no text.\n\n\n## CRITICAL rules\n\n- Create original visual elements that represent MY app's theme and features.\n- Do NOT insert a phone frame — the reference style is illustration-driven.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Do NOT include any text/title — title will be composited later.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\nNatant\n给常去泳池的人看别人怎么玩、哪家水怎么样、自己有局时把附近的人叫来。发帖用同一套载体：图、文字、位置。用 tag 区分这条内容是在传情报、在邀约，还是在分享讨论。\n界面语言：全英文。面向海外。\n打开即可用，默认账户已在会话中，不提供登录 / 注册页。\nApp Store\n描述：\nNatant is the poolside community for people who spend time in the water — public pools, neighborhood clubs, hotel pools, and backyard parties.\nSee what is happening near you. Swimmers share live intel from the deck: how busy the lanes feel, how the water looks, locker-room and parking notes, and whether today is right for kids or a gathering. When you are hosting, post an invite with a place and a start time so people nearby can join.\nIntel & Invites keeps tips and gatherings in one place. Browse pools around you or look by city. Switch between intel and invites. Open any post for photos, the spot on a map, and replies from people who actually go there.\nDiscuss is for what you bring to the water. Share swimwear, goggles and caps, floats and toys, lights and party setups, towels and speakers. Pair every story with photos; crop swimwear shots so the look stays on the suit.\nPost from one place: a photo, a short note, a tag, and a location. Search a pool by name or address and pin it. Invites include a date and time so the gathering is clear.\nYour profile holds swimming habits — indoor or outdoor, easy swims or lane work — and the posts you have shared. Open another swimmer’s page to see their posts and start a conversation. Reply on the thread, and report or block when something does not belong.\nFind a better hour at your usual pool. Open the backyard when it is ready. Show what actually works in the water.\nkeyword：\npool,swim,swimming,swimmer,lanes,invite,party,nearby,swimsuit,goggles,float,backyard,hotel,lap,tips\n给谁用\n去公共泳池、小区池、自家后院池、派对泳池的人。\n资料里只保留和游泳相关的：常去室内还是室外、随便游还是有泳道习惯。用来把帖子推近一点，不当个人主页。\n发帖载体\n一条帖子固定这几样，一个发帖器发完：\n- 位置（搜地点，贴上坐标，帖子上带一张小地图）\n- tag（必选一个）\n回帖不强制带图，但没图的排后面。\n没有「装备帖」这种独立帖种。泳装、装备、玩具、布置是分享讨论里的内容，靠 tag 表达即可。\nTag（界面英文，必选一个）\nTag\n英文 UI\n出现在哪个板块\n分享情报\nIntel\nIntel & Invites\n邀约\nInvite\nIntel & Invites\n泳装\nSwimwear\nDiscuss\n装备\nGear\nDiscuss\n玩具\nToys\nDiscuss\n布置\nSetup\nDiscuss\n其他池边\nOther\nDiscuss\nIntel / Invite 必须钉位置。Invite 另须带开始时间（独立字段，日期 + 可选时段）。Discuss 类 tag 位置选填；要带图。穿着类图引导裁到不露正脸。\n位置：轻量地图，够用就行\n发帖时要能搜一个地点（泳池名、地址、自家附近），得到：\n帖子详情里展示这张小地图和地点名称。情报贴位置，是为了让人知道说的是哪家池；邀约贴位置，是为了让附近的人能判断去不去。\n用系统地图搜地点、钉点、看小地图。第一版能搜、能钉、能看。不要路线规划、不要室内地图、不要自己维护一份泳池库。\nTag：Intel\n把现场信息传出去。概念就是「我知道的，你可能用得上」，不限于开放时间这一条。\n可以发的例如：\n每条情报钉上对应泳池位置，方便按地点看，也方便别人搜到同一家池下的帖。\nTag：Invite\n载体和情报一样，tag 换成 Invite。不是产品里单独做一套「约人」「匹配泳伴」。\n可以发的例如：\n谁想来在帖下回复即可。产品里不做私信、不做配对、不做「按配速找人」。约成了用用户自己的通讯方式，社区只负责把信息发出去。过期邀约仍可打开，附近列表默认不展示。\nTag：Swimwear / Gear / Toys / Setup / Other\n用来晒和讨论「池边用得上的东西」。和某家池强相关（例如某馆只许某种浮板）时，可以顺手钉位置。\n讨论范围例如：\n- Swimwear：滑肩、胸垫、裤腿勒不勒、尺码\n- Gear：镜、帽、耳塞、浮板\n- Toys：泳圈、水枪、漂浮物、儿童玩具\n- Setup：灯、气球、浮排、派对现场怎么摆\n- Other：毛巾、防水袋、音响、遮阳，用户愿意分享就行\n这是分享和讨论，不是商城，不给购买链接当主路径。\n页面结构\n底部是一个 tab bar：左边三个板块 + 右边一个发布按钮（发布不是第四个列表页，点开就是发帖器）。\n位置\n英文 UI\n做什么\nTab 1\nIntel & Invites\n情报和邀约。可按附近 / 按地点看带位置的帖，可按 Intel / Invite 筛\nTab 2\nDiscuss\n分享和讨论。按 Swimwear / Gear / Toys / Setup / Other 筛\nTab 3\nProfile\n个人页：游泳习惯、我的帖、已拉黑列表\n右侧按钮\nPost\n同一套发帖器，选一个 tag 发出去，帖子进对应板块\n另外需要：帖子详情（小地图 + 回复）、地点搜索、发帖时的穿着类裁切引导。\n拉黑、举报、删除\n协议正文后续再写。功能第一版就要做完整，不是占位。\n- Delete：作者可删自己的帖和回复；删了之后列表、详情、个人页都不再出现\n- Report：对他人的帖 / 回复可举报。须选理由（至少包括：更衣室偷拍、可辨认陌生人正脸、垃圾广告、其他）。提交后这条对当前用户隐藏，并留下举报记录\n- Block：拉黑作者后，其帖子和回复从两个板块、详情、回复里消失。个人页可查看已拉黑列表并解除\n禁止偷拍更衣，禁止可辨认的陌生人正脸。穿着类图引导裁到不露正脸。\n社区里就这些\n单独约人、配对、私信、关注流不做。\n先做什么\n先不做什么\n怎样算做对了"
+    },
+    {
+      "analysis": {
+        "ANALYSIS": {
+          "canvas": {
+            "content_background": {
+              "color": "#F7F4EE",
+              "estimated_bounds": {
+                "height": "约 84%",
+                "width": "约 82%",
+                "x": "约 9%",
+                "y": "约 8%"
+              },
+              "style": "暖白色竖向海报底板"
+            },
+            "orientation": "portrait",
+            "outer_background": {
+              "color": "#E4E3E1",
+              "style": "纯色浅灰"
+            },
+            "safe_area": "主体内容集中在画布中央，四周保留浅灰色外边距",
+            "target_size": {
+              "aspect_ratio": "约 0.461:1",
+              "height": 2796,
+              "width": 1290
+            }
+          },
+          "color_palette": {
+            "contrast_strategy": "橙色、绿色和粉色高饱和模块置于暖白底板上，通过白色文字与黑色细节建立强对比",
+            "dominant": [
+              {
+                "hex": "#FF5A0A",
+                "name": "荧光橙"
+              },
+              {
+                "hex": "#FFAD25",
+                "name": "金黄橙"
+              },
+              {
+                "hex": "#18DE43",
+                "name": "荧光绿"
+              },
+              {
+                "hex": "#F3268D",
+                "name": "亮粉色"
+              },
+              {
+                "hex": "#F8F6F1",
+                "name": "暖白"
+              }
+            ],
+            "supporting": [
+              "#E7E6E3",
+              "#171318",
+              "#6BAF50",
+              "#FF7A2F"
+            ]
+          },
+          "decorative_elements": {
+            "distribution": "主要附着在卡片边缘、标签旁和人像蒙版附近，不单独占据大面积空间",
+            "estimated_count": 7,
+            "items": [
+              "彩色礼物盒贴纸",
+              "小日历贴纸",
+              "绿色对勾图标",
+              "深紫礼物图标",
+              "黑色圆形箭头按钮",
+              "橙色背景上的波浪轮廓线",
+              "人像周围的不规则白色描边"
+            ],
+            "rendering": "扁平插画与轻量 3D 光泽混合"
+          },
+          "depth_and_effects": {
+            "background_texture": "参考图主体背景接近纯色，未见明显纸张颗粒或复杂半调纹理",
+            "card_shadows": "卡片下方使用柔和、短距离、低透明度灰色阴影",
+            "lighting": "均匀柔和的棚拍与数字合成光照",
+            "paper_curl_note": "参考成图中没有清晰可辨的真实纸张翻卷、灰色纸背或页面剥离效果；其视觉签名主要是不规则白色照片描边和圆角卡片。若模板要求纸卷效果，应作为新增设计元素，而不是参考图中已有元素。",
+            "paper_curl_presence": false,
+            "perspective": "整体采用正视平面构图，无明显三维透视",
+            "photo_shadows": "人像蒙版和标签使用更明显的局部投影"
+          },
+          "layout_structure": {
+            "column_system": "主体可视为双列网格；上方横幅跨越两列，下方由左侧绿色竖卡、右侧数据卡与手机 UI 卡组成",
+            "composition": "非对称模块化编辑拼贴",
+            "corner_radius": "主要卡片均使用较大的连续圆角，约为卡片宽度的 10% 至 14%",
+            "module_count": 5,
+            "modules": [
+              {
+                "background": "黄橙到高饱和橙红渐变",
+                "content": [
+                  "左下方三行白色粗体标题",
+                  "右侧三个人像照片气泡",
+                  "粉色 Gifting 标签",
+                  "右下礼物盒贴纸",
+                  "底部中央小型黑色圆形箭头按钮"
+                ],
+                "estimated_bounds": {
+                  "height": "21%",
+                  "width": "78%",
+                  "x": "11%",
+                  "y": "9%"
+                },
+                "id": "hero_banner",
+                "position": "顶部",
+                "shape": "大圆角横向矩形"
+              },
+              {
+                "background": "荧光绿色渐变",
+                "content": [
+                  "顶部居中三行白色标题",
+                  "中央大型女性头像",
+                  "绿色 Special 胶囊标签",
+                  "底部两个半透明或白描边人像气泡",
+                  "小型日历贴纸"
+                ],
+                "estimated_bounds": {
+                  "height": "39%",
+                  "width": "39%",
+                  "x": "11%",
+                  "y": "31%"
+                },
+                "id": "special_dates_card",
+                "position": "中部左侧",
+                "shape": "大圆角竖向矩形"
+              },
+              {
+                "background": "暖白至浅灰渐变",
+                "content": [
+                  "左上超大粉色 11K 数字",
+                  "右上小型 Likes 文案",
+                  "底部橙色西装女性半身模特",
+                  "模特右手展示白屏手机"
+                ],
+                "estimated_bounds": {
+                  "height": "22%",
+                  "width": "37%",
+                  "x": "52%",
+                  "y": "31%"
+                },
+                "id": "likes_card",
+                "position": "中部右上",
+                "shape": "白色圆角矩形"
+              },
+              {
+                "background": "橙色边框与白色 UI 内容",
+                "content": [
+                  "顶部状态栏和灵动岛",
+                  "人物分类筛选标签",
+                  "双列人物卡片",
+                  "底部导航栏",
+                  "中央粉色新增按钮"
+                ],
+                "estimated_bounds": {
+                  "height": "35%",
+                  "width": "37%",
+                  "x": "52%",
+                  "y": "54%"
+                },
+                "id": "app_ui_card",
+                "position": "中部右下",
+                "shape": "橙色外框圆角手机界面卡片"
+              },
+              {
+                "background": "白色",
+                "content": [
+                  "沿圆周排版的黑色英文文案",
+                  "中央女性头像",
+                  "右下小型深紫礼物图标"
+                ],
+                "estimated_bounds": {
+                  "height": "19%",
+                  "width": "36%",
+                  "x": "14%",
+                  "y": "72%"
+                },
+                "id": "circular_badge",
+                "position": "左下",
+                "shape": "白色圆形印章"
+              }
+            ],
+            "overlap_strategy": "人物、标签和贴纸跨越照片边缘或卡片内容区，但整体不突破主体海报安全区",
+            "spacing": "模块之间使用约 2% 至 3% 画布宽度的均匀留白"
+          },
+          "models_and_photography": {
+            "appearance": "年轻女性、自然妆容、时尚造型、亲和或俏皮表情",
+            "cutout_treatment": [
+              "白色粗描边",
+              "不规则波浪边框",
+              "椭圆照片蒙版",
+              "圆形照片蒙版",
+              "轻微投影"
+            ],
+            "framing": [
+              "面部特写",
+              "肩部以上头像",
+              "半身模特"
+            ],
+            "hero_pose": "橙色西装模特正面站立，一手指向展示内容，另一手举起手机",
+            "model_count": "画面中出现多个人像实例，主要由同一位或相似风格的年轻女性构成，另有一位橙色西装模特",
+            "style": "写实商业人像摄影与抠图拼贴"
+          },
+          "reference_type": "App Store 竖版宣传截图",
+          "style_summary": "高饱和、年轻化、礼物与纪念日主题的 App Store 编辑拼贴。视觉语言结合圆角模块、女性人像贴纸、超大营销数字、环形文字徽章和局部应用 UI，整体偏轻快 Y2K 商业广告风格。",
+          "typography": {
+            "accent_colors": [
+              "#F3228A",
+              "#1B181A",
+              "#FFFFFF"
+            ],
+            "primary_color": "#FFFFFF",
+            "primary_style": "高字重、略窄、圆润的无衬线展示字体",
+            "secondary_style": "粗体斜体或手写感展示字",
+            "text_treatments": [
+              "白色文字配轻微深色投影",
+              "粉色数字配白色描边和轻微阴影",
+              "圆形徽章文字沿路径排版",
+              "胶囊标签使用高饱和底色和粗体文字"
+            ],
+            "visible_copy": [
+              "Keep Every Gift Idea",
+              "Gifting",
+              "Save Special Dates",
+              "Special",
+              "11K Likes",
+              "Better Gifts Remember Important Dates, Plan"
+            ]
+          },
+          "ui_presentation": {
+            "device_frame": "没有完整写实手机硬件外壳，采用橙色圆角容器模拟手机轮廓",
+            "screen_position": "右下区域，垂直展示",
+            "screen_preservation": "应用界面保持清晰、正向展示，不进行透视扭曲",
+            "screen_priority": "约占主体海报面积的 13% 至 15%，用于补充产品真实性而非成为最大视觉元素",
+            "screen_style": "白色底、粉橙强调色、双列人物卡片、底部标签栏"
+          },
+          "visual_hierarchy": [
+            {
+              "element": "顶部橙色横幅及 Keep Every Gift Idea 标题",
+              "level": 1,
+              "reason": "面积最大、颜色饱和度最高、位于首屏视觉入口"
+            },
+            {
+              "element": "绿色 Save Special Dates 卡片与 11K Likes 数据",
+              "level": 2,
+              "reason": "高对比色块与超大数字形成第二视觉中心"
+            },
+            {
+              "element": "右下实际应用 UI",
+              "level": 3,
+              "reason": "承担产品功能展示，细节密度最高"
+            },
+            {
+              "element": "底部圆形文字徽章",
+              "level": 4,
+              "reason": "以旋转文字和人像完成收尾并平衡右侧手机卡"
+            }
+          ]
+        },
+        "BG_PROMPT": {
+          "negative_prompt": [
+            "无文字",
+            "无人物",
+            "无设备",
+            "无手机",
+            "无 UI",
+            "无截图",
+            "无贴纸",
+            "无礼物图标",
+            "无纸张翻卷",
+            "无圆角内容卡片",
+            "无复杂场景",
+            "无高对比纹理"
+          ],
+          "prompt": "生成一张 1290×2796 的纯背景图。外围使用中性浅灰色，中央设置一块占画布约 82% 宽度、84% 高度的暖白色竖向海报底板，四周留出均匀安全边距。背景整体简洁、明亮、轻微温暖，可加入极其细腻的纸张颗粒、低对比柔光和几乎不可见的浅灰渐变，但必须保留充足负空间，以容纳顶部横向卡片、中部双列卡片和底部圆形徽章。保持现代编辑杂志与 App Store 商业设计质感。"
+        },
+        "DECOR_PROMPT": {
+          "chroma_key": {
+            "color": "#00FF00",
+            "requirements": "背景颜色必须均匀，不得包含阴影、渐变、纹理或与主体混合的绿色半透明区域"
+          },
+          "negative_prompt": [
+            "无环境背景",
+            "无渐变背景",
+            "无完整海报",
+            "无标题",
+            "无文字",
+            "无应用 UI",
+            "无截图",
+            "无复杂手机界面",
+            "无大型设备框架",
+            "无人物身体裁切错误",
+            "无绿色反光污染人物边缘",
+            "无重叠粘连的独立素材"
+          ],
+          "prompt": "仅生成独立装饰与人物图层，背景必须为纯色均匀 chroma green。创建多组可单独抠出的写实年轻女性人像：包括面部特写、肩部头像和一位从头部到髋部可见的半身时尚模特。模特具有自然妆容、真实皮肤纹理、亲和或俏皮表情，可穿亮橙色或与应用主题协调的现代服装。其中一位半身模特可一手指向侧面，另一手举起正面朝向镜头的空白手机。为部分头像添加白色粗描边、不规则波浪边框、椭圆或圆形照片轮廓以及柔和阴影。额外生成 6–10 个可独立使用的小型主题装饰，包括彩色礼物盒、日历、绿色对勾、深紫礼物图标、黑色圆形箭头、粉色胶囊形状和抽象波浪线。贴纸采用扁平插画与轻微 3D 光泽混合风格，具有清晰轮廓、细腻高光和柔和投影。若必须遵循通用模板的纸张签名，可额外加入 4 个小型白色纸角翻卷覆盖物，带灰色纸背、自然折痕和方向性阴影，但需保持尺寸克制，避免改变参考图以圆角卡片为主的视觉语言。"
+        },
+        "DYNAMIC_CUSTOMIZATION_RULES": {
+          "app_theme_adaptation": {
+            "finance_app": "可替换为蓝色、青色与金色，贴纸改为图表、硬币、盾牌和趋势箭头",
+            "gift_or_reminder_app": "优先使用橙色、绿色、粉色，装饰采用礼物、日历、对勾与纪念日符号",
+            "health_app": "可替换为绿色、蓝色与珊瑚色，贴纸改为心形、运动、睡眠和健康指标",
+            "social_app": "可使用紫色、粉色和电光蓝，强调头像气泡、点赞数字和互动标签",
+            "travel_app": "可替换为天蓝、日落橙和沙色，贴纸改为地图、行李、机票和地点标记"
+          },
+          "content_safety_and_quality": [
+            "所有人物应为明确成年模特",
+            "保持真实自然的人体结构和手部结构",
+            "不得生成第三方商标或未经授权的品牌标识",
+            "不得将参考图中的原始营销文案作为固定模板",
+            "应用截图中的敏感个人信息应使用授权内容或匿名数据",
+            "输出应适配 App Store 安全区，不在边缘放置关键文字"
+          ],
+          "may_change": [
+            "营销标题内容",
+            "字体家族、字重和换行方式",
+            "主色调及辅助色",
+            "人物外貌、发型、服装和姿势",
+            "贴纸主题与图标类型",
+            "标题和数字的具体内容",
+            "照片蒙版形状",
+            "背景中的轻微纹理",
+            "模块内部装饰细节"
+          ],
+          "must_remain_consistent": [
+            "1290×2796 竖版画布比例",
+            "中央暖白海报底板与浅灰外围留白",
+            "顶部跨双列的大型圆角横幅",
+            "中部左侧高挑卡片与右侧上下堆叠卡片",
+            "右下区域保留实际应用 UI 展示",
+            "左下使用圆形徽章或同等视觉重量的圆形模块",
+            "主要模块采用大圆角与柔和阴影",
+            "人像使用清晰抠图、照片蒙版或白色描边",
+            "高饱和主色与暖白背景形成对比",
+            "UI 截图保持正视、清晰且不被重绘"
+          ],
+          "paper_curl_policy": {
+            "implementation": "纸卷不得遮挡标题、人脸或关键 UI；建议最多 2–4 处，尺寸不超过相邻卡片宽度的 12%，并保持白色纸面、灰色纸背和自然阴影",
+            "reference_status": "参考成图未显示明确纸张翻卷效果",
+            "template_status": "若上游模板规定其为强制视觉签名，可在模块角落少量添加"
+          }
+        },
+        "INITIAL_PROMPT": {
+          "negative_prompt": [
+            "不要改变 supplied app screenshot 的 UI",
+            "不要生成无法辨认的界面文字",
+            "不要使用倾斜或强透视的手机屏幕",
+            "不要让人物遮挡主要标题或关键 UI",
+            "不要使用低清晰度人脸",
+            "不要使用杂乱背景场景",
+            "不要加入过多大型装饰",
+            "不要复制参考图中的品牌名称或固定营销文案",
+            "不要出现多余手指、畸形手部或重复肢体",
+            "不要让卡片超出安全边距"
+          ],
+          "prompt": "创建一张 1290×2796 的竖版 App Store 宣传截图，采用高饱和编辑拼贴与模块化卡片布局。画布外围为浅灰色，中央放置暖白色竖向海报底板。顶部使用一个横跨双列的大型圆角橙色渐变横幅，左侧安排三行高字重白色营销标题，右侧组合多个带白色粗描边的女性人像照片气泡，并加入粉色胶囊标签和小型礼物贴纸。中部采用非对称双列结构：左侧放置高挑的荧光绿色圆角卡片，顶部为居中的白色标题，中央和底部叠加圆形或不规则轮廓的人像照片以及绿色状态标签；右侧上方放置暖白色数据卡，使用超大粉色数字和较小的 Likes 文案，并加入一位穿亮橙色西装、手持白屏手机的写实女性半身模特。右侧下方放置 supplied actual app screenshot，以正视角完整嵌入橙色圆角手机形容器，严格保留原始 UI 内容、文字、比例、颜色和界面细节，不得重新设计。左下方使用白色圆形徽章平衡构图，沿圆周排布黑色营销文字，中央放置女性头像。所有模块使用大圆角、柔和投影、紧凑间距与局部跨层叠加。加入约 6–10 个礼物、日历、对勾、箭头等主题贴纸。整体风格明亮、俏皮、精致，结合 Y2K 广告设计、时尚人像摄影和现代 App Store 营销视觉。标题文案根据实际应用主题动态生成，不固定使用参考图文字。"
+        }
+      },
+      "config": {
+        "ai_prompt": "",
+        "bg_prompt": "Create a portrait App Store promotional composition that strictly follows the original reference template's overall multi-block collage structure. Preserve the distinctive arrangement, proportions, visual hierarchy, and separation of content zones while adapting all visual content to the newly provided app theme.\n\nUse a clearly structured five-zone layout:\n\n1. TOP HORIZONTAL RECTANGLE:\nCreate a lively thematic social scene featuring 3–4 circular portrait images of realistic people, interacting, chatting, or sharing experiences related to the target app theme. Add small thematic decorative elements and short, playful promotional phrases relevant to the app. This area should communicate community, interaction, and engagement.\n\n2. MIDDLE WHITE RECTANGLE:\nCreate a clean, bright promotional information card with a bold headline featuring a plausible numerical promotional claim, such as \"10K+ Happy Users\", and a short supporting message related to the app's main benefit. Use clear typography, subtle shadows, and strong information hierarchy.\n\n3. GREEN RECTANGULAR BLOCK:\nPreserve a prominent green content panel featuring one realistic portrait or thematic visual inside a circular frame. Add a short, positive promotional message related to the app theme. Adapt the green tone when another color better matches the overall theme, while preserving the block's position and shape.\n\n4. CIRCULAR FEATURE AREA:\nCreate a distinct circular promotional element containing a realistic portrait, thematic object, or recognizable app-related visual. Add a clean circular border, small decorative accents, and a short supporting phrase. Keep this element visually independent from the rectangular panels.\n\n5. BOTTOM ACCENT RECTANGLE:\nReserve a clearly defined vertical rectangular area for the supplied app screenshot. Integrate the actual app interface as a prominent visual feature inside this section, with a rounded frame, suitable background, and subtle shadows. Keep the screenshot area unobstructed and preserve enough space for the complete interface.\n\nVISUAL STYLE:\n\nUse the original reference's energetic collage aesthetic, layered cards, rounded geometric blocks, circular portraits, overlapping visual elements, stickers, and strong color contrast.\n\nDynamically select the color palette, thematic objects, decorative details, promotional wording, and photographic content according to the newly provided app theme. Do not reuse the original template's specific colors or theme-related assets by default.\n\nUse realistic, high-quality commercial photography for people and thematic objects. Keep portraits natural, visually attractive, and consistent with the overall design.\n\nIMPORTANT LAYOUT RULES:\n\nAll five content zones must remain clearly recognizable, independent, and in their designated positions. Do not merge separate zones into one continuous image. Do not omit any zone. Do not rearrange the major blocks or invent a completely new composition.\n\nPrioritize structural consistency and clear content placement over complicated decorative details. If a visual element is difficult to generate, simplify it rather than removing its entire section.\n\nThe final result must look like a redesigned version of the original reference template, not a generic promotional poster. No unrelated scenery, no random floating elements, no excessive empty space.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "prompt": "Create a portrait App Store promotional composition that strictly follows the original reference template's overall multi-block collage structure. Preserve the distinctive arrangement, proportions, visual hierarchy, and separation of content zones while adapting all visual content to the newly provided app theme.\n\nUse a clearly structured five-zone layout:\n\n1. TOP HORIZONTAL RECTANGLE:\nCreate a lively thematic social scene featuring 3–4 circular portrait images of realistic people, interacting, chatting, or sharing experiences related to the target app theme. Add small thematic decorative elements and short, playful promotional phrases relevant to the app. This area should communicate community, interaction, and engagement.\n\n2. MIDDLE WHITE RECTANGLE:\nCreate a clean, bright promotional information card with a bold headline featuring a plausible numerical promotional claim, such as \"10K+ Happy Users\", and a short supporting message related to the app's main benefit. Use clear typography, subtle shadows, and strong information hierarchy.\n\n3. GREEN RECTANGULAR BLOCK:\nPreserve a prominent green content panel featuring one realistic portrait or thematic visual inside a circular frame. Add a short, positive promotional message related to the app theme. Adapt the green tone when another color better matches the overall theme, while preserving the block's position and shape.\n\n4. CIRCULAR FEATURE AREA:\nCreate a distinct circular promotional element containing a realistic portrait, thematic object, or recognizable app-related visual. Add a clean circular border, small decorative accents, and a short supporting phrase. Keep this element visually independent from the rectangular panels.\n\n5. BOTTOM ACCENT RECTANGLE:\nReserve a clearly defined vertical rectangular area for the supplied app screenshot. Integrate the actual app interface as a prominent visual feature inside this section, with a rounded frame, suitable background, and subtle shadows. Keep the screenshot area unobstructed and preserve enough space for the complete interface.\n\nVISUAL STYLE:\n\nUse the original reference's energetic collage aesthetic, layered cards, rounded geometric blocks, circular portraits, overlapping visual elements, stickers, and strong color contrast.\n\nDynamically select the color palette, thematic objects, decorative details, promotional wording, and photographic content according to the newly provided app theme. Do not reuse the original template's specific colors or theme-related assets by default.\n\nUse realistic, high-quality commercial photography for people and thematic objects. Keep portraits natural, visually attractive, and consistent with the overall design.\n\nIMPORTANT LAYOUT RULES:\n\nAll five content zones must remain clearly recognizable, independent, and in their designated positions. Do not merge separate zones into one continuous image. Do not omit any zone. Do not rearrange the major blocks or invent a completely new composition.\n\nPrioritize structural consistency and clear content placement over complicated decorative details. If a visual element is difficult to generate, simplify it rather than removing its entire section.\n\nThe final result must look like a redesigned version of the original reference template, not a generic promotional poster. No unrelated scenery, no random floating elements, no excessive empty space.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p2.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "ai_mimic_reference",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 140.0,
+      "gen_url": "/api/designer/assets/fc785433-7631-4990-9443-5f300fa879b4/generated_2.png",
+      "generated_image": "generated_2.png",
+      "generation_scene": {
+        "execution": {
+          "status": "done",
+          "elapsed_sec": 140.0,
+          "title_note": "AI 直出模式：AI 生成标题文案失败，图中不含标题",
+          "model_used": "f11072ca79913c1c68331ec929688028.jpg",
+          "error": ""
+        },
+        "final_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: She wears a sleek cobalt-blue athletic one-piece swimsuit, standing relaxed with one hand on her hip while holding swim goggles in the other.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nPortrait App Store promotional collage composition with a fresh, sunlit poolside aesthetic, utilizing a refreshing aquatic palette of primary brand teal (#35BDB9), warm coral-peach accent (#E5754E), pure white, and subtle shimmering chlorine-water reflections. Structured strictly across five distinct content zones: 1. TOP HORIZONTAL RECTANGLE: A vibrant poolside deck community banner featuring 3 circular cut-out photos of smiling swimmers—one woman adjusting tinted swimming goggles, a man relaxing at a sunny resort pool edge, and friends laughing with colorful floating pool noodles—accented by swimming lane divider beads, water drop stickers, and small floating speech bubbles with text like 'Clear lanes today!' and 'Deck vibes!'. 2. MIDDLE WHITE RECTANGLE: A crisp, elevated white card with soft shadows, featuring bold teal (#35BDB9) typography reading '15K+ Poolside Intel Posts' and a coral-colored subhead 'Live lane crowd levels, water conditions & weekend meetups'. 3. TEAL RECTANGULAR BLOCK: A bold, vibrant rounded rectangular panel in primary brand teal (#35BDB9) containing a circular inset showing a sun-soaked backyard pool ready for an evening dip, paired with the snappy coral-accented tagline 'Host or Join in Seconds'. 4. CIRCULAR FEATURE AREA: A distinct floating circular badge bordered with clean white and coral outlines, showcasing a high-detail close-up of a neon flamingo float and silicone swim cap, accompanied by a small sticker banner reading 'Gear & Swimwear Intel'. 5. BOTTOM ACCENT RECTANGLE: A spacious, cleanly defined vertical rounded container with a faint aquatic caustic ripple backdrop and gentle drop shadows, reserved exclusively to frame the provided app UI mockup cleanly and without obstruction.\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Do NOT include any text/title — title will be composited later.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\nNatant\n给常去泳池的人看别人怎么玩、哪家水怎么样、自己有局时把附近的人叫来。发帖用同一套载体：图、文字、位置。用 tag 区分这条内容是在传情报、在邀约，还是在分享讨论。\n界面语言：全英文。面向海外。\n打开即可用，默认账户已在会话中，不提供登录 / 注册页。\nApp Store\n描述：\nNatant is the poolside community for people who spend time in the water — public pools, neighborhood clubs, hotel pools, and backyard parties.\nSee what is happening near you. Swimmers share live intel from the deck: how busy the lanes feel, how the water looks, locker-room and parking notes, and whether today is right for kids or a gathering. When you are hosting, post an invite with a place and a start time so people nearby can join.\nIntel & Invites keeps tips and gatherings in one place. Browse pools around you or look by city. Switch between intel and invites. Open any post for photos, the spot on a map, and replies from people who actually go there.\nDiscuss is for what you bring to the water. Share swimwear, goggles and caps, floats and toys, lights and party setups, towels and speakers. Pair every story with photos; crop swimwear shots so the look stays on the suit.\nPost from one place: a photo, a short note, a tag, and a location. Search a pool by name or address and pin it. Invites include a date and time so the gathering is clear.\nYour profile holds swimming habits — indoor or outdoor, easy swims or lane work — and the posts you have shared. Open another swimmer’s page to see their posts and start a conversation. Reply on the thread, and report or block when something does not belong.\nFind a better hour at your usual pool. Open the backyard when it is ready. Show what actually works in the water.\nkeyword：\npool,swim,swimming,swimmer,lanes,invite,party,nearby,swimsuit,goggles,float,backyard,hotel,lap,tips\n给谁用\n去公共泳池、小区池、自家后院池、派对泳池的人。\n资料里只保留和游泳相关的：常去室内还是室外、随便游还是有泳道习惯。用来把帖子推近一点，不当个人主页。\n发帖载体\n一条帖子固定这几样，一个发帖器发完：\n- 位置（搜地点，贴上坐标，帖子上带一张小地图）\n- tag（必选一个）\n回帖不强制带图，但没图的排后面。\n没有「装备帖」这种独立帖种。泳装、装备、玩具、布置是分享讨论里的内容，靠 tag 表达即可。\nTag（界面英文，必选一个）\nTag\n英文 UI\n出现在哪个板块\n分享情报\nIntel\nIntel & Invites\n邀约\nInvite\nIntel & Invites\n泳装\nSwimwear\nDiscuss\n装备\nGear\nDiscuss\n玩具\nToys\nDiscuss\n布置\nSetup\nDiscuss\n其他池边\nOther\nDiscuss\nIntel / Invite 必须钉位置。Invite 另须带开始时间（独立字段，日期 + 可选时段）。Discuss 类 tag 位置选填；要带图。穿着类图引导裁到不露正脸。\n位置：轻量地图，够用就行\n发帖时要能搜一个地点（泳池名、地址、自家附近），得到：\n帖子详情里展示这张小地图和地点名称。情报贴位置，是为了让人知道说的是哪家池；邀约贴位置，是为了让附近的人能判断去不去。\n用系统地图搜地点、钉点、看小地图。第一版能搜、能钉、能看。不要路线规划、不要室内地图、不要自己维护一份泳池库。\nTag：Intel\n把现场信息传出去。概念就是「我知道的，你可能用得上」，不限于开放时间这一条。\n可以发的例如：\n每条情报钉上对应泳池位置，方便按地点看，也方便别人搜到同一家池下的帖。\nTag：Invite\n载体和情报一样，tag 换成 Invite。不是产品里单独做一套「约人」「匹配泳伴」。\n可以发的例如：\n谁想来在帖下回复即可。产品里不做私信、不做配对、不做「按配速找人」。约成了用用户自己的通讯方式，社区只负责把信息发出去。过期邀约仍可打开，附近列表默认不展示。\nTag：Swimwear / Gear / Toys / Setup / Other\n用来晒和讨论「池边用得上的东西」。和某家池强相关（例如某馆只许某种浮板）时，可以顺手钉位置。\n讨论范围例如：\n- Swimwear：滑肩、胸垫、裤腿勒不勒、尺码\n- Gear：镜、帽、耳塞、浮板\n- Toys：泳圈、水枪、漂浮物、儿童玩具\n- Setup：灯、气球、浮排、派对现场怎么摆\n- Other：毛巾、防水袋、音响、遮阳，用户愿意分享就行\n这是分享和讨论，不是商城，不给购买链接当主路径。\n页面结构\n底部是一个 tab bar：左边三个板块 + 右边一个发布按钮（发布不是第四个列表页，点开就是发帖器）。\n位置\n英文 UI\n做什么\nTab 1\nIntel & Invites\n情报和邀约。可按附近 / 按地点看带位置的帖，可按 Intel / Invite 筛\nTab 2\nDiscuss\n分享和讨论。按 Swimwear / Gear / Toys / Setup / Other 筛\nTab 3\nProfile\n个人页：游泳习惯、我的帖、已拉黑列表\n右侧按钮\nPost\n同一套发帖器，选一个 tag 发出去，帖子进对应板块\n另外需要：帖子详情（小地图 + 回复）、地点搜索、发帖时的穿着类裁切引导。\n拉黑、举报、删除\n协议正文后续再写。功能第一版就要做完整，不是占位。\n- Delete：作者可删自己的帖和回复；删了之后列表、详情、个人页都不再出现\n- Report：对他人的帖 / 回复可举报。须选理由（至少包括：更衣室偷拍、可辨认陌生人正脸、垃圾广告、其他）。提交后这条对当前用户隐藏，并留下举报记录\n- Block：拉黑作者后，其帖子和回复从两个板块、详情、回复里消失。个人页可查看已拉黑列表并解除\n禁止偷拍更衣，禁止可辨认的陌生人正脸。穿着类图引导裁到不露正脸。\n社区里就这些\n单独约人、配对、私信、关注流不做。\n先做什么\n先不做什么\n怎样算做对了",
+        "flow": [
+          {
+            "text": "背景 Prompt 有主题信息就先重写。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、截图和模特（若勾选）与拼好的 Prompt 一起交给模型。页面生成 Prompt 默认不在这份文案里。",
+            "title": "一次出图"
+          },
+          {
+            "text": "标题已经写在出图文案里，由模型直接画上。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "本页 screenshot_p2.png",
+            "name": "截图",
+            "url": "/api/designer/assets/fc785433-7631-4990-9443-5f300fa879b4/screenshot_p2.png"
+          },
+          {
+            "detail": "本次抽到 f11072ca79913c1c68331ec929688028.jpg",
+            "name": "模特",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "有主题信息，会先重写再进入",
+            "tag": "背景 Prompt",
+            "text": "Create a portrait App Store promotional composition that strictly follows the original reference template's overall multi-block collage structure. Preserve the distinctive arrangement, proportions, visual hierarchy, and separation of content zones while adapting all visual content to the newly provided app theme.\n\nUse a clearly structured five-zone layout:\n\n1. TOP HORIZONTAL RECTANGLE:\nCreate a lively thematic social scene featuring 3–4 circular portrait images of realistic people, interacting, chatting, or sharing experiences related to the target app theme. Add small thematic decorative elements and short, playful promotional phrases relevant to the app. This area should communicate community, interaction, and engagement.\n\n2. MIDDLE WHITE RECTANGLE:\nCreate a clean, bright promotional information card with a bold headline featuring a plausible numerical promotional claim, such as \"10K+ Happy Users\", and a short supporting message related to the app's main benefit. Use clear typography, subtle shadows, and strong information hierarchy.\n\n3. GREEN RECTANGULAR BLOCK:\nPreserve a prominent green content panel featuring one realistic portrait or thematic visual inside a circular frame. Add a short, positive promotional message related to the app theme. Adapt the green tone when another color better matches the overall theme, while preserving the block's position and shape.\n\n4. CIRCULAR FEATURE AREA:\nCreate a distinct circular promotional element containing a realistic portrait, thematic object, or recognizable app-related visual. Add a clean circular border, small decorative accents, and a short supporting phrase. Keep this element visually independent from the rectangular panels.\n\n5. BOTTOM ACCENT RECTANGLE:\nReserve a clearly defined vertical rectangular area for the supplied app screenshot. Integrate the actual app interface as a prominent visual feature inside this section, with a rounded frame, suitable background, and subtle shadows. Keep the screenshot area unobstructed and preserve enough space for the complete interface.\n\nVISUAL STYLE:\n\nUse the original reference's energetic collage aesthetic, layered cards, rounded geometric blocks, circular portraits, overlapping visual elements, stickers, and strong color contrast.\n\nDynamically select the color palette, thematic objects, decorative details, promotional wording, and photographic content according to the newly provided app theme. Do not reuse the original template's specific colors or theme-related assets by default.\n\nUse realistic, high-quality commercial photography for people and thematic objects. Keep portraits natural, visually attractive, and consistent with the overall design.\n\nIMPORTANT LAYOUT RULES:\n\nAll five content zones must remain clearly recognizable, independent, and in their designated positions. Do not merge separate zones into one continuous image. Do not omit any zone. Do not rearrange the major blocks or invent a completely new composition.\n\nPrioritize structural consistency and clear content placement over complicated decorative details. If a visual element is difficult to generate, simplify it rather than removing its entire section.\n\nThe final result must look like a redesigned version of the original reference template, not a generic promotional poster. No unrelated scenery, no random floating elements, no excessive empty space.",
+            "used": true,
+            "where": "背景 + 装饰方向"
+          },
+          {
+            "note": "标题由 AI 写且单独合成时，才拿它写 slogan",
+            "tag": "页面生成 Prompt",
+            "text": "Create a portrait App Store promotional composition that strictly follows the original reference template's overall multi-block collage structure. Preserve the distinctive arrangement, proportions, visual hierarchy, and separation of content zones while adapting all visual content to the newly provided app theme.\n\nUse a clearly structured five-zone layout:\n\n1. TOP HORIZONTAL RECTANGLE:\nCreate a lively thematic social scene featuring 3–4 circular portrait images of realistic people, interacting, chatting, or sharing experiences related to the target app theme. Add small thematic decorative elements and short, playful promotional phrases relevant to the app. This area should communicate community, interaction, and engagement.\n\n2. MIDDLE WHITE RECTANGLE:\nCreate a clean, bright promotional information card with a bold headline featuring a plausible numerical promotional claim, such as \"10K+ Happy Users\", and a short supporting message related to the app's main benefit. Use clear typography, subtle shadows, and strong information hierarchy.\n\n3. GREEN RECTANGULAR BLOCK:\nPreserve a prominent green content panel featuring one realistic portrait or thematic visual inside a circular frame. Add a short, positive promotional message related to the app theme. Adapt the green tone when another color better matches the overall theme, while preserving the block's position and shape.\n\n4. CIRCULAR FEATURE AREA:\nCreate a distinct circular promotional element containing a realistic portrait, thematic object, or recognizable app-related visual. Add a clean circular border, small decorative accents, and a short supporting phrase. Keep this element visually independent from the rectangular panels.\n\n5. BOTTOM ACCENT RECTANGLE:\nReserve a clearly defined vertical rectangular area for the supplied app screenshot. Integrate the actual app interface as a prominent visual feature inside this section, with a rounded frame, suitable background, and subtle shadows. Keep the screenshot area unobstructed and preserve enough space for the complete interface.\n\nVISUAL STYLE:\n\nUse the original reference's energetic collage aesthetic, layered cards, rounded geometric blocks, circular portraits, overlapping visual elements, stickers, and strong color contrast.\n\nDynamically select the color palette, thematic objects, decorative details, promotional wording, and photographic content according to the newly provided app theme. Do not reuse the original template's specific colors or theme-related assets by default.\n\nUse realistic, high-quality commercial photography for people and thematic objects. Keep portraits natural, visually attractive, and consistent with the overall design.\n\nIMPORTANT LAYOUT RULES:\n\nAll five content zones must remain clearly recognizable, independent, and in their designated positions. Do not merge separate zones into one continuous image. Do not omit any zone. Do not rearrange the major blocks or invent a completely new composition.\n\nPrioritize structural consistency and clear content placement over complicated decorative details. If a visual element is difficult to generate, simplify it rather than removing its entire section.\n\nThe final result must look like a redesigned version of the original reference template, not a generic promotional poster. No unrelated scenery, no random floating elements, no excessive empty space.",
+            "used": false,
+            "where": "不进入出图文案"
+          }
+        ],
+        "ref": {
+          "name": "ref_p2.png",
+          "url": "/api/designer/assets/fc785433-7631-4990-9443-5f300fa879b4/ref_p2.png"
+        },
+        "title_note": "标题会按参考图和主题信息另写，再接进出图文案。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 2,
+      "intermediate_url": null,
+      "ref_image": "ref_p2.png",
+      "ref_url": "/api/designer/assets/fc785433-7631-4990-9443-5f300fa879b4/ref_p2.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: She wears a sleek cobalt-blue athletic one-piece swimsuit, standing relaxed with one hand on her hip while holding swim goggles in the other.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nPortrait App Store promotional collage composition with a fresh, sunlit poolside aesthetic, utilizing a refreshing aquatic palette of primary brand teal (#35BDB9), warm coral-peach accent (#E5754E), pure white, and subtle shimmering chlorine-water reflections. Structured strictly across five distinct content zones: 1. TOP HORIZONTAL RECTANGLE: A vibrant poolside deck community banner featuring 3 circular cut-out photos of smiling swimmers—one woman adjusting tinted swimming goggles, a man relaxing at a sunny resort pool edge, and friends laughing with colorful floating pool noodles—accented by swimming lane divider beads, water drop stickers, and small floating speech bubbles with text like 'Clear lanes today!' and 'Deck vibes!'. 2. MIDDLE WHITE RECTANGLE: A crisp, elevated white card with soft shadows, featuring bold teal (#35BDB9) typography reading '15K+ Poolside Intel Posts' and a coral-colored subhead 'Live lane crowd levels, water conditions & weekend meetups'. 3. TEAL RECTANGULAR BLOCK: A bold, vibrant rounded rectangular panel in primary brand teal (#35BDB9) containing a circular inset showing a sun-soaked backyard pool ready for an evening dip, paired with the snappy coral-accented tagline 'Host or Join in Seconds'. 4. CIRCULAR FEATURE AREA: A distinct floating circular badge bordered with clean white and coral outlines, showcasing a high-detail close-up of a neon flamingo float and silicone swim cap, accompanied by a small sticker banner reading 'Gear & Swimwear Intel'. 5. BOTTOM ACCENT RECTANGLE: A spacious, cleanly defined vertical rounded container with a faint aquatic caustic ripple backdrop and gentle drop shadows, reserved exclusively to frame the provided app UI mockup cleanly and without obstruction.\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Do NOT include any text/title — title will be composited later.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\nNatant\n给常去泳池的人看别人怎么玩、哪家水怎么样、自己有局时把附近的人叫来。发帖用同一套载体：图、文字、位置。用 tag 区分这条内容是在传情报、在邀约，还是在分享讨论。\n界面语言：全英文。面向海外。\n打开即可用，默认账户已在会话中，不提供登录 / 注册页。\nApp Store\n描述：\nNatant is the poolside community for people who spend time in the water — public pools, neighborhood clubs, hotel pools, and backyard parties.\nSee what is happening near you. Swimmers share live intel from the deck: how busy the lanes feel, how the water looks, locker-room and parking notes, and whether today is right for kids or a gathering. When you are hosting, post an invite with a place and a start time so people nearby can join.\nIntel & Invites keeps tips and gatherings in one place. Browse pools around you or look by city. Switch between intel and invites. Open any post for photos, the spot on a map, and replies from people who actually go there.\nDiscuss is for what you bring to the water. Share swimwear, goggles and caps, floats and toys, lights and party setups, towels and speakers. Pair every story with photos; crop swimwear shots so the look stays on the suit.\nPost from one place: a photo, a short note, a tag, and a location. Search a pool by name or address and pin it. Invites include a date and time so the gathering is clear.\nYour profile holds swimming habits — indoor or outdoor, easy swims or lane work — and the posts you have shared. Open another swimmer’s page to see their posts and start a conversation. Reply on the thread, and report or block when something does not belong.\nFind a better hour at your usual pool. Open the backyard when it is ready. Show what actually works in the water.\nkeyword：\npool,swim,swimming,swimmer,lanes,invite,party,nearby,swimsuit,goggles,float,backyard,hotel,lap,tips\n给谁用\n去公共泳池、小区池、自家后院池、派对泳池的人。\n资料里只保留和游泳相关的：常去室内还是室外、随便游还是有泳道习惯。用来把帖子推近一点，不当个人主页。\n发帖载体\n一条帖子固定这几样，一个发帖器发完：\n- 位置（搜地点，贴上坐标，帖子上带一张小地图）\n- tag（必选一个）\n回帖不强制带图，但没图的排后面。\n没有「装备帖」这种独立帖种。泳装、装备、玩具、布置是分享讨论里的内容，靠 tag 表达即可。\nTag（界面英文，必选一个）\nTag\n英文 UI\n出现在哪个板块\n分享情报\nIntel\nIntel & Invites\n邀约\nInvite\nIntel & Invites\n泳装\nSwimwear\nDiscuss\n装备\nGear\nDiscuss\n玩具\nToys\nDiscuss\n布置\nSetup\nDiscuss\n其他池边\nOther\nDiscuss\nIntel / Invite 必须钉位置。Invite 另须带开始时间（独立字段，日期 + 可选时段）。Discuss 类 tag 位置选填；要带图。穿着类图引导裁到不露正脸。\n位置：轻量地图，够用就行\n发帖时要能搜一个地点（泳池名、地址、自家附近），得到：\n帖子详情里展示这张小地图和地点名称。情报贴位置，是为了让人知道说的是哪家池；邀约贴位置，是为了让附近的人能判断去不去。\n用系统地图搜地点、钉点、看小地图。第一版能搜、能钉、能看。不要路线规划、不要室内地图、不要自己维护一份泳池库。\nTag：Intel\n把现场信息传出去。概念就是「我知道的，你可能用得上」，不限于开放时间这一条。\n可以发的例如：\n每条情报钉上对应泳池位置，方便按地点看，也方便别人搜到同一家池下的帖。\nTag：Invite\n载体和情报一样，tag 换成 Invite。不是产品里单独做一套「约人」「匹配泳伴」。\n可以发的例如：\n谁想来在帖下回复即可。产品里不做私信、不做配对、不做「按配速找人」。约成了用用户自己的通讯方式，社区只负责把信息发出去。过期邀约仍可打开，附近列表默认不展示。\nTag：Swimwear / Gear / Toys / Setup / Other\n用来晒和讨论「池边用得上的东西」。和某家池强相关（例如某馆只许某种浮板）时，可以顺手钉位置。\n讨论范围例如：\n- Swimwear：滑肩、胸垫、裤腿勒不勒、尺码\n- Gear：镜、帽、耳塞、浮板\n- Toys：泳圈、水枪、漂浮物、儿童玩具\n- Setup：灯、气球、浮排、派对现场怎么摆\n- Other：毛巾、防水袋、音响、遮阳，用户愿意分享就行\n这是分享和讨论，不是商城，不给购买链接当主路径。\n页面结构\n底部是一个 tab bar：左边三个板块 + 右边一个发布按钮（发布不是第四个列表页，点开就是发帖器）。\n位置\n英文 UI\n做什么\nTab 1\nIntel & Invites\n情报和邀约。可按附近 / 按地点看带位置的帖，可按 Intel / Invite 筛\nTab 2\nDiscuss\n分享和讨论。按 Swimwear / Gear / Toys / Setup / Other 筛\nTab 3\nProfile\n个人页：游泳习惯、我的帖、已拉黑列表\n右侧按钮\nPost\n同一套发帖器，选一个 tag 发出去，帖子进对应板块\n另外需要：帖子详情（小地图 + 回复）、地点搜索、发帖时的穿着类裁切引导。\n拉黑、举报、删除\n协议正文后续再写。功能第一版就要做完整，不是占位。\n- Delete：作者可删自己的帖和回复；删了之后列表、详情、个人页都不再出现\n- Report：对他人的帖 / 回复可举报。须选理由（至少包括：更衣室偷拍、可辨认陌生人正脸、垃圾广告、其他）。提交后这条对当前用户隐藏，并留下举报记录\n- Block：拉黑作者后，其帖子和回复从两个板块、详情、回复里消失。个人页可查看已拉黑列表并解除\n禁止偷拍更衣，禁止可辨认的陌生人正脸。穿着类图引导裁到不露正脸。\n社区里就这些\n单独约人、配对、私信、关注流不做。\n先做什么\n先不做什么\n怎样算做对了"
+    },
+    {
+      "analysis": {
+        "ANALYSIS": {
+          "background": {
+            "base_color": "温暖米白或浅奶油色，近似 #F4F0EB",
+            "lighting": "柔和均匀，无强烈光斑或复杂渐变",
+            "texture": "可加入极轻微纸张颗粒，但不可明显可见",
+            "treatment": "纯净、均匀、低对比度"
+          },
+          "canvas": {
+            "orientation": "竖版",
+            "target_size": "1290×2796",
+            "usable_artboard": "仅分析中间米白色商店图画布；外围浅灰色预览界面及“商店图/1290x2796/en4”标签不属于最终设计"
+          },
+          "color_scheme": {
+            "app_ui": "亮粉、腮红粉、奶油白、浅黄点缀",
+            "device": "黑色、深灰和银灰高光",
+            "headline": "近黑色",
+            "outer_background": "温暖米白",
+            "photo_palette": "暖肤色、米白服装、珊瑚粉丝巾和暖棕色环境"
+          },
+          "decorations": {
+            "count": 0,
+            "description": "没有贴纸、星光、半调图案、手绘线条、悬浮图标或不规则装饰物"
+          },
+          "depth_and_shadow": {
+            "background_shadow": "克制，不使用明显悬浮阴影",
+            "device_depth": "通过真实设备边框、高光和极轻微外投影建立立体感",
+            "paper_effects": "参考图中没有纸张卷角、折页、撕纸或翻页效果"
+          },
+          "human_models": {
+            "description": "没有位于手机外部的独立人物抠图。唯一女性人物位于应用截图内部，必须作为截图内容原样保留。",
+            "external_models": 0
+          },
+          "layout_structure": {
+            "alignment": "标题与手机均沿画布水平中心线对齐",
+            "approximate_proportions": {
+              "device_bottom": "超出或贴近画布底边裁切",
+              "device_top": "约占画布高度的16%",
+              "device_width": "约占画布宽度的86%–90%",
+              "headline_top": "约占画布高度的5%–6%",
+              "headline_width": "约占画布宽度的80%–88%"
+            },
+            "description": "画面采用严格居中的纵向结构。顶部为一行大型营销标题，下方放置一台正面视角的手机模型。手机从画面中上部延伸至底部，并在底边自然裁切。",
+            "negative_space": "顶部和标题周围保留充足留白，背景没有额外图形干扰",
+            "type": "单标题、单设备的中心轴式展示布局"
+          },
+          "main_visual": {
+            "cropping": "设备底部被画布边缘裁切，使主体显得更大、更具沉浸感",
+            "element": "正面 iPhone 风格设备模型",
+            "internal_photo": "女性人物照片属于应用截图内容，不是独立的人物抠图层",
+            "perspective": "完全正视，无明显旋转或透视倾斜",
+            "presentation": "黑色金属边框、圆角屏幕、顶部灵动岛、细窄屏幕边缘和轻微高光，设备几乎占据全部主体区域",
+            "ui_handling": "应用截图完整嵌入手机屏幕，必须保留原始界面比例、文字、导航、图片、按钮和粉色品牌细节，不得重新设计"
+          },
+          "reference_discrepancy": "该参考图并未使用四栏拼贴、独立模特、装饰贴纸或纸张卷角。因此若目标是复刻此图，应以实际参考画面为准，不应强行加入这些元素。",
+          "style_summary": "极简、高对比、以真实设备和应用内容为核心的 App Store 功能更新宣传图。整体比编辑拼贴风格更克制，重点是醒目的窄体标题、超大手机和清晰的真实 UI。",
+          "title_area": {
+            "alignment": "水平居中",
+            "case": "全大写",
+            "color": "近黑色",
+            "content": "UPDATE DETAILS",
+            "effects": "无描边、无明显投影、无渐变",
+            "line_count": 1,
+            "tone": "直接、醒目、功能更新导向",
+            "typography": "超粗、窄体、无衬线展示字体，接近 Anton、Impact Condensed 或 Compacta 风格"
+          },
+          "visual_hierarchy": [
+            "顶部黑色大标题“UPDATE DETAILS”",
+            "大尺寸手机硬件轮廓",
+            "屏幕内女性主图",
+            "屏幕内粉色与奶油色应用界面细节"
+          ]
+        },
+        "BG_PROMPT": {
+          "negative_prompt": "文字、标题、手机、设备、UI、截图、人物、贴纸、纸张折叠、卷角、撕纸、半调圆点、几何图形、边框、图标、强渐变、彩色光斑、阴影物体、复杂纹理、场景环境",
+          "prompt": "生成一张 1290×2796 的纯背景图。使用温暖、柔和、均匀的浅米白或奶油白色，接近 #F4F0EB。背景整体简洁平整，可带有几乎不可察觉的细腻纸张颗粒和非常轻柔的中心亮度变化，但不得形成明显渐变、光斑或纹理。为顶部标题和中央超大手机保留完整负空间。风格应干净、现代、高级，适合极简 App Store 产品宣传。"
+        },
+        "DECOR_PROMPT": {
+          "layer_note": "该参考图没有可独立提取的装饰或人物层；屏幕内女性照片必须保留在应用截图中，不应单独生成。",
+          "negative_prompt": "人物抠图、女性模特、手、手机、设备边框、UI、截图、文字、贴纸、闪光、星星、纸张折角、卷页、撕纸、阴影、渐变、场景、纹理、非纯绿色背景",
+          "prompt": "生成一张与 1290×2796 画布比例一致的装饰层，背景为纯色标准色度绿 #00FF00。依据参考图保持装饰层为空，不添加任何独立人物、贴纸、纸张卷角、图标、文字、阴影或环境元素。参考设计的视觉重点完全由标题、手机模型和屏幕内应用截图承担。"
+        },
+        "DYNAMIC_CUSTOMIZATION_RULES": {
+          "may_change": [
+            "标题文案可根据应用主题替换，例如“NEW FEATURES”“MEET THE UPDATE”或“DISCOVER MORE”",
+            "标题字号可根据文案长度小幅缩放，但优先保持单行",
+            "背景米白色温可在偏暖奶油色与浅中性灰白之间微调",
+            "手机型号、边框材质和灵动岛细节可依据供应素材调整",
+            "设备垂直位置可小幅移动，以适配不同截图的重要内容",
+            "应用截图内部的品牌色由实际应用决定"
+          ],
+          "must_remain_consistent": [
+            "保持 1290×2796 竖版比例",
+            "保持单标题加单设备的中心轴布局",
+            "标题位于顶部，手机位于标题下方",
+            "手机保持完全正面视角，不旋转、不倾斜",
+            "手机宽度保持约占画布的 86%–90%",
+            "设备底部允许被画布裁切",
+            "保持温暖浅米白背景和近黑色标题的高对比关系",
+            "真实应用截图必须按原始比例嵌入，不得重新设计 UI",
+            "屏幕内人物属于截图内容，不转换为外部人物抠图",
+            "保持整体极简，不加入参考图中不存在的装饰"
+          ],
+          "priority_order": [
+            "应用截图内容准确",
+            "标题清晰可读",
+            "设备比例和中心对齐准确",
+            "背景简洁",
+            "硬件质感真实"
+          ],
+          "prohibited_elements": [
+            "外部人物模特",
+            "纸张卷角和折页",
+            "Y2K 贴纸",
+            "多栏编辑拼贴",
+            "多个手机设备",
+            "手持设备场景",
+            "额外说明文字",
+            "复杂图案背景",
+            "强烈投影或霓虹光效"
+          ],
+          "title_rules": [
+            "优先使用 1–3 个英文单词",
+            "使用全大写、超粗窄体无衬线字体",
+            "保持标题水平居中",
+            "避免两行排版；文案过长时先缩小字号或缩短文案",
+            "不使用花体、衬线体、立体字、彩色渐变或复杂描边"
+          ],
+          "ui_integrity_rules": [
+            "不得生成虚构 UI 替代真实截图",
+            "不得修改截图中的人物面部、服装或环境",
+            "不得改变截图中的文字内容和语言",
+            "不得裁掉关键导航、按钮或核心功能区域",
+            "截图必须清晰、无透视变形、无反射遮挡"
+          ]
+        },
+        "INITIAL_PROMPT": {
+          "negative_prompt": "多设备、倾斜手机、透视变形、手持设备、手机外部人物、独立模特、拼贴布局、四栏布局、纸张卷角、折页、撕纸、页面剥离、贴纸、星星、闪光、浮动图标、复杂渐变、强烈纹理、杂乱背景、额外文案、错误拼写、标题换行、低清晰度 UI、重绘应用界面、改变截图内容、过度阴影、厚重光晕、设备底部完整露出",
+          "prompt": "创建一张 1290×2796 的竖版 App Store 宣传截图。使用干净、温暖的浅米白色背景，整体采用极简、居中、单设备展示构图。画面顶部放置一行大型全大写营销标题“UPDATE DETAILS”，使用超粗窄体无衬线展示字体，近黑色，水平居中，字距紧凑，标题宽度接近画布的五分之四，不使用描边、渐变或明显阴影。标题下方放置一台超大尺寸、完全正面的现代 iPhone 风格手机模型，手机宽度约占画布的 86%–90%，黑色金属边框、圆润边角、顶部灵动岛、细窄屏幕边缘和真实高光。设备从画面中上部开始，并在底部被画布自然裁切。将供应的真实应用截图精确嵌入屏幕，严格保留截图原始比例、界面文字、人物照片、导航、按钮、色彩和所有 UI 细节，不得改写、重绘、增删或模糊界面内容。保持充足顶部留白、清晰中心轴和简洁高级的商业展示感。不要添加手机外部人物、贴纸、纸张折角、卷页、拼贴、图标、半调纹理或额外文字。最终画面应像专业 App Store 更新功能海报，干净、真实、锐利且具有高端产品摄影质感。"
+        }
+      },
+      "config": {
+        "bg_prompt": "Generate a 1290×2796 portrait background only. Create a uniform or very subtly graded cool light-gray studio backdrop with a clean premium App Store presentation aesthetic. Reserve a centered warm ivory rectangular poster area with generous margins and no border. Keep the composition minimal, balanced and spacious for a headline and one large smartphone mockup. Use extremely subtle paper grain and soft tonal variation only. No devices, no UI, no screenshots, no people, no stickers, no decorative objects, no visible text, no strong gradients, no paper folds and no environmental scenery.",
+        "decor_prompt": "Generate the decoration and optional model layer isolated on a pure chroma green background. Match the reference's restrained minimalism. Do not add external stickers, busy collage elements or environmental surroundings. If paper-curl effects are required by the universal template, create 1–4 subtle realistic white page-peel corner overlays for the warm ivory poster, with folded surfaces, gray undersides, natural creases, ambient occlusion and soft directional shadows. Keep the center area clear for one large smartphone. Do not create a phone frame, UI, screenshot or text. Do not add an external human model by default; the only human visible in the reference belongs inside the supplied app screenshot. If a model layer is explicitly requested, create one realistic female half-body fashion cutout with a clean silhouette, contemporary neutral clothing and a natural pose, isolated without scenery.",
+        "frame_style_id": "auto",
+        "has_model": false,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "prompt": "Create a premium 1290×2796 App Store promotional screenshot based on the reference layout. Use a cool light-gray full canvas with one centered warm ivory editorial poster panel. Place a large bold condensed uppercase headline near the top center, using customizable wording based on the application theme. Below the headline, place one oversized realistic black modern smartphone mockup with rounded corners, narrow bezels and a pill-shaped Dynamic Island. Preserve the supplied actual app screenshot exactly inside the phone, including its original UI, typography, colors, spacing, imagery, navigation and interface details. The reference style is minimal editorial product advertising rather than a busy collage: no external stickers, no extra devices, no environmental scene and no independent human cutouts unless explicitly requested. Use soft studio lighting, subtle phone reflections and a restrained shadow. Adapt the poster and headline colors to the supplied app identity while maintaining generous negative space, centered alignment and a clean fashion-magazine presentation. If the universal template requires paper-folding effects, add them only as subtle white page-peel overlays at selected poster corners, with realistic folded edges, gray undersides, creases and directional shadows; do not obscure the headline or the app screenshot.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p3.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "ai_mimic_reference",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 156.9,
+      "gen_url": "/api/designer/assets/fc785433-7631-4990-9443-5f300fa879b4/generated_3.png",
+      "generated_image": "generated_3.png",
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 3,
+      "intermediate_url": null,
+      "ref_image": "ref_p3.png",
+      "ref_url": "/api/designer/assets/fc785433-7631-4990-9443-5f300fa879b4/ref_p3.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n\n## Targeted edits to make\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA clean, high-end 1290×2796 portrait App Store presentation background with a sunlit modern poolside ambiance. The outer full-bleed backdrop features a seamless, ultra-soft gradient transitioning from crisp pool water cyan (#35BDB9) at the top to a subtle cool mineral gray at the bottom, overlaid with an extremely faint, airy caustic water ripple texture and warm sunlight reflections. Centered within the canvas is a clean, frameless ivory-white podium zone (#FAF8F5) with expansive negative margins, softly diffused drop shadows, and delicate fine paper texture, providing ample open space reserved for top advertising typography and a central mobile device mockup. Discreetly floating along the outer peripheral edges are minimalist 3D translucent aquatic elements rendered with soft matte glass and porcelain finishes: a pair of sleek swimming goggles with coral-orange (#E5754E) straps, a minimalist swimming lane floating marker, a circular pool float ring, a subtle map pin icon marking local swimming spots, and crystalline floating droplets of water. The overall composition remains uncluttered, airy, sophisticated, and distinctly tailored to an active poolside swimming lifestyle, free from text, UI elements, or people.\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Do NOT include any text/title — title will be composited later.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\nNatant\n给常去泳池的人看别人怎么玩、哪家水怎么样、自己有局时把附近的人叫来。发帖用同一套载体：图、文字、位置。用 tag 区分这条内容是在传情报、在邀约，还是在分享讨论。\n界面语言：全英文。面向海外。\n打开即可用，默认账户已在会话中，不提供登录 / 注册页。\nApp Store\n描述：\nNatant is the poolside community for people who spend time in the water — public pools, neighborhood clubs, hotel pools, and backyard parties.\nSee what is happening near you. Swimmers share live intel from the deck: how busy the lanes feel, how the water looks, locker-room and parking notes, and whether today is right for kids or a gathering. When you are hosting, post an invite with a place and a start time so people nearby can join.\nIntel & Invites keeps tips and gatherings in one place. Browse pools around you or look by city. Switch between intel and invites. Open any post for photos, the spot on a map, and replies from people who actually go there.\nDiscuss is for what you bring to the water. Share swimwear, goggles and caps, floats and toys, lights and party setups, towels and speakers. Pair every story with photos; crop swimwear shots so the look stays on the suit.\nPost from one place: a photo, a short note, a tag, and a location. Search a pool by name or address and pin it. Invites include a date and time so the gathering is clear.\nYour profile holds swimming habits — indoor or outdoor, easy swims or lane work — and the posts you have shared. Open another swimmer’s page to see their posts and start a conversation. Reply on the thread, and report or block when something does not belong.\nFind a better hour at your usual pool. Open the backyard when it is ready. Show what actually works in the water.\nkeyword：\npool,swim,swimming,swimmer,lanes,invite,party,nearby,swimsuit,goggles,float,backyard,hotel,lap,tips\n给谁用\n去公共泳池、小区池、自家后院池、派对泳池的人。\n资料里只保留和游泳相关的：常去室内还是室外、随便游还是有泳道习惯。用来把帖子推近一点，不当个人主页。\n发帖载体\n一条帖子固定这几样，一个发帖器发完：\n- 位置（搜地点，贴上坐标，帖子上带一张小地图）\n- tag（必选一个）\n回帖不强制带图，但没图的排后面。\n没有「装备帖」这种独立帖种。泳装、装备、玩具、布置是分享讨论里的内容，靠 tag 表达即可。\nTag（界面英文，必选一个）\nTag\n英文 UI\n出现在哪个板块\n分享情报\nIntel\nIntel & Invites\n邀约\nInvite\nIntel & Invites\n泳装\nSwimwear\nDiscuss\n装备\nGear\nDiscuss\n玩具\nToys\nDiscuss\n布置\nSetup\nDiscuss\n其他池边\nOther\nDiscuss\nIntel / Invite 必须钉位置。Invite 另须带开始时间（独立字段，日期 + 可选时段）。Discuss 类 tag 位置选填；要带图。穿着类图引导裁到不露正脸。\n位置：轻量地图，够用就行\n发帖时要能搜一个地点（泳池名、地址、自家附近），得到：\n帖子详情里展示这张小地图和地点名称。情报贴位置，是为了让人知道说的是哪家池；邀约贴位置，是为了让附近的人能判断去不去。\n用系统地图搜地点、钉点、看小地图。第一版能搜、能钉、能看。不要路线规划、不要室内地图、不要自己维护一份泳池库。\nTag：Intel\n把现场信息传出去。概念就是「我知道的，你可能用得上」，不限于开放时间这一条。\n可以发的例如：\n每条情报钉上对应泳池位置，方便按地点看，也方便别人搜到同一家池下的帖。\nTag：Invite\n载体和情报一样，tag 换成 Invite。不是产品里单独做一套「约人」「匹配泳伴」。\n可以发的例如：\n谁想来在帖下回复即可。产品里不做私信、不做配对、不做「按配速找人」。约成了用用户自己的通讯方式，社区只负责把信息发出去。过期邀约仍可打开，附近列表默认不展示。\nTag：Swimwear / Gear / Toys / Setup / Other\n用来晒和讨论「池边用得上的东西」。和某家池强相关（例如某馆只许某种浮板）时，可以顺手钉位置。\n讨论范围例如：\n- Swimwear：滑肩、胸垫、裤腿勒不勒、尺码\n- Gear：镜、帽、耳塞、浮板\n- Toys：泳圈、水枪、漂浮物、儿童玩具\n- Setup：灯、气球、浮排、派对现场怎么摆\n- Other：毛巾、防水袋、音响、遮阳，用户愿意分享就行\n这是分享和讨论，不是商城，不给购买链接当主路径。\n页面结构\n底部是一个 tab bar：左边三个板块 + 右边一个发布按钮（发布不是第四个列表页，点开就是发帖器）。\n位置\n英文 UI\n做什么\nTab 1\nIntel & Invites\n情报和邀约。可按附近 / 按地点看带位置的帖，可按 Intel / Invite 筛\nTab 2\nDiscuss\n分享和讨论。按 Swimwear / Gear / Toys / Setup / Other 筛\nTab 3\nProfile\n个人页：游泳习惯、我的帖、已拉黑列表\n右侧按钮\nPost\n同一套发帖器，选一个 tag 发出去，帖子进对应板块\n另外需要：帖子详情（小地图 + 回复）、地点搜索、发帖时的穿着类裁切引导。\n拉黑、举报、删除\n协议正文后续再写。功能第一版就要做完整，不是占位。\n- Delete：作者可删自己的帖和回复；删了之后列表、详情、个人页都不再出现\n- Report：对他人的帖 / 回复可举报。须选理由（至少包括：更衣室偷拍、可辨认陌生人正脸、垃圾广告、其他）。提交后这条对当前用户隐藏，并留下举报记录\n- Block：拉黑作者后，其帖子和回复从两个板块、详情、回复里消失。个人页可查看已拉黑列表并解除\n禁止偷拍更衣，禁止可辨认的陌生人正脸。穿着类图引导裁到不露正脸。\n社区里就这些\n单独约人、配对、私信、关注流不做。\n先做什么\n先不做什么\n怎样算做对了"
+    }
+  ],
+  "published_as": "Template 10",
+  "product_doc": "Natant\n给常去泳池的人看别人怎么玩、哪家水怎么样、自己有局时把附近的人叫来。发帖用同一套载体：图、文字、位置。用 tag 区分这条内容是在传情报、在邀约，还是在分享讨论。\n界面语言：全英文。面向海外。\n打开即可用，默认账户已在会话中，不提供登录 / 注册页。\nApp Store\n描述：\nNatant is the poolside community for people who spend time in the water — public pools, neighborhood clubs, hotel pools, and backyard parties.\nSee what is happening near you. Swimmers share live intel from the deck: how busy the lanes feel, how the water looks, locker-room and parking notes, and whether today is right for kids or a gathering. When you are hosting, post an invite with a place and a start time so people nearby can join.\nIntel & Invites keeps tips and gatherings in one place. Browse pools around you or look by city. Switch between intel and invites. Open any post for photos, the spot on a map, and replies from people who actually go there.\nDiscuss is for what you bring to the water. Share swimwear, goggles and caps, floats and toys, lights and party setups, towels and speakers. Pair every story with photos; crop swimwear shots so the look stays on the suit.\nPost from one place: a photo, a short note, a tag, and a location. Search a pool by name or address and pin it. Invites include a date and time so the gathering is clear.\nYour profile holds swimming habits — indoor or outdoor, easy swims or lane work — and the posts you have shared. Open another swimmer’s page to see their posts and start a conversation. Reply on the thread, and report or block when something does not belong.\nFind a better hour at your usual pool. Open the backyard when it is ready. Show what actually works in the water.\nkeyword：\npool,swim,swimming,swimmer,lanes,invite,party,nearby,swimsuit,goggles,float,backyard,hotel,lap,tips\n给谁用\n去公共泳池、小区池、自家后院池、派对泳池的人。\n资料里只保留和游泳相关的：常去室内还是室外、随便游还是有泳道习惯。用来把帖子推近一点，不当个人主页。\n发帖载体\n一条帖子固定这几样，一个发帖器发完：\n- 位置（搜地点，贴上坐标，帖子上带一张小地图）\n- tag（必选一个）\n回帖不强制带图，但没图的排后面。\n没有「装备帖」这种独立帖种。泳装、装备、玩具、布置是分享讨论里的内容，靠 tag 表达即可。\nTag（界面英文，必选一个）\nTag\n英文 UI\n出现在哪个板块\n分享情报\nIntel\nIntel & Invites\n邀约\nInvite\nIntel & Invites\n泳装\nSwimwear\nDiscuss\n装备\nGear\nDiscuss\n玩具\nToys\nDiscuss\n布置\nSetup\nDiscuss\n其他池边\nOther\nDiscuss\nIntel / Invite 必须钉位置。Invite 另须带开始时间（独立字段，日期 + 可选时段）。Discuss 类 tag 位置选填；要带图。穿着类图引导裁到不露正脸。\n位置：轻量地图，够用就行\n发帖时要能搜一个地点（泳池名、地址、自家附近），得到：\n帖子详情里展示这张小地图和地点名称。情报贴位置，是为了让人知道说的是哪家池；邀约贴位置，是为了让附近的人能判断去不去。\n用系统地图搜地点、钉点、看小地图。第一版能搜、能钉、能看。不要路线规划、不要室内地图、不要自己维护一份泳池库。\nTag：Intel\n把现场信息传出去。概念就是「我知道的，你可能用得上」，不限于开放时间这一条。\n可以发的例如：\n每条情报钉上对应泳池位置，方便按地点看，也方便别人搜到同一家池下的帖。\nTag：Invite\n载体和情报一样，tag 换成 Invite。不是产品里单独做一套「约人」「匹配泳伴」。\n可以发的例如：\n谁想来在帖下回复即可。产品里不做私信、不做配对、不做「按配速找人」。约成了用用户自己的通讯方式，社区只负责把信息发出去。过期邀约仍可打开，附近列表默认不展示。\nTag：Swimwear / Gear / Toys / Setup / Other\n用来晒和讨论「池边用得上的东西」。和某家池强相关（例如某馆只许某种浮板）时，可以顺手钉位置。\n讨论范围例如：\n- Swimwear：滑肩、胸垫、裤腿勒不勒、尺码\n- Gear：镜、帽、耳塞、浮板\n- Toys：泳圈、水枪、漂浮物、儿童玩具\n- Setup：灯、气球、浮排、派对现场怎么摆\n- Other：毛巾、防水袋、音响、遮阳，用户愿意分享就行\n这是分享和讨论，不是商城，不给购买链接当主路径。\n页面结构\n底部是一个 tab bar：左边三个板块 + 右边一个发布按钮（发布不是第四个列表页，点开就是发帖器）。\n位置\n英文 UI\n做什么\nTab 1\nIntel & Invites\n情报和邀约。可按附近 / 按地点看带位置的帖，可按 Intel / Invite 筛\nTab 2\nDiscuss\n分享和讨论。按 Swimwear / Gear / Toys / Setup / Other 筛\nTab 3\nProfile\n个人页：游泳习惯、我的帖、已拉黑列表\n右侧按钮\nPost\n同一套发帖器，选一个 tag 发出去，帖子进对应板块\n另外需要：帖子详情（小地图 + 回复）、地点搜索、发帖时的穿着类裁切引导。\n拉黑、举报、删除\n协议正文后续再写。功能第一版就要做完整，不是占位。\n- Delete：作者可删自己的帖和回复；删了之后列表、详情、个人页都不再出现\n- Report：对他人的帖 / 回复可举报。须选理由（至少包括：更衣室偷拍、可辨认陌生人正脸、垃圾广告、其他）。提交后这条对当前用户隐藏，并留下举报记录\n- Block：拉黑作者后，其帖子和回复从两个板块、详情、回复里消失。个人页可查看已拉黑列表并解除\n禁止偷拍更衣，禁止可辨认的陌生人正脸。穿着类图引导裁到不露正脸。\n社区里就这些\n单独约人、配对、私信、关注流不做。\n先做什么\n先不做什么\n怎样算做对了",
+  "product_doc_url": "https://uag96dwdynp.feishu.cn/wiki/L9JLwIf8rioIcvkKZpDcMv3Kn15?from=from_copylink",
+  "original_image": "image_20826.png"
+}

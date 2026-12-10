@@ -1,0 +1,20 @@
+{
+  "id": "seed_d580227d3cbb8f6b",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Raina', featuring stylized, bubbly, and rounded script typography. The letters have a vibrant gradient fill transitioning from bright pink on the left to light turquoise blue on the right. Each letter is outlined with a thick white stroke, followed by a thinner light blue stroke, creating a layered, dimensional effect. The background is a smooth gradient from purple to pink. Small, subtle starbursts and droplet-like shapes are scattered around the text. The overall design is playful, energetic, and youthful, with a clean, polished finish. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 42
+  },
+  "created_at": "2026-09-10T11:43:46.738129+00:00",
+  "updated_at": "2026-09-10T11:43:46.738129+00:00"
+}

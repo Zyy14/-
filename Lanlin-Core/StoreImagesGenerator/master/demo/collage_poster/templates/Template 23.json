@@ -1,0 +1,211 @@
+{
+  "id": "Template 23",
+  "label": "模版23：（暗黑玫红霓虹灯）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 4,
+  "source_draft": "bb7ab8e3-c01b-4c9e-a5fe-6695823ec15c",
+  "preview_images": [
+    {
+      "path": "references/Template 23/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 23/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 23/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 23/evidence/page_3.png",
+      "label": "效果图 4"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Modify the reference image by adding only the foreground composition. Keep one large upright smartphone centered in the lower portion, approximately 80% of the canvas width, extending from about 24% to 97% of the canvas height. Keep it front-facing, without perspective tilt, fully visible, and enclosed by a thin rounded frame. Preserve the screen structure: one dominant portrait media area across the upper and middle sections; three small circular utility controls stacked vertically near the upper-right edge; one small circular portrait inset overlapping the left edge in the lower-middle area; one horizontal selector row near the bottom of the media area; one larger central primary control with a smaller control on each side below it; and a four-item navigation bar across the bottom. Keep the title above the phone in the upper section, occupying roughly 80% of the page width as one large centered line with no interline spacing, enclosed by a slightly tilted wide rounded rectangular outline. Keep the person centered in the dominant media area, cropped from the top of the head through the upper torso and cut off by the lower interface. Keep the circular inset at roughly one-fifth of the phone width; it must show the same person, and any corresponding item shown with that person must change together with the current product's corresponding item. Keep one small tilted outlined decoration near the upper-right corner and another in the upper-left area directed toward the title. Preserve the luminous outline accents around the title container and phone frame. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create a foreground overlay on a uniform pure green chroma-key background. Place the person within the large centered portrait region spanning the middle and lower portion of the composition, cropped from the top of the head through the upper torso. Add a small circular inset at the left side of that region in the lower-middle area, approximately one-fifth of the main region's width, and keep it overlapping the region boundary. The inset must show the same person; any corresponding item shown with the person in the inset must change together with the current product's corresponding item. Add a wide, slightly tilted rounded rectangular outline around the upper title zone without adding title text. Add one small tilted outlined decoration near the upper-right corner and another small tilted outlined decoration in the upper-left area, directed toward the title zone. Preserve the thin luminous framing accents around the title zone and the boundary of the main lower composition. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not draw the background, phone, screen interface, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Preserve a full-bleed portrait background with no inset border or side margins. Keep a smooth soft gradient that is darkest around the outer edges and corners, with a broader brighter halo concentrated behind the central and lower content area. Maintain relatively open visual space across the upper quarter for the title region while keeping the tonal transition continuous across the entire page. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors.",
+      "ai_prompt": "Modify the reference image as a complete 1290×2796 vertical App Store promotional page.\n\nHIGHEST PRIORITY: Preserve the original composition, layout, element positions, proportions, and content roles. Establish a consistent DARK NEON visual identity while allowing the background and neon colors to adapt to the current product theme.\n\n1. LAYOUT LOCK\n\nKeep one upright, unrotated smartphone centered in the lower portion of the canvas, approximately 79% of canvas width and 73% of canvas height, extending from approximately 24% down the page to 96%.\n\nKeep the complete rounded phone frame visible without cropping.\n\nPreserve the original screen structure, including the large image area, upper-right circular controls, overlapping circular inset, information block, horizontal selector, primary controls, and bottom four-item navigation bar.\n\nKeep the wide rounded rectangular headline panel in the upper section, approximately 80% of canvas width, slightly tilted clockwise, with one large centered line.\n\nPreserve the original two diagonal external decorative positions, one near the upper-right and one between the headline and phone on the upper-left.\n\nDo not redesign, rearrange, add, or remove structural elements.\n\n2. IMMUTABLE APP SCREENSHOT — ABSOLUTE PRIORITY\n\nThe supplied actual App screenshot is a finished, immutable image asset.\n\nPlace the original screenshot into its designated phone screen area without regenerating, redrawing, recreating, interpreting, or modifying its internal content.\n\nPreserve every original pixel and all internal text, icons, photographs, buttons, controls, colors, spacing, and interface details.\n\nOnly allow uniform proportional scaling, translation, and clipping strictly within the original phone screen boundaries.\n\nNever generate replacement photographs, portraits, interface components, or theme-related content inside the supplied screenshot.\n\nNever use AI-generated content to fill, extend, or replace any part of the original screenshot.\n\nThe screenshot itself must remain unchanged regardless of the current product theme.\n\n3. DARK THEME-ADAPTIVE BACKGROUND\n\nUse a full-bleed abstract dark background with a deep near-black foundation.\n\nExtract the dominant brand color from the current product and create a restrained darkened color variation.\n\nThe background may use dark burgundy, dark violet, deep navy, charcoal, black cherry, dark emerald, dark amber, or other suitable dark color families.\n\nKeep the overall canvas predominantly dark, with approximately 85–95% of the external background remaining deep black or dark tinted.\n\nAllow subtle localized ambient light blooms, soft diffused colored haze, and low-intensity gradients.\n\nThe background must remain dark even when the product brand color is yellow, orange, beige, pink, or another bright color.\n\nDo not create realistic environments, themed scenery, interiors, landscapes, architecture, furniture, paper textures, or full-canvas product photography.\n\n4. NEON HEADLINE FRAME\n\nThe upper headline panel must use a real neon tube appearance.\n\nPreserve its original wide rounded rectangle geometry, proportions, tilt, and position.\n\nCreate a continuous luminous tube outline with a concentrated bright light core, saturated theme-adaptive neon edges, and a visible soft external halo.\n\nAll four edges and rounded corners must remain clearly illuminated.\n\nKeep the interior of the panel dark and transparent-looking.\n\nNever turn it into a wooden plaque, paper label, metallic sign, cream card, flat banner, or ordinary UI rectangle.\n\n5. NEON HEADLINE TYPOGRAPHY\n\nThe headline must use unmistakable neon tube lettering.\n\nEach character must have a clearly visible luminous outline, bright inner light core, saturated colored edge, and soft external glow.\n\nThe light must trace the complete letter shapes rather than simply appearing as a blurred shadow.\n\nUse a light inner fill only when necessary for readability.\n\nMaintain the original title size, alignment, spacing, and single-line hierarchy.\n\n6. THEME-ADAPTIVE NEON DECORATIONS\n\nKeep the two external decorative objects at their original positions and approximate sizes.\n\nTheir subject matter may change to suit the current product, but they must always use consistent neon tube line art.\n\nUse luminous continuous contour strokes, bright cores, saturated edges, and soft surrounding light diffusion.\n\nAvoid flat icons, stickers, cartoon drawings, realistic 3D objects, and unrelated decorative illustrations.\n\n7. COLOR SYSTEM\n\nSelect a coordinated palette derived from the current product's brand identity.\n\nThe dark background, neon frame, headline lettering, and decorative line art should use related but appropriately contrasted colors.\n\nAllow the palette to change between themes. Do not lock the template to pink, red, yellow, or any single color.\n\nDo not recolor or alter the supplied App screenshot.\n\n8. FINAL REQUIREMENT\n\nPreserve the original layout and exact supplied App screenshot.\n\nKeep the background dark and abstract.\n\nKeep the headline frame and typography unmistakably luminous.\n\nKeep the external decorations in consistent neon line art.\n\nOnly the outer promotional design, theme-adaptive accent colors, copy, and designated external decorations may change.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 23/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Use the reference image as the modification source and add only the foreground layout. Keep the upper-left portrait card, upper-right portrait card, and large vertical phone in their current positions, sizes, angles, and crops. Preserve the screen regions: one full portrait image area in each upper card; in the large phone, a narrow top information strip, a dominant portrait image area, a small lower-image overlay/control area, and a bottom control row. Keep the large single-line title centered near the bottom inside its rounded rectangular plaque, with the same size, line spacing, and alignment. Keep three people in the same regions and crops: one bust portrait in each upper card and one close head-and-shoulders portrait inside the large phone screen. Keep the connected node-like decorations around and between the cards and phone, including the separate elongated decorative element in the lower-right area at the same size, angle, and position. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not describe or generate the background in this layer.",
+      "decor_prompt": "Create a pure green-screen overlay layer only. Preserve the people in three areas: one bust portrait cropped inside the upper-left portrait card, one bust portrait cropped inside the upper-right portrait card, and one close head-and-shoulders portrait cropped inside the large phone screen in the lower-left-to-center area. Preserve the decorative overlay layout: multiple node-like decorations connected by curved lines around and between the portrait cards and the large phone, plus one separate elongated decorative element in the lower-right area angled upward and not attached to a person or phone. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not draw the background, phones, screens, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create only the background layer for the reference composition on a 1290×2796 portrait canvas. Use a full-bleed background with a vertically oriented gradient and preserve open negative space around the foreground phone elements, between the upper cards, and around the lower title area. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors. Do not add phones, screens, people, titles, or decorations.",
+      "ai_prompt": "Modify the reference image as one complete 1290×2796 vertical App Store promotional page.\n\nHIGHEST PRIORITY: Preserve the original composition and all structural relationships. Maintain a consistent dark neon visual identity while allowing theme-adaptive dark background colors and neon accent colors.\n\n1. LAYOUT LOCK\n\nKeep one upright, unrotated smartphone in the center-left lower half, approximately 56% of canvas width and 47% of canvas height.\n\nPreserve its original screen divisions: a shallow top instruction area, one large central preview area, and a shallow bottom status-and-controls area.\n\nKeep the title inside the original wide rounded rectangular frame near the bottom, centered horizontally.\n\nPreserve two separate portrait panels above the phone:\n\n- One larger rounded portrait panel in the upper-left, approximately 45% of canvas width and 25% of canvas height.\n- One smaller rounded portrait panel in the upper-right, approximately 33% of canvas width and 21% of canvas height, retaining its original partial crop at the right canvas edge.\n\nPreserve the thin sweeping curved paths and five glowing connection nodes in their original relative positions.\n\nKeep the curves behind the portraits, nodes, and phone.\n\nPreserve the original lower-right diagonal decorative illustration position.\n\nDo not rearrange or redesign the composition.\n\n2. PORTRAIT PANELS — HUMAN PORTRAITS ONLY\n\nThe two upper panels must ALWAYS remain genuine human portrait photographs.\n\nPreserve their distinct portrait-panel identities and their original positions, sizes, rounded crops, and visual hierarchy.\n\nKeep recognizable human faces with natural head-and-upper-body framing.\n\nDo not replace either portrait with a product, object, landscape, building, interior, environmental photograph, flat illustration, or theme-related decorative image.\n\nThe clothing, accessories, expressions, and styling may adapt naturally to the current product where appropriate, but the content category must remain human portrait photography.\n\n3. IMMUTABLE APP SCREENSHOT\n\nThe original supplied App screenshot used inside the smartphone is a finished, immutable image asset.\n\nPreserve its exact original visual content, text, icons, photographs, buttons, interface colors, and layout.\n\nDo not regenerate, redraw, reinterpret, beautify, simplify, translate, or replace the screenshot.\n\nOnly allow proportional scaling, translation, and clipping within the original phone screen boundaries.\n\nNever generate a new app interface or theme-specific replacement content inside the screenshot.\n\nThe screenshot must remain exactly the same even when the external promotional theme changes.\n\n4. DARK THEME-ADAPTIVE BACKGROUND\n\nCreate a full-bleed abstract dark background with a near-black foundation.\n\nExtract the current product's dominant brand color and use a restrained darkened version as the background undertone.\n\nPossible directions include black cherry, dark burgundy, deep violet, navy black, charcoal, dark emerald, dark amber, or other brand-compatible dark colors.\n\nKeep approximately 85–95% of the background visually dark.\n\nUse soft localized colored light blooms and subtle low-luminance gradients to add depth.\n\nThe background must never become a bright yellow, orange, pink, beige, or other full-canvas color gradient.\n\nNo realistic themed scenery, buildings, interiors, landscapes, wooden textures, paper textures, or full-scene photography.\n\n5. NEON CONNECTION LINES AND NODES\n\nPreserve the original sweeping curved paths.\n\nConstruct them as thin, elegant luminous neon tubes with clear bright cores, saturated theme-adaptive edges, and restrained external glow.\n\nPreserve the five node badges and their original distribution.\n\nEach node must have a small, clearly recognizable neon luminous appearance.\n\nThe connecting paths must remain behind all major foreground elements.\n\nDo not replace the curves with solid lines, ordinary strokes, dotted patterns, or unrelated decorative elements.\n\n6. NEON PORTRAIT PANEL FRAMES\n\nBoth portrait panels must have consistent luminous rounded rectangular outlines.\n\nUse continuous neon tube borders, visible bright light cores, saturated colored edges, and soft external halos.\n\nKeep the photographs themselves natural and realistic.\n\nDo not turn the portraits into neon illustrations.\n\n7. NEON TITLE FRAME AND TYPOGRAPHY\n\nPreserve the original lower title position and geometry.\n\nCreate a continuous neon tube rounded rectangle with a bright core, saturated outline, and soft external glow.\n\nUse luminous neon-style typography with a clear colored contour tracing each character.\n\nThe title must look like illuminated neon lettering, not ordinary text with a shadow.\n\nKeep the text readable, centered, and consistent with the frame's neon palette.\n\n8. EXTERNAL DECORATIVE ILLUSTRATION\n\nPreserve the original lower-right diagonal decorative position and approximate scale.\n\nThe object may change according to the current product theme.\n\nAlways render it as luminous neon tube line art, with continuous contour strokes, bright cores, and soft outer glow.\n\nNever use flat filled clipart, realistic 3D objects, watercolor, or unrelated illustrations.\n\n9. THEME-ADAPTIVE COLOR SYSTEM\n\nAllow the background undertone, connecting-line color, node colors, portrait-frame colors, title-frame colors, and decorative neon colors to adapt to the current product's brand palette.\n\nUse a coordinated palette with clear contrast.\n\nColors may change freely between themes, but the dark background and neon material must remain consistent.\n\nNever recolor the supplied App screenshot.\n\n10. FINAL REQUIREMENT\n\nPreserve the exact layout, two human portrait panels, five connection nodes, curved paths, phone, and immutable App screenshot.\n\nKeep the background dark and abstract.\n\nKeep all external outlines and decorations in consistent luminous neon materials.\n\nThe visual style is fixed. The theme colors are flexible. The App screenshot is immutable.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 23/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Use the supplied reference page as the modification source, not as a prompt for a new composition. Keep the tall phone centered in the lower half, nearly full width, with its top behind the lowest title card and its bottom cropped by the page edge. Keep the screen divided into one large lower functional area with a top header bar and a vertically stacked list of rounded rows with right-side controls. Keep four large, single-line title rows in staggered rounded horizontal cards across the upper and middle area, with consistent vertical spacing and centered alignment. Keep four small rounded head-and-shoulders portrait crops embedded at the card ends in an alternating left-right-left-right arrangement, partially overlapping the card edges. Keep small decorations inline near the end of each title line inside the cards, with no separate floating decorations. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not describe or redraw the background in this layer.",
+      "decor_prompt": "Create a pure green-screen overlay layer only. Place four replaceable portrait figures as small rounded head-and-shoulders crops embedded in the four title cards, alternating left, right, left, right, with each crop partially overlapping its card edge and remaining in the same card-end positions. Place small decorative marks inline near the end of each title line inside the cards, preserving their attached relationship to the title rows and adding no separate floating decorations. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not include the background, phone, screen, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create only the background layer of the supplied reference page on a 1290×2796 vertical canvas. Keep the background full-bleed to the page edges with no outer margin or blank border. Preserve the dark vertical gradient structure, with the upper area lighter than the lower area and the deepest dark region concentrated behind and around the lower screen area. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors. Do not add a phone, screen, person, title, or decorations.",
+      "ai_prompt": "Modify the reference image as a complete 1290×2796 vertical App Store promotional page.\n\nHIGHEST PRIORITY — KEEP EXACTLY ONE PHONE AND FILL ITS SCREEN WITH THE SINGLE SUPPLIED SCREENSHOT. KEEP THE FOUR PORTRAIT THUMBNAILS AS HUMAN AVATARS.\n\nThe permanent design identity is DARK NEON. Background and neon colors must adapt to the current product theme, without redrawing or recoloring the single supplied App screenshot.\n\n1. EXACT LAYOUT LOCK\n\nPreserve exactly four separate horizontal rounded rectangular promotional banners in the upper section.\n\nMaintain their original widths, heights, spacing, alignment, rounded corners, alternating image-and-text arrangement, and vertical rhythm.\n\nKeep the original small decorative neon illustrations in their designated positions.\n\nThese four banners are title cards. They are not phones and they are not app screenshots.\n\nBelow the four banners, keep exactly ONE tall phone, centered in the lower half and nearly the full page width. Its top edge begins behind the lowest title card, and its bottom continues to the page crop, matching the reference. Keep one front-facing device with one thin rounded frame and one single screen.\n\nDo not add a second phone. Do not split the lower area into a grid. Do not create two columns, two rows, or four screenshot slots. Do not duplicate the screenshot.\n\n2. FOUR UPPER THUMBNAILS — TWO REAL PHOTO PORTRAITS\n\nThe four small slots stay human portrait photos. They are two women, repeated:\n\n- Banner 1 left and banner 3 left are two crops of ONE photograph of the same woman: same face, same brown wavy hair, same lighting.\n- Banner 2 right and banner 4 right are two crops of ONE photograph of a second woman: same face, same blonde hair, same lighting.\n\nDo not invent a third woman. Do not change hair color, hair length, earrings, or pose between the two crops of the same woman.\n\nEach photo is an ordinary phone headshot. Both eyes open and level, a small natural smile, no wink, no squint. No hands, fingers, or hand-on-cheek. No jewelry changes. Show the face, a little hair, and a narrow strip of collar, matching the reference crop. Keep visible skin texture. Do not airbrush, beautify, plastic-render, or paint neon light onto the face. The neon frame stays outside the photo.\n\nNever replace these four portraits with scenery, products, app screenshots, icons, or illustrations.\n\n3. ONE LOWER APP SCREENSHOT — IMMUTABLE SOURCE IMAGE\n\nThe lower area contains one phone and one screen. That screen is the single supplied screenshot.png.\n\nCRITICAL: Place screenshot.png inside that one screen and preserve it exactly as supplied.\n\nDo not regenerate, redraw, reconstruct, beautify, reinterpret, translate, redesign, or replace it.\n\nDo not change any internal content, including:\n\n- Text, typography, numbers, or labels.\n- Icons, symbols, and buttons.\n- Photographs, illustrations, or image content.\n- UI cards, controls, navigation, and components.\n- Original background colors, gradients, and materials.\n- Internal layout, spacing, alignment, and proportions.\n\nDo not invent new content inside the screen.\n\nDo not replace the screenshot with female portraits, theme photographs, stock images, or AI-generated illustrations.\n\nDo not keep the reference image's original app UI inside the phone.\n\nDo not treat the screenshot as an editable design reference.\n\nTreat the supplied screenshot as one locked, flattened image layer.\n\nThe ONLY permitted transformations are uniform proportional scaling, translation, and clipping to fit this one phone screen.\n\nNever stretch, distort, recolor, retouch, crop away meaningful interface content, or modify individual elements.\n\nThe phone frame and its neon edge may follow the dark neon design system, but the screenshot pixels themselves must remain unchanged.\n\n4. DARK THEME-ADAPTIVE BACKGROUND\n\nReplace the external background with a deep, abstract, near-black background.\n\nExtract the dominant brand color of the current product and use its darkened version as the background undertone.\n\nPossible dark palettes include burgundy black, crimson black, violet black, navy black, charcoal, emerald black, amber black, and other theme-compatible dark shades.\n\nApproximately 85–95% of the external background must remain dark.\n\nUse restrained localized diffused light, soft atmospheric blooms, and subtle color gradients.\n\nThe background may change its color direction according to the theme, but must never become a bright full-page gradient.\n\nNever generate themed scenery, interiors, buildings, landscapes, cafés, pools, furniture, wooden walls, paper textures, or lifestyle environments.\n\nAll theme-related photography must remain within the four portrait thumbnails. The phone screen shows only the supplied screenshot.\n\n5. FOUR IDENTICAL NEON BANNER FRAMES\n\nTreat the four horizontal banners as four instances of one identical reusable neon frame component.\n\nEach frame must use continuous luminous neon tube outlines.\n\nMaintain identical tube thickness, corner radius, border construction, bright light core, saturated colored edge, and external halo.\n\nKeep all four frame interiors dark.\n\nThe four banners may use one coordinated neon color or subtle variations from the same theme-adaptive palette.\n\nNever allow one frame to become a paper label, wooden sign, metallic plate, vintage plaque, cream card, or ordinary flat rectangle.\n\n6. NEON PROMOTIONAL TYPOGRAPHY\n\nAll four promotional text lines must use the same neon lettering material.\n\nEvery character must have a visible luminous contour, bright inner light core, saturated neon outline, and soft external glow.\n\nThe letters must look like physical neon tubing.\n\nDo not use ordinary bold text with a simple shadow or blur filter.\n\nPreserve the original text positions, alignment, line structure, and relative sizes.\n\n7. NEON DECORATIVE LINE ART\n\nKeep theme-related decorative illustrations in their original designated banner positions.\n\nTheir subject matter may change to suit different products.\n\nAll decorations must be drawn using consistent glowing neon tube line art.\n\nUse continuous contour strokes, bright light cores, saturated edges, and restrained external glow.\n\nDo not use flat filled icons, cartoon stickers, realistic 3D objects, watercolor, or ordinary clipart.\n\n8. THEME-ADAPTIVE COLOR SYSTEM\n\nExtract the current product's brand colors and select a coordinated dark neon palette.\n\nAllow the background undertone, four banner borders, promotional lettering, and decorative line art to change between themes.\n\nPossible accent colors include pink, red, amber, yellow, orange, violet, purple, blue, cyan, or complementary combinations.\n\nDo not permanently lock the template to pink or red.\n\nDo not use bright theme colors as the full background.\n\nDo not recolor the supplied App screenshot.\n\n9. FINAL NON-NEGOTIABLE CONTENT RULES\n\nFOUR UPPER IMAGE SLOTS = TWO PHOTOGRAPHS, EACH USED TWICE: BROWN WAVY HAIR ON THE LEFT BANNERS, BLONDE HAIR ON THE RIGHT BANNERS.\n\nONE LOWER PHONE = ONE SUPPLIED APP SCREENSHOT, NOT A GRID.\n\nFOUR UPPER BANNERS = FOUR IDENTICAL NEON TUBE FRAME COMPONENTS.\n\nEXTERNAL BACKGROUND = DARK ABSTRACT THEME-ADAPTIVE BACKGROUND.\n\nALL EXTERNAL DECORATIONS = CONSISTENT NEON LINE ART.\n\nPreserve the original composition and the single phone boundary.\n\nThe product theme may change. The neon palette may change. The background's dark color direction may change.\n\nThe single supplied App screenshot must never be redrawn, duplicated, or replaced by the reference app's original screen.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 23/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Use the reference image as the modification source and add only the foreground layout. Keep the centered upright rounded-rectangle phone/screen panel in the lower-middle, its approximate size, position, vertical orientation, and full visible framing. Keep the screen functional regions: a large portrait image area centered in the upper portion, a small label beneath it, a stacked list/control area below, and two smaller side-by-side controls at the bottom. Keep the title area centered above the phone as a large single-line title with horizontal alignment and a rounded rectangular outline. Keep the same person in the upper portrait region with the same head-and-shoulders crop and approximate scale. Keep one decoration above and to the right of the title with a diagonal tilt, and another decoration to the left of the title angled upward toward it. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create a pure green background layer containing only the foreground person and decorative elements. Keep the same person centered within the upper portrait-image region of the phone screen, using the same head-and-shoulders crop, scale, and framing. Keep one decoration above and to the right of the title area with a diagonal tilt, and keep the other decoration to the left of the title area, angled upward toward the title. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a background, phone, screen, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Use the reference image's full-bleed vertical background structure on a 1290×2796 canvas, with no internal border or empty margin around the main page area. Preserve the subtle dark gradient structure across the page, with a deeper background toward the outer edges and lower area while leaving the central title and phone regions visually clear. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors. Do not add a phone, screen, person, title, or decorations.",
+      "ai_prompt": "Modify the reference image as a complete 1290×2796 vertical App Store promotional page.\n\nHIGHEST PRIORITY: Preserve the original composition, phone placement, screenshot content, and visual hierarchy. Maintain a consistent DARK NEON identity with flexible theme-adaptive dark colors and neon accents.\n\n1. LAYOUT LOCK\n\nPreserve the original upper headline area, including its wide rounded rectangular frame, approximate width, height, tilt, and position.\n\nKeep one upright smartphone centered in the lower portion of the canvas.\n\nPreserve its original approximate scale, portrait proportions, position, rounded corners, and complete visible outer frame.\n\nPreserve the original phone screen structure, including the main preview area, image information, dark rounded input rows, primary action button, secondary action buttons, and bottom controls.\n\nKeep the original small diagonal decorative objects in their designated external positions.\n\nDo not redesign the phone, rearrange the interface structure, or add unnecessary promotional panels.\n\n2. IMMUTABLE APP SCREENSHOT — ABSOLUTE PRIORITY\n\nThe supplied original App screenshot inside the phone is a final, flattened, immutable image.\n\nDo not regenerate, redraw, reconstruct, beautify, translate, reinterpret, or modify the screenshot.\n\nPreserve its original text, icons, images, controls, buttons, background colors, gradients, layout, proportions, spacing, and all interface details exactly.\n\nOnly allow uniform proportional scaling, translation, and clipping strictly within the original phone screen boundary.\n\nNever replace internal photographs, interface components, text, or images with new AI-generated content.\n\nNever create an alternative app interface based on the current theme.\n\nThe original App screenshot must remain pixel-identical in its internal content.\n\n3. DARK THEME-ADAPTIVE BACKGROUND\n\nUse a deep near-black abstract background.\n\nExtract the current product's dominant brand color and use a darker, more restrained version as the background undertone.\n\nPossible variations include black cherry, dark burgundy, deep crimson, navy black, charcoal, dark purple, dark violet, dark emerald, dark amber, or other brand-compatible dark hues.\n\nKeep approximately 85–95% of the external background visually dark.\n\nAdd only subtle localized light blooms, diffused ambient glow, and restrained dark gradients.\n\nThe background must remain dark even when the product theme uses yellow, orange, pink, cream, or other bright colors.\n\nNo realistic themed scenery, interiors, rooms, buildings, landscapes, furniture, wooden surfaces, paper textures, or lifestyle photography.\n\n4. HEADLINE FRAME — CONSISTENT NEON TUBE\n\nKeep the original wide rounded rectangular headline frame.\n\nConstruct its entire outline from continuous luminous neon tube strokes.\n\nUse a bright concentrated light core, saturated theme-adaptive edges, and a visible soft external halo.\n\nKeep all four edges and rounded corners equally illuminated.\n\nThe interior must remain dark.\n\nDo not use wooden signs, paper labels, vintage plaques, cream panels, metallic plates, matte plastic, or ordinary UI cards.\n\n5. HEADLINE TYPOGRAPHY — NEON LIGHTING\n\nThe headline must use unmistakable neon tube lettering.\n\nEach character must have a complete luminous outline tracing its actual shape, a concentrated bright inner core, a saturated colored edge, and soft outer light diffusion.\n\nThe neon lettering must be visibly luminous even at smaller sizes.\n\nDo not use plain typography with only an outer shadow or blur effect.\n\nKeep the original text hierarchy, position, alignment, spacing, and proportions.\n\nThe headline and surrounding neon frame must share one coordinated luminous material.\n\n6. EXTERNAL DECORATIVE OBJECTS — NEON LINE ART\n\nPreserve the original decorative object positions and approximate sizes.\n\nThe subject matter may adapt to the current product theme.\n\nAll external objects must be rendered as consistent neon tube illustrations.\n\nUse bright luminous contour strokes, saturated edges, and subtle diffused outer halos.\n\nKeep the interiors mostly dark or transparent.\n\nDo not use flat filled icons, cartoon stickers, realistic 3D objects, metallic illustrations, watercolor, or ordinary clipart.\n\n7. PHONE FRAME AND INTERNAL UI\n\nKeep the phone's original position, proportions, and visual hierarchy.\n\nThe external phone frame may receive subtle controlled rim lighting to separate it from the dark background.\n\nDo not apply excessive neon effects to the actual App screenshot.\n\nThe phone screen must retain its original natural colors and exact interface content.\n\nDo not recolor the screenshot to match the external neon palette.\n\n8. THEME-ADAPTIVE NEON COLOR SYSTEM\n\nSelect the neon accent palette based on the current product's brand identity.\n\nAllow pink, red, orange, amber, yellow, violet, purple, blue, cyan, or coordinated complementary variations.\n\nThe background undertone, headline border, lettering, and external decorative objects may change color together as a coherent design system.\n\nDo not lock the template to pink or red.\n\nNever turn the external background into a bright full-canvas theme-colored gradient.\n\n9. FINAL NON-NEGOTIABLE REQUIREMENTS\n\nPreserve the original phone layout and exact supplied App screenshot.\n\nPreserve the headline position and geometry.\n\nKeep the background deeply dark and abstract.\n\nKeep the headline frame as a continuous luminous neon tube.\n\nKeep every headline character visibly neon illuminated.\n\nKeep all external decorative objects in consistent neon line art.\n\nAllow theme-adaptive dark background colors and neon accents.\n\nThe outer promotional design may adapt. The original App screenshot must never change.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 23/evidence/page_3.png"
+    }
+  ]
+}

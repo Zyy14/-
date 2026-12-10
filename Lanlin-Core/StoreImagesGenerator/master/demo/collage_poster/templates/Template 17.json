@@ -1,0 +1,259 @@
+{
+  "id": "Template 17",
+  "label": "模版17：（  油画复古风）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 5,
+  "source_draft": "c5324283-d50e-40b0-b989-cf4cdde9ff4b",
+  "preview_images": [
+    {
+      "path": "references/Template 17/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 17/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 17/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 17/evidence/page_3.png",
+      "label": "效果图 4"
+    },
+    {
+      "path": "references/Template 17/evidence/page_4.png",
+      "label": "效果图 5"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Modify the reference image rather than creating a new composition. Add only the missing foreground on the intermediate image, for a final 1290×2796 vertical canvas. There is no phone in the reference, so do not add one; there is no phone-screen UI or functional screen-region layout, so do not invent one. Preserve the exact foreground layout: the centered retro display-shaped frame in the upper section, its three vertical inner image compartments, the small full-body person inside the middle compartment, the three paper labels around the display, the hanging framed portrait in the lower-left/center area, its pin-and-string attachment, the tilted image card at upper right, the larger tilted framed image at lower right, the partially cropped frames along the side edges, and the rounded title plaque near the bottom. Keep every element's position, scale, angle, crop, overlap, attachment, and subject correspondence unchanged. Keep the people within the same image regions at the same approximate proportions and crops. Preserve the bottom title region as a wide rounded plaque with one centered line, but remove all original text and set the new main title to “TIDE NOTES”; replace the three upper labels with short original coastal-journal captions. Restyle the same people in airy teal-and-coral resort clothing with new accessories, held items, and poses while keeping them inside their original regions. Redesign the upper display as a pearl-white and teal viewing cabinet, the labels as coral-edged travel tags, the hanging fixture as a turquoise glass pin with cream cords, and the image cards and frames with shell, wave, postcard, and sand-gold details. Replace the brand palette with deep teal, seafoam, warm coral, pearl white, and sand gold. Do not describe or generate the background.",
+      "decor_prompt": "Create a pure chroma-key green overlay layer matching the 1290×2796 reference canvas. Include only the people and decorative foreground elements, preserving every region, crop, scale, angle, overlap, attachment, and correspondence from the reference: the centered retro display-shaped frame in the upper section with three vertical image compartments; the small full-body person confined to its middle compartment; three paper-label shapes attached around the upper display; the lower-left/center hanging portrait with its person at the same head-and-shoulders crop, suspended from the same pin-and-string arrangement; the upper-right tilted image card; the larger lower-right tilted framed image containing its person at the same approximate scale; and the partially cropped decorative frames at the side edges. Keep each label or frame associated with the same subject or region it originally identifies. Restyle the same people in airy teal-and-coral coastal resort outfits, with new accessories and adjusted poses inside their unchanged regions. Redesign the upper display as a pearl-white and teal viewing cabinet, the labels as coral-edged travel tags with no text, the hanging fixture as a turquoise glass pin with cream cords, and the cards and frames with shell, wave, postcard, and sand-gold details. Use deep teal, seafoam, coral, pearl white, and sand gold as the new brand palette. The green must be flat, uniform, and visible around all isolated elements. Do not render any background, phone, screen UI, title plaque, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "# UNIVERSAL APP STORE VISUAL REDESIGN\n**1290 × 2796 px | COMPOSITION LOCK × TOTAL VISUAL RECONSTRUCTION**\n\nTransform reference.png into a completely new, premium App Store visual.\n\n### 1. COMPOSITION = STRUCTURE ONLY\n\nPreserve the original composition, vertical proportions, major element positions, visual hierarchy, spacing, overlaps, cropping, and spatial relationships.\n\nKeep the original upper and lower sections and their horizontal division.\n\nPreserve the approximate positions and proportions of the title, person, cards, decorative elements, pins, and connector lines.\n\nDo not add or remove major structural elements. Do not add a device if none exists in the reference.\n\n### 2. PRODUCT DOCUMENT = CREATIVE AUTHORITY\n\nRead the current product document and derive the complete visual direction from it: product personality, audience, colors, materials, environment, graphic language, and visual atmosphere.\n\nThe product document determines what the new image should look and feel like.\n\nNever inherit the reference image's theme, colors, background artwork, decorative motifs, or previous projects' visual styles.\n\nDo not introduce unrelated or unsupported objects.\n\n### 3. BACKGROUND = REBUILD FROM ZERO\n\n**The background is a major designed visual component, not an empty color layer.**\n\nCompletely replace the entire background, edge to edge. Design a new background composition specifically for the current product.\n\nBuild a visually rich environment with clearly distinguishable:\n\n- Multiple color regions with intentional contrast and transitions.\n- Foreground, middle-ground, and background layers.\n- Original graphic shapes, silhouettes, and spatial compositions.\n- Varied materials, surface textures, and lighting treatments.\n- Depth, shadows, highlights, and visual connections between elements.\n\nCreate visual variation across the entire canvas. Different areas should have their own visual character while remaining part of one coherent design.\n\nAvoid a single dominant color filling the entire image. Avoid relying on one gradient, blurred lighting, or a few floating decorations to represent the whole background.\n\n**Do not simply recolor the reference. Do not preserve its original background composition. Create an entirely new visual environment.**\n\nAll background decisions must be derived from the current product document. Do not use a fixed theme, preset color palette, or recurring decorative style.\n\n### 4. TYPOGRAPHY\n\nPreserve the original title region, alignment, hierarchy, approximate scale, and line structure.\n\nReinvent the typography to suit the current product identity. Allow creative freedom in font style, letterforms, weight, outlines, spacing, and dimensional treatment.\n\nUse the exact title copy supplied for the current project.\n\nNo invented headlines, random words, placeholder text, or additional copy.\n\n### 5. PEOPLE AND OBJECTS\n\nIf model.png is supplied, use only its face as the identity reference.\n\nRedesign the person's clothing, pose, activity, and styling according to the explicit current-project instructions and product document.\n\nPreserve natural adult body proportions and realistic anatomy.\n\nRedesign all decorative objects, cards, graphics, pins, and connector lines. Preserve their original positions and spatial relationships, but freely reinvent their shapes, colors, materials, and appearance.\n\n### 6. VISUAL INTEGRATION\n\nThe background, typography, person, and decorative elements must look like parts of one professionally art-directed composition.\n\nUse consistent lighting, perspective, depth, color relationships, and material treatment.\n\nAvoid flat pasted layers, isolated objects, repetitive template decorations, excessive stickers, and generic visual effects.\n\n### 7. STRICT PRIORITIES\n\n1. Preserve the original composition and structural layout.\n2. Completely replace the original background and visual styling.\n3. Follow the current product document for all creative decisions.\n4. Preserve the supplied person's facial identity and any actual app UI.\n5. Use only the exact supplied title copy.\n\nNo inherited themes. No fixed palette. No monochromatic background. No copied template artwork.\n\n### FINAL DIRECTION\n\nKeep the structure. Rebuild the entire visual identity.\n\nA genuinely new background composition, varied color relationships, distinct spatial layers, original graphic language, and cohesive product-specific art direction.\n\nFinal output: 1290 × 2796 px, portrait orientation.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 17/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Using the reference image as the edit source, add or restyle only its foreground elements. Preserve the phone’s position, size, and angle: there is no phone, so add none. Preserve the screen-area divisions and their arrangement, the title area’s position, size, alignment, and three-line layout, the woman’s region, crop, and approximate scale, and the positions, sizes, and relationships of the pinned card, pins, connector lines, and right-side accent. Replace the title with “Style Your” in the short label and “Next Look” on the next two lines as “Next” and “Lookbook.” Restyle the same woman in a vivid teal contemporary outfit, carrying a coordinated shoulder bag in a relaxed fashion pose. Change the pinned card into a fabric-and-accessory styling swatch, and recolor the foreground accents coral, teal, and warm white. Do not change or describe the background.",
+      "decor_prompt": "On a perfectly solid chroma-green background, reproduce only the person and overlay decorations from the reference in their same regions, sizes, crop, and relationships. Include the same woman centered in the lower area at the same approximate scale, restyled in a vivid teal contemporary outfit, carrying a coordinated shoulder bag and holding a relaxed fashion pose. Keep the small pinned detail card in the upper-left of the photo area, changing its contents to a fabric-and-accessory styling swatch coordinated with her outfit. Keep the pin markers, connector lines, and small right-side accent in their original positions and proportions, recolored coral, teal, and warm white. The card is a styling detail, not a callout for an item held by the woman. Do not include a background, phone, screen, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "# UNIVERSAL APP STORE VISUAL REDESIGN\n**1290 × 2796 px | COMPOSITION LOCK × TOTAL VISUAL RECONSTRUCTION**\n\nTransform reference.png into a completely new, premium App Store visual.\n\n### 1. COMPOSITION = STRUCTURE ONLY\n\nPreserve the original composition, vertical proportions, major element positions, visual hierarchy, spacing, overlaps, cropping, and spatial relationships.\n\nKeep the original upper and lower sections and their horizontal division.\n\nPreserve the approximate positions and proportions of the title, person, cards, decorative elements, pins, and connector lines.\n\nDo not add or remove major structural elements. Do not add a device if none exists in the reference.\n\n### 2. PRODUCT DOCUMENT = CREATIVE AUTHORITY\n\nRead the current product document and derive the complete visual direction from it: product personality, audience, colors, materials, environment, graphic language, and visual atmosphere.\n\nThe product document determines what the new image should look and feel like.\n\nNever inherit the reference image's theme, colors, background artwork, decorative motifs, or previous projects' visual styles.\n\nDo not introduce unrelated or unsupported objects.\n\n### 3. BACKGROUND = REBUILD FROM ZERO\n\n**The background is a major designed visual component, not an empty color layer.**\n\nCompletely replace the entire background, edge to edge. Design a new background composition specifically for the current product.\n\nBuild a visually rich environment with clearly distinguishable:\n\n- Multiple color regions with intentional contrast and transitions.\n- Foreground, middle-ground, and background layers.\n- Original graphic shapes, silhouettes, and spatial compositions.\n- Varied materials, surface textures, and lighting treatments.\n- Depth, shadows, highlights, and visual connections between elements.\n\nCreate visual variation across the entire canvas. Different areas should have their own visual character while remaining part of one coherent design.\n\nAvoid a single dominant color filling the entire image. Avoid relying on one gradient, blurred lighting, or a few floating decorations to represent the whole background.\n\n**Do not simply recolor the reference. Do not preserve its original background composition. Create an entirely new visual environment.**\n\nAll background decisions must be derived from the current product document. Do not use a fixed theme, preset color palette, or recurring decorative style.\n\n### 4. TYPOGRAPHY\n\nPreserve the original title region, alignment, hierarchy, approximate scale, and line structure.\n\nReinvent the typography to suit the current product identity. Allow creative freedom in font style, letterforms, weight, outlines, spacing, and dimensional treatment.\n\nUse the exact title copy supplied for the current project.\n\nNo invented headlines, random words, placeholder text, or additional copy.\n\n### 5. PEOPLE AND OBJECTS\n\nIf model.png is supplied, use only its face as the identity reference.\n\nRedesign the person's clothing, pose, activity, and styling according to the explicit current-project instructions and product document.\n\nPreserve natural adult body proportions and realistic anatomy.\n\nRedesign all decorative objects, cards, graphics, pins, and connector lines. Preserve their original positions and spatial relationships, but freely reinvent their shapes, colors, materials, and appearance.\n\n### 6. VISUAL INTEGRATION\n\nThe background, typography, person, and decorative elements must look like parts of one professionally art-directed composition.\n\nUse consistent lighting, perspective, depth, color relationships, and material treatment.\n\nAvoid flat pasted layers, isolated objects, repetitive template decorations, excessive stickers, and generic visual effects.\n\n### 7. STRICT PRIORITIES\n\n1. Preserve the original composition and structural layout.\n2. Completely replace the original background and visual styling.\n3. Follow the current product document for all creative decisions.\n4. Preserve the supplied person's facial identity and any actual app UI.\n5. Use only the exact supplied title copy.\n\nNo inherited themes. No fixed palette. No monochromatic background. No copied template artwork.\n\n### FINAL DIRECTION\n\nKeep the structure. Rebuild the entire visual identity.\n\nA genuinely new background composition, varied color relationships, distinct spatial layers, original graphic language, and cohesive product-specific art direction.\n\nFinal output: 1290 × 2796 px, portrait orientation.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 17/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Second-pass edit of the middle image, using the reference itself as the base rather than creating a new composition. On a 1290 × 2796 vertical canvas, restore and preserve the single oversized portrait phone centered across the upper and middle page, with exactly the same position, size, near-upright angle, perspective, outline, cropping, and lower-right overlap by the person. Inside the screen, preserve only the functional area layout: compact controls at the top; a left-aligned heading and short introductory zone below; a full-width horizontal progress/divider row; two equal side-by-side visual cards in the center; an open lower information area; two horizontally aligned pill controls near the bottom; and a compact bottom navigation strip. Remove all specific reference interface content so these zones can later receive the user’s own screenshots. Keep a wide, one-line, left-aligned title block in the same lower-left position and at the same size, but replace the original title with “Café Trail.” Keep one woman in the same lower-right region, at the same approximate scale and upper-torso crop, still extending beyond the right and bottom edges; change her styling to a rust-orange café jacket over a cream top, change her pose to an upright head looking toward the phone, and have her lift a compact reusable coffee cup within the existing person region. Preserve all decoration placements and attachments: the slim layered cluster beside the phone’s lower-left edge must remain the same size and angle and continue pointing toward that phone area; redraw it as café stamp slips and cup-sleeve tags. Keep the small attached tabs along the phone’s top edge but redraw them as coffee-bean and cream-label tabs. Keep the small circular accent immediately above-left of the title block but redraw it as a turquoise enamel-style dot. Change the brand palette to espresso brown, terracotta, cream, coral, and turquoise. Add no extra phones, people, cards, arrows, or decorative anchors. Do not describe or alter the background in this pass.",
+      "decor_prompt": "Create a foreground overlay on a completely uniform pure chroma-green background. Include one woman only in the same lower-right region as the reference, at the same approximate scale, with the same upper-torso crop extending beyond the right and bottom edges. Restyle her in a rust-orange café jacket over a cream top; change her action to an upright head position looking toward the phone’s expected location while lifting a compact reusable coffee cup within the existing person silhouette. Preserve the decorative anchors without drawing the phone: place a narrow layered cluster immediately beside the expected lower-left edge of the phone, at the same size and angle, still pointing toward that phone area rather than toward the woman; redraw it as overlapping café stamp slips and cup-sleeve tags in cream, terracotta, espresso brown, and turquoise. Along the expected top edge of the phone, retain the same row of small attached tabs but redraw them as alternating coffee-bean and cream-label tabs. Retain the small circular accent immediately above-left of the expected title area and redraw it as a turquoise enamel-style dot. Do not add unrelated decorations. Do not draw any background scene or gradient, phone, screen interface, title block, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "# UNIVERSAL APP STORE VISUAL REDESIGN\n**1290 × 2796 px | COMPOSITION LOCK × TOTAL VISUAL RECONSTRUCTION**\n\nTransform reference.png into a completely new, premium App Store visual.\n\n### 1. COMPOSITION = STRUCTURE ONLY\n\nPreserve the original composition, vertical proportions, major element positions, visual hierarchy, spacing, overlaps, cropping, and spatial relationships.\n\nKeep the original upper and lower sections and their horizontal division.\n\nPreserve the approximate positions and proportions of the title, person, cards, decorative elements, pins, and connector lines.\n\nDo not add or remove major structural elements. Do not add a device if none exists in the reference.\n\n### 2. PRODUCT DOCUMENT = CREATIVE AUTHORITY\n\nRead the current product document and derive the complete visual direction from it: product personality, audience, colors, materials, environment, graphic language, and visual atmosphere.\n\nThe product document determines what the new image should look and feel like.\n\nNever inherit the reference image's theme, colors, background artwork, decorative motifs, or previous projects' visual styles.\n\nDo not introduce unrelated or unsupported objects.\n\n### 3. BACKGROUND = REBUILD FROM ZERO\n\n**The background is a major designed visual component, not an empty color layer.**\n\nCompletely replace the entire background, edge to edge. Design a new background composition specifically for the current product.\n\nBuild a visually rich environment with clearly distinguishable:\n\n- Multiple color regions with intentional contrast and transitions.\n- Foreground, middle-ground, and background layers.\n- Original graphic shapes, silhouettes, and spatial compositions.\n- Varied materials, surface textures, and lighting treatments.\n- Depth, shadows, highlights, and visual connections between elements.\n\nCreate visual variation across the entire canvas. Different areas should have their own visual character while remaining part of one coherent design.\n\nAvoid a single dominant color filling the entire image. Avoid relying on one gradient, blurred lighting, or a few floating decorations to represent the whole background.\n\n**Do not simply recolor the reference. Do not preserve its original background composition. Create an entirely new visual environment.**\n\nAll background decisions must be derived from the current product document. Do not use a fixed theme, preset color palette, or recurring decorative style.\n\n### 4. TYPOGRAPHY\n\nPreserve the original title region, alignment, hierarchy, approximate scale, and line structure.\n\nReinvent the typography to suit the current product identity. Allow creative freedom in font style, letterforms, weight, outlines, spacing, and dimensional treatment.\n\nUse the exact title copy supplied for the current project.\n\nNo invented headlines, random words, placeholder text, or additional copy.\n\n### 5. PEOPLE AND OBJECTS\n\nIf model.png is supplied, use only its face as the identity reference.\n\nRedesign the person's clothing, pose, activity, and styling according to the explicit current-project instructions and product document.\n\nPreserve natural adult body proportions and realistic anatomy.\n\nRedesign all decorative objects, cards, graphics, pins, and connector lines. Preserve their original positions and spatial relationships, but freely reinvent their shapes, colors, materials, and appearance.\n\n### 6. VISUAL INTEGRATION\n\nThe background, typography, person, and decorative elements must look like parts of one professionally art-directed composition.\n\nUse consistent lighting, perspective, depth, color relationships, and material treatment.\n\nAvoid flat pasted layers, isolated objects, repetitive template decorations, excessive stickers, and generic visual effects.\n\n### 7. STRICT PRIORITIES\n\n1. Preserve the original composition and structural layout.\n2. Completely replace the original background and visual styling.\n3. Follow the current product document for all creative decisions.\n4. Preserve the supplied person's facial identity and any actual app UI.\n5. Use only the exact supplied title copy.\n\nNo inherited themes. No fixed palette. No monochromatic background. No copied template artwork.\n\n### FINAL DIRECTION\n\nKeep the structure. Rebuild the entire visual identity.\n\nA genuinely new background composition, varied color relationships, distinct spatial layers, original graphic language, and cohesive product-specific art direction.\n\nFinal output: 1290 × 2796 px, portrait orientation.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 17/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Using the reference as the image to modify, add only the missing foreground at 1290 × 2796. Preserve the main upright, front-facing phone in the lower center at exactly the same relative position, scale, and angle, and preserve the narrow cropped portion of the second upright phone at the far-right edge. Retain only the screen’s functional zoning: a compact header strip, a dominant two-column visual-content area with small caption strips, a centered outlined action button beneath it, and a fixed four-item bottom navigation bar; leave these regions ready for the user’s replacement screenshots and do not reproduce the reference’s specific interface content. Keep the headline in the same upper region, with the same overall size, two centered lines, spacing, and alignment, but replace the original wording with exactly “Collect Your” on line one and “Ideas” on line two. There is no separate replaceable person, so add none. Keep one small circular decoration overlapping the left side of the phone’s upper content area, one thin curved decoration at the headline’s upper-right, and one small flourish near the lower-right edge; change them into an aqua compass seal and coral dashed navigation-route marks. Replace the brand styling with midnight navy, aqua, coral, and warm ivory. Do not describe or create any background.",
+      "decor_prompt": "Create only the green-screen overlay layer at 1290 × 2796. Use a perfectly uniform pure chroma green background. There is no separate replaceable person in the reference, so do not add a person. Preserve the reference decoration placements, scales, and attachments: place one small circular overlay where it overlaps the left edge of the phone’s upper content area, one thin curved overlay at the upper-right side of the headline region, and one small linear flourish near the lower-right edge. Redesign these as an aqua compass seal, a coral dashed route curve, and a matching coral route flourish, respectively. Do not draw the background, either phone, any screen interface, or any headline text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "# UNIVERSAL APP STORE VISUAL REDESIGN\n**1290 × 2796 px | COMPOSITION LOCK × TOTAL VISUAL RECONSTRUCTION**\n\nTransform reference.png into a completely new, premium App Store visual.\n\n### 1. COMPOSITION = STRUCTURE ONLY\n\nPreserve the original composition, vertical proportions, major element positions, visual hierarchy, spacing, overlaps, cropping, and spatial relationships.\n\nKeep the original upper and lower sections and their horizontal division.\n\nPreserve the approximate positions and proportions of the title, person, cards, decorative elements, pins, and connector lines.\n\nDo not add or remove major structural elements. Do not add a device if none exists in the reference.\n\n### 2. PRODUCT DOCUMENT = CREATIVE AUTHORITY\n\nRead the current product document and derive the complete visual direction from it: product personality, audience, colors, materials, environment, graphic language, and visual atmosphere.\n\nThe product document determines what the new image should look and feel like.\n\nNever inherit the reference image's theme, colors, background artwork, decorative motifs, or previous projects' visual styles.\n\nDo not introduce unrelated or unsupported objects.\n\n### 3. BACKGROUND = REBUILD FROM ZERO\n\n**The background is a major designed visual component, not an empty color layer.**\n\nCompletely replace the entire background, edge to edge. Design a new background composition specifically for the current product.\n\nBuild a visually rich environment with clearly distinguishable:\n\n- Multiple color regions with intentional contrast and transitions.\n- Foreground, middle-ground, and background layers.\n- Original graphic shapes, silhouettes, and spatial compositions.\n- Varied materials, surface textures, and lighting treatments.\n- Depth, shadows, highlights, and visual connections between elements.\n\nCreate visual variation across the entire canvas. Different areas should have their own visual character while remaining part of one coherent design.\n\nAvoid a single dominant color filling the entire image. Avoid relying on one gradient, blurred lighting, or a few floating decorations to represent the whole background.\n\n**Do not simply recolor the reference. Do not preserve its original background composition. Create an entirely new visual environment.**\n\nAll background decisions must be derived from the current product document. Do not use a fixed theme, preset color palette, or recurring decorative style.\n\n### 4. TYPOGRAPHY\n\nPreserve the original title region, alignment, hierarchy, approximate scale, and line structure.\n\nReinvent the typography to suit the current product identity. Allow creative freedom in font style, letterforms, weight, outlines, spacing, and dimensional treatment.\n\nUse the exact title copy supplied for the current project.\n\nNo invented headlines, random words, placeholder text, or additional copy.\n\n### 5. PEOPLE AND OBJECTS\n\nIf model.png is supplied, use only its face as the identity reference.\n\nRedesign the person's clothing, pose, activity, and styling according to the explicit current-project instructions and product document.\n\nPreserve natural adult body proportions and realistic anatomy.\n\nRedesign all decorative objects, cards, graphics, pins, and connector lines. Preserve their original positions and spatial relationships, but freely reinvent their shapes, colors, materials, and appearance.\n\n### 6. VISUAL INTEGRATION\n\nThe background, typography, person, and decorative elements must look like parts of one professionally art-directed composition.\n\nUse consistent lighting, perspective, depth, color relationships, and material treatment.\n\nAvoid flat pasted layers, isolated objects, repetitive template decorations, excessive stickers, and generic visual effects.\n\n### 7. STRICT PRIORITIES\n\n1. Preserve the original composition and structural layout.\n2. Completely replace the original background and visual styling.\n3. Follow the current product document for all creative decisions.\n4. Preserve the supplied person's facial identity and any actual app UI.\n5. Use only the exact supplied title copy.\n\nNo inherited themes. No fixed palette. No monochromatic background. No copied template artwork.\n\n### FINAL DIRECTION\n\nKeep the structure. Rebuild the entire visual identity.\n\nA genuinely new background composition, varied color relationships, distinct spatial layers, original graphic language, and cohesive product-specific art direction.\n\nFinal output: 1290 × 2796 px, portrait orientation.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 17/evidence/page_3.png"
+    },
+    {
+      "index": 4,
+      "prompt": "Using the reference image as the edit target, add or revise only the foreground. Keep the large app interface panel in the same position, size, and slight tilt; there is no separate phone. Preserve its functional regions and layout: the small image and information area across the upper portion, the wide control beneath it, and the larger diagram area with labels and controls below. Keep the title area at the bottom in the same position, size, two-line layout, and left alignment, replacing the original wording with new copy. Keep the replaceable person in the upper-left image area with the same crop and approximate scale. Keep the decorative elements in their original positions, sizes, and relationships to the interface and person. Change the person's clothing, props, and pose, and redesign the decorative objects and brand colors. Do not describe or change the background; do not use this prompt for the whole image.",
+      "decor_prompt": "On a solid pure green background, add only the replaceable person and the decorative overlays in the same regions, approximate sizes, crops, and relationships as in the reference. Keep the person in the small upper-left image area as the same individual, changing their clothing, carried props, and pose to fit the new theme. Preserve the decorative marks near the upper interface area and the star-and-swoosh grouping beside the lower-right title area in their original positions and scale, but redesign them as new themed objects in new brand colors. If any close-up or marker depicts the same person or their held object, keep that correspondence and change both to the matching new-theme equivalent. Do not add a phone, screen, background, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "# UNIVERSAL APP STORE VISUAL REDESIGN\n**1290 × 2796 px | COMPOSITION LOCK × TOTAL VISUAL RECONSTRUCTION**\n\nTransform reference.png into a completely new, premium App Store visual.\n\n### 1. COMPOSITION = STRUCTURE ONLY\n\nPreserve the original composition, vertical proportions, major element positions, visual hierarchy, spacing, overlaps, cropping, and spatial relationships.\n\nKeep the original upper and lower sections and their horizontal division.\n\nPreserve the approximate positions and proportions of the title, person, cards, decorative elements, pins, and connector lines.\n\nDo not add or remove major structural elements. Do not add a device if none exists in the reference.\n\n### 2. PRODUCT DOCUMENT = CREATIVE AUTHORITY\n\nRead the current product document and derive the complete visual direction from it: product personality, audience, colors, materials, environment, graphic language, and visual atmosphere.\n\nThe product document determines what the new image should look and feel like.\n\nNever inherit the reference image's theme, colors, background artwork, decorative motifs, or previous projects' visual styles.\n\nDo not introduce unrelated or unsupported objects.\n\n### 3. BACKGROUND = REBUILD FROM ZERO\n\n**The background is a major designed visual component, not an empty color layer.**\n\nCompletely replace the entire background, edge to edge. Design a new background composition specifically for the current product.\n\nBuild a visually rich environment with clearly distinguishable:\n\n- Multiple color regions with intentional contrast and transitions.\n- Foreground, middle-ground, and background layers.\n- Original graphic shapes, silhouettes, and spatial compositions.\n- Varied materials, surface textures, and lighting treatments.\n- Depth, shadows, highlights, and visual connections between elements.\n\nCreate visual variation across the entire canvas. Different areas should have their own visual character while remaining part of one coherent design.\n\nAvoid a single dominant color filling the entire image. Avoid relying on one gradient, blurred lighting, or a few floating decorations to represent the whole background.\n\n**Do not simply recolor the reference. Do not preserve its original background composition. Create an entirely new visual environment.**\n\nAll background decisions must be derived from the current product document. Do not use a fixed theme, preset color palette, or recurring decorative style.\n\n### 4. TYPOGRAPHY\n\nPreserve the original title region, alignment, hierarchy, approximate scale, and line structure.\n\nReinvent the typography to suit the current product identity. Allow creative freedom in font style, letterforms, weight, outlines, spacing, and dimensional treatment.\n\nUse the exact title copy supplied for the current project.\n\nNo invented headlines, random words, placeholder text, or additional copy.\n\n### 5. PEOPLE AND OBJECTS\n\nIf model.png is supplied, use only its face as the identity reference.\n\nRedesign the person's clothing, pose, activity, and styling according to the explicit current-project instructions and product document.\n\nPreserve natural adult body proportions and realistic anatomy.\n\nRedesign all decorative objects, cards, graphics, pins, and connector lines. Preserve their original positions and spatial relationships, but freely reinvent their shapes, colors, materials, and appearance.\n\n### 6. VISUAL INTEGRATION\n\nThe background, typography, person, and decorative elements must look like parts of one professionally art-directed composition.\n\nUse consistent lighting, perspective, depth, color relationships, and material treatment.\n\nAvoid flat pasted layers, isolated objects, repetitive template decorations, excessive stickers, and generic visual effects.\n\n### 7. STRICT PRIORITIES\n\n1. Preserve the original composition and structural layout.\n2. Completely replace the original background and visual styling.\n3. Follow the current product document for all creative decisions.\n4. Preserve the supplied person's facial identity and any actual app UI.\n5. Use only the exact supplied title copy.\n\nNo inherited themes. No fixed palette. No monochromatic background. No copied template artwork.\n\n### FINAL DIRECTION\n\nKeep the structure. Rebuild the entire visual identity.\n\nA genuinely new background composition, varied color relationships, distinct spatial layers, original graphic language, and cohesive product-specific art direction.\n\nFinal output: 1290 × 2796 px, portrait orientation.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 17/evidence/page_4.png"
+    }
+  ]
+}

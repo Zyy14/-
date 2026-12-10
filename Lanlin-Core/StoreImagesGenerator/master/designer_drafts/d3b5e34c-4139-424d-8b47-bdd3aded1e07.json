@@ -1,0 +1,281 @@
+{
+  "id": "d3b5e34c-4139-424d-8b47-bdd3aded1e07",
+  "name": "模版6：（夹子纸张海洋蓝）",
+  "version": 24,
+  "created_at": "2026-09-30T03:20:38.229908+00:00",
+  "updated_at": "2026-09-30T09:06:51.360252+00:00",
+  "updated_by": "",
+  "status": "published",
+  "split_points": [
+    0,
+    531,
+    1037,
+    1549,
+    2074
+  ],
+  "analysis_config": "default",
+  "pages": [
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#209FE0",
+            "#0B78A7",
+            "#FFFFFF",
+            "#0B1732",
+            "#F04C57",
+            "#55C9E8"
+          ],
+          "decorations": [
+            "irregular white scalloped cutout shape",
+            "small solid circular accent shapes",
+            "red circular fastener-like details",
+            "soft layered drop shadows",
+            "subtle glossy highlights",
+            "organic rounded edge treatments"
+          ],
+          "layout_structure": "Vertical scrapbook-style composition with a full-bleed blue textured background, a large irregular white organic silhouette centered behind the main content, and three overlapping rounded rectangular image panels arranged diagonally from upper right to lower center. Typography occupies clear negative-space pockets on the upper left and middle right.",
+          "mood": [
+            "fresh",
+            "playful",
+            "energetic",
+            "editorial",
+            "handcrafted"
+          ],
+          "person_present": true,
+          "person_role": "Photographic human figures appear inside the embedded image panels as lifestyle-oriented visual subjects, adding scale, emotion, and activity to the composition.",
+          "person_style": "Casual lifestyle and editorial photographic styling, naturally posed, brightly lit, and integrated into colorful image panels.",
+          "phone_position": "No phone or device frame is present. The main visual content consists of three rounded rectangular photo-card panels occupying approximately 70% of the canvas height and 82% of the canvas width, with the largest panel in the lower center.",
+          "title_position": "Primary title block is positioned in the upper-left quadrant within the white negative-space area; a secondary title block is placed in the middle-right area between the overlapping panels.",
+          "title_style": "Dark navy handwritten brush-script typography with an informal editorial character, high contrast against the white shape, and small blue circular accent elements nearby.",
+          "visual_hierarchy": "Foreground: three overlapping rounded image panels with thick white borders, red circular fastener details, and pronounced soft shadows. Midground: a large irregular white scalloped cutout that unifies the composition and provides text space. Background: saturated blue full-bleed fluid texture with subtle ripple highlights and depth variation."
+        },
+        "bg_prompt": "Create a vertical 1290x2796 abstract background only. Use a saturated blue-to-cyan fluid gradient, transitioning from vivid medium blue near the upper center to deeper teal-blue toward the lower edges. Add soft translucent wave bands, subtle watery ripple distortions, and scattered glossy caustic highlights without forming any recognizable objects or scenery. Place a large irregular white organic scalloped silhouette in the central vertical area, extending from approximately 12% to 91% of the canvas height and leaving a narrow blue border around the composition. Keep the white shape clean and mostly flat with very soft ambient shading at its edges. Maintain a bright, fresh, playful editorial mood. No text, no people, no devices, no image panels, no icons, no logos, and no business-specific imagery.",
+        "initial_prompt": "Create a vertical 1290x2796 app-store promotional composition using a playful editorial scrapbook layout.\n\n- Background: full-bleed saturated blue and cyan abstract fluid texture, with a gentle vertical color transition from brighter blue in the upper area to deeper teal-blue near the lower edges, plus subtle ripple distortion and glossy light reflections.\n- Central midground layer: one large irregular white organic scalloped cutout, centered vertically and spanning approximately 78% of the canvas height and 84% of the canvas width. Keep its edges soft and slightly dimensional with a restrained ambient shadow.\n- Main visual area: three large rounded rectangular photographic image panels with thick white borders. Arrange them in a loose diagonal stack: one medium panel in the upper-right quadrant, one smaller panel overlapping from the left side around the middle, and one dominant panel in the lower-center area. Together they occupy approximately 70% of the canvas height and 82% of the canvas width.\n- Panel treatment: vary the rotation subtly between approximately -6° and +5°, create clear overlaps, use realistic paper or coated-card surfaces, rounded corners, crisp inner image areas, and soft layered shadows that lift each panel from the white cutout.\n- Decorative layer: add 3–5 small solid circular accent shapes in blue, plus 2–3 small red circular fastener-like details attached near the corners of selected panels. Keep the accents generic, glossy, and asymmetrically distributed.\n- Typography-safe areas: reserve the upper-left quadrant, approximately 27% of the canvas width and 24% of the canvas height, as clear white negative space for a primary title overlay. Reserve a second smaller clear area in the middle-right region, approximately 24% of the canvas width and 12% of the canvas height, for secondary text. Do not place panels directly over these areas.\n- Text styling reference: use dark navy handwritten brush-style typography with strong contrast and generous line spacing; the actual copy will be composited later.\n- Layering: maintain a clear foreground of overlapping image panels, a unified white organic midground shape, and a bright textured blue background. Use soft shadows and slight edge highlights to create a tactile printed-collage feel.\n- Overall atmosphere: fresh, playful, energetic, editorial, and handcrafted. Do not specify the subject matter inside the image panels; leave their visual content adaptable to any product category."
+      },
+      "config": {
+        "bg_prompt": "Create a vertical 1290x2796 abstract background only. Use a saturated blue-to-cyan fluid gradient, transitioning from vivid medium blue near the upper center to deeper teal-blue toward the lower edges. Add soft translucent wave bands, subtle watery ripple distortions, and scattered glossy caustic highlights without forming any recognizable objects or scenery. Place a large irregular white organic scalloped silhouette in the central vertical area, extending from approximately 12% to 91% of the canvas height and leaving a narrow blue border around the composition. Keep the white shape clean and mostly flat with very soft ambient shading at its edges. Maintain a bright, fresh, playful editorial mood. No text, no people, no devices, no image panels, no icons, no logos, and no business-specific imagery.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": false,
+        "layout_id": "",
+        "model_gender": "female",
+        "prompt": "Create a vertical 1290x2796 app-store promotional composition using a playful editorial scrapbook layout.\n\n- Background: full-bleed saturated blue and cyan abstract fluid texture, with a gentle vertical color transition from brighter blue in the upper area to deeper teal-blue near the lower edges, plus subtle ripple distortion and glossy light reflections.\n- Central midground layer: one large irregular white organic scalloped cutout, centered vertically and spanning approximately 78% of the canvas height and 84% of the canvas width. Keep its edges soft and slightly dimensional with a restrained ambient shadow.\n- Main visual area: three large rounded rectangular photographic image panels with thick white borders. Arrange them in a loose diagonal stack: one medium panel in the upper-right quadrant, one smaller panel overlapping from the left side around the middle, and one dominant panel in the lower-center area. Together they occupy approximately 70% of the canvas height and 82% of the canvas width.\n- Panel treatment: vary the rotation subtly between approximately -6° and +5°, create clear overlaps, use realistic paper or coated-card surfaces, rounded corners, crisp inner image areas, and soft layered shadows that lift each panel from the white cutout.\n- Decorative layer: add 3–5 small solid circular accent shapes in blue, plus 2–3 small red circular fastener-like details attached near the corners of selected panels. Keep the accents generic, glossy, and asymmetrically distributed.\n- Typography-safe areas: reserve the upper-left quadrant, approximately 27% of the canvas width and 24% of the canvas height, as clear white negative space for a primary title overlay. Reserve a second smaller clear area in the middle-right region, approximately 24% of the canvas width and 12% of the canvas height, for secondary text. Do not place panels directly over these areas.\n- Text styling reference: use dark navy handwritten brush-style typography with strong contrast and generous line spacing; the actual copy will be composited later.\n- Layering: maintain a clear foreground of overlapping image panels, a unified white organic midground shape, and a bright textured blue background. Use soft shadows and slight edge highlights to create a tactile printed-collage feel.\n- Overall atmosphere: fresh, playful, energetic, editorial, and handcrafted. Do not specify the subject matter inside the image panels; leave their visual content adaptable to any product category.",
+        "render_mode": "ai_edit",
+        "screenshot": "",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/d3b5e34c-4139-424d-8b47-bdd3aded1e07/generated_0.png",
+      "generated_image": "generated_0.png",
+      "index": 0,
+      "intermediate_url": null,
+      "ref_image": "ref_p0.png",
+      "ref_url": "/api/designer/assets/d3b5e34c-4139-424d-8b47-bdd3aded1e07/ref_p0.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — A screenshot of MY app, provided only for understanding MY app's visual identity, color scheme and content theme. reference.png has no phone/device frame in this layout, so do NOT add one — keep the illustrative, visual-driven composition.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: A young female swimmer in a sleek athletic swimsuit and silicone swim cap sits at the edge of an indoor swimming pool, resting her hands on a bright kickboard beside the lane lines.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA vertical 1290x2796 background crafted for a premium swim training and interval log app. The outer frame features a fluid, dynamic gradient flowing from vibrant pool electric blue (#0084F4) near the top to a rich deep aquatic navy at the base, infused with subtle luminous magenta-pink (#E8317F) poolside glow accents. Across the outer borders, delicate translucent lane line float ropes, floating pull buoys, swim kickboards, stopwatch pacing dial marks, and shimmering aquatic caustics drift gracefully along smooth hydrodynamic water ribbons. In the central vertical area, occupying approximately 12% to 91% of the canvas height, is a large crisp white organic scalloped card shape with soft ambient drop shadows, leaving a vivid blue-and-pink trimmed framing border around it. The inner white area provides a clean, pristine matte backdrop ready for training logs and pace clock interfaces. Bright, refreshing, athletic, and playful poolside editorial aesthetic with no text, no human figures, no phone mockups, and no brand logos.\n\n\n## Title copy for MY app\nHeadline:\nSwim\nLog\nSets\nHeadline: Pace Clock\n\n\n## CRITICAL rules\n\n- Create original visual elements that represent MY app's theme and features.\n- Do NOT insert a phone frame — the reference style is illustration-driven.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#F4F5F2",
+            "#DCE2E3",
+            "#2B9FE3",
+            "#1788C9",
+            "#0D527D",
+            "#111111",
+            "#FFFFFF"
+          ],
+          "decorations": [
+            "small abstract line-art accent in the upper-left corner",
+            "repeating vertical blue rectangular accents along the side margins",
+            "soft photographic fluid texture with bright white highlights",
+            "subtle organic particle and bubble-like details in the blue area"
+          ],
+          "layout_structure": "A vertically split composition: a light neutral left panel containing a stacked device-screenshot column, and a vivid blue textured right panel containing a large lifestyle model figure. The two zones overlap slightly in the lower-middle area, creating a layered editorial App Store screenshot layout.",
+          "mood": [
+            "fresh",
+            "energetic",
+            "playful",
+            "lifestyle-oriented",
+            "high-contrast"
+          ],
+          "person_present": true,
+          "person_role": "Large foreground visual anchor on the right, adding human presence and partially overlapping the device-screenshot column.",
+          "person_style": "Young lifestyle model with a sporty casual appearance, natural expression, and polished commercial illustration/photorealistic rendering.",
+          "phone_position": "Multiple vertically stacked device frames are aligned in the left half of the canvas, occupying approximately 45% of the total width and extending from the upper-middle area to the bottom edge. The devices are slightly overlapped and partially cropped by the bottom edge and by the foreground figure.",
+          "title_position": "Across the upper 15% of the composition, with the main title spanning from the upper-left toward the upper-right and remaining above the device and figure layers.",
+          "title_style": "Large handwritten brush-script lettering with a casual editorial character; dark lettering over the light panel and white lettering over the blue panel, supported by a subtle dark outline or shadow for separation.",
+          "visual_hierarchy": "Foreground: a large human figure on the lower-right, partially overlapping the device column. Midground: several vertically stacked device frames on the left. Background: a two-tone vertical split with a light neutral panel and a vivid blue fluid-textured panel. Secondary accents include repeated rectangular side markers and a small abstract decorative mark near the top-left."
+        },
+        "bg_prompt": "Create a vertical 1290x2796 background with a clean split-panel composition. The left 52% should be a pale cool off-white field in #F4F5F2 with a very subtle paper-like texture and faint cool-gray edge shading in #DCE2E3. The right 48% should transition through a vivid cyan-blue vertical gradient, from #2B9FE3 near the upper area to #1788C9 and #0D527D toward the lower area. Add a soft, high-resolution fluid natural texture on the right panel: layered translucent blue tonal waves, delicate white foam-like highlights near the lower-middle region, and sparse tiny light particles. Keep the composition bright, airy, and energetic, with no foreground objects, no devices, no people, no typography, and no identifiable thematic symbols. Preserve broad uncluttered areas for later compositing.",
+        "initial_prompt": "Create a 1290x2796 vertical App Store promotional composition using a clean editorial split-panel layout. Left panel: reserve approximately 52% of the canvas width for a pale cool off-white background with subtle paper texture. Right panel: use approximately 48% of the canvas width for a vivid cyan-to-deep-blue fluid-textured background with soft natural highlights and sparse atmospheric particles. Main visual area: place a vertical column of 3–4 device frames in the left half, aligned close to the center of the panel, collectively occupying about 43% of the canvas width and extending from roughly 16% to 100% of the canvas height. Stack the devices with small vertical offsets and mild overlap; allow the lowest frame to be partially cropped by the bottom edge. Render the device frames with clean rounded corners, realistic glass and bezel materials, soft contact shadows, and consistent perspective. The displayed screens should remain generic app-interface layouts without specifying any content, category, imagery, or business context. Foreground layer: place one large full-body-to-three-quarter human model on the right side, occupying approximately 48% of the canvas width and extending from around 43% of the height to the bottom edge. Crop the figure naturally at the lower edge, with the head and shoulders clearly visible, a friendly relaxed expression, and a sporty casual commercial styling. Let the figure overlap the right edge of the device column by approximately 5–10% to create depth. Upper title zone: reserve the top 15% of the canvas for later headline compositing, keeping the central upper area readable and relatively uncluttered. Use a large handwritten brush-script title treatment spanning from the upper-left toward the upper-right, with dark lettering on the light panel and white lettering with a subtle dark outline or shadow on the blue panel. Decorative layer: add 8–12 small flat blue rectangular accents distributed vertically along the inner and outer margins of the left panel, using consistent spacing and alternating heights. Include one small abstract line-art accent near the upper-left corner. Keep all decorative elements secondary, geometric, and content-neutral. Overall atmosphere: fresh, energetic, playful, lifestyle-oriented, and high-contrast."
+      },
+      "config": {
+        "bg_prompt": "Create a vertical 1290x2796 background with a clean split-panel composition. The left 52% should be a pale cool off-white field in #F4F5F2 with a very subtle paper-like texture and faint cool-gray edge shading in #DCE2E3. The right 48% should transition through a vivid cyan-blue vertical gradient, from #2B9FE3 near the upper area to #1788C9 and #0D527D toward the lower area. Add a soft, high-resolution fluid natural texture on the right panel: layered translucent blue tonal waves, delicate white foam-like highlights near the lower-middle region, and sparse tiny light particles. Keep the composition bright, airy, and energetic, with no foreground objects, no devices, no people, no typography, and no identifiable thematic symbols. Preserve broad uncluttered areas for later compositing.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "",
+        "model_gender": "female",
+        "prompt": "Create a 1290x2796 vertical App Store promotional composition using a clean editorial split-panel layout. Left panel: reserve approximately 52% of the canvas width for a pale cool off-white background with subtle paper texture. Right panel: use approximately 48% of the canvas width for a vivid cyan-to-deep-blue fluid-textured background with soft natural highlights and sparse atmospheric particles. Main visual area: place a vertical column of 3–4 device frames in the left half, aligned close to the center of the panel, collectively occupying about 43% of the canvas width and extending from roughly 16% to 100% of the canvas height. Stack the devices with small vertical offsets and mild overlap; allow the lowest frame to be partially cropped by the bottom edge. Render the device frames with clean rounded corners, realistic glass and bezel materials, soft contact shadows, and consistent perspective. The displayed screens should remain generic app-interface layouts without specifying any content, category, imagery, or business context. Foreground layer: place one large full-body-to-three-quarter human model on the right side, occupying approximately 48% of the canvas width and extending from around 43% of the height to the bottom edge. Crop the figure naturally at the lower edge, with the head and shoulders clearly visible, a friendly relaxed expression, and a sporty casual commercial styling. Let the figure overlap the right edge of the device column by approximately 5–10% to create depth. Upper title zone: reserve the top 15% of the canvas for later headline compositing, keeping the central upper area readable and relatively uncluttered. Use a large handwritten brush-script title treatment spanning from the upper-left toward the upper-right, with dark lettering on the light panel and white lettering with a subtle dark outline or shadow on the blue panel. Decorative layer: add 8–12 small flat blue rectangular accents distributed vertically along the inner and outer margins of the left panel, using consistent spacing and alternating heights. Include one small abstract line-art accent near the upper-left corner. Keep all decorative elements secondary, geometric, and content-neutral. Overall atmosphere: fresh, energetic, playful, lifestyle-oriented, and high-contrast.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p1.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/d3b5e34c-4139-424d-8b47-bdd3aded1e07/generated_1.png",
+      "generated_image": "generated_1.png",
+      "index": 1,
+      "intermediate_url": null,
+      "ref_image": "ref_p1.png",
+      "ref_url": "/api/designer/assets/d3b5e34c-4139-424d-8b47-bdd3aded1e07/ref_p1.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: A young female swimmer in a sleek athletic swimsuit and silicone swim cap sits at the edge of an indoor swimming pool, resting her hands on a bright kickboard beside the lane lines.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA vertical 1290x2796 background crafted for a poolside swim workout and pace training app, using a clean split-panel composition. The left 52% is an airy, crisp off-white deck field with faint moisture-sheen textures, subtle porcelain-tile grid traces, and soft aquatic edge shading. The right 48% transitions through a dynamic deep lap-pool gradient featuring primary brand color #0084F4 flowing downward into rich cobalt and navy aquatic tones, energized by fine accent highlights of vivid magenta #E8317F shimmering along refractive light refractions. The right panel is enriched with layered translucent water ripples, floating lane-rope disc silhouettes, faint interval pace-clock ring arcs, delicate white water-droplet spray, and glowing ambient caustics. Floating subtly in the lower-middle periphery are tiny swim equipment motifs like kickboard outlines, swim goggles, pull buoys, and stopwatch tick lines. The overall ambiance is luminous, athletic, and pristine, preserving ample uncluttered breathing space for app showcase compositing.\n\n\n## Title copy for MY app\nHeadline: Log\nHeadline: Your Sets\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#2EA7E6",
+            "#0AB7D5",
+            "#FFFFFF",
+            "#F4F0DC",
+            "#173F49",
+            "#0B1B38",
+            "#D9434E"
+          ],
+          "decorations": [
+            "large scalloped white central shape",
+            "tilted floating image-card placeholders",
+            "soft cast shadows",
+            "small glossy red circular accents",
+            "bright reflective texture background",
+            "rounded UI card styling"
+          ],
+          "layout_structure": "Vertical composition with a central app UI card placed over a large white scalloped panel, surrounded by two tilted floating image-card placeholders. No standalone model; human imagery appears only inside placeholder visuals.",
+          "mood": [
+            "bright",
+            "playful",
+            "fresh",
+            "casual",
+            "inviting"
+          ],
+          "person_present": false,
+          "person_role": ".",
+          "person_style": ".",
+          "phone_position": "No full device frame. The main app screenshot/card is centered slightly below the title area, occupying about 62% of the canvas height and 66% of the canvas width. It has rounded corners, a cream-toned surface, and subtle shadow depth.",
+          "title_position": "Upper-left to upper-center area, placed on the white scalloped panel, occupying roughly the top 15–18% of the canvas.",
+          "title_style": "Large handwritten/script-style dark lettering with a casual premium feel, no heavy outline, minimal shadow.",
+          "visual_hierarchy": "Foreground: central rounded app UI card and two tilted floating image-card placeholders with shadows. Midground: large white scalloped organic panel creating contrast and title space. Background: full-bleed bright blue reflective photographic/abstract texture with high saturation and subtle depth."
+        },
+        "bg_prompt": "Vertical 1290x2796 background only, visible as a narrow margin around a large central paper sheet. Soft full-bleed gradient and gentle texture. No paper, stickers, pins, devices, people, UI, or text. Do not lock a specific palette or scene; match the product.",
+        "initial_prompt": "On a large scalloped paper sheet, keep this layout:\n- The app screenshot sits in the center of the paper as one rounded card. No separate phone frame.\n- Exactly two sticker cards sit on the same paper: one above the screenshot and one below it. Each sticker has a border, a slight tilt, a soft shadow, and one small pin.\n- The paper stays centered, with a narrow margin of background around it.\n- Leave the upper-left of the paper clear for a handwritten title.\n\nColors, background scenery, and any extra decoration follow the app theme."
+      },
+      "config": {
+        "bg_prompt": "Vertical 1290x2796 background only, visible as a narrow margin around a large central paper sheet. Soft full-bleed gradient and gentle texture. No paper, stickers, pins, devices, people, UI, or text. Do not lock a specific palette or scene; match the product.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "",
+        "lock_layout": true,
+        "model_gender": "female",
+        "prompt": "On a large scalloped paper sheet, keep this layout:\n- The app screenshot sits in the center of the paper as one rounded card. No separate phone frame.\n- Exactly two sticker cards sit on the same paper: one above the screenshot and one below it. Each sticker has a border, a slight tilt, a soft shadow, and one small pin.\n- The paper stays centered, with a narrow margin of background around it.\n- Leave the upper-left of the paper clear for a handwritten title.\n\nColors, background scenery, and any extra decoration follow the app theme.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p2.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "ai_mimic_reference",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/d3b5e34c-4139-424d-8b47-bdd3aded1e07/generated_2.png",
+      "generated_image": "generated_2.png",
+      "index": 2,
+      "intermediate_url": null,
+      "ref_image": "ref_p2.png",
+      "ref_url": "/api/designer/assets/d3b5e34c-4139-424d-8b47-bdd3aded1e07/ref_p2.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: A young female swimmer in a sleek athletic swimsuit and silicone swim cap sits at the edge of an indoor swimming pool, resting her hands on a bright kickboard beside the lane lines.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nVertical 1290x2796 background framing a central layout area with narrow visible margins. Deep aquatic full-bleed vertical gradient transitioning smoothly from vibrant electric ocean blue (#0084F4) at the top to a dark abyssal navy at the base, with subtle luminous highlights of vivid magenta-pink (#E8317F) shimmering softly like underwater pool lighting along the edges. Delicate caustics texture of sunlit crystal water ripples and faint, rhythmic lane rope buoy outlines flowing subtly in the background depth. No paper, stickers, devices, people, UI, or text.\n\n\n## Foreground structure to keep\nOn a large scalloped paper sheet, keep this layout:\n- The app screenshot sits in the center of the paper as one rounded card. No separate phone frame.\n- Exactly two sticker cards sit on the same paper: one above the screenshot and one below it. Each sticker has a border, a slight tilt, a soft shadow, and one small pin.\n- The paper stays centered, with a narrow margin of background around it.\n- Leave the upper-left of the paper clear for a handwritten title.\n\nColors, background scenery, and any extra decoration follow the app theme.\n\nThese objects and this placement are required. They are foreground structure, not background decorations to replace. Recolor and restyle their surfaces to match the background direction above. Do not swap them for different objects. Do not copy reference.png's palette, scenery, or original wording. Where this placement differs from reference.png, follow this section.\n\n\n\n## Title copy for MY app\nHeadline: Log Swim Sets\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Keep the foreground objects and placement in \"Foreground structure to keep\". That section overrides reference.png where they differ. If it says the screenshot fills a card or note with no phone frame, do not add a phone bezel.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    },
+    {
+      "analysis": {
+        "analysis": {
+          "color_scheme": [
+            "#2399DC",
+            "#0D5A70",
+            "#F4F2DC",
+            "#FAF9F0",
+            "#A5D3BD",
+            "#E98A74",
+            "#243743"
+          ],
+          "decorations": [
+            "thin horizontal linear element near the top edge",
+            "small warm-toned attachment forms with natural wood-like texture",
+            "soft-focus luminous bokeh",
+            "subtle layered paper-like edge treatment",
+            "high-contrast handwritten title overlay"
+          ],
+          "layout_structure": "A vertically oriented composition with a large centered device or screenshot panel occupying most of the artwork, a decorative horizontal layer crossing the upper portion, and a reserved title area near the bottom.",
+          "mood": [
+            "clean",
+            "playful",
+            "tactile",
+            "airy",
+            "modern"
+          ],
+          "person_present": false,
+          "person_role": "null",
+          "person_style": "null",
+          "phone_position": "A tall device or screenshot panel is centered horizontally, spanning approximately 88–92% of the artwork width and 76–80% of the artwork height. It begins around the upper-middle area and extends toward the lower section, with a slight dimensional perspective and soft shadow.",
+          "title_position": "Bottom center, within the lowest 10–12% of the artwork, overlaying the background beneath the main panel.",
+          "title_style": "Large white handwritten brush-script lettering with a dark offset shadow or outline, high contrast against the blue-toned background.",
+          "visual_hierarchy": "Background: bright blue atmospheric gradient with soft-focus teal and pale luminous areas concentrated toward the lower section. Middle ground: a large pale vertical device/screenshot panel with rounded corners and subtle dimensional depth. Upper foreground: a thin horizontal decorative line with several small warm-toned attachment forms. Lower foreground: bold handwritten title treatment centered over the background."
+        },
+        "bg_prompt": "Vertical 1290x2796 background only, visible around a large central paper note. Soft full-bleed gradient with gentle blur and a few luminous patches toward the lower area. No paper, clips, cord, devices, people, UI, or text. Do not lock a specific palette or scene; match the product.",
+        "initial_prompt": "Keep a clipped memo:\n- One large sticky-note sheet, centered, with a soft shadow and one curled corner.\n- The face of the note is the app screenshot. No separate phone frame.\n- A horizontal cord crosses the top of the note, held by 3 clothespin clips that pin the note to the cord.\n- Leave the bottom center clear for a handwritten title.\n\nColors, background scenery, and any extra decoration follow the app theme."
+      },
+      "config": {
+        "bg_prompt": "Vertical 1290x2796 background only, visible around a large central paper note. Soft full-bleed gradient with gentle blur and a few luminous patches toward the lower area. No paper, clips, cord, devices, people, UI, or text. Do not lock a specific palette or scene; match the product.",
+        "frame_style_id": "auto",
+        "has_model": false,
+        "has_screenshot": true,
+        "layout_id": "",
+        "lock_layout": true,
+        "model_gender": "female",
+        "prompt": "Keep a clipped memo:\n- One large sticky-note sheet, centered, with a soft shadow and one curled corner.\n- The face of the note is the app screenshot. No separate phone frame.\n- A horizontal cord crosses the top of the note, held by 3 clothespin clips that pin the note to the cord.\n- Leave the bottom center clear for a handwritten title.\n\nColors, background scenery, and any extra decoration follow the app theme.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p3.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/d3b5e34c-4139-424d-8b47-bdd3aded1e07/generated_3.png",
+      "generated_image": "generated_3.png",
+      "index": 3,
+      "intermediate_url": null,
+      "ref_image": "ref_p3.png",
+      "ref_url": "/api/designer/assets/d3b5e34c-4139-424d-8b47-bdd3aded1e07/ref_p3.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — Layout reference only. Use it for where the device, person, and title areas sit, and their rough scale. Do NOT copy reference.png's background. Paint a new background, scenery, palette, and decorations from the direction below.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n\n## Targeted edits to make\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Background + decorations**: repaint the entire background layer from this page's direction below. Do NOT copy reference.png's background. Keep device frames and people in the same regions as reference.png.\n\n\n## Background + decoration direction (replaces reference.png's background)\nA vibrant vertical 1290x2796 App Store screenshot background capturing an immersive indoor swimming pool atmosphere. The full-bleed vertical gradient transitions smoothly from a deep aquatic azure at the top to a luminous cyan glow near the bottom, illuminated by soft underwater reflections. Floating subtly in the peripheral areas around the central note are delicate, semi-transparent pool-themed decorations rendered in the app's brand colors: crisp #0084F4 electric blue lane dividers, subtle white starting block silhouettes, and glowing #E8317F accent bubbles. The lower region features gentle, luminous water caustic patches that provide a clean, professional backdrop for a swimming log and interval pace clock app.\n\n\n## Foreground structure to keep\nKeep a clipped memo:\n- One large sticky-note sheet, centered, with a soft shadow and one curled corner.\n- The face of the note is the app screenshot. No separate phone frame.\n- A horizontal cord crosses the top of the note, held by 3 clothespin clips that pin the note to the cord.\n- Leave the bottom center clear for a handwritten title.\n\nColors, background scenery, and any extra decoration follow the app theme.\n\nThese objects and this placement are required. They are foreground structure, not background decorations to replace. Recolor and restyle their surfaces to match the background direction above. Do not swap them for different objects. Do not copy reference.png's palette, scenery, or original wording. Where this placement differs from reference.png, follow this section.\n\n\n\n## Title copy for MY app\nHeadline: Swim · Pace · Log\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Do NOT copy reference.png's background. The background layer must follow the direction above, not the scenery visible in reference.png.\n- Keep device and person placement from reference.png.\n\n- Keep the foreground objects and placement in \"Foreground structure to keep\". That section overrides reference.png where they differ. If it says the screenshot fills a card or note with no phone frame, do not add a phone bezel.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n"
+    }
+  ],
+  "published_as": "Template 6",
+  "product_doc": "本文档记录当前代码已实现的功能，与仓库实现保持一致。不描述计划中或未落地的能力。\n产品概述\nBrinno 是一款运行在 iOS 上的纯本地游泳训练日志与泳池间歇配速钟工具。用户可以把一次练习拆成若干训练组（Pushoff），记录次数、距离、泳姿、间歇与器材，并用 60 秒出发表盘做 send-off；也可把常用组块存成 Deck Board，把器材挂在 Rack 上做泳包检查。\nBrinno 不是可穿戴/HealthKit 数据分析工具，不是社交或云同步训练社区，也不是教练售课平台。训练数据默认只保存在本机沙盒；法律协议页通过应用内 WebView 加载指定 HTTPS 地址。\nTab / 页面结构\n底部导航为 LaneChamberDock（lib/pool_floats/lane_chamber_dock.dart），宿主为 PoolScaffold（lib/pool_orbit/pool_scaffold.dart），五个 Tab 用 IndexedStack 切换并保留各自状态。Tab 文案：Sessions · Blocks · Clock · Rack · Deck。\n2.1 Sessions（LanesStage）\n2.2 Blocks（BlocksStage）\n2.3 Clock（ClockStage）\n2.4 Rack（RackStage）\n2.5 Deck（DeckStage）\n2.6 其它主要页面\n权限使用\n仅申请以下权限（ios/Runner/Info.plist）：\n未使用：HealthKit、定位、通讯录、相册写入（无 NSPhotoLibraryAddUsageDescription）、通知推送等。\n实现依赖：permission_handler、image_picker、photo_manager、camera、flutter_sound。\n内购设计\n4.1 虚拟货币\n4.2 消耗规则（当前实现）\n消耗前一律经 PearlSpendSentry.requestPearlSpend（lib/pool_floats/pearl_spend_sentry.dart）弹窗确认：Spend {n} / Cancel。\n余额不足：弹窗 Not enough Pearls，可选 Open locker 进入 StrokePearlsStage，或 Not now。\n4.3 商城与商品\n当前目录（oarStroke = App Store Product ID）：\n4.4 购买流程要点\n实现类：StrokePearlsPresenter（lib/water_chambers/stroke_pearls_presenter.dart）。\n协议与法律入口\n5.1 URL 常量\n文件：lib/pool_vault/lane_oath_lantern.dart（LaneOathLantern）\n5.2 首次启动\nPoolScaffold 启动后若 maidenOathSealed 为 false，弹出 revealMaidenOathBuoy：\n5.3 Deck 入口\nLEGAL 区 Terms of Service、Privacy Policy 同样打开 WatersOathScrollStage。\n仓库另有本地文稿 terms_of_use.md、privacy_policy.md 供上架与站点同步参考；App 内展示以 HTTPS 链接为准。\n数据与媒体存储\n6.1 根目录与相对路径原则\n6.2 主要存储\n6.3 删除行为\n删除训练时会尝试清理该条关联的本地照片与语音文件（purgeLedger → evictRipplePaper / evictChimePaper）。内置 asset 路径不会被删除。当前实现不做跨记录共享引用计数；同一相对路径若被多条记录复用，删除其中一条可能导致文件被清掉（以当前代码为准）。\n视觉与主题\n技术要点\n主要依赖（与 pubspec.yaml 一致）：provider、shared_preferences、path_provider、path、permission_handler、webview_flutter、flutter_sound、just_audio、camera、photo_manager、google_fonts、image_picker、in_app_purchase、in_app_purchase_storekit、cupertino_icons。\n源码目录角色：pool_orbit / pool_vault / water_chambers / pool_floats / stroke_splits / ripple_stages。\n其它实现要点：\n打包资源\npubspec.yaml → flutter.assets：\n无 .storekit 配置文件纳入工程。\nApp Store 商城描述\nSubtitle（≤30）\nSwim Log, Pace & Sets Rail\nPromotional Text（≤170）\nMaster your pool sessions. Log sets on vivid lane ropes, replay your best flow workouts, and pace intervals with a classic poolside clock.\nDescription\nKeywords（≤100，逗号分隔无空格）\nswim,log,workout,tracker,pool,sets,laps,pace,clock,freestyle,stroke,interval,drill,block,buoy\n不在范围内\n隐私摘要\n隐私协议：https://docs.google.com/document/d/1kXvapctkiEGGlGI1Kt_wztjvVUTjmC3ff1HmhRccbzo/edit?usp=sharing\n用户协议：https://docs.google.com/document/d/1iDyxHiFg6J37GYsGGWaC-MryLGR4c_3IZo5eHfOvfKU/edit?usp=sharing",
+  "product_doc_url": "https://uag96dwdynp.feishu.cn/wiki/OYHIwFB9riQGU4k7N7Pc78H1nWe?from=from_copylink",
+  "original_image": "20260930-105524.jpeg"
+}

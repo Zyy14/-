@@ -1,0 +1,20 @@
+{
+  "id": "seed_a75d426ca0acab8a",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Sia', featuring a custom, playful, and extremely rounded sans-serif typeface. The letters should be thick and have soft, organic curves, with no sharp edges. The 'S' should have exaggerated, flowing curves, and the 'i' should have a perfectly circular dot. The wordmark should be rendered in clean, flat white (#FFFFFF). The background should be a vibrant hot pink (#FF69B4) circle, creating a strong contrast. The overall design should be clean, typography-focused, and convey a friendly, approachable, and youthful brand personality. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 54
+  },
+  "created_at": "2026-09-10T11:43:46.742006+00:00",
+  "updated_at": "2026-09-10T11:43:46.742006+00:00"
+}

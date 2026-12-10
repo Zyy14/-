@@ -1,0 +1,20 @@
+{
+  "id": "seed_50ab4df552c00b66",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character. She has long, wavy dark hair and wears a white cropped t-shirt and a pleated purple skirt. Her silhouette is outlined with a vibrant neon pink-purple glow. The character is depicted from the waist up, with a faceless, elegant appearance. Surrounding the lower part of the character are swirling neon lines, small hearts, and sparkling star-like elements, all in matching pink-purple hues. The background is a deep, textured dark purple wall. The overall style is a gradient glow, creating a mysterious, modern, and feminine aesthetic. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 27
+  },
+  "created_at": "2026-09-10T11:43:47.527422+00:00",
+  "updated_at": "2026-09-10T11:43:47.527422+00:00"
+}

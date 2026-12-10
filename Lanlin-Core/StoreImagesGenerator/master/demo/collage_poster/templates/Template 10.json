@@ -1,0 +1,212 @@
+{
+  "id": "Template 10",
+  "label": "模版10：（ H形大色块粉）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 4,
+  "source_draft": "fc785433-7631-4990-9443-5f300fa879b4",
+  "preview_images": [
+    {
+      "path": "references/Template 10/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 10/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 10/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 10/evidence/page_3.png",
+      "label": "效果图 4"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Create a premium portrait App Store promotional screenshot inspired by a playful pink birthday and important-days reminder app. Use a tall asymmetrical editorial collage layout with one dominant neon pink rounded rectangular app presentation card centered slightly to the right on a clean white background. Preserve the supplied app screenshot and its actual interface content inside the main rounded panel without redesigning or distorting the UI. Add a large three-line white headline reading \"Mark Important Days!\" in an extra-bold condensed sans-serif display font, with dimensional magenta-purple offset shadows and soft highlights. Place a white rounded rating card in the upper-right area containing five pink stars, a large magenta \"4.8\" and \"12K Ratings\". Include realistic female fashion-photo cutouts: a small brunette half-body figure near the upper-right with a Hello label, a close-up blonde female portrait in a circular lower-center frame surrounded by layered pink-white rings and a bright star flare, and a small two-person female portrait in a lower-right capsule with a yellow Hi label. Add approximately 6–10 birthday and celebration decorations, including glossy gift boxes, ribbons, stars, hearts, arrows, sparkles, small gift icons and playful outlined stickers. Use a white page-peel or folded-paper corner at the lower-left and selected upper or lower corners, with visible folded edges, gray paper undersides, realistic creases, ambient occlusion and directional shadows. Maintain a premium editorial magazine collage, playful Y2K-inspired graphic design, realistic photography, dimensional stickers and clear visual hierarchy. Keep the palette dominated by hot pink, white, soft blush, deep plum and warm yellow.",
+      "decor_prompt": "Create an isolated decoration and model layer on a pure chroma green background. Include 4–6 realistic three-dimensional white paper-curl corner overlays suitable for a pink vertical app card. Show curled white paper surfaces, folded edges, subtle gray undersides, natural creases, ambient occlusion and soft directional shadows. Add 6–10 asymmetrically arranged glossy birthday-themed stickers: a pink gift box with ribbon, small wrapped presents, stars, sparkles, hearts, a white arrow, yellow gift tags and playful outlined celebration symbols. Include three cleanly isolated realistic female cutouts: a brunette half-body fashion model in a white top holding a small celebration prop, a blonde close-up portrait intended for a circular frame, and a small two-person female portrait suitable for a rounded capsule. Use contemporary styling, natural expressions, detailed skin and clothing, clean silhouettes, subtle white outlines and soft shadows. Do not include environmental scenery, gradients, devices, phone frames, app UI, screenshots or any text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a premium vertical App Store promotional poster background, strictly following the original reference template's composition, layout proportions, and visual hierarchy. The design must remain a reusable universal template for ANY app category or theme.\n\nCORE DESIGN STRUCTURE — KEEP FIXED:\n\n1. Main Background:\nUse a clean, elegant background with a dominant theme color derived dynamically from the original app theme. Create a sophisticated combination of the primary theme color, white, and subtle complementary gradients. Maintain a polished, vibrant, modern promotional aesthetic. Do not default to pink.\n\n2. Upper Decorative Area:\nAt the upper-left area, create a prominent white starburst or radial decorative shape. Place one large, recognizable hero object representing the app's core theme directly inside this white starburst area. The object must be visually connected to the app theme, such as themed icons, objects, gifts, flowers, coffee cups, travel elements, lifestyle items, or other relevant thematic materials.\n\nAt the upper-right white area, preserve a clear app rating module with five small stars, a prominent numerical rating such as 4.8, and a short ratings label such as \"12K Ratings\". Keep this rating section visually distinct and easy to recognize.\n\n3. Main Content Area:\nCreate a large, vertically oriented rounded rectangle or soft organic color panel occupying the central-left area. This is the main visual information zone.\n\nPlace a large, bold, high-contrast promotional headline inside this area. The headline should dynamically adapt to the app's theme and primary selling point. Use short, impactful words with strong typography.\n\nSmall decorative theme-related icons or circular labels may be placed around the headline, but avoid excessive text or complicated lettering.\n\n4. Lower Decorative Area:\nNear the lower section, create one prominent circular portrait-style element or circular thematic illustration. If realistic human portraits are difficult to generate consistently, use clean circular frames with female portraits or theme-related illustrations instead.\n\nAdd one or two smaller circular decorative elements around this area, using the same app theme.\n\n5. Visual Consistency:\nUse rounded shapes, white borders, subtle shadows, layered stickers, soft highlights, and delicate decorative details to create a premium App Store marketing appearance.\n\nIMPORTANT LAYOUT RULES:\n- Preserve the original template's overall composition and element positioning.\n- The upper-left starburst must contain a recognizable theme-related hero object.\n- The upper-right rating module must always remain visible.\n- The main headline must remain the dominant text element.\n- Circular elements must remain circular and must not become irregular cutout collages.\n- Use the app's actual theme and color identity rather than copying the reference image's pink palette.\n- Keep all major elements inside the canvas with sufficient spacing.\n\nOUTPUT:\nA polished, visually rich, vertical App Store promotional composition with a fixed layout but dynamically adaptable theme, colors, decorative objects, and marketing content.\n\nAvoid completely redesigning the composition. Do not replace the original layout with a generic poster, a full-screen photograph, or an unrelated illustration.",
+      "ai_prompt": "",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 10/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Create a premium 1290x2796 portrait App Store promotional screenshot based on a clean editorial gift-themed collage. Use a warm pale ivory background and a centered composition. Place a large bold condensed black all-caps headline reading GIFT MOMENTS near the top. Below it, place one dominant large rounded white presentation panel containing a realistic attractive female fashion model shown from head to hips, with long dark hair, a soft pink short-sleeve top, a warm natural smile, and one hand holding a small pink wrapped gift box close to her face. Add a glossy pink rounded-square sticker with a white heart near the upper-right corner of the main panel. Beneath the main panel, arrange two smaller white rounded cards in a horizontal row: the left card contains a smaller female portrait making peace signs, and the right card contains a dimensional wrapped gift box with a pink ribbon. Connect the lower cards to the main showcase using two playful hand-drawn pink arrows with white outlines. Preserve a premium lifestyle-photography look, clean silhouettes, soft studio lighting, realistic skin and hair detail, rounded white cards, gentle diffuse shadows and generous negative space. Add 4 to 6 subtle realistic white three-dimensional paper-curl or page-peel effects at selected panel corners, with visible folded edges, pale gray undersides, natural creases, ambient occlusion and directional shadows. Keep the paper folds restrained and ensure they do not cover the title, faces or key gift imagery. Use approximately 6 to 10 small gift, heart, ribbon or celebration-themed glossy stickers around the composition only where they improve balance. No device frame, no app interface redesign, no extra text beyond the supplied headline.",
+      "decor_prompt": "Create an isolated decoration and model layer on a pure chroma green background, #00FF00, for removal in post-production. Include one realistic female half-body fashion model, visible from head to hips, with long dark hair, natural makeup, a warm gentle smile, a soft pink short-sleeve top and one hand holding a small pink wrapped gift box near her face. Include one smaller independent female portrait cutout making peace-sign gestures, suitable for a lower feature card. Add 4 to 6 realistic white three-dimensional paper-curl overlays at selected upper and lower corners, showing curled paper surfaces, folded edges, pale gray undersides, creases, ambient occlusion and soft directional shadows. Add approximately 6 to 10 small glossy gift-themed decorations, including pink hearts, ribbons, bows, sparkles and celebration accents, distributed asymmetrically around the edges. Include two independent hand-drawn pink directional arrows with white outlines, one curving toward the lower-left card and one toward the lower-right card. Keep every subject as a clean independent cutout. Do not add environmental scenery, gradients, devices, phone frames, UI, screenshots or any text. The green background must remain flat and uniform.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Generate a 1290x2796 portrait background only for a premium gift-themed App Store promotional poster. Use a warm ivory and very pale cream base palette, approximately #F3F0EC, with extremely subtle peach-pink tonal transitions. Create a clean editorial magazine atmosphere with soft diffuse lighting, delicate paper grain, faint halftone dots, barely visible translucent rounded geometric forms and restrained fine graphic texture. Preserve substantial negative space in the upper center for a bold headline, a large central rounded showcase panel and two lower feature cards. Keep the background calm, bright and low contrast so black typography, pink accents, realistic people and gift imagery remain dominant. No devices, no UI, no screenshots, no people, no stickers, no arrows, no paper folds and no text.",
+      "ai_prompt": "",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 10/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Create a portrait App Store promotional composition that strictly follows the original reference template's overall multi-block collage structure. Preserve the distinctive arrangement, proportions, visual hierarchy, and separation of content zones while adapting all visual content to the newly provided app theme.\n\nUse a clearly structured five-zone layout:\n\n1. TOP HORIZONTAL RECTANGLE:\nCreate a lively thematic social scene featuring 3–4 circular portrait images of realistic people, interacting, chatting, or sharing experiences related to the target app theme. Add small thematic decorative elements and short, playful promotional phrases relevant to the app. This area should communicate community, interaction, and engagement.\n\n2. MIDDLE WHITE RECTANGLE:\nCreate a clean, bright promotional information card with a bold headline featuring a plausible numerical promotional claim, such as \"10K+ Happy Users\", and a short supporting message related to the app's main benefit. Use clear typography, subtle shadows, and strong information hierarchy.\n\n3. GREEN RECTANGULAR BLOCK:\nPreserve a prominent green content panel featuring one realistic portrait or thematic visual inside a circular frame. Add a short, positive promotional message related to the app theme. Adapt the green tone when another color better matches the overall theme, while preserving the block's position and shape.\n\n4. CIRCULAR FEATURE AREA:\nCreate a distinct circular promotional element containing a realistic portrait, thematic object, or recognizable app-related visual. Add a clean circular border, small decorative accents, and a short supporting phrase. Keep this element visually independent from the rectangular panels.\n\n5. BOTTOM ACCENT RECTANGLE:\nReserve a clearly defined vertical rectangular area for the supplied app screenshot. Integrate the actual app interface as a prominent visual feature inside this section, with a rounded frame, suitable background, and subtle shadows. Keep the screenshot area unobstructed and preserve enough space for the complete interface.\n\nVISUAL STYLE:\n\nUse the original reference's energetic collage aesthetic, layered cards, rounded geometric blocks, circular portraits, overlapping visual elements, stickers, and strong color contrast.\n\nDynamically select the color palette, thematic objects, decorative details, promotional wording, and photographic content according to the newly provided app theme. Do not reuse the original template's specific colors or theme-related assets by default.\n\nUse realistic, high-quality commercial photography for people and thematic objects. Keep portraits natural, visually attractive, and consistent with the overall design.\n\nIMPORTANT LAYOUT RULES:\n\nAll five content zones must remain clearly recognizable, independent, and in their designated positions. Do not merge separate zones into one continuous image. Do not omit any zone. Do not rearrange the major blocks or invent a completely new composition.\n\nPrioritize structural consistency and clear content placement over complicated decorative details. If a visual element is difficult to generate, simplify it rather than removing its entire section.\n\nThe final result must look like a redesigned version of the original reference template, not a generic promotional poster. No unrelated scenery, no random floating elements, no excessive empty space.",
+      "decor_prompt": "",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a portrait App Store promotional composition that strictly follows the original reference template's overall multi-block collage structure. Preserve the distinctive arrangement, proportions, visual hierarchy, and separation of content zones while adapting all visual content to the newly provided app theme.\n\nUse a clearly structured five-zone layout:\n\n1. TOP HORIZONTAL RECTANGLE:\nCreate a lively thematic social scene featuring 3–4 circular portrait images of realistic people, interacting, chatting, or sharing experiences related to the target app theme. Add small thematic decorative elements and short, playful promotional phrases relevant to the app. This area should communicate community, interaction, and engagement.\n\n2. MIDDLE WHITE RECTANGLE:\nCreate a clean, bright promotional information card with a bold headline featuring a plausible numerical promotional claim, such as \"10K+ Happy Users\", and a short supporting message related to the app's main benefit. Use clear typography, subtle shadows, and strong information hierarchy.\n\n3. GREEN RECTANGULAR BLOCK:\nPreserve a prominent green content panel featuring one realistic portrait or thematic visual inside a circular frame. Add a short, positive promotional message related to the app theme. Adapt the green tone when another color better matches the overall theme, while preserving the block's position and shape.\n\n4. CIRCULAR FEATURE AREA:\nCreate a distinct circular promotional element containing a realistic portrait, thematic object, or recognizable app-related visual. Add a clean circular border, small decorative accents, and a short supporting phrase. Keep this element visually independent from the rectangular panels.\n\n5. BOTTOM ACCENT RECTANGLE:\nReserve a clearly defined vertical rectangular area for the supplied app screenshot. Integrate the actual app interface as a prominent visual feature inside this section, with a rounded frame, suitable background, and subtle shadows. Keep the screenshot area unobstructed and preserve enough space for the complete interface.\n\nVISUAL STYLE:\n\nUse the original reference's energetic collage aesthetic, layered cards, rounded geometric blocks, circular portraits, overlapping visual elements, stickers, and strong color contrast.\n\nDynamically select the color palette, thematic objects, decorative details, promotional wording, and photographic content according to the newly provided app theme. Do not reuse the original template's specific colors or theme-related assets by default.\n\nUse realistic, high-quality commercial photography for people and thematic objects. Keep portraits natural, visually attractive, and consistent with the overall design.\n\nIMPORTANT LAYOUT RULES:\n\nAll five content zones must remain clearly recognizable, independent, and in their designated positions. Do not merge separate zones into one continuous image. Do not omit any zone. Do not rearrange the major blocks or invent a completely new composition.\n\nPrioritize structural consistency and clear content placement over complicated decorative details. If a visual element is difficult to generate, simplify it rather than removing its entire section.\n\nThe final result must look like a redesigned version of the original reference template, not a generic promotional poster. No unrelated scenery, no random floating elements, no excessive empty space.",
+      "ai_prompt": "",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 10/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Create a premium 1290×2796 App Store promotional screenshot based on the reference layout. Use a cool light-gray full canvas with one centered warm ivory editorial poster panel. Place a large bold condensed uppercase headline near the top center, using customizable wording based on the application theme. Below the headline, place one oversized realistic black modern smartphone mockup with rounded corners, narrow bezels and a pill-shaped Dynamic Island. Preserve the supplied actual app screenshot exactly inside the phone, including its original UI, typography, colors, spacing, imagery, navigation and interface details. The reference style is minimal editorial product advertising rather than a busy collage: no external stickers, no extra devices, no environmental scene and no independent human cutouts unless explicitly requested. Use soft studio lighting, subtle phone reflections and a restrained shadow. Adapt the poster and headline colors to the supplied app identity while maintaining generous negative space, centered alignment and a clean fashion-magazine presentation. If the universal template requires paper-folding effects, add them only as subtle white page-peel overlays at selected poster corners, with realistic folded edges, gray undersides, creases and directional shadows; do not obscure the headline or the app screenshot.",
+      "decor_prompt": "Generate the decoration and optional model layer isolated on a pure chroma green background. Match the reference's restrained minimalism. Do not add external stickers, busy collage elements or environmental surroundings. If paper-curl effects are required by the universal template, create 1–4 subtle realistic white page-peel corner overlays for the warm ivory poster, with folded surfaces, gray undersides, natural creases, ambient occlusion and soft directional shadows. Keep the center area clear for one large smartphone. Do not create a phone frame, UI, screenshot or text. Do not add an external human model by default; the only human visible in the reference belongs inside the supplied app screenshot. If a model layer is explicitly requested, create one realistic female half-body fashion cutout with a clean silhouette, contemporary neutral clothing and a natural pose, isolated without scenery.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Generate a 1290×2796 portrait background only. Create a uniform or very subtly graded cool light-gray studio backdrop with a clean premium App Store presentation aesthetic. Reserve a centered warm ivory rectangular poster area with generous margins and no border. Keep the composition minimal, balanced and spacious for a headline and one large smartphone mockup. Use extremely subtle paper grain and soft tonal variation only. No devices, no UI, no screenshots, no people, no stickers, no decorative objects, no visible text, no strong gradients, no paper folds and no environmental scenery.",
+      "ai_prompt": "",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 10/evidence/page_3.png"
+    }
+  ]
+}

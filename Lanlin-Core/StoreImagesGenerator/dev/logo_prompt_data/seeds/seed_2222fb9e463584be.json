@@ -1,0 +1,20 @@
+{
+  "id": "seed_2222fb9e463584be",
+  "name": "logo_prompts_word",
+  "prompt": "A playful wordmark logo for 'Doria', featuring a bold, rounded script typeface with a retro, bubbly aesthetic. The letters are connected, creating a continuous flow, with a subtle glossy highlight on each character. The text is a light pink with a prominent dark red outline and shadow. Below the wordmark, include a graphic of two vibrant red cherries with bright green leaves. The background is a smooth gradient from fuchsia pink to a deeper magenta, adorned with scattered small white and pink star-like sparkles. The composition is centered and balanced, emphasizing the sweet and youthful brand personality. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 5
+  },
+  "created_at": "2026-09-10T11:43:46.725616+00:00",
+  "updated_at": "2026-09-10T11:43:46.725616+00:00"
+}

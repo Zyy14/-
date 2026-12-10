@@ -1,0 +1,20 @@
+{
+  "id": "seed_f440df602c0a5319",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Fior', featuring stylized, thick, rounded sans-serif typography in all lowercase. The letters are white with a vibrant purple and pinkish-purple gradient 3D extrusion effect, creating depth and a playful shadow. The background is a smooth gradient transitioning from bright pink on the left to electric blue on the right, with soft, out-of-focus circular bokeh elements. The wordmark is slightly angled upwards from left to right, conveying energy and dynamism. The overall aesthetic is vibrant, energetic, and fun, with a clean, typography-focused design. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 13
+  },
+  "created_at": "2026-09-10T11:43:46.728048+00:00",
+  "updated_at": "2026-09-10T11:43:46.728048+00:00"
+}

@@ -1,0 +1,646 @@
+{
+  "id": "6e061833-d83d-46c2-9c12-738bfd13f82a",
+  "name": "模版2：（底部三横屏粉）",
+  "version": 152,
+  "created_at": "2026-09-22T07:56:33.392610+00:00",
+  "updated_at": "2026-11-16T07:44:24.674777+00:00",
+  "updated_by": "",
+  "status": "published",
+  "split_points": [
+    0,
+    227,
+    454,
+    681,
+    908,
+    1136
+  ],
+  "analysis_config": "default",
+  "pages": [
+    {
+      "analysis": {
+        "ai_prompt": "Modify the provided reference image on a portrait canvas with a 1290×2796 aspect ratio. Keep the full-bleed vertical page composition. There is no phone and no phone screen. Keep the large title block in the left and central area, arranged in three large left-aligned lines from the upper-middle to the lower-middle, with tight line spacing and a bold italic treatment. Keep the cropped person group in the upper-right area, with the upper bodies extending toward the right edge and partially behind the title area. Keep the lower decoration layout: three rounded-rectangle image cards along the bottom, one larger card centered and slightly tilted, with smaller cards partially cropped by the left and right edges. Keep the card sizes, rounded corners, overlaps, clipping, and positions unchanged. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "analysis": {
+          "person_present": true,
+          "phone_position": "none"
+        },
+        "bg_prompt": "Create only the background layer for the provided reference composition on a portrait canvas with a 1290×2796 aspect ratio. Keep the background full-bleed with no outer margin. Preserve the broad diagonal gradient flow and the subtle layered, translucent abstract overlay shapes across the page, leaving no separate blank border area. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors. Do not add a phone, screen, person, title, or decorations.",
+        "decor_prompt": "Create a pure green background layer containing only the foreground people and decorations from the reference composition. Place the cropped person group in the upper-right area, extending toward the right edge and sitting partly behind the title area in the final composite. Along the bottom, place three rounded-rectangle image cards: one larger card centered and slightly tilted, plus smaller cards partially cropped by the left and right edges; preserve their relative sizes, rounded corners, clipping, overlap, and positions. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a background, phone, screen, or title text.",
+        "initial_prompt": "Use the provided reference image as the modification source and add only the foreground layout. There is no phone and no screen functional area. Keep the large title block in the left and central area, arranged in three large left-aligned lines from the upper-middle to the lower-middle, with tight line spacing and a bold italic treatment. Keep the cropped person group in the upper-right area, with the upper bodies extending toward the right edge and partially behind the title area. Keep the lower decoration layout: three rounded-rectangle image cards along the bottom, one larger card centered and slightly tilted, with smaller cards partially cropped by the left and right edges; preserve their sizes, rounded corners, clipping, overlap, and positions. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not describe or add a background."
+      },
+      "config": {
+        "ai_prompt": "Modify the provided reference image on a portrait canvas with a 1290×2796 aspect ratio. Keep the full-bleed vertical page composition. There is no phone and no phone screen. Keep the large title block in the left and central area, arranged in three large left-aligned lines from the upper-middle to the lower-middle, with tight line spacing and a bold italic treatment. Keep the cropped person group in the upper-right area, with the upper bodies extending toward the right edge and partially behind the title area. Keep the lower decoration layout: three rounded-rectangle image cards along the bottom, one larger card centered and slightly tilted, with smaller cards partially cropped by the left and right edges. Keep the card sizes, rounded corners, overlaps, clipping, and positions unchanged. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "bg_prompt": "Create only the background layer for the provided reference composition on a portrait canvas with a 1290×2796 aspect ratio. Keep the background full-bleed with no outer margin. Preserve the broad diagonal gradient flow and the subtle layered, translucent abstract overlay shapes across the page, leaving no separate blank border area. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors. Do not add a phone, screen, person, title, or decorations.",
+        "decor_prompt": "Create a pure green background layer containing only the foreground people and decorations from the reference composition. Place the cropped person group in the upper-right area, extending toward the right edge and sitting partly behind the title area in the final composite. Along the bottom, place three rounded-rectangle image cards: one larger card centered and slightly tilted, plus smaller cards partially cropped by the left and right edges; preserve their relative sizes, rounded corners, clipping, overlap, and positions. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a background, phone, screen, or title text.",
+        "has_model": true,
+        "has_screenshot": false,
+        "model_gender": "female",
+        "models": [
+          {
+            "gender": "female"
+          }
+        ],
+        "prompt": "Use the provided reference image as the modification source and add only the foreground layout. There is no phone and no screen functional area. Keep the large title block in the left and central area, arranged in three large left-aligned lines from the upper-middle to the lower-middle, with tight line spacing and a bold italic treatment. Keep the cropped person group in the upper-right area, with the upper bodies extending toward the right edge and partially behind the title area. Keep the lower decoration layout: three rounded-rectangle image cards along the bottom, one larger card centered and slightly tilted, with smaller cards partially cropped by the left and right edges; preserve their sizes, rounded corners, clipping, overlap, and positions. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not describe or add a background.",
+        "screenshot": "",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "ai_mimic_reference",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 91.2,
+      "gen_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/generated_0.png",
+      "generated_image": "generated_0.png",
+      "generation_scene": {
+        "final_prompt": "",
+        "flow": [
+          {
+            "text": "整图 Prompt 原文进入。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、前 1 张截图和每一名模特与整图 Prompt 一起交给模型。产品文档附在文案末尾。",
+            "title": "一次出图"
+          },
+          {
+            "text": "每一条标题写进出图文案，由模型直接画上。整页选 AI 时每条都另写；手填时第 1 条用填写的字，后面的空条由 AI 写。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "女",
+            "name": "模特",
+            "url": ""
+          },
+          {
+            "detail": "由 AI 写 · 画进图里",
+            "name": "标题 1",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "附在出图文案末尾。整图 Prompt 有字时背景不再改写",
+            "tag": "产品文档",
+            "text": "产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+            "used": true,
+            "where": "系统步骤"
+          },
+          {
+            "note": "原文进入",
+            "tag": "整图 Prompt",
+            "text": "Modify the reference page rather than creating a new composition. MUST REMAIN UNCHANGED: use a 1290×2796 vertical canvas and preserve the original page height and proportions. There is no phone and no screen UI or functional screen region, so do not add either. Keep the small one-line eyebrow title at the top center, the centered one-line brand row directly below it, and the large three-line left-aligned headline in the upper-middle area, preserving their approximate positions, scale, line count, spacing, and alignment while removing all original wording. Keep the three-person portrait cluster in the upper-right area with the same overall footprint, overlap order, crop ranges, and relative portrait proportions. Keep the small circular badge beside the middle-left headline area and the three rounded portrait cards along the bottom in their original positions, sizes, tilts, crops, overlaps, and edge clipping. The large center-bottom portrait card must remain a close-up of the same featured woman shown in the larger upper-right portrait. Keep the top brand icon in the same position and size beside the brand name. MUST CHANGE: replace the pink sustainability theme with a modern hydration-and-daily-wellness theme. Replace all title copy with the top line “A Brighter Way to Hydrate,” the brand name “AQUAVA,” and the three headline lines “Sip” / “Move” / “Thrive.” Restyle the people in coordinated cobalt, cream, and aqua activewear; give them reusable hydration bottles and change their poses to natural drinking, bottle-presenting, and cap-opening actions without changing their occupied region. Replace the original decorative graphics with an aqua wave brand mark, a tangerine water-drop badge, cool blue card accents, and hydration-related product details. Change the brand palette to deep teal, aqua, cobalt, warm white, and tangerine.",
+            "used": true,
+            "where": "不变项和变化项"
+          },
+          {
+            "note": "留给布局贴图的背景步",
+            "tag": "背景 Prompt",
+            "text": "（空）",
+            "used": false,
+            "where": "不进入整图"
+          },
+          {
+            "note": "留给改中间图",
+            "tag": "页面生成 Prompt",
+            "text": "Use the reference image as the base for a second foreground-editing pass; do not create a new composition and do not describe or repaint the background. Work at 1290×2796. There is no phone and no screen UI or functional screen region in the reference, so do not add either. Preserve the top-centered small one-line eyebrow title area, the centered one-line brand row immediately below it, and the large left-aligned three-line headline area in the upper-middle, keeping their original positions, approximate dimensions, line count, spacing, and alignment. Remove all original wording and replace it with “A Brighter Way to Hydrate” at the top, “AQUAVA” in the brand row, and “Sip” / “Move” / “Thrive” as the three headline lines. Preserve the upper-right three-person cluster with the same footprint, overlap order, portrait crops, and relative scale, but change the styling to cobalt, cream, and aqua activewear and change the poses to holding, sipping from, or opening reusable hydration bottles. Keep the small circular decoration beside the middle-left headline area in the same place and size, but turn it into a tangerine water-drop badge. Keep the three rounded portrait cards along the bottom with the same positions, dimensions, corner radii, tilts, overlaps, and edge clipping; the large center-bottom card must remain a close-up of the same featured woman shown in the larger upper-right portrait, now with the matching updated outfit and hydration product. Keep the small icon beside the brand name in its original position and scale, but redesign it as an aqua wave-and-droplet mark. Replace the original brand colors with deep teal, aqua, cobalt, warm white, and tangerine.",
+            "used": false,
+            "where": "不进入整图"
+          }
+        ],
+        "ref": {
+          "name": "ref_p0.png",
+          "url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p0.png"
+        },
+        "title_note": "标题 1画进图里。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 0,
+      "intermediate_url": null,
+      "ref_image": "ref_p0.png",
+      "ref_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p0.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — The image to edit. Follow \"What stays and what changes\" below for which geometry stays and which surfaces change. Do not invent a new layout.\n\n2. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: The woman wears a beige trench coat over a casual sweater and jeans, standing confidently while holding a single leather leash.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Keep and change**: follow \"What stays and what changes\" below. Keep the listed geometry. Change only the listed surfaces.\n\n\n## What stays and what changes\nModify the reference image into a 1290×2796 App Store screenshot. Preserve its original composition and layout, but completely redesign its visual identity.\n\n**1. LAYOUT PRESERVATION**\n\nKeep both phones in their exact original positions, sizes, angles and cropping: the smaller phone cropped at the upper-right edge and the larger phone across the center and lower portion.\n\nPreserve the two-line title area at the upper left, including its position, size, alignment and hierarchy. Replace the wording with copy relevant to the current product.\n\nKeep the woman in the lower-left/center area with the same facial identity, approximate scale, placement and cropping. Preserve the original spatial relationships between the woman, devices and decorative elements.\n\n**2. PRODUCT-DRIVEN VISUAL REDESIGN**\n\nRead the current product document and use it as the exclusive creative source for the entire visual design.\n\nIndependently determine the appropriate background concept, brand colors, visual atmosphere, materials, lighting, decorative motifs, objects, woman's clothing, pose and props.\n\nCompletely reinvent the original background. Do not retain its original colors, gradients, patterns, textures, lighting, scenery or visual treatment. Do not simply recolor or reskin the existing design.\n\nCompletely redesign the decorative artwork. Preserve only its approximate placement, scale and relationship with the main composition. Create new product-relevant decorative objects and graphic elements instead of reusing the original stickers.\n\nAllow creative interpretation. Develop a fresh, distinctive visual concept that reflects the current product rather than repeating the reference's visual theme.\n\n**3. SCREEN CONTENT**\n\nReplace the contents of both phone screens with the corresponding user-provided screenshots. Preserve the actual interface, functional-area divisions, text, icons and proportions unchanged. Do not redraw or redesign the UI.\n\n**4. WOMAN**\n\nUse Image 3 only as the woman's facial identity reference. Follow the reference layout for her placement, scale and crop.\n\nRestyle her clothing, pose, activity and props according to the current product document. Keep her visually integrated into the newly designed composition.\n\n**5. DECORATIVE RELATIONSHIPS**\n\nIf an original decorative element points to, highlights or connects with the woman or an object she holds, preserve that visual relationship but redesign the element and highlighted content to match the current product.\n\nUse Image 2 only as a reference for decorative density and graphic impact. Do not copy its objects, phone or specific visual style.\n\n**6. FINAL DESIGN RULE**\n\nPreserve the original composition, not the original visual theme.\n\nThe current product document determines all new creative content. Every background, decorative element, color choice, material, lighting treatment, clothing and prop must be independently designed for the current product.\n\nDo not reuse unrelated visual assets or themes from the reference or previous generations. The final result must look like a newly art-directed App Store design, not a recolored version of the original.\n\n\n## CRITICAL rules\n\n- Follow \"What stays and what changes\" for the main visual. Do not insert a phone frame when that section says this page has none.\n\n- Follow \"What stays and what changes\". Do not copy a surface that section says must change. Do not move a region that section says must stay.\n\n- Write a new title for MY app where the title sits in reference.png. Use the product document for the wording. Do not keep any original words from reference.png.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\n产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt"
+    },
+    {
+      "analysis": {
+        "ai_prompt": "Modify the reference page rather than creating a new composition. Use a vertical 1290×2796 canvas. Keep the large main phone centered in the lower-middle area, tilted diagonally upward toward the right, with its lower and right edges cropped by the canvas. Keep the second phone behind it in the upper-right corner, nearly upright with a slight diagonal tilt, partially cropped by the top and right edges. Preserve the screen functional layout: the main phone has one large image area across the upper and middle portion and a text/list information area below it; the rear phone has a compact list-style interface area. Keep the title in the upper-left area, large and bold, arranged in two left-aligned lines with tight line spacing, with the rounded horizontal accent directly beneath it. Keep the people within the large image area of the main phone, occupying the central-to-lower portion with one dominant figure at left-center and another partially visible figure toward the right, both cropped by the image area. Keep the small geometric background accents in the left-middle area, the dotted decorative strip along the bottom edge, and the large sticker-like decoration at the lower-right, slightly tilted and overlapping the lower-right edge of the main phone. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "analysis": {
+          "person_present": true,
+          "phone_position": "center"
+        },
+        "bg_prompt": "Create only the background layer of the reference page. Keep a full-bleed vertical background with no outer margin, a soft vertical tonal gradient, and subtle organic abstract contour forms concentrated behind the central composition while leaving clearer space around the upper-left title area. Preserve the faint small geometric accent in the left-middle background and the dotted strip along the bottom edge. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors. Do not add phones, screens, people, titles, or foreground decorations.",
+        "decor_prompt": "Create a pure chroma-green background layer containing only the foreground people and decorations. Keep the people in the central-to-lower image zone corresponding to the large image area, with one dominant figure at left-center and another partially visible figure toward the right, using the same cropping and overlap relationship. Keep the small geometric accent in the left-middle area, the rounded horizontal accent beneath the upper-left title area, the dotted strip along the bottom edge, and the large sticker-like decoration at the lower-right, slightly tilted and overlapping the lower-right edge of the main phone area. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a background, phone, screen, or title text.",
+        "initial_prompt": "Use the reference image as the modification base and add only the foreground layout. Keep the large main phone centered in the lower-middle area, tilted diagonally upward toward the right, with its lower and right edges cropped by the canvas. Keep the second phone behind it in the upper-right corner, nearly upright with a slight diagonal tilt, partially cropped by the top and right edges. Preserve the screen functional layout: the main phone has one large image area across the upper and middle portion and a text/list information area below it; the rear phone has a compact list-style interface area. Keep the title in the upper-left area, large and bold, arranged in two left-aligned lines with tight line spacing, with the rounded horizontal accent directly beneath it. Keep the people within the large image area of the main phone, occupying the central-to-lower portion with one dominant figure at left-center and another partially visible figure toward the right, both cropped by the image area. Keep the small geometric accent in the left-middle area, the dotted decorative strip along the bottom edge, and the large sticker-like decoration at the lower-right, slightly tilted and overlapping the lower-right edge of the main phone. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not describe or redraw the background in this layer."
+      },
+      "config": {
+        "ai_prompt": "Modify the reference page rather than creating a new composition. Use a vertical 1290×2796 canvas. Keep the large main phone centered in the lower-middle area, tilted diagonally upward toward the right, with its lower and right edges cropped by the canvas. Keep the second phone behind it in the upper-right corner, nearly upright with a slight diagonal tilt, partially cropped by the top and right edges. Preserve the screen functional layout: the main phone has one large image area across the upper and middle portion and a text/list information area below it; the rear phone has a compact list-style interface area. Keep the title in the upper-left area, large and bold, arranged in two left-aligned lines with tight line spacing, with the rounded horizontal accent directly beneath it. Keep the people within the large image area of the main phone, occupying the central-to-lower portion with one dominant figure at left-center and another partially visible figure toward the right, both cropped by the image area. Keep the small geometric background accents in the left-middle area, the dotted decorative strip along the bottom edge, and the large sticker-like decoration at the lower-right, slightly tilted and overlapping the lower-right edge of the main phone. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "bg_prompt": "Create only the background layer of the reference page. Keep a full-bleed vertical background with no outer margin, a soft vertical tonal gradient, and subtle organic abstract contour forms concentrated behind the central composition while leaving clearer space around the upper-left title area. Preserve the faint small geometric accent in the left-middle background and the dotted strip along the bottom edge. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors. Do not add phones, screens, people, titles, or foreground decorations.",
+        "decor_prompt": "Create a pure chroma-green background layer containing only the foreground people and decorations. Keep the people in the central-to-lower image zone corresponding to the large image area, with one dominant figure at left-center and another partially visible figure toward the right, using the same cropping and overlap relationship. Keep the small geometric accent in the left-middle area, the rounded horizontal accent beneath the upper-left title area, the dotted strip along the bottom edge, and the large sticker-like decoration at the lower-right, slightly tilted and overlapping the lower-right edge of the main phone area. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a background, phone, screen, or title text.",
+        "decorate_mode": "overlay",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "centered_top_overflow_tilt_left",
+        "model_gender": "female",
+        "models": [
+          {
+            "gender": "female"
+          }
+        ],
+        "prompt": "Use the reference image as the modification base and add only the foreground layout. Keep the large main phone centered in the lower-middle area, tilted diagonally upward toward the right, with its lower and right edges cropped by the canvas. Keep the second phone behind it in the upper-right corner, nearly upright with a slight diagonal tilt, partially cropped by the top and right edges. Preserve the screen functional layout: the main phone has one large image area across the upper and middle portion and a text/list information area below it; the rear phone has a compact list-style interface area. Keep the title in the upper-left area, large and bold, arranged in two left-aligned lines with tight line spacing, with the rounded horizontal accent directly beneath it. Keep the people within the large image area of the main phone, occupying the central-to-lower portion with one dominant figure at left-center and another partially visible figure toward the right, both cropped by the image area. Keep the small geometric accent in the left-middle area, the dotted decorative strip along the bottom edge, and the large sticker-like decoration at the lower-right, slightly tilted and overlapping the lower-right edge of the main phone. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not describe or redraw the background in this layer.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p1.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "retro_yellow_ribbon",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 91.1,
+      "gen_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/generated_1.png",
+      "generated_image": "generated_1.png",
+      "generation_scene": {
+        "final_prompt": "",
+        "flow": [
+          {
+            "text": "整图 Prompt 原文进入。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、前 1 张截图和每一名模特与整图 Prompt 一起交给模型。产品文档附在文案末尾。",
+            "title": "一次出图"
+          },
+          {
+            "text": "每一条标题写进出图文案，由模型直接画上。整页选 AI 时每条都另写；手填时第 1 条用填写的字，后面的空条由 AI 写。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "本页 screenshot_p1.png",
+            "file": "screenshot_p1.png",
+            "name": "截图",
+            "url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/screenshot_p1.png"
+          },
+          {
+            "detail": "女",
+            "name": "模特",
+            "url": ""
+          },
+          {
+            "detail": "另换一名女模特，不占上面的名单",
+            "name": "截图内模特",
+            "url": ""
+          },
+          {
+            "detail": "由 AI 写 · 画进图里",
+            "name": "标题 1",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "附在出图文案末尾。整图 Prompt 有字时背景不再改写",
+            "tag": "产品文档",
+            "text": "产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+            "used": true,
+            "where": "系统步骤"
+          },
+          {
+            "note": "原文进入",
+            "tag": "整图 Prompt",
+            "text": "Edit the reference image as a complete App Store page while preserving its exact composition. Keep the 1290×2796 vertical canvas, the large foreground phone across the lower portion with its exact position, scale, crop, and slight clockwise tilt, and the partially cropped secondary phone entering from the upper-right with its exact position, scale, crop, and diagonal angle. Preserve the screen layout only: on the foreground phone, retain the slim upper information area, the dominant central image area, and the lower control/list area with its existing horizontal and vertical subdivisions; on the secondary phone, retain the compact top area and vertically stacked list sections. Do not retain any specific interface text or imagery. Keep the title in the upper-left with the same footprint, two-line structure, line spacing, and left alignment. Keep the two-person arrangement inside the foreground phone’s dominant image area: one larger waist-up figure on the left and one narrower three-quarter figure on the right, with the same crops and relative proportions. Keep the horizontal title accent in its current position behind the second line, and keep the small badge overlapping the foreground phone at the lower-right in the same size and position; these remain decorative rather than product cutaway cards. Change the background to a cool oceanic hydration theme, replace the title with “Stay Hydrated” on line one and “Every Day” on line two, restyle both women in modern cobalt and aqua athletic clothing, give them reusable water bottles, and adjust their gestures to an active hydration moment while preserving their occupied areas and crops. Redesign the title accent as a deep-cobalt rounded stroke and the lower-right badge as an aqua water-drop emblem with small coral highlights. Replace the original brand palette throughout with cobalt blue, aqua, white, and restrained coral accents.",
+            "used": true,
+            "where": "不变项和变化项"
+          },
+          {
+            "note": "留给布局贴图的背景步",
+            "tag": "背景 Prompt",
+            "text": "（空）",
+            "used": false,
+            "where": "不进入整图"
+          },
+          {
+            "note": "留给改中间图",
+            "tag": "页面生成 Prompt",
+            "text": "Use the reference as the edit target for a second-pass foreground addition only; do not create a new composition and do not describe or alter the background. Preserve the 1290×2796 vertical page. Keep the large foreground phone across the lower portion in its exact position, size, crop, and slight clockwise angle, and keep the partially cropped secondary phone entering from the upper-right in its exact position, size, crop, and diagonal angle. Preserve only the functional screen zoning: the foreground phone retains a slim upper information section, a dominant central image section, and a lower control/list section with the same existing subdivisions; the secondary phone retains its compact top section and vertically stacked list sections. Treat all screen areas as replaceable screenshot regions and do not reproduce the reference interface content. Keep the title area in the upper-left with the same overall size, two lines, line spacing, and left alignment, but replace the copy with “Stay Hydrated” on the first line and “Every Day” on the second. Preserve the person layout within the dominant image region: one larger waist-up woman on the left and one narrower three-quarter woman on the right, maintaining their crops and relative proportions. Restyle them in modern cobalt and aqua athletic clothing, give them reusable water bottles, and change their gestures to an active hydration moment. Keep the horizontal accent behind the second title line in the same position and dimensions, but redesign it as a deep-cobalt rounded stroke. Keep the small decorative badge overlapping the lower-right of the foreground phone in the same position, size, and overlap relationship, but change it into an aqua water-drop emblem with small coral highlights. Replace the original brand accents with cobalt blue, aqua, white, and restrained coral.",
+            "used": false,
+            "where": "不进入整图"
+          }
+        ],
+        "ref": {
+          "name": "ref_p1.png",
+          "url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p1.png"
+        },
+        "title_note": "标题 1画进图里。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 1,
+      "intermediate_url": null,
+      "ref_image": "ref_p1.png",
+      "ref_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p1.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — The image to edit. Follow \"What stays and what changes\" below for which geometry stays and which surfaces change. Do not invent a new layout.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n3. **model.png** — A woman to use as the identity reference (face). REPLACE the person in reference.png with this woman. Keep her face, but restyle her outfit, props and activity to this product theme: A young female model poses casually wearing an oversized beige travel hoodie, comfortable olive leggings, and white sneakers while holding a small leather pet passport holder.. Do NOT keep unrelated clothing, scenery or props from model.png, and do NOT copy a man from reference.png. Fit her naturally into roughly the same region of the frame (e.g. left/right side, rough size), but do NOT force an exact match of pose, crop or size.\n\n\n## Targeted edits to make\n\n- **Person**: replace with the woman in model.png (face only as identity). Restyle outfit, props and activity to the product theme above. Natural pose, roughly the same region as reference.png's person — not a strict pose/position/size match.\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Keep and change**: follow \"What stays and what changes\" below. Keep the listed geometry. Change only the listed surfaces.\n\n\n## What stays and what changes\nModify the reference image into a 1290×2796 App Store screenshot. Preserve its original composition and layout, but completely redesign its visual identity.\n\n**1. LAYOUT PRESERVATION**\n\nKeep both phones in their exact original positions, sizes, angles and cropping: the smaller phone cropped at the upper-right edge and the larger phone across the center and lower portion.\n\nPreserve the two-line title area at the upper left, including its position, size, alignment and hierarchy. Replace the wording with copy relevant to the current product.\n\nKeep the woman in the lower-left/center area with the same facial identity, approximate scale, placement and cropping. Preserve the original spatial relationships between the woman, devices and decorative elements.\n\n**2. PRODUCT-DRIVEN VISUAL REDESIGN**\n\nRead the current product document and use it as the exclusive creative source for the entire visual design.\n\nIndependently determine the appropriate background concept, brand colors, visual atmosphere, materials, lighting, decorative motifs, objects, woman's clothing, pose and props.\n\nCompletely reinvent the original background. Do not retain its original colors, gradients, patterns, textures, lighting, scenery or visual treatment. Do not simply recolor or reskin the existing design.\n\nCompletely redesign the decorative artwork. Preserve only its approximate placement, scale and relationship with the main composition. Create new product-relevant decorative objects and graphic elements instead of reusing the original stickers.\n\nAllow creative interpretation. Develop a fresh, distinctive visual concept that reflects the current product rather than repeating the reference's visual theme.\n\n**3. SCREEN CONTENT**\n\nReplace the contents of both phone screens with the corresponding user-provided screenshots. Preserve the actual interface, functional-area divisions, text, icons and proportions unchanged. Do not redraw or redesign the UI.\n\n**4. WOMAN**\n\nUse Image 3 only as the woman's facial identity reference. Follow the reference layout for her placement, scale and crop.\n\nRestyle her clothing, pose, activity and props according to the current product document. Keep her visually integrated into the newly designed composition.\n\n**5. DECORATIVE RELATIONSHIPS**\n\nIf an original decorative element points to, highlights or connects with the woman or an object she holds, preserve that visual relationship but redesign the element and highlighted content to match the current product.\n\nUse Image 2 only as a reference for decorative density and graphic impact. Do not copy its objects, phone or specific visual style.\n\n**6. FINAL DESIGN RULE**\n\nPreserve the original composition, not the original visual theme.\n\nThe current product document determines all new creative content. Every background, decorative element, color choice, material, lighting treatment, clothing and prop must be independently designed for the current product.\n\nDo not reuse unrelated visual assets or themes from the reference or previous generations. The final result must look like a newly art-directed App Store design, not a recolored version of the original.\n\n\n## Title copy for MY app\nHeadline:\nPlan Dog\nVoyages\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Follow \"What stays and what changes\". Do not copy a surface that section says must change. Do not move a region that section says must stay.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\n产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt"
+    },
+    {
+      "analysis": {
+        "ai_prompt": "Modify the reference image on a 1290×2796 canvas while preserving the original vertical proportions. Keep one large smartphone occupying the left-center and most of the page height, slightly rotated clockwise, with its left edge partially cropped and its top starting near the upper edge; keep its size, angle, and crop unchanged. Inside the phone screen, preserve the narrow top header area, the upper visual section divided into a large right-side image panel and a narrower left-side image panel, the rounded information card below with stacked horizontal fields, and the full-width bottom action bar. Keep the title in the lower-right area beneath the phone, large and bold, arranged in two lines with tight line spacing and right alignment. Keep the replaceable person in the right portion of the upper visual area, cropped from the head through the upper torso, with the adjacent narrow visual panel remaining on the left. Keep the large decorative element above and overlapping the phone's upper-right edge, the large pale decorative shape in the lower-left behind the phone and partly cropped by the canvas, and the smaller faint geometric accents around the lower background. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "analysis": {
+          "person_present": true,
+          "phone_position": "center"
+        },
+        "bg_prompt": "Create only the background layer of the reference image as a full-bleed vertical canvas with no border or margin. Preserve the light upper area transitioning vertically into a stronger lower area, leaving open negative space around the foreground phone and the lower-right title area. Keep the original vertical proportions on a 1290×2796 canvas. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors.",
+        "decor_prompt": "Create a pure green-screen overlay containing only the replaceable person and decorative elements, with no background, phone, screen, or title text. Place the person in the right portion of the phone screen's upper visual area, cropped from the head through the upper torso, while retaining the adjacent narrow visual panel on the left. Keep one large decorative element above and overlapping the phone's upper-right edge, one large decorative shape in the lower-left behind the phone and partly cropped by the canvas, and smaller faint geometric accents around the lower background. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "initial_prompt": "Modify the reference image's foreground layout only. Keep one large smartphone in the left-center, slightly rotated clockwise, with its left edge partially cropped and its top near the upper edge; preserve its size, angle, and crop. Keep the phone screen's narrow top header, the upper visual section divided into a large right-side image panel and a narrower left-side image panel, the rounded information card below with stacked horizontal fields, and the full-width bottom action bar. Keep the title in the lower-right area beneath the phone, large and bold, in two lines with tight line spacing and right alignment. Keep the person in the right portion of the upper visual area, cropped from the head through the upper torso, with the adjacent narrow visual panel remaining on the left. Keep the large decoration above and overlapping the phone's upper-right edge, the large decoration in the lower-left behind the phone and partly cropped, and the smaller faint decorations around the lower area. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors."
+      },
+      "config": {
+        "ai_prompt": "Modify the reference image on a 1290×2796 canvas while preserving the original vertical proportions. Keep one large smartphone occupying the left-center and most of the page height, slightly rotated clockwise, with its left edge partially cropped and its top starting near the upper edge; keep its size, angle, and crop unchanged. Inside the phone screen, preserve the narrow top header area, the upper visual section divided into a large right-side image panel and a narrower left-side image panel, the rounded information card below with stacked horizontal fields, and the full-width bottom action bar. Keep the title in the lower-right area beneath the phone, large and bold, arranged in two lines with tight line spacing and right alignment. Keep the replaceable person in the right portion of the upper visual area, cropped from the head through the upper torso, with the adjacent narrow visual panel remaining on the left. Keep the large decorative element above and overlapping the phone's upper-right edge, the large pale decorative shape in the lower-left behind the phone and partly cropped by the canvas, and the smaller faint geometric accents around the lower background. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "bg_prompt": "Create only the background layer of the reference image as a full-bleed vertical canvas with no border or margin. Preserve the light upper area transitioning vertically into a stronger lower area, leaving open negative space around the foreground phone and the lower-right title area. Keep the original vertical proportions on a 1290×2796 canvas. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors.",
+        "decor_prompt": "Create a pure green-screen overlay containing only the replaceable person and decorative elements, with no background, phone, screen, or title text. Place the person in the right portion of the phone screen's upper visual area, cropped from the head through the upper torso, while retaining the adjacent narrow visual panel on the left. Keep one large decorative element above and overlapping the phone's upper-right edge, one large decorative shape in the lower-left behind the phone and partly cropped by the canvas, and smaller faint geometric accents around the lower background. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "decorate_mode": "overlay",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "centered_bottom_overflow_tilt_left",
+        "model_gender": "female",
+        "models": [
+          {
+            "gender": "female"
+          }
+        ],
+        "prompt": "Modify the reference image's foreground layout only. Keep one large smartphone in the left-center, slightly rotated clockwise, with its left edge partially cropped and its top near the upper edge; preserve its size, angle, and crop. Keep the phone screen's narrow top header, the upper visual section divided into a large right-side image panel and a narrower left-side image panel, the rounded information card below with stacked horizontal fields, and the full-width bottom action bar. Keep the title in the lower-right area beneath the phone, large and bold, in two lines with tight line spacing and right alignment. Keep the person in the right portion of the upper visual area, cropped from the head through the upper torso, with the adjacent narrow visual panel remaining on the left. Keep the large decoration above and overlapping the phone's upper-right edge, the large decoration in the lower-left behind the phone and partly cropped, and the smaller faint decorations around the lower area. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p2.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "retro_yellow_ribbon",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "gen_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/generated_2.png",
+      "generated_image": "generated_2.png",
+      "generation_scene": {
+        "final_prompt": "",
+        "flow": [
+          {
+            "text": "整图 Prompt 原文进入。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、前 1 张截图和每一名模特与整图 Prompt 一起交给模型。产品文档附在文案末尾。",
+            "title": "一次出图"
+          },
+          {
+            "text": "每一条标题写进出图文案，由模型直接画上。整页选 AI 时每条都另写；手填时第 1 条用填写的字，后面的空条由 AI 写。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "本页 screenshot_p2.png",
+            "file": "screenshot_p2.png",
+            "name": "截图",
+            "url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/screenshot_p2.png"
+          },
+          {
+            "detail": "女",
+            "name": "模特",
+            "url": ""
+          },
+          {
+            "detail": "另换一名女模特，不占上面的名单",
+            "name": "截图内模特",
+            "url": ""
+          },
+          {
+            "detail": "由 AI 写 · 画进图里",
+            "name": "标题 1",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "附在出图文案末尾。整图 Prompt 有字时背景不再改写",
+            "tag": "产品文档",
+            "text": "产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+            "used": true,
+            "where": "系统步骤"
+          },
+          {
+            "note": "原文进入",
+            "tag": "整图 Prompt",
+            "text": "Modify this reference App Store image while preserving the existing composition. Keep the large smartphone in the center-left, nearly full-height position, size, and slight diagonal angle unchanged. Keep the screen’s functional layout unchanged: a large photo/image area across the upper and middle screen, with a rounded details/list area and action-button region below it. Keep the title block in the lower-right area at the same size, two-line structure, and centered alignment. Keep the replaceable female subject in the upper-middle/right portion of the phone screen with the same head-and-shoulders crop and approximate scale. Keep the decorative icon at the upper-right outside the phone and the large decorative four-point shape at the lower-left, including their positions, sizes, and relationships to the composition. Keep the vertical page ratio and output canvas at 1290×2796. Change the background theme, title copy to “Ride Smarter” and “Live Freer,” the woman’s outfit, props, and pose, the decorative objects, and the brand color palette. The upper-right icon should become a bicycle-helmet symbol, and the lower-left four-point shape should become a cycling compass-style mark; do not add unrelated objects or alter the composition.",
+            "used": true,
+            "where": "不变项和变化项"
+          },
+          {
+            "note": "留给布局贴图的背景步",
+            "tag": "背景 Prompt",
+            "text": "（空）",
+            "used": false,
+            "where": "不进入整图"
+          },
+          {
+            "note": "留给改中间图",
+            "tag": "页面生成 Prompt",
+            "text": "Using the reference image as the modification target, add or replace only the foreground elements. Keep the smartphone in its center-left position, nearly full-height size, and slight diagonal angle. Keep the screen functional layout: a large photo/image region across the upper and middle screen, with a rounded details/list region and action-button area below. Keep the title block in the lower-right at the same size, two-line layout, and centered alignment, but replace the wording with “Ride Smarter” on the first line and “Live Freer” on the second line. Keep the female subject in the same upper-middle/right screen region, with the same head-and-shoulders crop and approximate proportion, but change her clothing, props, and pose to an urban cyclist wearing a teal windbreaker and holding a bicycle helmet. Keep the upper-right icon and lower-left four-point decoration in their existing positions, sizes, and compositional relationships, but replace them with a bicycle-helmet symbol and a cycling compass-style mark in a new teal, coral, mint, and navy palette. Do not describe or modify the background in this pass.",
+            "used": false,
+            "where": "不进入整图"
+          }
+        ],
+        "ref": {
+          "name": "ref_p2.png",
+          "url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p2.png"
+        },
+        "title_note": "标题 1画进图里。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 2,
+      "intermediate_image": "intermediate_2.png",
+      "intermediate_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/intermediate_2.png",
+      "ref_image": "ref_p2.png",
+      "ref_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p2.png",
+      "sent_prompt": "Create a decoration layer for an App Store screenshot (1290×2796).\nImage 1 is the page so far, with the device already in place. Use it only to see where the device sits and which areas are empty.\nImage 2 shows how dense and graphic the decorations should be. Do not copy its specific objects, and do not copy the phone in either image.\nThe output background must be a flat pure green (RGB 0,255,0), with no gradient, texture, scenery, or shadow on the green.\nDo not draw a phone, smartphone, device frame, bezel, screen, or app UI.\nDo not draw a poster, a full scene, or any text.\nOnly small decorative stickers that come from this product theme: 一、产品概述\n═══════════════════════════════════\n1. 产品名称与概念\n产品名称：Giftee\nGiftee 是一款围绕人与重要时刻打造的礼物规划应用。它将送礼对象、纪念日、灵感、准备事项与温暖回忆集中在一起，帮助用户从容完成每一次送礼，让心意不被遗忘，也让送礼过程成为值得珍藏的生活记录。\n2. 目标用户\n3. 核心价值\nGiftee 不只是记录送礼清单，而是把人物关系、重要场合、礼物灵感、送礼安排和温暖回忆连接成一套清晰体验。用户可以及时记下想法、提前准备、比较不同选择，并在送出后留下纪念，使每份礼物都更有条理、更贴合对方，也更有情感意义。\n二、App Store 商店信息（英文）\n═══════════════════════════════════\nApp Name\nGiftee\nSubtitle\nThoughtful Gift Planning\nDescription\nGiftee keeps important people, occasions, and gift ideas together on your iPhone. Plan thoughtful surprises, compare choices, and preserve memories after each gift is given.\nKeywords\ngift planner,birthday,anniversary,reminder,ideas,recipient,occasion,notes,keepsake.\nPlace the stickers in the empty areas around the device shown in image 1. Keep green visible around each sticker. Do not use green inside the stickers.\nImage 3 is the woman's face. Use this woman only in the way this page's layout describes. Follow that layout for which side, how large, how cropped, and whether the person covers the device. Do not default to a corner, and do not turn the person into a card unless the layout asks for a card. Keep her face. Restyle outfit, props and activity to: A young woman wearing a cozy cream knit sweater smiles warmly while tying a satin ribbon onto a beautifully wrapped gift box.. Do not copy a man. Do not draw an extra phone with this person.\nThis page's layout:\nCreate a portrait App Store composition at 1290x2796 with a playful, fashionable, energetic, youthful, polished visual direction.\n\n- Main visual area: one oversized smartphone device frame, centered slightly left and rotated approximately 8–12° counterclockwise, occupying about 88% of the canvas height and 88–95% of the canvas width; allow the frame to approach or slightly crop against the upper and side edges.\n- Device treatment: clean modern hardware rendering with rounded corners, subtle metallic edge detail, layered screen depth, soft reflections, and a controlled drop shadow separating it from the background. The device display should contain a generic app interface screenshot without specifying its subject matter or contents.\n- Embedded human element: a natural lifestyle portrait may appear inside the device display as secondary screen content, contained within the screen boundaries and treated with soft editorial lighting; it should not become a separate foreground figure.\n- Upper area: preserve a small amount of open space around the top edge of the device, with one small glossy rounded geometric emblem placed near the upper-right region as a secondary accent.\n- Decorative layer: add 4–7 sparse translucent geometric accents around the device, concentrated near the lower-left and outer side edges; use flat and semi-transparent pink forms with soft highlights, avoiding identifiable object shapes.\n- Background: bright blush-pink foundation with a diagonal tonal transition from upper-left to lower-right, broad soft-edged color bands, subtle fine halftone dots, and restrained glossy highlights; use #F58DB8, #F7B7D1, #E95D98, and #F7F0F2 with deep plum #5D1856 for contrast accents.\n- Lower title zone: reserve the bottom 18–22% of the canvas as clear space for a later two-line title overlay; keep the area uncluttered and maintain strong contrast against the background.\n- Title treatment placeholder: plan for large bold italic sans-serif typography in the lower center, with a light fill, dark plum outline or shadow, and a vivid pink outer accent; do not render any readable text in the generated artwork.\n- Maintain clear separation between the device, decorative layer, and title zone, with no overlapping elements that reduce legibility.\nEverything except the decorations is pure green RGB 0,255,0."
+    },
+    {
+      "analysis": {
+        "ai_prompt": "Modify the reference image on a 1290×2796 portrait canvas. Keep the large upright smartphone centered horizontally, occupying most of the page width, with its top edge below the title and its lower portion cropped by the bottom edge; preserve its rounded portrait shape, scale, and straight vertical orientation. Keep the screen divided into a compact top header and summary area, followed by a vertically stacked list area with thumbnail blocks on the left and text blocks on the right, plus the bottom navigation strip. Keep the large title block in the upper-left, spanning two lines, left-aligned, with large display lettering and tight line spacing. Keep the two small person images confined to the left thumbnail areas of the two visible lower list rows, each cropped inside its own rectangular thumbnail with no overlap outside the screen. Keep the large translucent geometric decoration behind the phone in the upper-right, partly cropped by the right edge, and keep the small circular decoration overlapping the phone’s right edge around the lower-middle area. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "analysis": {
+          "person_present": true,
+          "phone_position": "center"
+        },
+        "bg_prompt": "Create only the background layer of the reference image on a 1290×2796 portrait canvas: use a full-bleed background with no border or outer margin, a vertically directed gradient that transitions from stronger density at the top to lighter density toward the bottom, and a subtle low-contrast distributed texture while preserving clear space behind the title and phone. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors. Do not add a phone, screen, person, title, or decorations.",
+        "decor_prompt": "On a solid pure green keying background, place the two person elements in the same small left-thumbnail positions corresponding to the two visible stacked lower list rows, keeping each person cropped within its own rectangular area. Place the large translucent decorative element in the upper-right behind the main device position, partly cropped by the right edge, and place the small circular decorative element overlapping the device’s right edge around the lower-middle area. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a background scene, phone, screen, or title text.",
+        "initial_prompt": "Using the reference image as the modification base, add or preserve only the foreground layout: keep the large upright smartphone centered horizontally, occupying most of the page width, with its top edge below the title and its lower portion cropped by the canvas; keep the screen divided into a compact upper header and summary area, a vertically stacked lower list with left thumbnail blocks and right text blocks, and a bottom navigation strip. Keep the large upper-left title block as two left-aligned lines with large display lettering and tight line spacing. Keep the two small person images inside the left thumbnail areas of the two visible lower list rows, each cropped within its own rectangular area. Keep the large decorative element behind the phone in the upper-right and the small circular decorative element overlapping the phone’s right edge around the lower-middle area. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not describe or add the background."
+      },
+      "config": {
+        "ai_prompt": "Modify the reference image on a 1290×2796 portrait canvas. Keep the large upright smartphone centered horizontally, occupying most of the page width, with its top edge below the title and its lower portion cropped by the bottom edge; preserve its rounded portrait shape, scale, and straight vertical orientation. Keep the screen divided into a compact top header and summary area, followed by a vertically stacked list area with thumbnail blocks on the left and text blocks on the right, plus the bottom navigation strip. Keep the large title block in the upper-left, spanning two lines, left-aligned, with large display lettering and tight line spacing. Keep the two small person images confined to the left thumbnail areas of the two visible lower list rows, each cropped inside its own rectangular thumbnail with no overlap outside the screen. Keep the large translucent geometric decoration behind the phone in the upper-right, partly cropped by the right edge, and keep the small circular decoration overlapping the phone’s right edge around the lower-middle area. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "bg_prompt": "Create only the background layer of the reference image on a 1290×2796 portrait canvas: use a full-bleed background with no border or outer margin, a vertically directed gradient that transitions from stronger density at the top to lighter density toward the bottom, and a subtle low-contrast distributed texture while preserving clear space behind the title and phone. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors. Do not add a phone, screen, person, title, or decorations.",
+        "decor_prompt": "On a solid pure green keying background, place the two person elements in the same small left-thumbnail positions corresponding to the two visible stacked lower list rows, keeping each person cropped within its own rectangular area. Place the large translucent decorative element in the upper-right behind the main device position, partly cropped by the right edge, and place the small circular decorative element overlapping the device’s right edge around the lower-middle area. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a background scene, phone, screen, or title text.",
+        "frame_style_id": "auto",
+        "has_model": true,
+        "has_screenshot": true,
+        "layout_id": "centered_top_overflow_tilt_left",
+        "model_gender": "female",
+        "models": [
+          {
+            "gender": "female"
+          }
+        ],
+        "prompt": "Using the reference image as the modification base, add or preserve only the foreground layout: keep the large upright smartphone centered horizontally, occupying most of the page width, with its top edge below the title and its lower portion cropped by the canvas; keep the screen divided into a compact upper header and summary area, a vertically stacked lower list with left thumbnail blocks and right text blocks, and a bottom navigation strip. Keep the large upper-left title block as two left-aligned lines with large display lettering and tight line spacing. Keep the two small person images inside the left thumbnail areas of the two visible lower list rows, each cropped within its own rectangular area. Keep the large decorative element behind the phone in the upper-right and the small circular decorative element overlapping the phone’s right edge around the lower-middle area. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not describe or add the background.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p3.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "retro_yellow_ribbon",
+        "title_style_source": "library",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 94.2,
+      "gen_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/generated_3.png",
+      "generated_image": "generated_3.png",
+      "generation_scene": {
+        "execution": {
+          "elapsed_sec": 94.2,
+          "error": "",
+          "model_used": "",
+          "status": "done",
+          "title_note": "AI 直出模式：AI 生成标题文案 主标题「Organize Your / Pet's Journey」 已由出图 AI 直接渲染在图中"
+        },
+        "final_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — The image to edit. Follow \"What stays and what changes\" below for which geometry stays and which surfaces change. Do not invent a new layout.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n\n## Targeted edits to make\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Keep and change**: follow \"What stays and what changes\" below. Keep the listed geometry. Change only the listed surfaces.\n\n\n## What stays and what changes\nModify this reference image rather than creating a new composition. Keep the phone centered in the lower portion, nearly full-width, portrait-oriented, with the same size, front-facing angle, and bottom crop. Keep the screen functional layout unchanged: a compact upper summary/header area, followed by vertically stacked list/card sections, with a bottom navigation strip; replace only the actual screen content with the user's screenshots and do not describe or preserve the reference UI details. Keep the large bold two-line title block at the upper left, with the same size, placement, line count, and left alignment, but replace the reference wording with \"Plan Your Budget\". There is no standalone replaceable person in the reference image, so do not add a person. Keep the circular decorative badge attached to and overlapping the phone's right edge around the middle-to-lower section, with the same position, scale, and relationship to the phone. Change the background theme to a cool modern financial-planning atmosphere, change the title wording, change the badge into a finance-related visual, and change the overall brand palette to teal, navy, and soft mint. Preserve the page's vertical format at 1290×2796.\n\n\n## Title copy for MY app\nHeadline:\nOrganize Your\nPet's Journey\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Follow \"What stays and what changes\". Do not copy a surface that section says must change. Do not move a region that section says must stay.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\n产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt\n\nDo not generate any Chinese characters. Do not copy Chinese text from the reference image or the product document. Any text you paint must be English.\nDo not use the people from the reference image. Do not copy their faces, bodies, or clothing. If a model image is attached, use only that face.\n",
+        "flow": [
+          {
+            "text": "整图 Prompt 原文进入。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、前 1 张截图和每一名模特与整图 Prompt 一起交给模型。产品文档附在文案末尾。",
+            "title": "一次出图"
+          },
+          {
+            "text": "每一条标题写进出图文案，由模型直接画上。整页选 AI 时每条都另写；手填时第 1 条用填写的字，后面的空条由 AI 写。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "本页 screenshot_p3.png",
+            "file": "screenshot_p3.png",
+            "name": "截图",
+            "url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/screenshot_p3.png"
+          },
+          {
+            "detail": "另换一名女模特，不占上面的名单",
+            "name": "截图内模特",
+            "url": ""
+          },
+          {
+            "detail": "由 AI 写 · 画进图里",
+            "name": "标题 1",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "附在出图文案末尾。整图 Prompt 有字时背景不再改写",
+            "tag": "产品文档",
+            "text": "产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+            "used": true,
+            "where": "系统步骤"
+          },
+          {
+            "note": "原文进入",
+            "tag": "整图 Prompt",
+            "text": "Modify this reference image rather than creating a new composition. Keep the phone centered in the lower portion, nearly full-width, portrait-oriented, with the same size, front-facing angle, and bottom crop. Keep the screen functional layout unchanged: a compact upper summary/header area, followed by vertically stacked list/card sections, with a bottom navigation strip; replace only the actual screen content with the user's screenshots and do not describe or preserve the reference UI details. Keep the large bold two-line title block at the upper left, with the same size, placement, line count, and left alignment, but replace the reference wording with \"Plan Your Budget\". There is no standalone replaceable person in the reference image, so do not add a person. Keep the circular decorative badge attached to and overlapping the phone's right edge around the middle-to-lower section, with the same position, scale, and relationship to the phone. Change the background theme to a cool modern financial-planning atmosphere, change the title wording, change the badge into a finance-related visual, and change the overall brand palette to teal, navy, and soft mint. Preserve the page's vertical format at 1290×2796.",
+            "used": true,
+            "where": "不变项和变化项"
+          },
+          {
+            "note": "留给布局贴图的背景步",
+            "tag": "背景 Prompt",
+            "text": "（空）",
+            "used": false,
+            "where": "不进入整图"
+          },
+          {
+            "note": "留给改中间图",
+            "tag": "页面生成 Prompt",
+            "text": "Use the reference image as the modification target and add only the foreground elements; do not describe or redesign the background. Keep the centered portrait phone in the lower portion at the same size, front-facing angle, and bottom crop. Preserve the screen's functional zoning: a compact upper summary/header region, vertically stacked list/card regions below it, and a bottom navigation strip; replace the screen contents with the user's own screenshots without describing the reference interface. Keep the large bold two-line title block at the upper left with the same dimensions, line count, and alignment, but replace its wording with \"Plan Your Budget\". There is no standalone person in the reference, so do not add one. Keep the circular badge partially overlapping the phone's right edge around the middle-to-lower section in the same size and position, but redesign it as a finance-related upward-trend badge using teal, navy, and mint. Do not include any background instructions.",
+            "used": false,
+            "where": "不进入整图"
+          }
+        ],
+        "ref": {
+          "name": "ref_p3.png",
+          "url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p3.png"
+        },
+        "title_note": "标题 1画进图里。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 3,
+      "intermediate_url": null,
+      "ref_image": "ref_p3.png",
+      "ref_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p3.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — The image to edit. Follow \"What stays and what changes\" below for which geometry stays and which surfaces change. Do not invent a new layout.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n\n## Targeted edits to make\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Keep and change**: follow \"What stays and what changes\" below. Keep the listed geometry. Change only the listed surfaces.\n\n\n## What stays and what changes\nModify this reference image rather than creating a new composition. Keep the phone centered in the lower portion, nearly full-width, portrait-oriented, with the same size, front-facing angle, and bottom crop. Keep the screen functional layout unchanged: a compact upper summary/header area, followed by vertically stacked list/card sections, with a bottom navigation strip; replace only the actual screen content with the user's screenshots and do not describe or preserve the reference UI details. Keep the large bold two-line title block at the upper left, with the same size, placement, line count, and left alignment, but replace the reference wording with \"Plan Your Budget\". There is no standalone replaceable person in the reference image, so do not add a person. Keep the circular decorative badge attached to and overlapping the phone's right edge around the middle-to-lower section, with the same position, scale, and relationship to the phone. Change the background theme to a cool modern financial-planning atmosphere, change the title wording, change the badge into a finance-related visual, and change the overall brand palette to teal, navy, and soft mint. Preserve the page's vertical format at 1290×2796.\n\n\n## Title copy for MY app\nHeadline:\nOrganize Your\nPet's Journey\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Follow \"What stays and what changes\". Do not copy a surface that section says must change. Do not move a region that section says must stay.\n\n- Replace every readable eyebrow, name, and headline from reference.png with the title copy above. Match the reference's typographic hierarchy: which block is large, which is small, and how many lines. Do not keep any original words from reference.png. The wording must be exactly the copy above.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\n产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt\n\nDo not generate any Chinese characters. Do not copy Chinese text from the reference image or the product document. Any text you paint must be English.\nDo not use the people from the reference image. Do not copy their faces, bodies, or clothing. If a model image is attached, use only that face.\n"
+    },
+    {
+      "analysis": {
+        "ai_prompt": "Modify the reference image on a 1290×2796 portrait canvas while preserving the original vertical proportions. Keep one large upright smartphone centered horizontally, occupying roughly 85% of the canvas width, with its top beginning around the upper-middle area and its lower portion cropped by the bottom edge; keep its size, angle, and crop unchanged. Preserve the screen structure: a narrow top status and header area, a large feature area directly below it, a stacked list area in the lower-middle portion, and a narrow bottom navigation bar. Replace all screen contents with the user's own screenshots while retaining these functional regions only. Keep the large two-line title in the upper-left corner, left-aligned, with the same approximate width, scale, line spacing, and placement. No separate person appears outside the phone; do not add one. Keep the rounded horizontal accent directly behind the lower part of the title, the large abstract arrow-like decoration in the upper-right partially cropped by the right edge, and the tilted decorative object overlapping the phone's upper-right edge, preserving their sizes, positions, overlap, and direction. Replace the title copy with the current product's copy. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "analysis": {
+          "person_present": false,
+          "phone_position": "center"
+        },
+        "bg_prompt": "Create only the background layer of the reference image: a full-bleed portrait background with no outer border or margin, a soft vertical gradient that transitions from lighter at the top toward a deeper tone at the bottom, open negative space around the title and phone, and a subtle regular dotted texture concentrated across the surrounding background. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors.",
+        "decor_prompt": "Create a pure green background layer containing only the foreground decorative overlays from the reference image: a rounded horizontal accent positioned directly behind the lower portion of the upper-left title; a large abstract arrow-like decoration in the upper-right, partially cropped by the right edge; and one tilted decorative object overlapping the smartphone's upper-right edge and angled downward. Preserve their approximate sizes, positions, overlap, and direction. There is no separate person; do not add one. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "initial_prompt": "Use the reference image as the modification target and preserve its foreground layout: one large upright smartphone centered horizontally, occupying roughly 85% of the canvas width, beginning in the upper-middle area and cropped by the bottom edge; keep its size, angle, and crop unchanged. Preserve the screen structure as a narrow top status and header area, a large feature area below it, a stacked list area beneath that, and a narrow bottom navigation bar. Keep the large two-line title in the upper-left, left-aligned, with the same scale, width, line spacing, and placement. No separate person appears; do not add one. Keep the rounded horizontal accent behind the lower part of the title, the large abstract arrow-like decoration in the upper-right partially cropped by the right edge, and the tilted decorative object overlapping the phone's upper-right edge, preserving their positions, sizes, overlap, and direction. Replace the title copy with the current product's copy. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors."
+      },
+      "config": {
+        "ai_prompt": "Modify the reference image on a 1290×2796 portrait canvas while preserving the original vertical proportions. Keep one large upright smartphone centered horizontally, occupying roughly 85% of the canvas width, with its top beginning around the upper-middle area and its lower portion cropped by the bottom edge; keep its size, angle, and crop unchanged. Preserve the screen structure: a narrow top status and header area, a large feature area directly below it, a stacked list area in the lower-middle portion, and a narrow bottom navigation bar. Replace all screen contents with the user's own screenshots while retaining these functional regions only. Keep the large two-line title in the upper-left corner, left-aligned, with the same approximate width, scale, line spacing, and placement. No separate person appears outside the phone; do not add one. Keep the rounded horizontal accent directly behind the lower part of the title, the large abstract arrow-like decoration in the upper-right partially cropped by the right edge, and the tilted decorative object overlapping the phone's upper-right edge, preserving their sizes, positions, overlap, and direction. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "bg_prompt": "Create only the background layer of the reference image: a full-bleed portrait background with no outer border or margin, a soft vertical gradient that transitions from lighter at the top toward a deeper tone at the bottom, open negative space around the title and phone, and a subtle regular dotted texture concentrated across the surrounding background. Replace the background theme with the current product's theme. Replace the brand colors with the current product's brand colors.",
+        "decor_prompt": "Create a pure green background layer containing only the foreground decorative overlays from the reference image: a rounded horizontal accent positioned directly behind the lower portion of the upper-left title; a large abstract arrow-like decoration in the upper-right, partially cropped by the right edge; and one tilted decorative object overlapping the smartphone's upper-right edge and angled downward. Preserve their approximate sizes, positions, overlap, and direction. There is no separate person; do not add one. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "frame_style_id": "auto",
+        "has_model": false,
+        "has_screenshot": true,
+        "layout_id": "centered_top_tilt_left",
+        "model_gender": "female",
+        "models": [],
+        "prompt": "Use the reference image as the modification target and preserve its foreground layout: one large upright smartphone centered horizontally, occupying roughly 85% of the canvas width, beginning in the upper-middle area and cropped by the bottom edge; keep its size, angle, and crop unchanged. Preserve the screen structure as a narrow top status and header area, a large feature area below it, a stacked list area beneath that, and a narrow bottom navigation bar. Keep the large two-line title in the upper-left, left-aligned, with the same scale, width, line spacing, and placement. No separate person appears; do not add one. Keep the rounded horizontal accent behind the lower part of the title, the large abstract arrow-like decoration in the upper-right partially cropped by the right edge, and the tilted decorative object overlapping the phone's upper-right edge, preserving their positions, sizes, overlap, and direction. Replace the title copy with the current product's copy. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+        "render_mode": "ai_edit",
+        "screenshot": "screenshot_p4.png",
+        "slogan": "",
+        "slogan_mode": "ai",
+        "title_mode": "ai_integrated",
+        "title_style": "random",
+        "title_style_source": "ai_mimic_reference",
+        "title_x": 0,
+        "title_y": 0
+      },
+      "elapsed_sec": 123.9,
+      "gen_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/generated_4.png",
+      "generated_image": "generated_4.png",
+      "generation_scene": {
+        "final_prompt": "",
+        "flow": [
+          {
+            "text": "整图 Prompt 原文进入。标题按这一页的来源准备好。",
+            "title": "准备"
+          },
+          {
+            "text": "参考图、前 1 张截图和每一名模特与整图 Prompt 一起交给模型。产品文档附在文案末尾。",
+            "title": "一次出图"
+          },
+          {
+            "text": "每一条标题写进出图文案，由模型直接画上。整页选 AI 时每条都另写；手填时第 1 条用填写的字，后面的空条由 AI 写。",
+            "title": "标题"
+          }
+        ],
+        "images": [
+          {
+            "detail": "本页参考图",
+            "name": "参考图",
+            "url": ""
+          },
+          {
+            "detail": "本页 screenshot_p4.png",
+            "file": "screenshot_p4.png",
+            "name": "截图",
+            "url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/screenshot_p4.png"
+          },
+          {
+            "detail": "另换一名女模特，不占上面的名单",
+            "name": "截图内模特",
+            "url": ""
+          },
+          {
+            "detail": "由 AI 写 · 画进图里",
+            "name": "标题 1",
+            "url": ""
+          }
+        ],
+        "mode_label": "整图 AI · 一次出图",
+        "prompts": [
+          {
+            "note": "附在出图文案末尾。整图 Prompt 有字时背景不再改写",
+            "tag": "产品文档",
+            "text": "产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+            "used": true,
+            "where": "系统步骤"
+          },
+          {
+            "note": "原文进入",
+            "tag": "整图 Prompt",
+            "text": "Modify this exact reference composition on a 1290×2796 canvas, not a new composition. Keep the centered, tall portrait smartphone in the same position, size, near-front-facing angle, and bottom crop. Keep the screen’s functional layout unchanged: a narrow top app/status area, one large feature panel in the upper screen, stacked list rows below it, and a bottom navigation strip; replace all interface content with the user’s own screenshots. Keep the large two-line, left-aligned title block in the upper-left at the same size and position, but replace its wording with “Plan Better, Anywhere.” No replaceable person is present in the reference, so do not add one. Keep the independent decorative elements in their current locations, footprints, and relationships to the title area, while changing what they depict. Change the background theme, title copy, decorative artwork, and brand color system to a warm travel-planning identity using deep teal, amber, and cream; do not retain the reference pink palette or its original wording.",
+            "used": true,
+            "where": "不变项和变化项"
+          },
+          {
+            "note": "留给布局贴图的背景步",
+            "tag": "背景 Prompt",
+            "text": "（空）",
+            "used": false,
+            "where": "不进入整图"
+          },
+          {
+            "note": "留给改中间图",
+            "tag": "页面生成 Prompt",
+            "text": "Use the reference image as the exact composition to modify, not as a prompt for a new layout. Keep the centered tall smartphone, its dimensions, near-front-facing angle, and bottom crop unchanged. Keep the screen’s functional regions unchanged: a narrow top app/status area, one large feature area in the upper portion, stacked list rows in the lower portion, and a bottom navigation area; replace only their contents with the user’s screenshots. Keep the upper-left title block at the same position, scale, two-line structure, and left alignment, but replace the wording with “Plan Better, Anywhere.” There is no separate person in the reference, so do not add or modify a person. Keep the decorative elements in their existing positions and approximate sizes relative to the title, changing only their artwork and colors: use an amber route ribbon beneath the title and a cream-and-teal folded-map emblem near the upper-right. Change the brand colors to deep teal, amber, and cream. Do not describe or alter the background in this pass.",
+            "used": false,
+            "where": "不进入整图"
+          }
+        ],
+        "ref": {
+          "name": "ref_p4.png",
+          "url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p4.png"
+        },
+        "title_note": "标题 1画进图里。"
+      },
+      "greenscreen_keyed_url": null,
+      "greenscreen_raw_url": null,
+      "index": 4,
+      "intermediate_url": null,
+      "ref_image": "ref_p4.png",
+      "ref_url": "/api/designer/assets/6e061833-d83d-46c2-9c12-738bfd13f82a/ref_p4.png",
+      "sent_prompt": "You are editing reference.png into MY app's App Store screenshot (1290×2796).\n\n## Input images (in order)\n1. **reference.png** — The image to edit. Follow \"What stays and what changes\" below for which geometry stays and which surfaces change. Do not invent a new layout.\n\n2. **screenshot.png** — The actual screenshot of MY app. Place a device frame where reference.png has one, and fill its screen with screenshot.png. Keep the device frame, tilt, position and size as in reference.png. Do NOT creatively redraw, stretch, or restyle the app UI.\n\n\n## Targeted edits to make\n\n- **Device screen content**: replace with screenshot.png (see above). This is a hard requirement — do not skip it or leave the reference app's UI in place.\n\n- **Keep and change**: follow \"What stays and what changes\" below. Keep the listed geometry. Change only the listed surfaces.\n\n\n## What stays and what changes\nModify the supplied reference image as a complete 1290×2796 App Store page. Keep the original tall-page proportions and preserve the large smartphone’s exact diagonal placement from the upper-left area toward the lower-middle, including its size, angle, crop, and perspective; also preserve the narrow partial device sliver entering along the left edge. Inside the main phone, preserve only the existing functional layout: a slim top header, a horizontal chip row, a large visual-content region above, and a lower information-and-action section arranged in the same order and proportions; replace the actual interface with the user’s screenshot content. Preserve the two-line headline block in the lower-right area with the same footprint, line count, bold italic treatment, spacing, and centered alignment, but remove the original wording. There is no separate foreground person outside the phone, so do not add one. Keep the small decoration in the upper-right at the same size and position relative to the phone, and keep the large partially cropped decoration in the lower-left at the same size and position relative to the headline. Change the background to a fresh citrus-garden theme, replace the headline with “Swap With / Confidence,” redesign the upper-right decoration as a coral reusable-tote symbol, redesign the lower-left decoration as a pale-lime four-point leaf burst, and replace the original branding with a deep teal, coral, lime, and warm cream palette. Do not reuse the reference image’s specific scenery, icons, wording, or colors.\n\n\n## CRITICAL rules\n\n- The device screen content MUST be screenshot.png. Do NOT keep or redraw the reference app's original screen UI from reference.png's device screens.\n\n- Follow \"What stays and what changes\". Do not copy a surface that section says must change. Do not move a region that section says must stay.\n\n- Write a new title for MY app where the title sits in reference.png. Use the product document for the wording. Do not keep any original words from reference.png.\n\n- Output a portrait image at roughly 1:2.17 aspect ratio (like 1290×2796).\n\n## Product document\nSystem context for this app. Use it for the subject, features, and wording. It does not change the layout instructions above.\n产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt"
+    }
+  ],
+  "published_as": "Template 2",
+  "product_doc": "产品概述（中文）\nPetrvo 帮养狗的人把一次出行准备收成一条旅程。你可以记下出发地、目的地、日期和出行方式，对照应用里保存的目的地与承运要求，核对自己狗的身份、体型和航空箱，再把疫苗、健康证明、芯片等文件放进档案。准备项会汇总成这次旅程的清单，并给出是否够出发的状态。文件可以扫描或从相册、文件导入，也能记下有效期，并看到它是否赶不上某次出发。语音笔记只保存声音。免费可保留 1 只宠物、3 趟未完成旅程和 2 个停靠；Petrvo Plus 提高这些名额，Marrow 可单独增加宠物、旅程、停靠，或打开旅程报告。安全警告不收费。它不办理登机，也不代替航空公司或边境的决定。\nApp Store Listing\nSubtitle\nDog trip prep and papers\nPromotional Text\nPetrvo keeps one dog trip in order before you leave.\nDescription\nPetrvo keeps one dog trip in order before you leave.\nBuild the voyage with a departure, a destination, dates, and how you are traveling. The app matches that voyage against the requirements saved in its gazette, including destination rules and carrier notes. You see what is still missing, what needs another look, and when the preparation is ready to go. A saved requirement is a reference from the gazette, not a boarding pass and not a live clearance from an airline or a border agency.\nKeep the dog’s identity, measurements, and crate with the trip. Outer crate size is checked against the carrier limit. Inner length is checked against the dog’s spine, and inner height against standing height.\nStore the papers the trip depends on: vaccination records, health certificates, microchip records, and permits. Scan a page with the camera, or bring in a photo or PDF. You enter the name, dates, and document type. If a paper expires before a departure, the vault says so. A voice note stays as audio you can play back.\nFinish with a checklist for that voyage, a departure tally, and a record of the trip after you return. Trip skeletons can be saved and reused. Comparing two versions of a clause is included.\nPetrvo Plus raises the free limits of one dog, three open voyages, and two stops. Marrow, an optional in-app purchase, can add another dog, open voyage, or stop, apply a locked skeleton, or open a voyage report. Safety warnings remain available without a purchase.\nKeywords\npet travel,dog,crate,airline,vaccine,passport,road trip,checklist,microchip,carrier,rabies,itinerary\n【协议链接】\n请把完整 URL 贴在对应标签的下一行（也可同一行）。不要删除「用户隐私 / 用户协议」标签名。\n用户隐私：\nhttps://petrvo.shop/w8k3nq7pm\n用户协议：\nhttps://petrvo.shop/b4r9m2vxt",
+  "product_doc_url": "https://uag96dwdynp.feishu.cn/wiki/OPoowvm0oirtXokP2jLchUzFnrd?from=from_copylink",
+  "original_image": "20260922-155610.jpeg",
+  "archived": true
+}

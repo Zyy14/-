@@ -1,0 +1,111 @@
+{
+  "_note": "放入字体后在此登记：把字体文件丢进 assets/fonts/（font_id = 文件名去扩展名），再在 fonts 数组里加一项 {id, label_cn, description}，并按需把 default 设为某个 id。JSON 不支持注释，故此说明放在这个下划线键里（解析层会忽略它）。结构与 core/sticker_styles.json 同构。",
+  "default": "",
+  "fonts": [
+    {
+      "id": "XinYiLogo",
+      "label_cn": "新意logo体",
+      "description": "粗重、宽体的几何无衬线 logo 字体（家族名 Fontquan-XinYilogoTi）。笔画厚实饱满，字形偏宽，转角圆润中带切角（如 Q 的尾巴、斜笔的平切收口），整体科技感、运动感、力量感强，醒目张扬。仅含大小写拉丁字母、数字与基础标点，不含中文，适合做英文/数字大标题与品牌字。适配品类：数码 3C、运动健身、潮流玩具、汽车机车、电竞游戏等需要硬朗有冲击力标题的场景；情绪关键词：tech / sporty / bold / futuristic / impactful。"
+    },
+    {
+      "id": "KeynoteartHans",
+      "label_cn": "斜体超粗黑（简体）",
+      "description": "超粗黑体级的简体中文艺术字体（家族名 Source-KeynoteartHans，字重 900），覆盖两万余个 CJK 汉字及拉丁字母、数字。字形向右倾斜、动感十足，笔画极粗壮厚重、横平竖直中带斜切收口，无衬线、方正中见力量，整体张扬醒目、冲击力极强。适合做中文大标题、促销标语、活动主视觉。适配品类：电商大促、运动健身、潮流国货、餐饮快消、数码 3C 等需要强势吸睛中文标题的场景；情绪关键词：粗犷 / 动感 / 力量 / bold / impactful / dynamic。"
+    },
+    {
+      "id": "KronaOne-Regular",
+      "label_cn": "克罗娜粗体展示",
+      "description": "粗壮的几何无衬线展示字体（家族名 Krona One，Google Fonts 出品）。笔画厚实均匀、字宽中等偏宽、字腔开阔，字形方正几何、转角利落干净，无衬线，整体厚重稳健、现代醒目，是为标题与展示设计的字体。仅含大小写拉丁字母、数字与基础标点，不含中文。适合做英文/数字大标题、品牌字、海报主视觉。适配品类：数码 3C、家居家电、运动户外、北欧简约、时尚潮流等需要厚重现代、稳重有质感英文标题的场景；情绪关键词：bold / modern / sturdy / geometric / clean / display。"
+    },
+    {
+      "id": "Pilowlava-Regular",
+      "label_cn": "熔岩流体装饰体",
+      "description": "前卫的实验性流体装饰展示字体（家族名 Pilowlava，Velvetyne 出品，字重 400）。字形圆润臃肿、扭曲变形，笔画粗细不均如液体融化/熔岩流动，转角与开口不规则、充满有机膨胀感，整体叛逆张扬、艺术感与冲击力强。仅含大小写拉丁字母、数字与基础标点，不含中文。仅适合做装饰性大标题、海报主视觉、潮流字效，不适合正文。适配品类：潮流服饰、街头文化、音乐演出、艺术展览、个性玩具、夜店活动等需要前卫叛逆、酷炫吸睛标题的场景；情绪关键词：experimental / fluid / psychedelic / edgy / artsy / playful / bold。"
+    },
+    {
+      "id": "AlimamaAgileVF-Thin",
+      "label_cn": "阿里妈妈灵动细体",
+      "description": "纤细优雅的几何无衬线展示字体（家族名 Alimama Agile VF，阿里妈妈出品的变量字体，此处取最细的 Thin 实例，字重 400 基础）。笔画纤细均匀、粗细一致，字形圆润现代、字腔开阔、开口宽松，转角圆滑顺畅，无衬线，整体清爽轻盈、简约优雅、通透高级。此 Thin 实例仅含大小写拉丁字母、数字与基础标点，不含中文。适合做英文/数字标题与小标题、品牌字、留白排版主视觉。适配品类：美妆护肤、轻奢时尚、生活方式、文创轻食、母婴、北欧简约家居等需要清新优雅、轻盈高级感的场景；情绪关键词：thin / elegant / clean / minimal / airy / modern / delicate。"
+    },
+    {
+      "id": "Jellee-Bold",
+      "label_cn": "果冻圆体粗（Bold）",
+      "description": "圆润饱满的友好型粗体无衬线展示字体（家族名 Jellee，字重 700 Bold）。笔画厚实粗壮、粗细均匀，所有终端与转角都做大圆角处理，字形圆滚滚、敦实可爱，如同果冻般有弹性与膨胀感，整体活泼亲和、软萌讨喜、轻松俏皮，毫无攻击性。仅含大小写拉丁字母、数字与基础标点，不含中文。适合做英文/数字标题、品牌字、可爱风海报主视觉。适配品类：母婴童装、休闲零食糖果、玩具文具、宠物用品、家居生活、轻食饮品等需要可爱亲和、活泼温暖标题的场景；情绪关键词：rounded / friendly / cute / playful / chunky / soft / bubbly。"
+    },
+    {
+      "id": "Kelsi-Regular",
+      "label_cn": "气泡涂鸦描边体",
+      "description": "夸张的气泡/涂鸦风格描边展示字体（家族名 Kelsi，常规描边版，字重 400）。字形圆滚滚、膨胀如吹胀的气球，笔画极厚重饱满、相互挤压重叠，外缘以单线描边勾勒、字心中空（hollow outline），整体街头涂鸦感、手绘感强，张扬醒目、调皮叛逆又不失趣味。仅含大小写拉丁字母、数字与基础标点，不含中文。仅适合做装饰性大标题、潮流字效、海报主视觉，不适合正文。注意：本字体为「描边中空」版，同字族另有 Kelsi-fill「实心填充」版（字心填满纯色），二者字形一致、仅描边/填充呈现不同——需要轮廓中空效果选本款，需要实心块面选 Kelsi-fill。适配品类：潮流街头服饰、滑板嘻哈、音乐演出、个性玩具、青少年文创、夜店活动等需要涂鸦张扬、年轻活力标题的场景；情绪关键词：bubble / graffiti / street / hollow / outline / playful / bold / youthful。"
+    },
+    {
+      "id": "Kelsi-fill",
+      "label_cn": "气泡涂鸦实心体",
+      "description": "夸张的气泡/涂鸦风格实心展示字体（家族名 Kelsi，实心填充版，字重 400）。字形圆滚滚、膨胀如吹胀的气球，笔画极厚重饱满、相互挤压重叠，字心以纯色填满（solid fill）、无中空，整体块面感强、墨色浓重，街头涂鸦感、手绘感强，张扬醒目、调皮叛逆，视觉冲击力比描边版更猛。仅含大小写拉丁字母、数字与基础标点，不含中文。仅适合做装饰性大标题、潮流字效、海报主视觉，不适合正文。注意：本字体为「实心填充」版，字心填满纯色；同字族另有 Kelsi-Regular「描边中空」版（外缘单线描边、字心镂空），二者字形一致、仅填充/描边呈现不同——需要实心块面、浓墨重彩选本款，需要轮廓中空效果选 Kelsi-Regular。适配品类：潮流街头服饰、滑板嘻哈、音乐演出、个性玩具、青少年文创、夜店活动等需要涂鸦张扬、强烈视觉冲击标题的场景；情绪关键词：bubble / graffiti / street / solid / filled / playful / bold / youthful / punchy。"
+    },
+    {
+      "id": "LINESeedSans_Th",
+      "label_cn": "LINE Seed 无衬线 细体（Thin）",
+      "description": "极纤细的几何人文无衬线字体（家族名 LINE Seed Sans，由 LINE 出品，此处为字族里最细的 Thin 字重，usWeightClass 250）。笔画纤细均匀、粗细高度一致，字形圆润现代、字腔开阔通透、转角圆滑顺畅，无衬线，整体清爽轻盈、简约优雅、友好亲和而不失高级感。仅含大小写拉丁字母、数字与基础标点，不含中文。本款为 Thin 最细字重，是该字族五个字重（Th 细 / Rg 常规 / Bd 粗 / He 特粗 / XBd 超粗）里最纤细的一档，适合做留白排版、细线标题与小标题、品牌字。适配品类：美妆护肤、轻奢时尚、生活方式、文创轻食、母婴、北欧简约家居、科技数码等需要清新通透、轻盈高级、年轻友好质感的场景；情绪关键词：thin / clean / minimal / airy / modern / friendly / delicate / elegant。"
+    },
+    {
+      "id": "LINESeedSans_Rg",
+      "label_cn": "LINE Seed 无衬线 常规（Regular）",
+      "description": "常规字重的几何人文无衬线字体（家族名 LINE Seed Sans，由 LINE 出品，此处为标准的 Regular 常规字重，usWeightClass 400）。笔画粗细适中均匀、比 Thin 细体明显厚实、属标准正文字重档，字形圆润现代、字腔开阔通透、转角圆滑顺畅，无衬线，整体清爽干净、简约友好、亲和而有现代质感。仅含大小写拉丁字母、数字与基础标点，不含中文。本款为 Regular 常规字重，是该字族五个字重（Th 细 / Rg 常规 / Bd 粗 / He 特粗 / XBd 超粗）里的标准档，兼顾标题与正文、可读性好、适用面广，适合做品牌字、标题与小标题、说明文本、界面文字。适配品类：科技数码、生活方式、简约家居、文创轻食、美妆时尚、母婴等需要清爽通透、现代友好、干净易读质感的场景；情绪关键词：regular / clean / modern / friendly / readable / minimal / versatile。"
+    },
+    {
+      "id": "LINESeedSans_Bd",
+      "label_cn": "LINE Seed 无衬线 粗体（Bold）",
+      "description": "粗字重的几何人文无衬线字体（家族名 LINE Seed Sans，由 LINE 出品，此处为 Bold 粗字重，usWeightClass 700）。笔画粗壮饱满、比 Regular 常规明显厚重，字形圆润现代、字腔开阔通透、转角圆滑柔和，无衬线，整体厚重醒目、稳重大方、清爽友好而有现代质感，适合做需要分量感与吸睛力的标题。仅含大小写拉丁字母、数字与基础标点，不含中文。本款为 Bold 粗字重，是该字族五个字重（Th 细 / Rg 常规 / Bd 粗 / He 特粗 / XBd 超粗）里的常用加粗档，强调力适中、既醒目又不过分张扬，适合做品牌字、标题与主视觉文字、按钮与强调文案。适配品类：科技数码、生活方式、简约家居、文创轻食、美妆时尚、母婴、电商活动等需要清爽现代、稳重醒目、友好有分量感标题的场景；情绪关键词：bold / clean / modern / friendly / sturdy / readable / confident。"
+    },
+    {
+      "id": "LINESeedSans_He",
+      "label_cn": "LINE Seed 无衬线 特粗（Heavy）",
+      "description": "特粗字重的几何人文无衬线字体（家族名 LINE Seed Sans，由 LINE 出品，此处为 Heavy 特粗字重，usWeightClass 900）。笔画极粗壮厚重、墨色饱满浓重、字腔被粗笔画收窄，比 Bold 粗体更猛一档，字形依旧圆润现代、转角圆滑柔和、敦实可爱，无衬线，整体冲击力强、醒目张扬而不失清爽友好的现代质感，是该字族里专为强吸睛大标题打造的字重。仅含大小写拉丁字母、数字与基础标点，不含中文。本款为 Heavy 特粗字重，是该字族五个字重（Th 细 / Rg 常规 / Bd 粗 / He 特粗 / XBd 超粗）里的次重档，分量感与视觉冲击力突出，适合做大标题、促销主视觉、品牌字、海报主标。适配品类：电商大促、科技数码、运动潮流、生活方式、母婴零食、活动主视觉等需要清爽现代又强势吸睛、厚重醒目标题的场景；情绪关键词：heavy / bold / clean / modern / friendly / chunky / impactful / punchy。"
+    },
+    {
+      "id": "LINESeedSans_XBd",
+      "label_cn": "LINE Seed 无衬线 超粗（ExtraBold）",
+      "description": "超粗字重的几何人文无衬线字体（家族名 LINE Seed Sans，由 LINE 出品，此处为 ExtraBold 超粗字重，usWeightClass 800）。笔画极粗壮饱满、墨色厚重浓郁、字腔被粗笔画明显收窄，比 Bold 粗体更厚一档，字形依旧圆润现代、转角圆滑柔和、敦实有亲和力，无衬线，整体强势醒目、冲击力突出而不失清爽友好的现代质感，是为强吸睛大标题打造的重字重。仅含大小写拉丁字母、数字与基础标点，不含中文。本款为 ExtraBold 超粗字重（usWeightClass 800），是该字族五个字重（Th 细 / Rg 常规 / Bd 粗 / He 特粗 / XBd 超粗）里的重档之一——按字重数值介于 Bold（700）与 Heavy（900）之间，分量感与视觉冲击力突出，适合做大标题、促销主视觉、品牌字、海报主标。适配品类：电商大促、科技数码、运动潮流、生活方式、母婴零食、活动主视觉等需要清爽现代又强势吸睛、厚重醒目标题的场景；情绪关键词：extrabold / heavy / bold / clean / modern / friendly / chunky / impactful / punchy。"
+    },
+    {
+      "id": "MontserratAlternates-Black",
+      "label_cn": "蒙特塞拉特替代体 黑体（Black）",
+      "description": "最粗的几何无衬线展示字体（家族名 Montserrat Alternates，此处为 Black 最粗字重，usWeightClass 900，直立非斜体）。Montserrat Alternates 是 Montserrat 的几何替代字形版本，采用单层 a、单层 g 等更圆润几何的替代字形；本 Black 字重笔画极粗壮厚重、墨色饱满浓郁，字形圆润几何、O/Q 接近正圆、字腔被粗笔画收窄，转角圆滑利落，无衬线，整体醒目张扬、厚重有力、现代时尚而不失友好亲和，是为强吸睛大标题打造的字重。仅含大小写拉丁字母、数字与基础标点，不含中文。本款为该字族 Black 最粗、直立非斜体字重，同字族另有 BlackItalic（最粗斜体）/ Bold（粗）/ BoldItalic（粗斜体）变体——需要最粗直立块面选本款，需要倾斜动感选斜体版、需要较轻分量选 Bold。适合做英文/数字大标题、品牌字、海报主视觉、促销标语。适配品类：时尚潮流、美妆护肤、数码 3C、运动健身、生活方式、电商大促等需要厚重醒目、几何现代、强势吸睛英文标题的场景；情绪关键词：black / heavy / bold / geometric / modern / chunky / impactful / stylish。"
+    },
+    {
+      "id": "MontserratAlternates-BlackItalic",
+      "label_cn": "蒙特塞拉特替代体 黑斜体（Black Italic）",
+      "description": "最粗的几何无衬线斜体展示字体（家族名 Montserrat Alternates，此处为 Black Italic 最粗斜体字重，usWeightClass 900，向右倾斜）。Montserrat Alternates 是 Montserrat 的几何替代字形版本，采用单层 a、单层 g 等更圆润几何的替代字形；本 BlackItalic 字重笔画极粗壮厚重、墨色饱满浓郁，整体向右倾斜带强烈动感与速度感，字形圆润几何、O/Q 接近正圆、字腔被粗笔画收窄，转角圆滑利落，无衬线，整体醒目张扬、厚重有力、动感时尚而不失友好亲和，是为强吸睛、有冲劲的大标题打造的字重。仅含大小写拉丁字母、数字与基础标点，不含中文。本款为该字族 Black 最粗 + 斜体变体，同字族另有 Black（最粗直立）/ Bold（粗直立）/ BoldItalic（粗斜体）——需要最粗 + 倾斜动感选本款，需要最粗但直立块面选 Black、需要较轻分量选 Bold/BoldItalic。适合做英文/数字大标题、品牌字、海报主视觉、促销标语、运动主题字效。适配品类：运动健身、潮流服饰、数码 3C、汽车机车、电竞游戏、电商大促等需要厚重醒目、几何现代、动感冲劲、强势吸睛英文斜体标题的场景；情绪关键词：black / italic / heavy / bold / dynamic / sporty / geometric / modern / impactful / energetic。"
+    },
+    {
+      "id": "MontserratAlternates-Bold",
+      "label_cn": "蒙特塞拉特替代体 粗体（Bold）",
+      "description": "粗字重的几何无衬线展示字体（家族名 Montserrat Alternates，此处为 Bold 粗字重，usWeightClass 700，直立非斜体）。Montserrat Alternates 是 Montserrat 的几何替代字形版本，采用单层 a、单层 g 等更圆润几何的替代字形；本 Bold 字重笔画粗壮饱满、比 Black 最粗（900）略轻一档、墨色适中而醒目，字形圆润几何、O/Q 接近正圆、字腔开阔通透，转角圆滑利落，无衬线，整体厚重大方、几何现代、稳重醒目而不失友好亲和，强调力适中、既吸睛又不过分张扬。仅含大小写拉丁字母、数字与基础标点，不含中文。本款为该字族 Bold 粗体（正体），比 Black 略轻、无斜体；同字族另有 Black（最粗直立）/ BlackItalic（最粗斜体）/ BoldItalic（粗斜体）变体——需要常用加粗直立块面选本款，需要最粗块面选 Black、需要倾斜动感选斜体版。适合做英文/数字标题与小标题、品牌字、海报主视觉、按钮与强调文案。适配品类：时尚潮流、美妆护肤、数码 3C、运动健身、生活方式、简约家居、电商活动等需要几何现代、稳重醒目、有分量感英文标题的场景；情绪关键词：bold / geometric / modern / sturdy / clean / confident / stylish / versatile。"
+    },
+    {
+      "id": "MontserratAlternates-BoldItalic",
+      "label_cn": "蒙特塞拉特替代体 粗斜体（Bold Italic）",
+      "description": "粗字重的几何无衬线斜体展示字体（家族名 Montserrat Alternates，此处为 Bold Italic 粗斜体字重，usWeightClass 700，向右倾斜约 11°）。Montserrat Alternates 是 Montserrat 的几何替代字形版本，采用单层 a、单层 g 等更圆润几何的替代字形；本 BoldItalic 字重笔画粗壮饱满、比 BlackItalic 最粗斜体（900）略轻一档、墨色适中而醒目，整体向右倾斜带明快动感与速度感，字形圆润几何、O/Q 接近正圆、字腔开阔通透，转角圆滑利落，无衬线，整体厚重大方、几何现代、动感时尚而不失友好亲和，强调力适中、既吸睛又有冲劲而不过分张扬。仅含大小写拉丁字母、数字与基础标点，不含中文。本款为该字族 Bold 粗体 + 斜体变体，比 BlackItalic 略轻、带右倾斜体；同字族另有 Black（最粗直立）/ BlackItalic（最粗斜体）/ Bold（粗直立）——需要常用加粗 + 倾斜动感选本款，需要最粗斜体选 BlackItalic、需要直立块面选 Bold/Black。适合做英文/数字标题与小标题、品牌字、海报主视觉、运动主题字效、强调文案。适配品类：运动健身、潮流服饰、数码 3C、生活方式、美妆护肤、电商活动等需要几何现代、稳重醒目又带动感冲劲英文斜体标题的场景；情绪关键词：bold / italic / geometric / modern / dynamic / sporty / sturdy / confident / stylish / energetic。"
+    },
+    {
+      "id": "RacingSansOne-Regular",
+      "label_cn": "竞速赛车斜体展示",
+      "description": "充满速度感的赛车主题斜体展示字体（家族名 Racing Sans One，Google Fonts 出品，字重 400 Regular）。字形粗壮厚重、笔画饱满，整体明显向右倾斜形成强烈的速度斜切与冲刺感，字宽中等偏窄略带压缩，无衬线，转角硬朗利落带工业切角，整体充满竞速、动感、力量与工业气息，醒目张扬、冲劲十足，是为运动与速度主题打造的展示字体。仅含大小写拉丁字母、数字与基础标点，不含中文。仅适合做英文/数字大标题、品牌字、海报主视觉、促销标语，不适合正文。适配品类：汽车机车、运动健身、电竞游戏、户外极限、潮流服饰、数码 3C、能量饮料等需要速度感、动感冲劲、工业力量感英文标题的场景；情绪关键词：racing / speed / dynamic / sporty / italic / bold / industrial / energetic / fast。"
+    },
+    {
+      "id": "Aguazyuan",
+      "label_cn": "阿瓜圆体粗（Bold）",
+      "description": "圆润饱满的粗壮几何圆体展示字体（家族名 Aguazyuan，字重 700 Bold）。笔画厚实粗壮、粗细均匀，所有笔画终端与转角都做圆头处理，字形敦实饱满、字腔开阔通透、字宽中等，无衬线，整体圆润可爱、亲和友好、轻松温暖而不失分量感，毫无攻击性。仅含大小写拉丁字母、数字与基础标点，不含中文。适合做英文/数字标题、品牌字、可爱亲和风海报主视觉。适配品类：母婴童装、休闲零食糖果、玩具文具、宠物用品、家居生活、轻食饮品、美妆个护等需要圆润可爱、亲和温暖、活泼友好标题的场景；情绪关键词：rounded / friendly / cute / chunky / soft / warm / playful / approachable。"
+    },
+    {
+      "id": "Aguazyuan-Light",
+      "label_cn": "阿瓜灵动细体（Light）",
+      "description": "纤细优雅的几何无衬线展示字体（家族名 Aguazyuan，此处为 Light 极细字重，usWeightClass 250）。笔画纤细均匀、粗细高度一致，字形圆润现代、字腔开阔通透、开口宽松，采用单层 a、单层 g 等几何字形，转角圆滑顺畅，无衬线，整体清爽轻盈、简约通透、优雅高级而不失友好亲和。仅含大小写拉丁字母、数字与基础标点，不含中文。本款为 Light 极细字重，与同字族的 Aguazyuan（700 Bold 圆体粗、笔画厚重圆头敦实）形成对比——需要纤细轻盈、留白排版、清新优雅气质选本款，需要圆润可爱、厚重有分量选 Aguazyuan Bold。适合做英文/数字标题与小标题、品牌字、留白排版主视觉。适配品类：美妆护肤、轻奢时尚、生活方式、文创轻食、母婴、科技数码、北欧简约家居等需要清新通透、轻盈高级、年轻友好质感的场景；情绪关键词：thin / light / clean / minimal / airy / modern / elegant / delicate / friendly。"
+    },
+    {
+      "id": "Aguazyuan-Regular",
+      "label_cn": "阿瓜圆体常规（Regular）",
+      "description": "圆润现代的几何无衬线展示字体（家族名 Aguazyuan，此处为 Regular 常规字重，usWeightClass 500，介于同族 Light 250 与 Bold 700 之间）。笔画粗细中等均匀、粗细高度一致，字形圆润饱满、终端与转角做圆头处理，字腔开阔通透、字宽中等，采用单层 a、单层 g 等几何字形，无衬线，整体清爽现代、圆润友好、轻松亲和而不失分量，既不像 Bold 那样厚重，也不像 Light 那样纤细，是日常易读、百搭舒适的中庸字重。仅含大小写拉丁字母、数字与基础标点，不含中文。本款为 Regular 常规字重——需要适中圆润、清爽易读选本款，需要厚重有力选 Aguazyuan Bold，需要纤细轻盈选 Aguazyuan Light。适合做英文/数字标题与小标题、品牌字、清爽风海报主视觉。适配品类：生活方式、母婴、轻食饮品、家居生活、文创、美妆个护、休闲零食、科技数码等需要圆润现代、清爽亲和、友好易读标题的场景；情绪关键词：rounded / clean / modern / friendly / approachable / soft / balanced / versatile。"
+    }
+  ]
+}

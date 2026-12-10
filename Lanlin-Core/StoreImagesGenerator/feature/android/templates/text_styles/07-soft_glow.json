@@ -1,0 +1,13 @@
+{
+  "id": "soft_glow",
+  "label": "柔光弱描边",
+  "main_stroke_frac": 0.08,
+  "shadow_alpha": 110,
+  "shadow_blur": 9,
+  "main_glow_follow_accent": true,
+  "main_glow_blur": 18,
+  "main_glow_alpha": 160,
+  "main_size_frac": 0.16,
+  "sub_size_frac": 0.10,
+  "line_gap_frac": 0.10
+}

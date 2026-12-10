@@ -1,0 +1,90 @@
+{
+  "id": "pink-journal",
+  "label": "粉色日志五格",
+  "toolflow_enabled": true,
+  "preview_images": [
+    {
+      "path": "references/pink-journal/evidence/overview.png",
+      "label": "整体效果"
+    }
+  ],
+  "tiles": 5,
+  "sample_project": {
+    "project_name": "Daily Glow",
+    "app_desc": "A self-care journal for noticing routines, saving personal moments, and reviewing progress over time.",
+    "slogan": "Make every day count",
+    "slogans": [
+      "Your care, beautifully recorded",
+      "Small rituals, real progress",
+      "Look back. Feel the difference.",
+      "Every moment, in one place."
+    ],
+    "screenshots": [
+      "screenshots/20260811-144450_58f9_src_1.png",
+      "screenshots/20260811-144450_5981_src_2.png",
+      "screenshots/20260811-144450_cd94_src_3.png",
+      "screenshots/20260811-144450_665e_src_4.png"
+    ],
+    "canvas": {
+      "w": 1290,
+      "h": 2796,
+      "tiles": 5
+    }
+  },
+  "steps": [
+    {"id":"shot0","type":"load_asset","params":{"from":"screenshots","index":0}},
+    {"id":"shot1","type":"load_asset","params":{"from":"screenshots","index":1}},
+    {"id":"shot2","type":"load_asset","params":{"from":"screenshots","index":2}},
+    {"id":"shot3","type":"load_asset","params":{"from":"screenshots","index":3}},
+    {"id":"local_model","type":"pick_person","params":{"gender":"female","index":0,"distinct_group":"pink-journal-hero"}},
+    {"id":"screen_model0","type":"pick_person","params":{"gender":"female","index":1,"distinct_group":"pink-journal-screen"}},
+    {"id":"screen_model1","type":"pick_person","params":{"gender":"female","index":2,"distinct_group":"pink-journal-screen"}},
+    {"id":"screen_model2","type":"pick_person","params":{"gender":"female","index":3,"distinct_group":"pink-journal-screen"}},
+    {"id":"screen_model3","type":"pick_person","params":{"gender":"female","index":4,"distinct_group":"pink-journal-screen"}},
+    {"id":"cards_model","type":"pick_person","params":{"gender":"female","index":5,"distinct_group":"pink-journal-cards"}},
+    {"id":"screen0","type":"replace_screen_photo","inputs":["shot0","screen_model0"],"params":{"min_area_frac":0.05,"safe_top_frac":0.08,"corner_radius_frac":0.04}},
+    {"id":"screen1","type":"replace_screen_photo","inputs":["shot1","screen_model1"],"params":{"min_area_frac":0.05,"safe_top_frac":0.08,"corner_radius_frac":0.04}},
+    {"id":"screen2","type":"replace_screen_photo","inputs":["shot2","screen_model2"],"params":{"min_area_frac":0.05,"safe_top_frac":0.08,"corner_radius_frac":0.04}},
+    {"id":"screen3","type":"replace_screen_photo","inputs":["shot3","screen_model3"],"params":{"min_area_frac":0.05,"safe_top_frac":0.08,"corner_radius_frac":0.04}},
+    {"id":"wheat","type":"load_asset","params":{"path":"references/badge/wheat_laurel.png"}},
+    {"id":"theme","type":"analyze_theme","inputs":["shot0","shot1","shot2","shot3"],"params":{"color_saturation":"high","derive":{"floating_motif":"sparse, tiny edge motifs that suit the app theme","hero_scene":"a bright, warm, real-life single-person moment suggested by the app's purpose","journal_section_title":"an English 2-5 word title for a personal record section","journal_entry_types":"three visually different personal progress moments suitable for photographic cards","background_art_direction":"a polished high-key editorial poster field in this App's own theme color palette, adapted to this App: soft luminous tonal variation within that palette, fine white sparkles, tiny theme-derived edge motifs, and broad quiet zones; it is a designed graphic surface rather than scenery"}}},
+    {"id":"bg_prompt","type":"build_prompt","inputs":["theme"],"params":{"template":"clean_bg","prompt_hint":"Create one clean portrait App Store poster background following {background_art_direction}. Preserve the reference design language: airy, cheerful, glossy, high-key tone built around primary color {primary_color} with accent glints of {accent_color}, plus fine pinprick sparkles and subtle edge glow. Keep the center and title bands quiet. No gradients with harsh bands, no large scenery, rooms, landscapes, people, phones, cards, UI, readable text, logos, or large decorative objects."}},
+    {"id":"bg_tile","type":"ai_image","inputs":["bg_prompt"],"params":{"size":"709x1536","temperature":0.2}},
+    {"id":"wide_bg","type":"stitch_tiles","inputs":["bg_tile","bg_tile","bg_tile","bg_tile","bg_tile"]},
+
+    {"id":"hero_guide","type":"load_asset","params":{"path":"references/pink-journal/03-hero-composition-guide.png"}},
+    {"id":"top_hero_prompt","type":"build_prompt","inputs":["theme"],"params":{"template":"semantic_foreground","content":"Follow the composition guide and reference composition, but reinterpret the content for this App. On pure green, create one bright full-width editorial lifestyle photo with one friendly adult local-model person in {hero_scene}; keep the same identity as the supplied local model. The photographic area spans x=0-100%, y=11-69%, with real environment reaching both side edges, reducing the gap below the top title. The person is dominant, waist-up or closer, with an expressive gesture that creates a strong silhouette. Leave y=0-10% and y=70-100% empty green. Do not create any fade or gradient: keep the complete photo rectangle fully opaque with clean top and bottom edges because PIL will apply 15% alpha fades at both edges. No phone, UI, logos, labels, letters, or extra person."}},
+    {"id":"top_hero_layer","type":"gen_layer","inputs":["top_hero_prompt","hero_guide","local_model","shot0"],"params":{"out_size":[1290,2796],"layer_scope":{"kind":"tile","tile":0},"contain_anchor":"top","content_bounds":[0,300,1290,1930],"keep_debug_layers":true,"quality_gate":{"threshold":78,"max_attempts":3,"strategy":"stop_on_threshold","instruction":"Match the reference's full-width editorial hero composition, while changing its subject matter to the current App. PIL will place the accepted photo into the fixed hero rectangle and apply fades later.","references":["hero_guide","local_model"],"rubric":["one person with the supplied identity","full-width editorial environment","dominant waist-up-or-closer subject with expressive silhouette","no text, UI, or AI-painted gradient fade"],"hard_fail_rules":["multiple people","identity is visibly replaced","small isolated cutout","AI-generated fade or gradient"]}}},
+    {"id":"top_hero_faded","type":"edge_fade","inputs":"top_hero_layer","params":{"bounds":[0,300,1290,1930],"top":0.15,"bottom":0.15,"left":0,"right":0}},
+    {"id":"with_top_hero","type":"overlay_layer","inputs":["wide_bg","top_hero_faded"],"params":{"anchor":"top-left","offset":[0,0]}},
+    {"id":"lower_title_decor_prompt","type":"build_prompt","inputs":["theme"],"params":{"template":"title_decor_layer","text":"","instruction":"Use the composition guide and the reference's sparse lower rhythm exactly. On pure green, render {journal_section_title} as one large English-only 2-5 word section title in a bold, rounded, friendly display sans with substantial stroke weight and full solid letterforms; never use thin, light, hairline, narrow, condensed, or delicate lettering. Keep its y-axis center near 84.5% of the tile (y=2363 on a 2796px tile). Add exactly three small-to-medium rounded photographic thumbnails or themed entry tokens around the title, with generous pink breathing room between objects, plus only 3-5 tiny floating motifs based on {journal_entry_types} and {floating_motif}. Use one or two lower-side accents below the title, but do not fill the entire bottom band and do not create a dense collage. The supplied local model is the identity reference whenever a person appears. Keep all content in x=4-96%, y=69-99%, with the title centered in x=10-90%, y=78.5-90.5%. Do not add any other readable words, letters, numbers, UI, phones, or any additional person."}},
+    {"id":"lower_title_decor_layer","type":"gen_layer","inputs":["lower_title_decor_prompt","hero_guide","local_model","screen1","screen2"],"params":{"out_size":[1290,2796],"layer_scope":{"kind":"tile","tile":0},"contain_anchor":"bottom","keep_debug_layers":true,"quality_gate":{"threshold":78,"max_attempts":3,"strategy":"stop_on_threshold","instruction":"The lower guide band must contain one clear English section title integrated with sparse journal decorations. The title must use a bold rounded display style with thick, solid strokes, never thin or hairline lettering. Any visible person in a thumbnail must match the supplied local model identity, and no second identity may appear. The title's visible bbox center must be near y=2363 (84.5% of a 2796px tile), within ±100px.","references":["hero_guide","local_model"],"rubric":["one readable central English title","title uses bold rounded lettering with substantial stroke weight","any person thumbnail uses the supplied local model identity","title visible bbox center is near y=2363 within 100px","decorations and title form one composition","no UI or extra readable text"],"hard_fail_rules":["missing or unreadable central title","thin, light, hairline, narrow, or condensed title lettering","a visible person has a different identity from the local model","more than one person identity","title center is above y=2263 or below y=2463","more than one readable text group","any UI"]}}},
+    {"id":"with_lower_title_decor","type":"overlay_layer","inputs":["with_top_hero","lower_title_decor_layer"],"params":{"anchor":"top-left","offset":[0,0]}},
+    {"id":"g0","type":"resolve_layout","inputs":"screen0","params":{"tile":0,"layout":{"phone_anchor":"top","phone_top_frac":0.18,"phone_height_frac":0.80,"title_center":[0.5,0.084]}}},
+    {"id":"title0","type":"gen_title","inputs":["with_lower_title_decor","g0","theme"],"params":{"engine":"pil","text_style_id":"big_first_crisp","color_mode":"theme_style_palette","slogan_index":0}},
+    {"id":"after_tile0","type":"overlay_layer","inputs":["with_lower_title_decor","title0"],"params":{"anchor":"top-left","offset":[0,0]}},
+
+    {"id":"g1","type":"resolve_layout","inputs":"screen1","params":{"tile":1,"layout":{"phone_anchor":"top","phone_top_frac":0.18,"phone_height_frac":0.80,"phone_overflow":true,"phone_h_shift":0.26,"tilt_angles":[-2],"title_center":[0.5,0.084]}}},
+    {"id":"p1","type":"place_phone","inputs":["after_tile0","screen1","g1"],"params":{"mode":"composite"}},
+    {"id":"progress_prompt","type":"build_prompt","inputs":["theme"],"params":{"template":"foreground","content":"On pure green, make exactly three separate rounded photographic progress-card objects showing three different current-App-relevant moments derived from {journal_entry_types}. Every one of the three cards must visibly feature the supplied local model as the same approved adult woman; preserve her recognizable face, skin tone, hair, age, and identity while varying pose, crop, activity, lighting, and setting. Object-only cards are forbidden. Each is a clean white-bordered editorial photo card with no shadow baked in. Leave ample pure-green gaps between objects. No readable text, digits, phone, UI, connected edges, or skincare imagery."}},
+    {"id":"progress_cards","type":"gen_cards","inputs":["progress_prompt","cards_model","screen0","screen1","screen2"],"params":{"count":3,"card_w_frac":0.044,"card_w_fracs":[0.040,0.058,0.076],"centers":[[0.230,0.29],[0.238,0.49],[0.252,0.73]],"angles":[7,5,3],"z_order":[0,1,2],"shadow":{"blur":22,"opacity":125,"offset":[5,8],"grow":2,"color":[255,30,80]},"keep_debug_layers":true,"quality_gate":{"threshold":82,"max_attempts":3,"strategy":"stop_on_threshold","instruction":"Provide three independently cuttable photographic progress cards. All three cards must visibly feature the supplied cards_model identity; PIL will enforce the descending cascade, progressive sizes, and overlap with the phone.","references":["cards_model","screen0","screen1","screen2"],"rubric":["exactly three separate photo-card objects","the supplied cards_model woman is clearly visible in every card","three distinct poses, crops, activities, or settings","clean green separation and white rounded borders","no text or phone"],"hard_fail_rules":["any card is object-only or has no visible person","cards form one connected region","a visible person differs from the supplied cards_model","more than one person identity","readable text","UI panel instead of photographic cards","skincare-specific copied content"]}}},
+    {"id":"with_progress_cards","type":"overlay_layer","inputs":["p1","progress_cards"]},
+    {"id":"title1","type":"gen_title","inputs":["with_progress_cards","g1","theme"],"params":{"engine":"pil","text_style_id":"big_first_crisp","color_mode":"theme_style_palette","slogan_index":1}},
+
+    {"id":"g2","type":"resolve_layout","inputs":"screen2","params":{"tile":2,"layout":{"phone_anchor":"top","phone_top_frac":0.00,"phone_height_frac":0.80,"phone_overflow":true,"tilt_angles":[-7],"title_center":[0.5,0.85]}}},
+    {"id":"p2","type":"place_phone","inputs":["title1","screen2","g2"],"params":{"mode":"composite"}},
+    {"id":"no1_badge","type":"gen_badge","inputs":["wheat","theme"],"params":{"out_size":[560,330],"fit_mode":"alpha_contain","backdrop":false,"category_hint":"self-care record and progress journal app","keep_debug_layers":true}},
+    {"id":"after_tile2","type":"overlay_layer","inputs":["p2","no1_badge"],"params":{"anchor":"top-left","offset":[3240,2426]}},
+
+    {"id":"g3","type":"resolve_layout","inputs":"screen3","params":{"tile":3,"title_center":[0.5,0.42],"layout":{"phone_anchor":"top","phone_top_frac":0.54,"phone_height_frac":0.80,"phone_overflow":true,"wrap_axes":["y"],"title_center":[0.5,0.42]}}},
+    {"id":"p3","type":"place_phone","inputs":["after_tile2","screen3","g3"],"params":{"mode":"composite"}},
+    {"id":"title3","type":"gen_title","inputs":["p3","g3","theme"],"params":{"engine":"pil","text_style_id":"big_first_crisp","color_mode":"theme_style_palette","slogan_index":2}},
+
+    {"id":"g4","type":"resolve_layout","inputs":"screen3","params":{"tile":4,"layout_id":"centered_top"}},
+    {"id":"p4","type":"place_phone","inputs":["title3","screen3","g4"],"params":{"mode":"composite"}},
+    {"id":"title4","type":"gen_title","inputs":["p4","g4","theme"],"params":{"engine":"pil","text_style_id":"big_first_crisp","color_mode":"theme_style_palette","slogan_index":3}},
+    {"id":"tiles","type":"slice_tiles","inputs":"title4"}
+  ],
+  "outputs": ["tiles"],
+  "debug_outputs": ["no1_badge"]
+}

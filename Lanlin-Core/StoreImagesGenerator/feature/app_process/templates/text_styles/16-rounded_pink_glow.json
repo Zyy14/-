@@ -1,0 +1,13 @@
+{
+  "id": "rounded_pink_glow",
+  "label": "圆体白粉渐变发光",
+  "emphasis_mode": "uniform",
+  "main_size_frac": 0.16,
+  "main_stroke_frac": 0.045,
+  "main_stroke_rgba": [150, 30, 90, 255],
+  "main_fill_gradient": [[255, 255, 255], [240, 205, 225]],
+  "main_glow_rgba": [255, 120, 190, 200],
+  "main_glow_blur": 18,
+  "line_gap_frac": 0.45,
+  "enabled": false
+}

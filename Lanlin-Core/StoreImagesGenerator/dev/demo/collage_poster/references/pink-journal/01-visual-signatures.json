@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "template_id": "pink-journal",
+  "reference_images": ["/Users/hql/Downloads/图片/新模板/模板8/20260810-145219.jpeg"],
+  "background": {
+    "fixed_structure": {
+      "continuity": "five coordinated portrait scene fields separated by reference gutters; shared visual language, without claiming pixel-continuity across gutters",
+      "safe_zones": [{"scene_id":"tile-0","bbox_norm":[0.02,0.01,0.96,0.14]},{"scene_id":"tile-1","bbox_norm":[0.06,0.01,0.88,0.18]},{"scene_id":"tile-2","bbox_norm":[0.43,0.79,0.54,0.19]},{"scene_id":"tile-3","bbox_norm":[0.03,0.34,0.94,0.19]},{"scene_id":"tile-4","bbox_norm":[0.01,0.02,0.98,0.17]}],
+      "density_map": "bright high-key pink field with fine white sparkles, soft edge glows, and quiet title and subject zones",
+      "contrast_role": "supports white and hot-pink typography, photos, cards, and phones without becoming a focal object"
+    },
+    "creative_direction": ["AI generates a theme-derived polished editorial field with local scene variation", "retain airy luminous energy and tiny edge motifs rather than literal skincare symbols"],
+    "forbidden": ["pixel-copying the reference texture", "large scenery, people, phones, cards, UI, or readable text in the background", "busy texture behind safe zones", "claiming a panoramic landmark continues across reference gutters"],
+    "evidence": [{"asset":"evidence/overview.png","observation":"all five scenes share a high-key pink sparkle language and are separated by visible white gutters"}],
+    "confidence": {"score":0.97,"uncertain":[]}
+  },
+  "scenes": [
+    {
+      "id":"tile-0","evidence_asset":"evidence/tile-0.png","groups":[
+        {
+          "id":"hero-editorial-stack","priority":"P0","elements":[
+            {"id":"top-title","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.04,0.02,0.72,0.14],"rotation_deg_visual":0,"z_order":4,"overflow_edges":[]},
+            {"id":"hero-photo","type":"photo","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.0,0.15,1.0,0.54],"rotation_deg_visual":0,"z_order":1,"overflow_edges":["left","right"]},
+            {"id":"lower-title","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.13,0.72,0.76,0.17],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]}
+          ],
+          "relations":[{"type":"above","source":"top-title","target":"hero-photo"},{"type":"above","source":"hero-photo","target":"lower-title"},{"type":"overlaps","source":"lower-title","target":"hero-photo"}],
+          "fixed_structure":["one oversized top-left title sits above a nearly full-width editorial photo", "the photo contains one dominant person and reaches both side edges", "PIL dissolves the photo bottom into the background before the lower centered title"],
+          "creative_direction":["AI reinterprets the person, action, environment, and thematic object for the current App", "retain bright editorial photography and an expressive dominant silhouette"],
+          "forbidden":["small floating portrait or isolated cutout", "AI-painted bottom gradient or fade", "merging upper and lower titles", "copying the reference person or skincare props"],
+          "evidence":[{"asset":"evidence/tile-0-2x.png","observation":"a full-width portrait runs from about y=.15 to .69; its bottom softly merges into the pink field"}],
+          "confidence":{"score":0.98,"uncertain":[]}
+        },
+        {
+          "id":"sticker-label-orbit","priority":"P1","elements":[
+            {"id":"speech-labels","type":"badge","count":3,"visible_fragment_count":3,"identity_basis":"direct_visual_evidence","bbox_norm":[-0.01,0.65,1.0,0.32],"rotation_deg_visual":3,"z_order":7,"overflow_edges":["left"]},
+            {"id":"portrait-stickers","type":"decoration","count":2,"visible_fragment_count":2,"identity_basis":"direct_visual_evidence","bbox_norm":[0.02,0.76,0.97,0.23],"rotation_deg_visual":0,"z_order":8,"overflow_edges":[]},
+            {"id":"illustrated-avatar-sticker","type":"decoration","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.02,0.69,0.18,0.12],"rotation_deg_visual":0,"z_order":8,"overflow_edges":[]},
+            {"id":"top-corner-icon","type":"decoration","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.79,0.02,0.18,0.12],"rotation_deg_visual":0,"z_order":6,"overflow_edges":[]}
+          ],
+          "relations":[{"type":"repeated","source":"speech-labels","target":null},{"type":"repeated","source":"portrait-stickers","target":null},{"type":"overlaps","source":"portrait-stickers","target":"speech-labels"}],
+          "fixed_structure":["three speech-label shapes and three circular visual tokens loosely orbit the lower title", "one small thematic icon balances the top title"],
+          "creative_direction":["AI creates theme-derived label surfaces, portraits, illustrations, and iconography"],
+          "forbidden":["regular list or row", "support stickers obscuring the lower title", "literal skincare labels or portraits"],
+          "evidence":[{"asset":"evidence/tile-0-2x.png","observation":"three labels, two portrait stickers, one illustrated avatar, and one upper-right icon are visible"}],
+          "confidence":{"score":0.95,"uncertain":[]}
+        }
+      ]
+    },
+    {
+      "id":"tile-1","evidence_asset":"evidence/tile-1.png","groups":[{
+        "id":"routine-phone-with-card-cascade","priority":"P0","elements":[
+          {"id":"title","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.13,0.02,0.74,0.16],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]},
+          {"id":"phone","type":"phone","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.40,0.18,0.68,0.83],"rotation_deg_visual":-1,"z_order":2,"overflow_edges":["right","bottom"]},
+          {"id":"day-card-cascade","type":"card_group","count":3,"visible_fragment_count":3,"identity_basis":"direct_visual_evidence","bbox_norm":[-0.02,0.19,0.57,0.75],"rotation_deg_visual":7,"z_order":4,"overflow_edges":["left"]},
+          {"id":"day-badges","type":"badge","count":3,"visible_fragment_count":3,"identity_basis":"direct_visual_evidence","bbox_norm":[0.08,0.29,0.47,0.65],"rotation_deg_visual":4,"z_order":5,"overflow_edges":[]}
+        ],
+        "relations":[{"type":"above","source":"title","target":"phone"},{"type":"left_of","source":"day-card-cascade","target":"phone"},{"type":"overlaps","source":"day-card-cascade","target":"phone"},{"type":"in_front_of","source":"day-card-cascade","target":"phone"},{"type":"repeated","source":"day-badges","target":"day-card-cascade"}],
+        "fixed_structure":["one oversized phone occupies the right and bleeds through right and bottom", "three separate rounded photo cards descend on the left, grow progressively, and overlap in front of the phone", "small attached badges form a three-beat progress rhythm"],
+        "creative_direction":["AI creates three different current-App progress moments and optional theme-derived badge content"],
+        "forbidden":["equal-size cards", "cards behind the phone", "horizontal card row", "fully contained phone", "copied skincare imagery or Day wording"],
+        "evidence":[{"asset":"evidence/tile-1-grid.png","observation":"three foreground cards at y≈.20,.40,.67 grow progressively while overlapping a right/bottom-bleeding phone"}],
+        "confidence":{"score":0.98,"uncertain":[]}
+      }]
+    },
+    {
+      "id":"tile-2","evidence_asset":"evidence/tile-2.png","groups":[{
+        "id":"crossed-phones-and-ranking","priority":"P0","elements":[
+          {"id":"rear-phone-fragment","type":"phone","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[-0.31,0.18,0.64,0.82],"rotation_deg_visual":-2,"z_order":1,"overflow_edges":["left","bottom"]},
+          {"id":"front-phone","type":"phone","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.02,-0.03,0.92,0.80],"rotation_deg_visual":5,"z_order":3,"overflow_edges":["top"]},
+          {"id":"ranking-seal","type":"badge","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.40,0.80,0.56,0.17],"rotation_deg_visual":0,"z_order":4,"overflow_edges":[]}
+        ],
+        "relations":[{"type":"in_front_of","source":"front-phone","target":"rear-phone-fragment"},{"type":"overlaps","source":"front-phone","target":"rear-phone-fragment"},{"type":"right_of","source":"ranking-seal","target":"rear-phone-fragment"},{"type":"below","source":"ranking-seal","target":"front-phone"}],
+        "fixed_structure":["one clockwise-tilted front phone clips at the top", "a second phone survives as a rear left/bottom fragment", "a large ranking seal fills the exposed lower-right field"],
+        "creative_direction":["use real current-App screenshots and AI-generated theme-compatible ranking decoration"],
+        "forbidden":["one phone only", "rear fragment in front", "small corner badge", "literal skincare content"],
+        "evidence":[{"asset":"evidence/tile-2-grid.png","observation":"front phone overlaps a rear left/bottom phone fragment; ranking seal occupies the lower right"}],
+        "confidence":{"score":0.97,"uncertain":[]}
+      }]
+    },
+    {
+      "id":"tile-3","evidence_asset":"evidence/tile-3.png","groups":[{
+        "id":"wrapped-phone-around-title","priority":"P0","elements":[
+          {"id":"wrapped-phone","type":"phone","count":1,"visible_fragment_count":2,"identity_basis":"user_decision","bbox_norm":[0.06,-0.25,0.90,1.50],"rotation_deg_visual":0,"z_order":2,"overflow_edges":["top","bottom"]},
+          {"id":"middle-title","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"user_decision","bbox_norm":[0.04,0.35,0.92,0.17],"rotation_deg_visual":0,"z_order":5,"overflow_edges":[]}
+        ],
+        "relations":[{"type":"wraps","source":"wrapped-phone","target":"middle-title"}],
+        "fixed_structure":["one logical upright phone appears as exactly two visible fragments by wrapping from the bottom edge to the top", "one centered title occupies the open middle band"],
+        "creative_direction":["reinterpret the single phone UI for the current App while retaining its vertical wrap"],
+        "forbidden":["two phones", "two screenshots", "two independent panels", "merging the fragments across the title", "moving the title out of the middle"],
+        "evidence":[{"asset":"00-user-decisions.json#tile-3-object-topology","observation":"active decision defines one phone, two fragments, bottom-to-top wrap, and a middle title"}],
+        "confidence":{"score":0.99,"uncertain":[]}
+      }]
+    },
+    {
+      "id":"tile-4","evidence_asset":"evidence/tile-4.png","groups":[{
+        "id":"title-over-single-phone","priority":"P0","elements":[
+          {"id":"title","type":"title","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.01,0.03,0.98,0.16],"rotation_deg_visual":0,"z_order":4,"overflow_edges":[]},
+          {"id":"phone","type":"phone","count":1,"visible_fragment_count":1,"identity_basis":"direct_visual_evidence","bbox_norm":[0.07,0.22,0.91,0.80],"rotation_deg_visual":0,"z_order":2,"overflow_edges":["bottom"]}
+        ],
+        "relations":[{"type":"above","source":"title","target":"phone"},{"type":"aligned","source":"title","target":"phone"}],
+        "fixed_structure":["one centered two-line title occupies the top fifth", "one large upright phone is centered below and exits through the bottom", "visible content cards remain internal screenshot content"],
+        "creative_direction":["use current-App screenshot content while retaining the calm centered hierarchy"],
+        "forbidden":["scene-level cards outside the phone", "multiple phones", "tilted phone", "fully visible phone with clear space below"],
+        "evidence":[{"asset":"evidence/tile-4-2x.png","observation":"all stacked content and navigation controls are contained inside one continuous phone frame"}],
+        "confidence":{"score":0.98,"uncertain":[]}
+      }]
+    }
+  ]
+}

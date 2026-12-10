@@ -1,0 +1,330 @@
+{
+  "batch_id": "batch_94c25938654944208365472cb96d6a01",
+  "theme": "flat_social",
+  "version": 1,
+  "analysis_id": null,
+  "seed_ids": [],
+  "dimensions": [
+    {
+      "id": "style_direction",
+      "name_zh": "风格方向",
+      "prompt_fragment": "smooth gradient fill, vibrant color transitions, polished modern look",
+      "observation_zh": "整体视觉风格和渲染方式",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "gradient_fill",
+          "name_zh": "渐变填充",
+          "prompt_fragment": "smooth gradient fill, vibrant color transitions, polished modern look",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "extrude_3d",
+          "name_zh": "3D 挤出",
+          "prompt_fragment": "bold 3D extruded letters with glossy highlights and dimensional depth",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "neon_glow",
+          "name_zh": "霓虹发光",
+          "prompt_fragment": "luminous neon glow outline, electric bright edges against a darker background",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "flat_solid",
+          "name_zh": "扁平纯色",
+          "prompt_fragment": "clean flat solid color fill, minimal shading, graphic simplicity",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "sticker_pop",
+          "name_zh": "贴纸鼓包",
+          "prompt_fragment": "thick layered outline, subtle drop shadow, peel-off sticker effect, bold colorful",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "color_palette",
+      "name_zh": "色彩方案",
+      "prompt_fragment": "vibrant pastel candy colors, soft pinks, blues, purples, glossy highlight overlays",
+      "observation_zh": "主色调、配色倾向和色彩情绪",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "candy_pastel",
+          "name_zh": "糖果粉彩",
+          "prompt_fragment": "vibrant pastel candy colors, soft pinks, blues, purples, glossy highlight overlays",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "neon_vivid",
+          "name_zh": "霓虹鲜艳",
+          "prompt_fragment": "vibrant neon saturated colors, electric pinks, cyans, high contrast energy",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "warm_sunset",
+          "name_zh": "暖调夕阳",
+          "prompt_fragment": "warm orange to pink gradient palette, golden highlights, inviting warmth",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "cool_ocean",
+          "name_zh": "冷调海洋",
+          "prompt_fragment": "cool blue to teal palette, fresh aqua tones, calm and modern feel",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "monochrome_bold",
+          "name_zh": "单色大胆",
+          "prompt_fragment": "single dominant color with black and white accents, bold contrast, graphic impact",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "background_style",
+      "name_zh": "背景风格",
+      "prompt_fragment": "soft gradient background, smooth color transition, dreamy atmosphere",
+      "observation_zh": "背景的处理方式、颜色和氛围",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "gradient_soft",
+          "name_zh": "柔和渐变",
+          "prompt_fragment": "soft gradient background, smooth color transition, dreamy atmosphere",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "solid_vibrant",
+          "name_zh": "纯色鲜明",
+          "prompt_fragment": "solid vibrant single-color background, clean and bold, high contrast with foreground",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "cosmic_dark",
+          "name_zh": "宇宙深空",
+          "prompt_fragment": "deep purple-blue cosmic background with scattered stars and subtle nebula glow",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "radial_burst",
+          "name_zh": "放射光芒",
+          "prompt_fragment": "radial light burst background, energetic rays emanating from center, dynamic feel",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "decorative_elements",
+      "name_zh": "装饰点缀",
+      "prompt_fragment": "scattered small sparkling stars, four-pointed starbursts, glowing dots",
+      "observation_zh": "散落的装饰元素，如星星、气泡、线条等",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "sparkle_stars",
+          "name_zh": "星星闪烁",
+          "prompt_fragment": "scattered small sparkling stars, four-pointed starbursts, glowing dots",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "bubbles_bokeh",
+          "name_zh": "气泡光斑",
+          "prompt_fragment": "floating glossy bubbles, soft bokeh light circles, dreamy particles",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "confetti",
+          "name_zh": "彩色纸屑",
+          "prompt_fragment": "colorful confetti dots, geometric shapes, festive scattered elements",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "minimal_clean",
+          "name_zh": "极简干净",
+          "prompt_fragment": "minimal decorations, clean negative space, no scattered elements",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "character_type",
+      "name_zh": "角色类型",
+      "prompt_fragment": "cute kawaii animal mascot, round body, big expressive eyes, friendly character",
+      "observation_zh": "主体 IP 形象的种类",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "cute_animal",
+          "name_zh": "萌系动物",
+          "prompt_fragment": "cute kawaii animal mascot, round body, big expressive eyes, friendly character",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "ghost_blob",
+          "name_zh": "幽灵/团子",
+          "prompt_fragment": "adorable ghost or blob creature, simple rounded silhouette, minimal features, charming",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "anthro_object",
+          "name_zh": "拟人物体",
+          "prompt_fragment": "anthropomorphic everyday object with face and limbs, playful character design",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expression",
+      "name_zh": "表情动态",
+      "prompt_fragment": "happy cheerful expression, wide smile, bright sparkling eyes",
+      "observation_zh": "角色的面部表情和情绪",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "happy_cheerful",
+          "name_zh": "开心快乐",
+          "prompt_fragment": "happy cheerful expression, wide smile, bright sparkling eyes",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "winking_playful",
+          "name_zh": "俏皮眨眼",
+          "prompt_fragment": "winking playfully, one eye closed, mischievous charming smile",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "surprised_excited",
+          "name_zh": "惊喜兴奋",
+          "prompt_fragment": "surprised excited expression, wide open eyes, small open mouth, energetic",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "framing",
+      "name_zh": "取景构图",
+      "prompt_fragment": "big-head close-up filling most of the frame, face as focal point",
+      "observation_zh": "角色在画面中的取景方式",
+      "sources": [
+        "template"
+      ],
+      "options": [
+        {
+          "id": "big_head_closeup",
+          "name_zh": "大头特写",
+          "prompt_fragment": "big-head close-up filling most of the frame, face as focal point",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "full_body",
+          "name_zh": "全身展示",
+          "prompt_fragment": "full-body view, entire character visible head to toe, centered and balanced",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        },
+        {
+          "id": "corner_peek",
+          "name_zh": "角落探出",
+          "prompt_fragment": "character peeking from corner or edge, playful partial reveal, dynamic composition",
+          "enabled": true,
+          "sources": [
+            "template"
+          ]
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-09-20T08:50:25.709740+00:00"
+}

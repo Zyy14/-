@@ -1,0 +1,10 @@
+{
+  "id": "big_first",
+  "label": "超大首单词",
+  "font_id": "MontserratAlternates-BoldItalic",
+  "main_size_frac": 0.16,
+  "sub_size_frac": 0.10,
+  "main_stroke_frac": 0.08,
+  "sub_stroke_frac" : 0.08,
+  "line_gap_frac": 0.10
+}

@@ -1,0 +1,189 @@
+{
+  "default": "chat_bubble_gradient",
+  "styles": [
+    {
+      "id": "chat_bubble_gradient",
+      "label_cn": "渐变气泡字",
+      "prompt_fragment": "follow the reference image style exactly: heavy extra-bold rounded bubble letters with a smooth vertical gradient fill, thick black outline, a soft offset echo shadow behind the word, playful cute chat-app lettering",
+      "ref_image": "chat_bubble_gradient.png",
+      "main_words": 2,
+      "fill_frac": 0.87
+    },
+    {
+      "id": "comic_pop_bw",
+      "label_cn": "黑白波普字",
+      "prompt_fragment": "follow the reference image style exactly: bold rounded solid black sans-serif letters, each letter wrapped in a thick crisp WHITE outline stroke that fully surrounds the black glyphs and clearly separates them from the background, comic pop-art vibe with a spiky burst star accent and halftone dot texture, clean black-and-white poster lettering; the subtitle is horizontally center-aligned with its center exactly under the center of the headline, not shifted left or right",
+      "ref_image": "comic_pop_bw.png",
+      "main_words": 1,
+      "fill_frac": 0.79
+    },
+    {
+      "id": "warm_brush_banner",
+      "label_cn": "暖橙笔刷字",
+      "prompt_fragment": "follow the reference image style exactly: heavy rounded letters with a warm red-to-orange vertical gradient fill, crisp white outline and a soft warm glow, sitting on a rough yellow brush-stroke banner, energetic friendly lettering",
+      "ref_image": "warm_brush_banner.png",
+      "main_words": 1,
+      "fill_frac": 0.78
+    },
+    {
+      "id": "orange_magenta_slant_banner",
+      "label_cn": "橙品倾斜横幅",
+      "prompt_fragment": "follow the reference image style exactly: bold white italic sans-serif letters sitting on a wide rounded-rectangle banner with a smooth horizontal gradient from orange-yellow on the left to bright magenta-purple on the right, thick white outline around the entire banner, soft bottom shadow; the subtitle below is in a clean pink sans-serif font with a white outline and soft glow",
+      "ref_image": "orange_magenta_slant_banner.png",
+      "main_words": 1,
+      "fill_frac": 0.82
+    },
+    {
+      "id": "outlined_speech_bubble",
+      "label_cn": "空心对话泡",
+      "prompt_fragment": "follow the reference image style exactly: bold rounded letters in solid magenta fill with a thick dark purple outline stroke, sitting inside a clean speech-bubble shape with rounded corners and a dark purple border, minimal flat design; the subtitle below is in the same magenta bold sans-serif style",
+      "ref_image": "outlined_speech_bubble.png",
+      "main_words": 1,
+      "fill_frac": 0.75
+    },
+    {
+      "id": "pink_glow_script_sparkle",
+      "label_cn": "粉光手写星",
+      "prompt_fragment": "follow the reference image style exactly: elegant white script handwriting letters with a thick pink stroke outline sitting on a wide horizontal pink glowing banner with soft radial glow extending outward, flanked by bright white four-pointed sparkle stars on both sides; the subtitle below is in a playful pink script font with a white outline and soft glow, energetic friendly feminine lettering",
+      "ref_image": "pink_glow_script_sparkle.png",
+      "main_words": 1,
+      "fill_frac": 0.8
+    },
+    {
+      "id": "hollow_outline_sparkle",
+      "label_cn": "空心描边星",
+      "prompt_fragment": "follow the reference image style exactly: heavy bold rounded letters with hollow transparent centers and a thick bright pink outline stroke, with a playful underline swash tail beneath the last letter, flanked by bright pink-to-cyan gradient four-pointed sparkle stars; the subtitle below is in a solid pink bold sans-serif font, clean playful vibrant lettering",
+      "ref_image": "hollow_outline_sparkle.png",
+      "main_words": 1,
+      "fill_frac": 0.72
+    },
+    {
+      "id": "lime_halo_googly",
+      "label_cn": "荧光绿晕字",
+      "prompt_fragment": "follow the reference image style exactly: heavy ultra-bold black sans-serif letters with a bright lime-green halo outline surrounding each glyph, flanked by playful black cartoon splash accents and oversized googly-eye quotation marks on the right, bold comic energetic street style; the subtitle below is in a solid black extra-bold sans-serif font",
+      "ref_image": "lime_halo_googly.png",
+      "main_words": 1,
+      "fill_frac": 0.73
+    },
+    {
+      "id": "purple_slant_ribbon",
+      "label_cn": "紫蓝倾斜丝带",
+      "prompt_fragment": "follow the reference image style exactly: heavy white rounded sans-serif letters sitting on a wide slanted trapezoid ribbon banner in vibrant purple with subtle speckled texture, flanked by light cyan star accents on both left and right edges, with a thin cyan bottom border stripe; the subtitle below is in a solid black extra-bold sans-serif font, energetic modern dynamic lettering",
+      "ref_image": "purple_slant_ribbon.png",
+      "main_words": 1,
+      "fill_frac": 0.78
+    },
+    {
+      "id": "drip_glossy_pill",
+      "label_cn": "滴液光泽胶囊",
+      "prompt_fragment": "follow the reference image style exactly: heavy bold letters in bright magenta-pink fill with a melting dripping horror-style texture on the bottom edges, thick white outline stroke, sitting on a wide horizontal glossy pill capsule with a bright pink-to-white radial gradient and soft outer glow, flanked by bright pink-red star burst accents; the subtitle below is in a playful pink bold sans-serif font with white outline and soft glow, vibrant energetic edgy lettering",
+      "ref_image": "drip_glossy_pill.png",
+      "main_words": 1,
+      "fill_frac": 0.83
+    },
+    {
+      "id": "retro_yellow_ribbon",
+      "label_cn": "复古黄丝带",
+      "prompt_fragment": "follow the reference image style exactly: bold black italic script letters with a thick white outline stroke sitting on a wide wavy yellow ribbon banner with a rough brush-stroke texture and an orange swoosh underlay beneath it, flanked by small black four-pointed sparkle stars; the subtitle below is in a solid black bold italic sans-serif font, retro playful energetic 70s-style lettering",
+      "ref_image": "retro_yellow_ribbon.png",
+      "main_words": 1,
+      "fill_frac": 0.8
+    },
+    {
+      "id": "coral_swoosh_script",
+      "label_cn": "珊瑚流光手写",
+      "prompt_fragment": "follow the reference image style exactly: elegant white script handwriting letters with a thick pink-coral stroke outline sitting on a wide horizontal coral-red swoosh banner with a dynamic curved shape and soft gradient, flanked by bright yellow-gold four-pointed sparkle stars; the subtitle below is in a black bold italic sans-serif font on a soft cream-yellow pill capsule with a thin outline, energetic friendly feminine script lettering",
+      "ref_image": "coral_swoosh_script.png",
+      "main_words": 1,
+      "fill_frac": 0.81
+    },
+    {
+      "id": "style_c764b159fb",
+      "label_cn": "新标题1",
+      "prompt_fragment": "follow the reference image style exactly:",
+      "ref_image": "style_c764b159fb.png",
+      "main_words": 1,
+      "fill_frac": 0.82
+    },
+    {
+      "id": "style_d2c5dd47ae",
+      "label_cn": "新标题2",
+      "prompt_fragment": "follow the reference image style exactly:",
+      "ref_image": "style_d2c5dd47ae.png",
+      "main_words": 1,
+      "fill_frac": 0.82
+    },
+    {
+      "id": "style_8bded89a6d",
+      "label_cn": "新标题3",
+      "prompt_fragment": "follow the reference image style exactly:",
+      "ref_image": "style_8bded89a6d.png",
+      "main_words": 1,
+      "fill_frac": 0.82
+    },
+    {
+      "id": "style_6ac1d93c64",
+      "label_cn": "新标题4",
+      "prompt_fragment": "follow the reference image style exactly:",
+      "ref_image": "style_6ac1d93c64.png",
+      "main_words": 1,
+      "fill_frac": 0.82
+    },
+    {
+      "id": "style_4cb35b9c60",
+      "label_cn": "新标题5",
+      "prompt_fragment": "follow the reference image style exactly:",
+      "ref_image": "style_4cb35b9c60.png",
+      "main_words": 1,
+      "fill_frac": 0.82
+    },
+    {
+      "id": "style_a480332a10",
+      "label_cn": "新标题6",
+      "prompt_fragment": "follow the reference image style exactly:",
+      "ref_image": "style_a480332a10.png",
+      "main_words": 1,
+      "fill_frac": 0.82
+    },
+    {
+      "id": "style_cadeb38746",
+      "label_cn": "新标题7",
+      "prompt_fragment": "follow the reference image style exactly:",
+      "ref_image": "style_cadeb38746.png",
+      "main_words": 1,
+      "fill_frac": 0.82
+    },
+    {
+      "id": "style_50a6c8f596",
+      "label_cn": "新标题8",
+      "prompt_fragment": "follow the reference image style exactly:",
+      "ref_image": "style_50a6c8f596.png",
+      "main_words": 1,
+      "fill_frac": 0.82
+    },
+    {
+      "id": "style_6b409fef62",
+      "label_cn": "新标题9",
+      "prompt_fragment": "follow the reference image style exactly:",
+      "ref_image": "style_6b409fef62.png",
+      "main_words": 1,
+      "fill_frac": 0.82
+    },
+    {
+      "id": "style_7a58f8fd31",
+      "label_cn": "粉黄渐变黑心字",
+      "prompt_fragment": "follow the reference image style exactly: bold stylized black letters with a thick outer gradient outline shifting from pastel pink on top to soft cream-yellow on the bottom, bordered by a thin white stroke, set against a solid black background, with a smaller pink sans-serif subtitle outlined in white.",
+      "ref_image": "style_7a58f8fd31.png",
+      "main_words": 1,
+      "fill_frac": 0.82
+    },
+    {
+      "id": "style_4c2e207ab9",
+      "label_cn": "倾斜渐变阴影字",
+      "prompt_fragment": "follow the reference image style exactly: bold italicized lettering featuring two stacked text lines, where the top line has a vibrant magenta-to-purple gradient fill with a thick white outline and a dark drop shadow, and the bottom line uses solid white fill with a dark purple stroke and an offset neon pink 3D extrusion effect.",
+      "ref_image": "style_4c2e207ab9.png",
+      "main_words": 1,
+      "fill_frac": 0.82
+    }
+  ]
+}

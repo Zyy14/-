@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0d14" />
+  <title>模板设计台</title>
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='designer.css') }}?v={{ asset_version | default('1') }}" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>🎨 模板设计台</h1>
+      <p class="sub">从参考图出发，逐页配置 Prompt / 标题 / 背景，生成并发布为可复用模板。</p>
+    </div>
+    <a href="/">← 返回工具</a>
+  </header>
+
+  <div class="designer-layout">
+    <!-- ═══ 左侧：草稿列表 ═══ -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>草稿</h2>
+        <button class="btn btn-sm btn-primary" id="btn-new-draft" type="button">+ 新建</button>
+      </div>
+      <div class="draft-list" id="draft-list">
+        <div class="sidebar-empty">暂无草稿，点击上方「新建」开始</div>
+      </div>
+    </aside>
+
+    <!-- ═══ 右侧：工作区 ═══ -->
+    <main class="workspace" id="workspace">
+      <div class="workspace-empty" id="workspace-empty">
+        <div class="empty-icon" aria-hidden="true">🎨</div>
+        <div class="empty-title">选择或新建草稿</div>
+        <div class="empty-hint">从左侧选择一个草稿继续编辑，或点击「新建」从参考图开始创建新模板</div>
+      </div>
+
+      <!-- 步骤指示器 -->
+      <div class="step-indicator" id="step-indicator" hidden>
+        <div class="step" data-step="upload"><span class="step-num">1</span><span>上传</span></div>
+        <div class="step-line"></div>
+        <div class="step" data-step="split"><span class="step-num">2</span><span>切分</span></div>
+        <div class="step-line"></div>
+        <div class="step" data-step="analyze"><span class="step-num">3</span><span>分析</span></div>
+        <div class="step-line"></div>
+        <div class="step" data-step="config"><span class="step-num">4</span><span>配置</span></div>
+      </div>
+
+      <!-- 切分阶段 -->
+      <div class="split-stage" id="split-stage" hidden>
+        <div class="split-layout">
+          <div class="split-preview-card">
+            <div class="card-title">原始参考图</div>
+            <div class="card-body">
+              <img class="preview-img zoomable" id="split-preview-img" src="" alt="原图预览" loading="lazy" />
+            </div>
+          </div>
+          <div class="split-controls">
+            <div class="split-controls-card">
+              <h3>切分张数</h3>
+              <div class="split-counts" id="split-counts">
+                <button class="split-count-btn" data-count="3" type="button">3</button>
+                <button class="split-count-btn" data-count="4" type="button">4</button>
+                <button class="split-count-btn active" data-count="5" type="button">5</button>
+                <button class="split-count-btn" data-count="6" type="button">6</button>
+                <label class="sr-only" for="split-custom">自定义张数</label>
+                <input class="split-custom" type="number" min="2" max="10" placeholder="N…" id="split-custom" name="split-custom" autocomplete="off" />
+              </div>
+              <div class="split-actions">
+                <button class="btn btn-primary" id="btn-split" type="button" style="flex:1">切分预览</button>
+              </div>
+            </div>
+            <div class="split-controls-card" id="split-confirm-card" hidden>
+              <h3>确认切分</h3>
+              <p style="font-size:12px;color:var(--muted);line-height:1.6">切分结果如下方所示，确认后将进入逐页分析阶段。</p>
+              <button class="btn btn-ok" id="btn-split-confirm" type="button" style="width:100%">确认并开始分析 →</button>
+            </div>
+          </div>
+          <div class="split-results-card" id="split-results-card" hidden>
+            <div class="card-title">切分结果 · <span id="split-result-count">0</span> 张</div>
+            <div class="split-previews" id="split-previews"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 分析阶段 -->
+      <div class="analyze-stage" id="analyze-stage" hidden>
+        <div class="analyze-header">
+          <h3>参考图分析</h3>
+          <button class="btn btn-sm btn-ghost" id="btn-analysis-config" type="button">⚙️ 分析提示词配置</button>
+        </div>
+        <div class="analyze-scroll">
+          <div class="analyze-cards" id="analyze-cards"></div>
+        </div>
+        <div class="analyze-actions">
+          <button class="btn btn-primary" id="btn-analyze" type="button">开始逐页分析</button>
+        </div>
+      </div>
+
+      <!-- 配置阶段 — 页面选择条 + 左右分栏 -->
+      <div class="config-stage" id="config-stage" hidden>
+        <!-- 页面选择卡片条 -->
+        <div class="page-selector" id="page-selector"></div>
+
+        <!-- 主题信息（草稿级别，跨页共享，编辑即自动保存） -->
+        <div class="workspace-doc-panel" id="workspace-doc-panel">
+          <div class="workspace-doc-header">
+            <h3>🧾 主题信息 · 全套共用<span class="field-hint" style="margin:0 0 0 8px;display:inline">（影响背景具体化、主题色、AI 生成标题文案）</span></h3>
+            <span class="save-indicator" id="wsdoc-save-indicator"></span>
+          </div>
+          <div class="radio-group" id="wsdoc-source">
+            <label class="radio-label"><input type="radio" name="wsdoc-source" value="manual" checked /> 手填</label>
+            <label class="radio-label"><input type="radio" name="wsdoc-source" value="feishu" /> 飞书文档链接</label>
+          </div>
+          <div id="wsdoc-manual-fields">
+            <textarea id="wsdoc-manual" rows="3" placeholder="粘贴或输入产品介绍、功能特点…（离开输入框自动保存）" autocomplete="off"></textarea>
+          </div>
+          <div id="wsdoc-feishu-fields" hidden>
+            <div class="inline-row" style="gap:8px">
+              <input type="text" id="wsdoc-feishu-url" placeholder="https://xxx.feishu.cn/wiki/ 或 /docx/" autocomplete="off" style="flex:1" />
+              <button class="btn btn-sm" id="wsdoc-feishu-fetch" type="button">读取并保存</button>
+            </div>
+            <p class="field-hint" id="wsdoc-feishu-status">粘贴链接后点「读取并保存」，会联网抓正文当作主题信息。</p>
+          </div>
+        </div>
+
+        <!-- 左右分栏：左=操作，右=结果 -->
+        <div class="main-split">
+          <!-- 左：操作面板（当前选中页，常驻不用弹窗） -->
+          <div class="op-panel" id="op-panel">
+            <div class="op-panel-header">
+              <h3>⚙️ 页面配置 · <span id="op-page-label">P1</span></h3>
+              <p class="field-hint" id="op-spread-note" hidden></p>
+              <button class="btn btn-sm btn-ghost" id="btn-reanalyze-page" type="button" title="重新分析此页">🔄</button>
+            </div>
+
+            <div class="op-group">
+              <div class="op-group-title">生成模式</div>
+              <div class="radio-group">
+                <label class="radio-label"><input type="radio" name="pe-render-mode" value="ai_edit" checked /> 整图 AI</label>
+                <label class="radio-label"><input type="radio" name="pe-render-mode" value="layout_decorate" /> 布局贴图</label>
+                <label class="radio-label"><input type="radio" name="pe-render-mode" value="fan" /> 三列错落</label>
+              </div>
+              <p class="field-hint" id="pe-render-mode-hint">整图 AI 按参考图一次重画。布局贴图先按所选布局贴上机模和标题，再让 AI 照参考图改装饰和人物。</p>
+              <div id="pe-layout-fields" hidden>
+                <div class="form-group" id="pe-layout-select-group">
+                  <label for="pe-layout-id">布局</label>
+                  <select id="pe-layout-id"></select>
+                </div>
+                <div class="form-group">
+                  <label>最后一步</label>
+                  <div class="radio-group">
+                    <label class="radio-label"><input type="radio" name="pe-decorate-mode" value="edit" checked /> 改中间图</label>
+                    <label class="radio-label"><input type="radio" name="pe-decorate-mode" value="overlay" /> 绿幕贴层</label>
+                  </div>
+                  <p class="field-hint">改中间图会让 AI 直接画在中间图上。绿幕贴层只出装饰，抠掉绿底后再叠回，中间图的机模和背景不动。</p>
+                </div>
+                <div class="layout-schematic-row">
+                  <div class="layout-schematic" id="pe-layout-schematic" aria-hidden="true">
+                    <div class="layout-schematic-phone" id="pe-layout-phone"></div>
+                  </div>
+                <p class="field-hint" id="pe-fan-note" hidden>三列直立排开：左右各 2 部、中间 3 部，y 错落。排完整组倾斜一次，超出画布的裁掉。截图不够就从头复用，不另画界面。</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 分组 1：内容元素 —— 先决定这页有什么，再决定怎么配 -->
+            <div class="op-group">
+              <div class="op-group-title">内容元素</div>
+              <div class="toggle-row">
+                <label><input type="checkbox" id="pe-has-screenshot" /> 展示截图</label>
+                <label><input type="checkbox" id="pe-has-model" /> 包含模特</label>
+              </div>
+              <div class="form-group" id="pe-screenshot-count-group" hidden>
+                <label for="pe-screenshot-count">拿几张</label>
+                <select id="pe-screenshot-count">
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                </select>
+                <p class="field-hint">从工作流已经传入的截图里取。只拿 1 张时按页序取；拿多张时从第 1 张起连续取。不够就少拿。</p>
+              </div>
+              <div class="form-group" id="pe-model-gender-group" hidden>
+                <div id="pe-model-list"></div>
+                <button class="btn btn-sm" id="pe-add-model" type="button">添加模特</button>
+                <p class="field-hint">按性别交给出图模型，对上参考图里的人，这里不摆每个人的位置。</p>
+              </div>
+              <div class="form-group" id="pe-screenshot-group">
+                <label>此页 App 截图</label>
+                <div class="inline-row" style="gap:8px;align-items:center">
+                  <img id="pe-screenshot-thumb" src="" alt="" style="height:40px;border-radius:6px;display:none;flex-shrink:0" />
+                  <span id="pe-screenshot-name" style="font-size:11px;color:var(--muted);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">未上传（用全局截图）</span>
+                  <label class="btn btn-sm" style="cursor:pointer;flex-shrink:0">
+                    📱 上传/更换
+                    <input type="file" id="pe-screenshot-file" accept=".png,.jpg,.jpeg,.webp" hidden />
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- 分组 2：标题配置 —— 主副标题 / 模式 / 风格来源 连续放在一起 -->
+            <div class="op-group">
+              <div class="op-group-title">标题配置</div>
+
+              <div class="form-group">
+                <label>标题文案</label>
+                <div class="radio-group" id="pe-slogan-source">
+                  <label class="radio-label"><input type="radio" name="pe-slogan-source" value="manual" checked /> 手填</label>
+                  <label class="radio-label"><input type="radio" name="pe-slogan-source" value="ai" /> AI 生成</label>
+                </div>
+                <div id="pe-title-list"></div>
+                <button class="btn btn-sm" id="pe-add-title" type="button" style="margin-top:8px">添加标题</button>
+                <p class="field-hint" id="pe-slogan-hint">第 1 条留空则不贴这一条；后面的空条由 AI 写。</p>
+                <p class="field-hint" id="pe-slogan-ai-hint" hidden>每一条都由 AI 各写一句，不使用输入框里的字。发布后项目页只传入一句时，第 1 条用项目标题，其余条仍由 AI 写。</p>
+              </div>
+
+              <div class="form-group">
+                <label>标题模式</label>
+                <div class="radio-group">
+                  <label class="radio-label"><input type="radio" name="pe-title-mode" value="separate" /> 🎨 单独合成（AI 艺术字）</label>
+                  <label class="radio-label" id="pe-title-mode-integrated"><input type="radio" name="pe-title-mode" value="ai_integrated" /> 🤖 AI 直出（标题画在图内）</label>
+                </div>
+                <p class="field-hint" id="pe-title-mode-hint">「单独合成」使用我们预设的艺术字风格后叠加；「AI 直出」让出图 AI 参考参考图的标题样式，直接把标题画进图里。</p>
+              </div>
+
+              <div class="form-group" id="pe-title-style-group">
+                <label>标题风格来源</label>
+                <div class="radio-group" id="pe-title-style-source">
+                  <label class="radio-label"><input type="radio" name="pe-title-style-source" value="library" checked /> 本地风格库</label>
+                  <label class="radio-label"><input type="radio" name="pe-title-style-source" value="ai_mimic_reference" /> AI 仿照参考图</label>
+                </div>
+                <div class="inline-row" style="gap:8px">
+                  <select id="pe-title-style" style="flex:1"></select>
+                  <button class="btn btn-sm" id="pe-open-drag" type="button">调整全部位置</button>
+                </div>
+                <p class="field-hint" id="pe-title-style-mimic-hint" hidden>不查风格库，AI 会照这一页的参考图现场生成标题艺术字（位置仍用上方 🎯 按钮拖动）。</p>
+              </div>
+            </div>
+
+            <!-- 分组 3：Prompt 详情 —— 技术细节，默认收起 -->
+            <details class="final-prompt-details advanced-fold">
+              <summary>
+                <span>Prompt 详情（高级）</span>
+                <button class="prompt-help-btn" id="btn-prompt-help" type="button">生效范围</button>
+              </summary>
+              <div class="form-group" id="pe-ai-prompt-group" style="margin-top:10px">
+                <label for="pe-ai-prompt">整图 Prompt（确认哪些不变、哪些要变）</label>
+                <textarea id="pe-ai-prompt" rows="5" spellcheck="false" style="font-size:12px;font-family:monospace"></textarea>
+                <p class="field-hint">整图 AI 用这一段。写出参考图里要留下的位置，以及要换掉的背景、文案、造型、装饰和品牌色。</p>
+              </div>
+              <div class="form-group" id="pe-prompt-group" style="margin-top:10px">
+                <label for="pe-prompt">页面生成 Prompt</label>
+                <textarea id="pe-prompt" rows="5" spellcheck="false" style="font-size:12px;font-family:monospace"></textarea>
+                <p class="field-hint" id="pe-prompt-hint"></p>
+              </div>
+              <div class="form-group" id="pe-bg-prompt-group">
+                <label for="pe-bg-prompt">背景 Prompt（会按主题信息+主题色具体化后再用于生成）</label>
+                <textarea id="pe-bg-prompt" rows="3" spellcheck="false" style="font-size:12px;font-family:monospace"></textarea>
+              </div>
+              <div class="form-group" id="pe-decor-prompt-group" hidden>
+                <label for="pe-decor-prompt">绿幕 Prompt（只描述贴纸和人物位置，不写背景/手机）</label>
+                <textarea id="pe-decor-prompt" rows="4" spellcheck="false" style="font-size:12px;font-family:monospace" placeholder="留空则装饰步改用页面生成 Prompt。"></textarea>
+                <p class="field-hint">绿幕层只画盖在手机上面的装饰和人物。背景、手机、截图由前序步骤完成。</p>
+              </div>
+            </details>
+
+            <button class="btn btn-primary btn-block" id="btn-gen-page" type="button">▶ 生成此页</button>
+            <label class="quality-gate-toggle" for="quality-gate-switch">
+              <input type="checkbox" id="quality-gate-switch" name="quality-gate" />
+              质量门槛
+            </label>
+            <p class="field-hint">只在生成此页时生效。不合格会再出一张，留下分数更高的。</p>
+          </div>
+
+          <!-- 右：结果面板 -->
+          <div class="result-panel" id="result-panel">
+            <div class="result-header">
+              <h3>🖼 最新结果</h3>
+              <span class="status-chip none" id="result-status-chip">未生成</span>
+            </div>
+            <p class="result-elapsed" id="result-elapsed" hidden></p>
+            <div class="result-preview" id="result-preview">
+              <div class="result-empty">该页尚未生成，点击左侧「生成此页」开始</div>
+            </div>
+            <details class="final-prompt-details result-intermediate" id="result-intermediate" hidden>
+              <summary>中间图（贴机模之后、装饰之前）</summary>
+              <img class="zoomable" id="result-intermediate-img" alt="中间图" />
+            </details>
+            <details class="final-prompt-details result-intermediate" id="result-greenscreen-raw" hidden>
+              <summary>绿幕原图（抠图之前）</summary>
+              <img class="zoomable" id="result-greenscreen-raw-img" alt="绿幕原图" />
+            </details>
+            <details class="final-prompt-details result-intermediate result-greenscreen-keyed" id="result-greenscreen-keyed" hidden>
+              <summary>抠图（绿底已去掉）</summary>
+              <img class="zoomable" id="result-greenscreen-keyed-img" alt="抠图" />
+            </details>
+            <button class="btn btn-sm result-scene-btn" id="btn-result-scene" type="button" hidden>本次发送的 Prompt</button>
+            <div class="result-actions" id="result-actions" hidden>
+              <button class="btn btn-sm" id="btn-result-view" type="button">🔍 查看大图</button>
+              <button class="btn btn-sm" id="btn-result-download" type="button">⬇️ 下载</button>
+              <button class="btn btn-sm btn-primary" id="btn-result-regen" type="button">🔄 重新生成</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 任务队列抽屉 -->
+      <button class="drawer-tab" id="drawer-tab" type="button" hidden>📋 生成任务 <span id="task-count">0</span></button>
+      <div class="task-drawer" id="task-drawer">
+        <div class="task-drawer-header">
+          <h3>📋 生成任务</h3>
+          <button class="btn btn-sm btn-ghost" id="task-drawer-close" type="button" aria-label="关闭任务面板">✕</button>
+        </div>
+        <div class="task-list" id="task-list">
+          <div class="task-empty">暂无生成任务</div>
+        </div>
+      </div>
+      <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+
+      <!-- 底部操作栏 -->
+      <div class="action-bar" id="action-bar" hidden>
+        <div class="action-group">
+          <button class="btn btn-primary" id="btn-gen-all" type="button">生成全套</button>
+          <button class="btn btn-ghost" id="btn-reanalyze-all" type="button">🔄 重新分析全部</button>
+        </div>
+        <div class="action-sep" aria-hidden="true"></div>
+        <div class="action-group">
+          <button class="btn btn-ghost" id="btn-analysis-config-2" type="button">⚙️ 分析配置</button>
+        </div>
+        <div class="spacer"></div>
+        <div class="action-group">
+          <button class="btn btn-ghost" id="btn-save" type="button">💾 保存</button>
+          <button class="btn btn-ok" id="btn-publish" type="button">📦 发布为模板</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- ═══ 新建草稿模态框 ═══ -->
+  <div class="modal-backdrop" id="modal-new" role="dialog" aria-labelledby="modal-new-title" aria-modal="true">
+    <div class="modal">
+      <h3 id="modal-new-title">新建草稿</h3>
+      <div class="form-group">
+        <label for="new-draft-name">草稿名称</label>
+        <input type="text" id="new-draft-name" name="draft-name" placeholder="例：春季新品 v2…" autocomplete="off" />
+      </div>
+      <div class="form-group">
+        <label id="lbl-ref-files">参考图文件</label>
+        <div class="upload-zone" id="upload-zone" role="button" tabindex="0" aria-labelledby="lbl-ref-files">
+          <div class="upload-icon" aria-hidden="true">📁</div>
+          <div>拖拽文件到此处，或点击选择</div>
+          <div class="upload-hint">支持 PNG / JPG / WEBP，单张宽幅或多张分页均可</div>
+          <input type="file" id="new-draft-files" accept=".png,.jpg,.jpeg,.webp" multiple aria-hidden="true" tabindex="-1" />
+        </div>
+        <div class="upload-files" id="upload-file-tags" role="list" aria-label="已选文件"></div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn" id="modal-new-cancel" type="button">取消</button>
+        <button class="btn btn-primary" id="modal-new-confirm" type="button">创建</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ 标题拖拽定位模态框 ═══ -->
+  <div class="modal-backdrop" id="modal-title-drag" role="dialog" aria-labelledby="modal-td-title" aria-modal="true">
+    <div class="modal" style="width:520px;max-width:95vw">
+      <h3 id="modal-td-title">标题位置拖拽</h3>
+      <p style="font-size:11px;color:var(--muted);margin-bottom:8px">
+        先选中一条，再拖它的框。框叠在一起时，用下面的序号把那一条拿到最前面。
+      </p>
+      <div id="td-picks" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px"></div>
+      <div class="td-canvas-wrap">
+        <div class="title-canvas td-canvas" id="td-canvas" style="aspect-ratio:1290/2796">
+          <img class="canvas-img canvas-ref-bg" id="td-canvas-bg" src="" alt="底图" />
+          <div class="layout-schematic-phone" id="td-layout-phone" hidden></div>
+          <div id="td-boxes"></div>
+          <input type="range" id="td-scale" min="25" max="200" value="100" aria-label="选中标题缩放" hidden
+            style="position:absolute;z-index:5;width:120px;margin:0" />
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:8px;font-family:monospace;font-size:12px;color:var(--muted)">
+        <span id="td-which">标题 1</span> · x=<span id="td-x-display">0</span> y=<span id="td-y-display">0</span> px
+      </div>
+      <div class="modal-actions">
+        <button class="btn" id="modal-td-cancel" type="button">取消</button>
+        <button class="btn btn-primary" id="modal-td-confirm" type="button">确定</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ 生成输入模态框 ═══ -->
+  <div class="modal-backdrop" id="modal-generate" role="dialog" aria-labelledby="modal-gen-title" aria-modal="true">
+    <div class="modal modal-wide">
+      <h3 id="modal-gen-title">生成配置</h3>
+      <div class="form-group">
+        <label id="lbl-gen-screenshot">App 截图（可多选：1 张作全局备用，多张按需要展示截图的页面顺序对应）</label>
+        <div class="upload-zone upload-zone-sm" id="gen-screenshot-zone" role="button" tabindex="0" aria-labelledby="lbl-gen-screenshot">
+          <div class="upload-icon" aria-hidden="true">📱</div>
+          <div id="gen-screenshot-zone-text">拖拽一整套截图到此处，或点击选择（支持多张）</div>
+          <input type="file" id="gen-screenshot-file" accept=".png,.jpg,.jpeg,.webp" multiple aria-hidden="true" tabindex="-1" />
+        </div>
+        <div class="gen-screenshot-preview" id="gen-screenshot-preview" hidden>
+          <div class="gen-screenshot-list" id="gen-screenshot-list" role="list" aria-label="已选截图"></div>
+          <button class="btn btn-sm btn-ghost" id="gen-screenshot-clear" type="button">清空全部</button>
+        </div>
+        <p id="gen-screenshot-hint" style="font-size:11px;color:var(--muted);margin-top:4px"></p>
+      </div>
+      <div class="form-group">
+        <label>生成范围</label>
+        <div class="radio-group">
+          <label class="radio-label"><input type="radio" name="gen-scope" value="all" checked /> 全套（所有页面）</label>
+          <label class="radio-label"><input type="radio" name="gen-scope" value="single" /> 仅当前选中页</label>
+        </div>
+        <div class="gen-scope-hint" id="gen-scope-hint"></div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn" id="modal-gen-cancel" type="button">取消</button>
+        <button class="btn btn-primary" id="modal-gen-confirm" type="button" disabled>开始生成</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ 发布模态框 ═══ -->
+  <div class="modal-backdrop" id="modal-publish" role="dialog" aria-labelledby="modal-pub-title" aria-modal="true">
+    <div class="modal">
+      <h3 id="modal-pub-title">发布为模板</h3>
+      <p id="pub-update-hint" class="hint" hidden style="font-size:12px;color:var(--muted);margin-bottom:12px">
+        这份草稿已发布过。确认后会用当前草稿内容覆盖主工具里的这套模板（参考图一并替换），已生成的历史结果不受影响。
+      </p>
+      <div class="form-group" id="pub-as-new-group" hidden>
+        <label class="radio-label"><input type="checkbox" id="pub-as-new" /> 另存为新模板（使用新的模板 ID，旧模板保持不变）</label>
+      </div>
+      <div class="form-group">
+        <label for="pub-template-id">模板 ID</label>
+        <input type="text" id="pub-template-id" name="template-id" placeholder="example-spring-v1…" autocomplete="off" spellcheck="false" />
+      </div>
+      <div class="form-group">
+        <label for="pub-label">模板名称 / 标签</label>
+        <input type="text" id="pub-label" name="template-label" placeholder="春季新品模板…" autocomplete="off" />
+      </div>
+      <div id="pub-prompt-issues" hidden>
+        <p class="hint">这些 Prompt 把应该随产品变化的内容写死了。改掉后再发布，或确认后仍要发布。</p>
+        <ul id="pub-prompt-issue-list" class="pub-issue-list"></ul>
+      </div>
+      <div class="modal-actions">
+        <button class="btn" id="modal-pub-cancel" type="button">取消</button>
+        <button class="btn btn-ok" id="modal-pub-confirm" type="button">确认发布</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ 分析提示词配置模态框 ═══ -->
+  <div class="modal-backdrop" id="modal-analysis-config" role="dialog" aria-labelledby="modal-ac-title" aria-modal="true">
+    <div class="modal modal-wide">
+      <h3 id="modal-ac-title">分析提示词配置</h3>
+      <p style="font-size:12px;color:var(--muted);margin-bottom:14px">
+        修改后会影响后续所有新的图片分析。已分析过的页面不受影响。
+      </p>
+      <div class="form-group">
+        <label for="ac-model">模型</label>
+        <input type="text" id="ac-model" name="ac-model" placeholder="gpt-5.6-sol…" autocomplete="off" />
+      </div>
+      <div class="form-group">
+        <label for="ac-system-prompt">System Prompt</label>
+        <textarea id="ac-system-prompt" name="ac-system-prompt" rows="10" placeholder="分析系统提示词…" spellcheck="false" style="font-size:12px;font-family:monospace"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn" id="modal-ac-cancel" type="button">取消</button>
+        <button class="btn btn-primary" id="modal-ac-save" type="button">保存配置</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ Prompt 生效范围 ═══ -->
+  <div class="modal-backdrop" id="modal-prompt-help" role="dialog" aria-labelledby="modal-prompt-help-title" aria-modal="true">
+    <div class="modal prompt-help-modal">
+      <div class="prompt-help-head">
+        <div>
+          <h3 id="modal-prompt-help-title">Prompt 生效范围</h3>
+          <p class="prompt-help-lead">换截图、只要背景、纯绿底这些规则由系统写好。你填的文字只进入下面标出的位置。</p>
+        </div>
+        <button class="prompt-help-close" id="modal-prompt-help-close" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div class="prompt-help-modes" role="tablist" aria-label="出图模式">
+        <button class="prompt-help-mode is-on" type="button" role="tab" data-prompt-help-mode="ai" aria-selected="true">整图 AI<span class="prompt-help-now" hidden>当前</span></button>
+        <button class="prompt-help-mode" type="button" role="tab" data-prompt-help-mode="edit" aria-selected="false">改中间图<span class="prompt-help-now" hidden>当前</span></button>
+        <button class="prompt-help-mode" type="button" role="tab" data-prompt-help-mode="overlay" aria-selected="false">绿幕贴层<span class="prompt-help-now" hidden>当前</span></button>
+      </div>
+      <p class="prompt-help-scope">布局贴图和三列错落共用后两种拼法，差别只在手机怎么贴。</p>
+      <div class="prompt-help-legend">
+        <span><i class="swatch is-user"></i>你填的，会进去</span>
+        <span><i class="swatch is-system"></i>系统固定</span>
+        <span><i class="swatch is-maybe"></i>有条件才进去</span>
+      </div>
+
+      <div data-prompt-help-panel="ai">
+        <p class="prompt-help-kicker">一次出图，拼成一份</p>
+        <div class="prompt-stack">
+          <div class="prompt-piece is-system">
+            <span class="prompt-piece-tag">系统固定</span>
+            <p>截图换进屏幕。勾了模特就换脸，并套上产品主题的穿着。整图 Prompt 有字时，参考图按这段改，不另起构图。</p>
+          </div>
+          <div class="prompt-piece is-user">
+            <span class="prompt-piece-tag">整图 Prompt</span>
+            <p>原文接在「留下什么、换掉什么」。只确认哪些位置留下、哪些内容换掉，不按产品重写。</p>
+          </div>
+          <div class="prompt-piece is-maybe">
+            <span class="prompt-piece-tag">背景 Prompt</span>
+            <p>整图 Prompt 为空时才进入，接在「背景 + 装饰方向」。有主题信息时先按产品和主题色重写。已发布的旧模板走这里。</p>
+          </div>
+          <div class="prompt-piece is-maybe">
+            <span class="prompt-piece-tag">页面生成 Prompt</span>
+            <p>不进入整图出图文案。锁定版式时才作为要保留的前景。标题来源是 AI 且单独合成时，用它写 slogan。</p>
+          </div>
+          <div class="prompt-piece is-maybe">
+            <span class="prompt-piece-tag">标题</span>
+            <p>「AI 直出」时，把标题文案接在最后。单独合成时，这里改成要求画面不要画字。</p>
+          </div>
+        </div>
+        <p class="prompt-help-aside">绿幕 Prompt 不参与。整图 Prompt 或背景 Prompt 有一个即可，页面生成 Prompt 可空。标题来源是 AI、且单独合成时，用页面生成 Prompt 写 slogan，不画进图。</p>
+      </div>
+
+      <div data-prompt-help-panel="edit" hidden>
+        <div class="prompt-help-steps">
+          <section>
+            <p class="prompt-help-kicker">第 1 次 · 纯背景</p>
+            <div class="prompt-stack">
+              <div class="prompt-piece is-user">
+                <span class="prompt-piece-tag">背景 Prompt</span>
+                <p>先按产品和主题色具体化，作为这次的正文。</p>
+              </div>
+              <div class="prompt-piece is-system">
+                <span class="prompt-piece-tag">系统固定</span>
+                <p>只要背景。不要手机、文字、人物和界面。不附参考图。</p>
+              </div>
+            </div>
+          </section>
+          <section>
+            <p class="prompt-help-kicker">第 2 次 · 装饰</p>
+            <div class="prompt-stack">
+              <div class="prompt-piece is-system">
+                <span class="prompt-piece-tag">系统固定</span>
+                <p>保持已经贴好的背景和截图。装饰来自这个产品。参考图只提供疏密和位置。</p>
+              </div>
+              <div class="prompt-piece is-user">
+                <span class="prompt-piece-tag">页面生成 Prompt</span>
+                <p>原样接在「这一页的摆位」。</p>
+              </div>
+              <div class="prompt-piece is-maybe">
+                <span class="prompt-piece-tag">模特 / 标题</span>
+                <p>勾了模特就写上穿着。标题是「AI 直出」时再写上标题原文，否则要求不要画字。</p>
+              </div>
+            </div>
+          </section>
+        </div>
+        <p class="prompt-help-aside">整图 Prompt 和绿幕 Prompt 都不参与。结果里的「本次发送的 Prompt」是第 2 次这份，不含纯背景稿。</p>
+      </div>
+
+      <div data-prompt-help-panel="overlay" hidden>
+        <div class="prompt-help-steps">
+          <section>
+            <p class="prompt-help-kicker">第 1 次 · 纯背景</p>
+            <div class="prompt-stack">
+              <div class="prompt-piece is-user">
+                <span class="prompt-piece-tag">背景 Prompt</span>
+                <p>先按产品和主题色具体化，作为这次的正文。</p>
+              </div>
+              <div class="prompt-piece is-system">
+                <span class="prompt-piece-tag">系统固定</span>
+                <p>只要背景。不要手机、文字、人物和界面。不附参考图。</p>
+              </div>
+            </div>
+          </section>
+          <section>
+            <p class="prompt-help-kicker">第 2 次 · 绿幕层</p>
+            <div class="prompt-stack">
+              <div class="prompt-piece is-system">
+                <span class="prompt-piece-tag">系统固定</span>
+                <p>纯绿底，不画手机和阴影。装饰和人物按摆位放，之后抠绿再叠回中间图。</p>
+              </div>
+              <div class="prompt-piece is-user">
+                <span class="prompt-piece-tag">绿幕 Prompt</span>
+                <p>原样作为摆位。留空时，这一段改用页面生成 Prompt。</p>
+              </div>
+              <div class="prompt-piece is-maybe">
+                <span class="prompt-piece-tag">页面生成 Prompt</span>
+                <p>绿幕 Prompt 有字时不进入这份装饰文案。生成仍要求它非空。</p>
+              </div>
+            </div>
+          </section>
+        </div>
+        <p class="prompt-help-aside">整图 Prompt 不参与。「本次发送的 Prompt」是绿幕这一次。勾了模特或标题直出时，穿着和标题原文也写在这份里。</p>
+      </div>
+
+      <p class="prompt-help-foot">整图 Prompt 原样进入。背景 Prompt 在改中间图、绿幕，以及整图没有整图 Prompt 时，有主题信息会被重写，你写的具体物件和配色不一定原样留下。没有主题信息，或重写失败，才用你写的原文。</p>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="modal-prompt-help-ok" type="button">知道了</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ 生成现场：确认生成 / 回看同一次 ═══ -->
+  <div class="modal-backdrop" id="modal-gen-scene" role="dialog" aria-labelledby="modal-gen-scene-title" aria-modal="true">
+    <div class="modal prompt-help-modal scene-modal">
+      <div class="prompt-help-head">
+        <div>
+          <h3 id="modal-gen-scene-title">确认生成这一页</h3>
+          <p class="prompt-help-lead" id="modal-gen-scene-lead"></p>
+        </div>
+        <button class="prompt-help-close" id="modal-gen-scene-close" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div id="modal-gen-scene-body"></div>
+      <div class="modal-actions">
+        <button class="btn" id="modal-gen-scene-cancel" type="button">取消</button>
+        <button class="btn btn-primary" id="modal-gen-scene-ok" type="button">开始生成</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ 隐藏页面确认 ═══ -->
+  <div class="modal-backdrop" id="modal-hide-page" role="alertdialog" aria-labelledby="modal-hide-page-title" aria-describedby="hide-page-msg" aria-modal="true">
+    <div class="modal">
+      <h3 id="modal-hide-page-title">隐藏这一页</h3>
+      <p id="hide-page-msg" style="color:var(--muted);margin-bottom:16px"></p>
+      <div class="modal-actions">
+        <button class="btn" id="hide-page-cancel" type="button">取消</button>
+        <button class="btn btn-danger" id="hide-page-confirm" type="button">确认隐藏</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ 冲突模态框 ═══ -->
+  <div class="modal-backdrop" id="modal-conflict" role="alertdialog" aria-labelledby="modal-conflict-title" aria-describedby="conflict-msg" aria-modal="true">
+    <div class="modal">
+      <h3 id="modal-conflict-title">保存冲突</h3>
+      <p id="conflict-msg" style="color:var(--muted);margin-bottom:16px"></p>
+      <div class="modal-actions">
+        <button class="btn" id="conflict-reload" type="button">刷新并覆盖我的修改</button>
+        <button class="btn btn-danger" id="conflict-force" type="button">强制保存</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ 大图预览 Lightbox ═══ -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="关闭大图">✕</button>
+    <img id="lightbox-img" src="" alt="大图预览" />
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="{{ url_for('static', filename='designer.js') }}?v={{ asset_version | default('1') }}"></script>
+</body>
+</html>

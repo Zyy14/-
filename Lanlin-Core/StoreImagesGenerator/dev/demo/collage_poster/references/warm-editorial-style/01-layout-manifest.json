@@ -1,0 +1,41 @@
+{
+  "template_id": "warm-editorial-style",
+  "scenes": [
+    {
+      "id": "tile-0",
+      "canvas": {"w": 1290, "h": 2796},
+      "elements": [
+        {"id": "hero_scene", "label": "Phone-free AI theme hero collage", "role": "P0", "kind": "ai_region", "rect_norm": [0.02, 0.02, 0.96, 0.96], "z_order": 2},
+        {"id": "hero_title", "label": "Hero title", "role": "P1", "kind": "title_zone", "rect_norm": [0.08, 0.40, 0.48, 0.25], "headline_center": [400, 1510], "z_order": 5},
+        {"id": "hero_transition_marks", "label": "Transition marks", "role": "P1", "kind": "ai_region", "rect_norm": [0.55, 0.64, 0.34, 0.20], "z_order": 4}
+      ]
+    },
+    {
+      "id": "tile-1",
+      "canvas": {"w": 1290, "h": 2796},
+      "elements": [
+        {"id": "title", "label": "Title plaque and title", "role": "P1", "kind": "title_zone", "rect_norm": [0.08, 0.03, 0.84, 0.17], "headline_center": [1935, 318], "z_order": 5},
+        {"id": "phone", "label": "Phone", "role": "P0", "kind": "frame", "rect": [129, 671, 1031, 2236], "layout_id": "centered_top_bleed", "rotation_deg": 0, "z_order": 2},
+        {"id": "round_preview", "label": "Round themed preview", "role": "P1", "kind": "ai_region", "rect_norm": [0.60, 0.19, 0.27, 0.16], "z_order": 4}
+      ]
+    },
+    {
+      "id": "tile-2",
+      "canvas": {"w": 1290, "h": 2796},
+      "elements": [
+        {"id": "title", "label": "Title plaque and title", "role": "P1", "kind": "title_zone", "rect_norm": [0.08, 0.03, 0.84, 0.17], "headline_center": [3225, 318], "z_order": 5},
+        {"id": "phone", "label": "Back phone", "role": "P0", "kind": "frame", "rect": [129, 671, 1031, 2236], "layout_id": "centered_top_bleed", "rotation_deg": 0, "z_order": 2},
+        {"id": "result_photo", "label": "Tilted AI result scene", "role": "P0", "kind": "ai_region", "rect_norm": [0.05, 0.29, 0.90, 0.61], "rotation_deg": -4, "z_order": 4}
+      ]
+    },
+    {
+      "id": "tile-3",
+      "canvas": {"w": 1290, "h": 2796},
+      "elements": [
+        {"id": "title", "label": "Title plaque and title", "role": "P1", "kind": "title_zone", "rect_norm": [0.08, 0.03, 0.84, 0.17], "headline_center": [4515, 318], "z_order": 5},
+        {"id": "phone", "label": "Immersive result phone", "role": "P0", "kind": "frame", "rect": [129, 671, 1031, 2236], "layout_id": "centered_top_bleed", "rotation_deg": 0, "z_order": 2},
+        {"id": "source_preview", "label": "Source-to-result round preview", "role": "P1", "kind": "ai_region", "rect_norm": [0.03, 0.18, 0.30, 0.18], "z_order": 4}
+      ]
+    }
+  ]
+}

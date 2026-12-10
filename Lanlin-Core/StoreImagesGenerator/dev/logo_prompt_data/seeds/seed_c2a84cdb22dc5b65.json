@@ -1,0 +1,20 @@
+{
+  "id": "seed_c2a84cdb22dc5b65",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Modi', featuring stylized, playful, and rounded typography. The letters are bold and bubbly, with a thick white outline. Each letter has a prominent 3D extruded effect in a vibrant purple. The main fill of the letters is a striking gradient from bright yellow to hot pink, with diagonal stripes. A bright cyan shadow is cast beneath the wordmark. Two small white star-like sparkles are placed near the 'M' and 'i'. The background is a soft, ethereal gradient blending light blue, pink, and purple. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 31
+  },
+  "created_at": "2026-09-10T11:43:46.733988+00:00",
+  "updated_at": "2026-09-10T11:43:46.733988+00:00"
+}

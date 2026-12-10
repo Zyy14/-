@@ -1,0 +1,58 @@
+{
+  "branches": {
+    "dev": {
+      "active": true,
+      "commit": "6723e62585c23385efef3d7332420bd4d56abad3",
+      "files": 2142,
+      "tree": "d21efc8cb1961df26b9a2d48f086ff1aa80e10f7"
+    },
+    "feat/multi-layout": {
+      "active": true,
+      "commit": "ab23869f42281b3d8afa327d4834eaf441016e54",
+      "files": 168,
+      "tree": "4c891021dfd3f480ecad40d4b29c9df5a5ce3b42"
+    },
+    "feat/rembg-matting": {
+      "active": true,
+      "commit": "7b17149c217341c216ec191478dd359fe1b36c0d",
+      "files": 231,
+      "tree": "1664739b7ba9f3f3c914077164a44643cc64b6dd"
+    },
+    "feature/android": {
+      "active": true,
+      "commit": "c35ec6c39bd5d42f8d1c3683b337e0e3769e1d60",
+      "files": 1446,
+      "tree": "35aed7ba84c2fa59dcc8ac1cf39037ee1f9c2456"
+    },
+    "feature/app_process": {
+      "active": true,
+      "commit": "16b7a892aecc8249a92b934050ca86f8650c50e2",
+      "files": 1434,
+      "tree": "be1b28b7296139fcfc2787166dc7c1cf65f03690"
+    },
+    "feature/new_layout": {
+      "active": true,
+      "commit": "a2edd840d849dd201cd0d269f583820d44b1083c",
+      "files": 790,
+      "tree": "86f6ebc0b8e42114556a4c7546243e11aba41aa5"
+    },
+    "master": {
+      "active": true,
+      "commit": "bf097cd52d13c65244693ac16fcc912bb081eb39",
+      "files": 2619,
+      "tree": "f666dfb0ab791b8f4d20c0fcb73cb02f3a3ea159"
+    }
+  },
+  "bundle_sha256": "66a43c17ec6dd36c962550a3155aa6b3301c1c6ba26b47940cf18c09f9061710",
+  "source": "https://codeup.aliyun.com/6366640f0cd435624679b545/Lanlin-Core/StoreImagesGenerator.git",
+  "source_commits": 540,
+  "source_refs": [
+    "refs/heads/dev 6723e62585c23385efef3d7332420bd4d56abad3",
+    "refs/heads/feat/multi-layout ab23869f42281b3d8afa327d4834eaf441016e54",
+    "refs/heads/feat/rembg-matting 7b17149c217341c216ec191478dd359fe1b36c0d",
+    "refs/heads/feature/android c35ec6c39bd5d42f8d1c3683b337e0e3769e1d60",
+    "refs/heads/feature/app_process 16b7a892aecc8249a92b934050ca86f8650c50e2",
+    "refs/heads/feature/new_layout a2edd840d849dd201cd0d269f583820d44b1083c",
+    "refs/heads/master bf097cd52d13c65244693ac16fcc912bb081eb39"
+  ]
+}

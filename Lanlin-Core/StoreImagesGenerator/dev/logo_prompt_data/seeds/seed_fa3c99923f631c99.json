@@ -1,0 +1,20 @@
+{
+  "id": "seed_fa3c99923f631c99",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo for a brand, featuring a cute, anthropomorphic ceramic pot with a happy, open-mouthed expression, large shiny black eyes, and rosy cheeks. The pot is cream-colored with soft blue accents on its rim and small handles. Its lid is slightly ajar, revealing a swirl of light yellow cream or dessert inside. Small, sparkling yellow stars and white orbs float around the pot, adding a magical touch. The background is a vibrant gradient transitioning from warm orange at the bottom to bright pink/magenta at the top, with a subtle halftone dot pattern. The overall design should be in a soft 3D style with smooth, rounded edges and a cheerful, inviting mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 5
+  },
+  "created_at": "2026-09-10T11:43:49.030800+00:00",
+  "updated_at": "2026-09-10T11:43:49.030800+00:00"
+}

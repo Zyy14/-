@@ -1,0 +1,20 @@
+{
+  "id": "seed_c4e826056248333d",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a cute, plump white rabbit with soft pink accents, winking and smiling joyfully. The rabbit is holding a glowing yellow star with a pink heart in its center. It is encircled by a dynamic, glowing, swirling ring. The background is a vibrant, sparkling gradient transitioning from bright pink to orange and purple. Floating around the rabbit are various glossy, translucent bubbles containing icons like a message bubble, a heart, a bell, and an envelope. The overall style is soft 3D with a cheerful and energetic mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 9
+  },
+  "created_at": "2026-09-10T11:43:49.031856+00:00",
+  "updated_at": "2026-09-10T11:43:49.031856+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "template_id": "arched-window",
+  "items": [
+    {
+      "id": "feedback-tile0-badge-safe-band",
+      "status": "resolved",
+      "source": "refine-user-feedback",
+      "feedback": "图1 的徽章位置可能会和底部的装饰条或者中间的内容重叠，需要优化。徽章不能被压缩，不能是为了480x480就压缩徽章。",
+      "target": {
+        "step_id": "withbadge",
+        "fields": [
+          "badge.params.out_size",
+          "badge.params.fit_mode",
+          "withbadge.params.offset"
+        ]
+      },
+      "acceptance_test": "图1 徽章按原始宽高比等比缩放，不拉伸；徽章承载画布完整位于 y=2070-2550，和中部内容下界 y=2050、底部装饰安全线上界 y=2570 均至少间隔 20px；新生成的最终图中徽章不被中部内容或底部装饰条遮挡。",
+      "created_at": "2026-08-18T00:00:00+08:00",
+      "updated_at": "2026-08-18T17:32:00+08:00",
+      "verification": {
+        "run_path": "demo/collage_poster/outputs/arched-window_20260818-171100_s1",
+        "report_path": "demo/collage_poster/outputs/arched-window_20260818-171100_s1/quality_reports.json",
+        "evidence": "badge quality gate passed at 95; badge output is 600x480 with alpha_contain and final visible alpha bbox y=2150-2469 after placement; decor0 alpha bbox ends at y=2050; final 01_tiles_1.png shows clear separation from the middle photo group and footer rules. Existing title4_layer quality gate failed independently at 75 and remains a residual run-level issue."
+      }
+    }
+  ]
+}

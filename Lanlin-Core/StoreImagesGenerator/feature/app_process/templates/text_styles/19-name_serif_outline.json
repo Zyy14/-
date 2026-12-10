@@ -1,0 +1,16 @@
+{
+  "id": "name_serif_outline",
+  "label": "黑色衬线白描边",
+  "emphasis_mode": "uniform",
+  "main_size_frac": 0.14,
+  "main_stroke_frac": 0.06,
+  "main_stroke_rgba": [255, 255, 255, 255],
+  "main_fill_gradient": [[20, 20, 20], [20, 20, 20]],
+  "font_candidates": [
+    "/System/Library/Fonts/Supplemental/Georgia Bold.ttf",
+    "/System/Library/Fonts/Times.ttc"
+  ],
+  "shadow_alpha": 90,
+  "shadow_blur": 5,
+  "enabled": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_88c5a48b00c4a3bf",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female silhouette in profile, facing right, from the waist up. Her hair is in a neat bun. She wears a two-piece outfit with thin straps, a crop top, and a skirt, in a gradient of light to deep blue. Her left hand is on her hip, and her right hand is extended forward with the palm open. The background is a deep indigo starry night sky with glowing white stars and soft white clouds at the bottom. The silhouette has a subtle white glow around its edges. The overall style is gradient glow and minimalist. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 9
+  },
+  "created_at": "2026-09-10T11:43:47.522566+00:00",
+  "updated_at": "2026-09-10T11:43:47.522566+00:00"
+}

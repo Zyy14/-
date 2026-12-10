@@ -1,0 +1,75 @@
+{
+  "layout_sets": [
+    {
+      "id": "top_bottom_bleed",
+      "members": ["centered_top_overflow_text_bottom", "centered_top_bleed"]
+    },
+    {
+      "id": "tilt_left_pair",
+      "members": ["centered_bottom_overflow_tilt_left", "top_overflow_tilt_left"]
+    },
+    {
+      "id": "tilt_right_pair",
+      "members": ["centered_bottom_overflow_tilt_right", "top_overflow_tilt_right"]
+    }
+  ],
+  "layout_sequences": [
+    {
+      "id": "tilt_right_left_right_right",
+      "members": [
+        "centered_top_overflow_tilt_right",
+        "centered_top_overflow_tilt_left",
+        "centered_top_overflow_tilt_right",
+        "centered_top_overflow_tilt_right"
+      ]
+    },
+    {
+      "id": "phone_extend_right_pair",
+      "members": [
+        "phone_extend_right_tilt_left",
+        "phone_extend_receive_tilt_left",
+        "centered_top_bleed",
+        "centered_top_overflow_text_bottom"
+      ]
+    },
+    {
+      "id": "live_mingle_bottom_extend",
+      "members": [
+        "phone_bottom_extend_tilt_left",
+        "phone_bottom_extend_receive_tilt_right",
+        "centered_top_bleed",
+        "centered_top_overflow_text_bottom"
+      ]
+    },
+    {
+      "id": "live_mingle_bottom_extend_2",
+      "members": [
+        "phone_bottom_extend_tilt_left",
+        "phone_bottom_extend_receive_tilt_right",
+        "centered_top_bleed",
+        "centered_top_bleed"
+      ]
+    },
+    {
+      "id": "live_mingle_bottom_extend_3",
+      "members": [
+        "phone_bottom_extend_more_tilt_left",
+        "phone_bottom_extend_receive_more_tilt_right",
+        "centered_top_bleed",
+        "centered_top_bleed"
+      ]
+    },
+    {
+      "id": "live_mingle_bottom_extend_4",
+      "members": [
+        "phone_bottom_extend_more_tilt_left",
+        "phone_bottom_extend_receive_more_tilt_right",
+        "centered_top_bleed",
+        "centered_top_overflow_text_bottom"
+      ]
+    }
+  ],
+  "layout_flags": {},
+  "grade_prefs": {},
+  "layout_prefs": {}
+}

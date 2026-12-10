@@ -1,0 +1,468 @@
+{
+  "revision_id": "rev_20260916103155_9366e069e11c",
+  "theme": "beauty",
+  "package": {
+    "theme": "beauty",
+    "base_prompt": "Create a polished app logo.",
+    "dimensions": [
+      {
+        "id": "style_direction",
+        "name_zh": "风格方向",
+        "options": [
+          {
+            "id": "style_direction-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Vibrant Y2K aesthetic featuring high-saturation neon gradients and ultra-glossy liquid metal textures. Sleek pop-art geometry and futuristic digital glows create a youthful, high-fashion cyber-chic vibe",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "color_palette",
+        "name_zh": "色彩方案",
+        "options": [
+          {
+            "id": "color_palette-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A luxurious color palette of rich burgundy and sparkling champagne, accented with radiant golden-orange and sleek black-gold. This combination delivers a sophisticated, high-end beauty aesthetic with soft metallic luster and deep, elegant contrast",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-d614de79",
+            "name_zh": "酒红奢金",
+            "prompt_fragment": "A luxurious color palette of rich burgundy and sparkling champagne, accented with radiant golden-orange and sleek black-gold. This combination delivers a sophisticated, high-end beauty aesthetic with soft metallic luster and deep, elegant contrast.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-51a2bb3d",
+            "name_zh": "霓虹幻彩",
+            "prompt_fragment": "A striking neon palette featuring electric blue, vivid cyan, deep purple, and soft pink, blending into seamless, glowing gradients with a modern, high-fashion aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-dafa4c74",
+            "name_zh": "五色幻彩",
+            "prompt_fragment": "A vibrant and harmonious gradient spectrum blending soft pink, warm orange, radiant yellow, crisp cyan, and serene blue. This multi-colored palette creates a luminous, modern, and energetic beauty aesthetic with smooth transitions and a fresh, youthful glow.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2311a03f",
+            "name_zh": "森绿金辉",
+            "prompt_fragment": "An organic, high-end palette of deep forest green and fresh teal, accented with warm golden-orange highlights and a soft cream-white background, evoking botanical luxury and natural elegance.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-82cc9157",
+            "name_zh": "魅夜流光",
+            "prompt_fragment": "A luxurious color scheme of deep velvet black accented by rich burgundy, royal purple, and metallic gold-orange, or a striking contrast of midnight black with vibrant cyan and electric blue highlights, creating a mysterious, high-end beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "background_style",
+        "name_zh": "背景风格",
+        "options": [
+          {
+            "id": "background_style-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A fluid background of multi-colored liquid gradients, seamlessly blending soft pastel hues with gentle, flowing transitions. Subtle play of dynamic light and soft shadows creates a luminous, multi-layered depth that radiates elegance.",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-985a81e8",
+            "name_zh": "幻彩流光",
+            "prompt_fragment": "A fluid background of multi-colored liquid gradients, seamlessly blending soft pastel hues with gentle, flowing transitions. Subtle play of dynamic light and soft shadows creates a luminous, multi-layered depth that radiates elegance.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d56cf700",
+            "name_zh": "柔光幻雾",
+            "prompt_fragment": "A soft, ethereal background composed of delicate luminous mist and translucent, overlapping pastel color washes. Subtle chiaroscuro creates hazy, dreamlike shadows, accented by gentle localized highlights for a refined, premium beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-52c232ae",
+            "name_zh": "摩登几何叠彩",
+            "prompt_fragment": "An avant-garde modern graphic design background featuring asymmetric compositions of overlapping irregular color blocks and sleek geometric layers in a chic, refined color palette.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1f97cde6",
+            "name_zh": "深邃暗调",
+            "prompt_fragment": "A sophisticated low-key atmosphere featuring a deep, velvety dark gradient background, accented by focused local highlights and rich, dramatic shadows that create an elegant sense of depth.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "decorative_elements",
+        "name_zh": "装饰点缀",
+        "options": [
+          {
+            "id": "decorative_elements-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A delicate scattering of shimmering golden stardust, ethereal sparkling particles, and faint twinkling micro-stars, creating a soft, magical glow and elegant luminosity",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-713a316d",
+            "name_zh": "璀璨星尘",
+            "prompt_fragment": "A delicate scattering of shimmering golden stardust, ethereal sparkling particles, and faint twinkling micro-stars, creating a soft, magical glow and elegant luminosity.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ffbea97d",
+            "name_zh": "流光溢彩",
+            "prompt_fragment": "An elegant embellishment of iridescent bokeh and fluid, pearlescent liquid luster, complemented by soft flowing light rays and gentle glowing streaks that create a luminous, ethereal aura.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-953abc35",
+            "name_zh": "抽象几何",
+            "prompt_fragment": "Delicate geometric fragments and elegant abstract lines layered with soft translucent shapes, minimalist color blocks, and fine vector lines for a chic, modern aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-5291c21e",
+            "name_zh": "花叶蝶影",
+            "prompt_fragment": "Accented with a delicate scattering of soft flower petals, tender green leaves, slender branches, and whispering butterflies, accompanied by glowing organic particles and micro-botanical fragments for a whimsical, natural elegance.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "figure_style",
+        "name_zh": "人物风格",
+        "options": [
+          {
+            "id": "figure_style-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A modern 2D flat vector app icon featuring a stylish portrait in a bold Western comic illustration style, with clean thick outlines, expressive almond eyes, sculptural chic hair, and vibrant flat shading on a solid minimal background.",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-2c31ebf3",
+            "name_zh": "经典欧美熟女",
+            "prompt_fragment": "A portrait of an elegant, mature Western woman with a highly defined, sculpted bone structure, featuring a prominent high-bridged nose, luminous bright eyes, and naturally plump lips. Her silky, soft golden-blonde hair frames her face, radiating a sophisticated and timeless grace.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f6ef2d01",
+            "name_zh": "摩登超模",
+            "prompt_fragment": "A high-fashion editorial portrait featuring a model with defined, sculpted bone structure and bold facial contours. The style showcases a chic, trendy hairstyle under dramatic studio lighting, exuding a sophisticated and polished magazine-cover aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "beauty_mood",
+        "name_zh": "美女氛围",
+        "options": [
+          {
+            "id": "beauty_mood-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A candid and effortless portrait bathed in soft, diffused natural sunlight, showcasing warm earthy tones and gentle pastel colors. The atmosphere is relaxed and intimate, featuring organic textures, approachable expressions, and a soft-focus background that radiates gentle warmth.",
+            "enabled": false,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-a902aeac",
+            "name_zh": "温婉松弛",
+            "prompt_fragment": "A candid and effortless portrait bathed in soft, diffused natural sunlight, showcasing warm earthy tones and gentle pastel colors. The atmosphere is relaxed and intimate, featuring organic textures, approachable expressions, and a soft-focus background that radiates gentle warmth.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "text_form",
+        "name_zh": "文字造型",
+        "options": [
+          {
+            "id": "text_form-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Playful and bold rounded English typography in a Y2K aesthetic, featuring subtly distorted bubble letterforms with organic curves. The text exudes a lively energy with smooth glossy textures and soft pastel gradients",
+            "enabled": false,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-3aafa3f7",
+            "name_zh": "雅致斜体连笔",
+            "prompt_fragment": "A delicate, slightly italicized cursive script positioned gracefully at the base, featuring fluid hand-written English typography with elegant ligatures and a soft, refined stroke finish.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "text_effect",
+        "name_zh": "文字效果",
+        "options": [
+          {
+            "id": "text_effect-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "The typography features a translucent, glossy finish with a soft iridescent gradient of pastel pink, peach, and lavender, enhanced by gentle specular highlights and a liquid glass texture.",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-ca617f2d",
+            "name_zh": "立体金属",
+            "prompt_fragment": "Polished metallic typography with sleek chrome highlights and a subtle 3D bevel gradient. Features elegant metallic reflections and a soft, luxurious luster with a clean, high-end cosmetic aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-cff83260",
+            "name_zh": "莹润幻彩",
+            "prompt_fragment": "The typography features a translucent, glossy finish with a soft iridescent gradient of pastel pink, peach, and lavender, enhanced by gentle specular highlights and a liquid glass texture.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-224ae3e3",
+            "name_zh": "高反差极简",
+            "prompt_fragment": "A minimalist wordmark with razor-sharp edges and high-contrast solid color, displaying ultra-clean vector lines. The typography is elegant and sophisticated, utilizing stark silhouettes against a pristine background for a modern, high-end beauty brand identity.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-38917180",
+            "name_zh": "微光霓虹",
+            "prompt_fragment": "Elegant typography illuminated by a delicate, soft-focus pastel halo and a whisper of neon outlining, casting a faint, warm outer glow that radiates a gentle beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "character_type",
+        "name_zh": "角色类型",
+        "options": [
+          {
+            "id": "character_type-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "An elegant, singular Caucasian woman's silhouette as the central focal point, rendered in minimalist vector line art with soft rose gold and ivory tones. Her graceful posture and delicate facial profile evoke a sense of modern luxury, sophistication, and clean beauty aesthe",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-a95a0cd5",
+            "name_zh": "欧美佳人",
+            "prompt_fragment": "An elegant, singular Caucasian woman's silhouette as the central focal point, rendered in minimalist vector line art with soft rose gold and ivory tones. Her graceful posture and delicate facial profile evoke a sense of modern luxury, sophistication, and clean beauty aesthetics.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-8a4fd884",
+            "name_zh": "互动丽人",
+            "prompt_fragment": "An elegant female bust rendered in minimalist, flowing lines, gracefully interacting with organic botanical elements and soft glowing cosmetics, utilizing a refined pastel color palette for a sophisticated beauty aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d51dcf28",
+            "name_zh": "优雅动姿",
+            "prompt_fragment": "An elegant female silhouette in a dynamic, expressive pose, featuring graceful hand gestures and fluid, sweeping contours that convey movement and vitality. The design uses minimalist vector lines and soft gradients to create a sense of refined beauty and flow.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "expression",
+        "name_zh": "表情动态",
+        "options": [
+          {
+            "id": "expression-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A soft, subtle smile paired with warm, natural eyes looking forward, exuding a gentle and approachable elegance. This expression is captured through minimalist contours and delicate, warm-toned highlights that foster an inviting connection.",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-d85fb765",
+            "name_zh": "自信直视",
+            "prompt_fragment": "A serene subject with a direct, confident gaze looking into the camera, exhibiting a subtle, sophisticated micro-expression. The soft lighting emphasizes refined facial details and an elegant aura of calm composure.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-7bc9289d",
+            "name_zh": "灵动神态",
+            "prompt_fragment": "A captivating, candid portrait displaying a fleeting and natural expression, like a subtle glance over the shoulder, a gentle half-smile, or a pensive gaze, highlighted by soft, delicate studio lighting.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2893b63b",
+            "name_zh": "神态流转",
+            "prompt_fragment": "A dynamic synchronization of evolving facial expressions and fluid hand gestures, showcasing a non-repeating sequence of elegant emotions and graceful postures with soft, luminous transitions.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "framing",
+        "name_zh": "取景构图",
+        "options": [
+          {
+            "id": "framing-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A perfectly centered, symmetrical front-facing portrait framed with balanced, stable geometry. Clean minimalist lines and soft, elegant shading create a harmonious and iconic beauty emblem.",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-34bd84e5",
+            "name_zh": "居中对称肖像",
+            "prompt_fragment": "A perfectly centered, symmetrical front-facing portrait framed with balanced, stable geometry. Clean minimalist lines and soft, elegant shading create a harmonious and iconic beauty emblem.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-42d88296",
+            "name_zh": "非对称留白",
+            "prompt_fragment": "An elegant off-center portrait featuring an asymmetrical composition, where the subject is positioned to one side to create a sophisticated, minimalist negative space with breathing room and artistic balance.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c1139a61",
+            "name_zh": "动态回眸",
+            "prompt_fragment": "An elegant, asymmetrical composition featuring a subtle head tilt and a captivating three-quarter profile looking back. Dynamic, fluid lines and off-center balance create a sophisticated, motion-filled visual flow with clean vector contours.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-0415d9bc",
+            "name_zh": "App图标构图",
+            "prompt_fragment": "A perfectly centered, balanced 1:1 app icon composition featuring a crisp, high-definition beauty motif as the dominant focal point. Designed with clean contours, sophisticated symmetry, and a minimalist background to ensure maximum visual impact and clarity.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "template": [
+      "product_context",
+      "base_prompt",
+      "dimensions",
+      "rules",
+      "logo_requirement"
+    ],
+    "candidate_batch_id": "batch_60a4f8254be9470093e97156cbe60274",
+    "candidate_version": 149
+  },
+  "package_hash": "745b158fc93a72b6feab86eb7032bec1a3a89c411a2bf402179c750f2aff5595",
+  "publisher": "舒鹏",
+  "change_note": "全部修改",
+  "published_at": "2026-09-16T10:31:55.615002+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "Sontir",
+  "label": "Sontir(减肥记录)",
+  "project_name": "Sontir",
+  "app_desc": "主题角度。 Sontir 是每周称重与份量参考追踪器。想朝体重目标前进的人通常有两类问题：(1) 随机称重，分不清真实趋势与每日水分波动；(2) 对「合理份量」没有稳定概念。Sontir 用按周阶段组织一切：每个阶段记录一次称重（可选身体围度），另维护小型个人份量参考库 — 食物、参考份量、通俗「看起来像」提示（如「一副扑克牌」「一捧手」）。用户设定单一目标体重与目标日期，应用持续对比最新阶段与目标，显示还剩多少天、当前节奏能否按时到达。解决的问题。 把零散、焦虑的体重数字，变成按阶段记录的平静档案，并给出清晰的「我能否在目标日按时到达？」；同时提供可复用的自编份量速查表，让餐桌选择有依据而非凭感觉。",
+  "slogan": "Endeavor raw joy",
+  "slogans": [
+    "Endeavor raw joy",
+    "Surmount any woe",
+    "Contract any day",
+    "Vanquish our ego"
+  ],
+  "screenshots": [
+    "screenshots/sontir_1.png",
+    "screenshots/sontir_2.png",
+    "screenshots/sontir_3.png",
+    "screenshots/sontir_4.png"
+  ],
+  "canvas": {
+    "w": 1290,
+    "h": 2796
+  }
+}

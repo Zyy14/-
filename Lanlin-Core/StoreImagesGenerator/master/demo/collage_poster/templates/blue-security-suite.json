@@ -1,0 +1,1221 @@
+{
+    "id": "blue-security-suite",
+    "label": "五联跨格安全展示",
+    "tiles": 5,
+    "sample_project": {
+        "project_name": "AI Security: Storage Privacy",
+        "app_desc": "A mobile privacy and device-protection app with secure browsing, safety checks, storage cleanup and private tools.",
+        "slogan": "Protect what matters",
+        "slogans": [
+            "Organize with confidence",
+            "A clear view of protection",
+            "Your space, your control",
+            "See every result clearly",
+            "Focus on what matters"
+        ],
+        "screenshots": [
+            "screenshots/tarmis_1.png",
+            "screenshots/tarmis_2.png",
+            "screenshots/tarmis_3.png",
+            "screenshots/tarmis_4.png"
+        ],
+        "canvas": {
+            "w": 1290,
+            "h": 2796,
+            "tiles": 5
+        }
+    },
+    "steps": [
+        {
+            "id": "shot0",
+            "type": "load_asset",
+            "params": {
+                "from": "screenshots",
+                "index": 0
+            }
+        },
+        {
+            "id": "shot1",
+            "type": "load_asset",
+            "params": {
+                "from": "screenshots",
+                "index": 1
+            }
+        },
+        {
+            "id": "shot2",
+            "type": "load_asset",
+            "params": {
+                "from": "screenshots",
+                "index": 2
+            }
+        },
+        {
+            "id": "shot3",
+            "type": "load_asset",
+            "params": {
+                "from": "screenshots",
+                "index": 3
+            }
+        },
+        {
+            "id": "screen_model0",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 0
+            }
+        },
+        {
+            "id": "screen_model1",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 1
+            }
+        },
+        {
+            "id": "screen_model2",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 2
+            }
+        },
+        {
+            "id": "screen_model3",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 3
+            }
+        },
+        {
+            "id": "scene_model3a",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 4
+            }
+        },
+        {
+            "id": "scene_model3b",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 5
+            }
+        },
+        {
+            "id": "scene_model4a",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 6
+            }
+        },
+        {
+            "id": "scene_model4b",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 7
+            }
+        },
+        {
+            "id": "scene_model5a",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 8
+            }
+        },
+        {
+            "id": "scene_model5b",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 9
+            }
+        },
+        {
+            "id": "scene_model1hero",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 10
+            }
+        },
+        {
+            "id": "scene_model2a",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 11
+            }
+        },
+        {
+            "id": "scene_model2b",
+            "type": "pick_person",
+            "params": {
+                "gender": "female",
+                "distinct_group": "blue-security-suite-people",
+                "index": 12
+            }
+        },
+        {
+            "id": "screen0",
+            "type": "replace_screen_photo",
+            "inputs": [
+                "shot0",
+                "screen_model0"
+            ],
+            "params": {
+                "safe_top_frac": 0.1
+            }
+        },
+        {
+            "id": "screen1",
+            "type": "replace_screen_photo",
+            "inputs": [
+                "shot1",
+                "screen_model1"
+            ],
+            "params": {
+                "safe_top_frac": 0.1
+            }
+        },
+        {
+            "id": "screen2",
+            "type": "replace_screen_photo",
+            "inputs": [
+                "shot2",
+                "screen_model2"
+            ],
+            "params": {
+                "safe_top_frac": 0.1
+            }
+        },
+        {
+            "id": "screen3",
+            "type": "replace_screen_photo",
+            "inputs": [
+                "shot3",
+                "screen_model3"
+            ],
+            "params": {
+                "safe_top_frac": 0.1
+            }
+        },
+        {
+            "id": "theme",
+            "type": "analyze_theme",
+            "inputs": [
+                "screen0",
+                "screen1",
+                "screen2",
+                "screen3"
+            ],
+            "params": {
+                "derive": {
+                    "background_style": "Choose only subtle cool accent hues and tiny abstract technology motifs from the current App. Preserve a cool white to very pale blue high-key editorial background; never introduce beige paper, warm sunlight, botanical shadows, scenery, or lifestyle props."
+                }
+            }
+        },
+        {
+            "id": "bg_style_reference",
+            "type": "load_asset",
+            "params": {
+                "path": "references/blue-security-suite/evidence/overview.png"
+            }
+        },
+        {
+            "id": "bg_prompt",
+            "type": "build_prompt",
+            "inputs": [
+                "theme"
+            ],
+            "params": {
+                "template": "clean_bg",
+                "prompt_hint": "Create one clean high-key technology background in cool white and very pale icy blue, guided by {background_style}. Keep the center and all title/phone zones almost empty. Add only sparse micro halftone dots, faint cyan glow discs, and hairline geometric accents near outer edges. Flat polished App Store editorial lighting, no tactile paper texture. Never draw beige or cream fields, warm sunlight, leaf or plant shadows, fabric, rooms, landscapes, people, phones, cards, UI, readable text, or dominant objects."
+            }
+        },
+        {
+            "id": "bg_tile",
+            "type": "ai_image",
+            "inputs": [
+                "bg_prompt"
+            ],
+            "params": {
+                "size": "1456x3152",
+                "quality_gate": {
+                    "threshold": 82,
+                    "max_attempts": 3,
+                    "strategy": "best_of_all",
+                    "instruction": "Validate a reusable single-tile background against the reference's cool, clean technology backdrop. Match spatial restraint and visual temperature, not reference pixels or security-specific content.",
+                    "references": [
+                        "bg_style_reference"
+                    ],
+                    "dimensions": [
+                        {
+                            "id": "cool_tech_direction",
+                            "weight": 2,
+                            "min_score": 80,
+                            "instruction": "Cool white/pale icy-blue technology editorial direction; no beige lifestyle mood."
+                        },
+                        {
+                            "id": "safe_zone_clarity",
+                            "weight": 2,
+                            "min_score": 82,
+                            "instruction": "Center, title band, and phone area stay quiet and high-key."
+                        },
+                        {
+                            "id": "edge_rhythm",
+                            "weight": 1,
+                            "min_score": 75,
+                            "instruction": "Only sparse tiny dots, glow circles, or hairline accents near edges."
+                        }
+                    ],
+                    "hard_fail_rules": [
+                        "beige, cream, brown, or warm paper dominates",
+                        "sunlight, leaf, botanical, fabric, room, landscape, or lifestyle prop",
+                        "phone, UI, card, person, readable text, logo, or large focal object",
+                        "busy texture in title or phone zones"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "bg",
+            "type": "stitch_tiles",
+            "inputs": [
+                "bg_tile",
+                "bg_tile",
+                "bg_tile",
+                "bg_tile",
+                "bg_tile"
+            ]
+        },
+        {
+            "id": "p12_reference",
+            "type": "stitch_reference",
+            "inputs": [
+                "screen0",
+                "screen1"
+            ]
+        },
+        {
+            "id": "p12_layout_guide",
+            "type": "load_asset",
+            "params": {
+                "path": "references/blue-security-suite/p12-layout-guide.png"
+            }
+        },
+        {
+            "id": "g01",
+            "type": "resolve_layout",
+            "inputs": [
+                "screen0"
+            ],
+            "params": {
+                "tile": 0,
+                "layout": {
+                    "phone_anchor": "top",
+                    "phone_top_frac": 0.162,
+                    "phone_height_frac": 0.91,
+                    "phone_overflow": true,
+                    "phone_extends_next": true,
+                    "phone_h_shift": 0.418,
+                    "tilt_angles": [
+                        -20
+                    ],
+                    "title_center": [
+                        0.23,
+                        0.12
+                    ]
+                }
+            }
+        },
+        {
+            "id": "phone01",
+            "type": "place_phone",
+            "inputs": [
+                "bg",
+                "screen0",
+                "g01"
+            ],
+            "params": {
+                "mode": "composite"
+            }
+        },
+        {
+            "id": "p12_foreground_prompt",
+            "type": "build_prompt",
+            "inputs": [
+                "theme"
+            ],
+            "params": {
+                "template": "semantic_foreground",
+                "content": "IMAGE 1 is the two-tile placement guide, IMAGES 2-3 are replaced runtime screenshots used only for capability meaning, and IMAGES 4-6 are three different approved local models in card order. On pure green, create exactly three completely separated compact rounded photographic context cards: the first is the tile-1 hero context and must feature model 1 in a vivid realistic security-and-organization lifestyle scene; the second and third support tile 2 and must feature models 2 and 3 in two different realistic related situations. Each card must be real editorial photography with visible environmental context, never an icon, illustration, symbolic object, 3D render, or abstract feature graphic. Preserve the corresponding model identity in each card and show no extra person. Give every photo a complete clearly visible 10-14 px white outer frame; do not bake shadows because PIL adds them. Leave wide pure-green gaps for independent cutting. No phone, App UI, screenshot pixels, text, logo, badge, connected collage, panel, or background."
+            }
+        },
+        {
+            "id": "p12_foreground_layer",
+            "type": "gen_cards",
+            "inputs": [
+                "p12_foreground_prompt",
+                "p12_layout_guide",
+                "screen0",
+                "screen1",
+                "scene_model1hero",
+                "scene_model2a",
+                "scene_model2b"
+            ],
+            "params": {
+                "count": 3,
+                "card_w_fracs": [
+                    0.06,
+                    0.052,
+                    0.047
+                ],
+                "centers": [
+                    [
+                        0.052,
+                        0.48
+                    ],
+                    [
+                        0.244,
+                        0.36
+                    ],
+                    [
+                        0.335,
+                        0.7
+                    ]
+                ],
+                "angles": [
+                    20,
+                    20,
+                    20
+                ],
+                "z_order": [
+                    1,
+                    2,
+                    0
+                ],
+                "shadow": {
+                    "blur": 24,
+                    "opacity": 145,
+                    "offset": [
+                        8,
+                        12
+                    ],
+                    "grow": 3,
+                    "color": [
+                        35,
+                        67,
+                        105
+                    ]
+                },
+                "size": "2576x3152",
+                "backend": "gemini",
+                "keep_debug_layers": true,
+                "quality_gate": {
+                    "threshold": 84,
+                    "max_attempts": 3,
+                    "strategy": "best_of_all",
+                    "instruction": "Validate 3 independently cuttable small photographic context cards for tiles 1 and 2. PIL applies final geometry and shadows; judge generated photography, complete white frames, identities, and separation.",
+                    "references": [
+                        "p12_layout_guide",
+                        "screen0",
+                        "screen1",
+                        "scene_model1hero",
+                        "scene_model2a",
+                        "scene_model2b"
+                    ],
+                    "dimensions": [
+                        {
+                            "id": "photographic_hero",
+                            "weight": 3,
+                            "min_score": 90,
+                            "instruction": "The tile-1 hero object is an unmistakable real-life photographic scene featuring model 1, not an icon, illustration, isolated object, or abstract graphic."
+                        },
+                        {
+                            "id": "phone_parallel_angle",
+                            "weight": 2,
+                            "min_score": 88,
+                            "instruction": "All cards are suitable for deterministic placement at the same approximately 20-degree clockwise angle as the shared phone."
+                        },
+                        {
+                            "id": "phone_preservation",
+                            "weight": 3,
+                            "min_score": 88,
+                            "instruction": "No phone, device, App UI, screenshot copy, readable text, logo, icon, or badge appears in a card."
+                        },
+                        {
+                            "id": "small_context_images",
+                            "weight": 3,
+                            "min_score": 84,
+                            "instruction": "Exactly 3 separated rounded photographic cards, each with a complete clearly visible white editorial border and no connected panel."
+                        },
+                        {
+                            "id": "photographic_quality",
+                            "weight": 2,
+                            "min_score": 80,
+                            "instruction": "Bright realistic editorial photography with useful environmental context, never illustration or symbolic art."
+                        },
+                        {
+                            "id": "transparent_exterior",
+                            "weight": 1,
+                            "min_score": 84,
+                            "instruction": "Pure-green gaps key to transparent exterior and every object remains independently cuttable."
+                        },
+                        {
+                            "id": "distinct_model_identity",
+                            "weight": 3,
+                            "min_score": 88,
+                            "instruction": "Each card preserves its corresponding supplied local model; no model repeats between cards and no extra person appears."
+                        }
+                    ],
+                    "hard_fail_rules": [
+                        "Any icon, illustration, 3D clip-art, phone, device, UI, screenshot fragment, readable text, or logo",
+                        "Wrong number of photo objects or objects touch as one connected panel",
+                        "Missing, broken, or barely visible white border on any card",
+                        "A supplied local model is missing, repeated in another card, or replaced by a different identity",
+                        "Large opaque panel or poster background",
+                        "Content unrelated to the runtime screenshot"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "with_p12_foreground",
+            "type": "overlay_layer",
+            "inputs": [
+                "phone01",
+                "p12_foreground_layer"
+            ],
+            "params": {}
+        },
+        {
+            "id": "g_title1",
+            "type": "resolve_layout",
+            "inputs": [
+                "screen0"
+            ],
+            "params": {
+                "tile": 0,
+                "layout": {
+                    "title_center": [
+                        0.23,
+                        0.12
+                    ]
+                }
+            }
+        },
+        {
+            "id": "with_title1",
+            "type": "gen_title",
+            "inputs": [
+                "with_p12_foreground",
+                "g_title1",
+                "theme"
+            ],
+            "params": {
+                "engine": "pil",
+                "text_style_id": "big_first",
+                "slogan_index": 0,
+                "color_mode": "theme_title_text_color"
+            }
+        },
+        {
+            "id": "g_title2",
+            "type": "resolve_layout",
+            "inputs": [
+                "screen1"
+            ],
+            "params": {
+                "tile": 1,
+                "layout": {
+                    "title_center": [
+                        0.75,
+                        0.81
+                    ]
+                }
+            }
+        },
+        {
+            "id": "title2_layer",
+            "type": "gen_title",
+            "inputs": [
+                "with_title1",
+                "g_title2",
+                "theme"
+            ],
+            "params": {
+                "engine": "pil",
+                "text_style_id": "big_first",
+                "slogan_index": 1,
+                "color_mode": "theme_title_text_color",
+                "layer_size": [
+                    1290,
+                    620
+                ],
+                "rotation_deg": 0
+            }
+        },
+        {
+            "id": "with_title2",
+            "type": "overlay_layer",
+            "inputs": [
+                "with_title1",
+                "title2_layer"
+            ],
+            "params": {
+                "anchor": "top-left",
+                "offset": [
+                    1290,
+                    1955
+                ]
+            }
+        },
+        {
+            "id": "p3_layout_guide",
+            "type": "load_asset",
+            "params": {
+                "path": "references/blue-security-suite/p3-layer-guide.png"
+            }
+        },
+        {
+            "id": "p3_context_prompt",
+            "type": "build_prompt",
+            "inputs": [
+                "theme"
+            ],
+            "params": {
+                "template": "semantic_foreground",
+                "content": "IMAGE 1 is a line-only placement guide, IMAGE 2 is the replaced runtime screenshot used only to infer capability meaning, and IMAGES 3-4 are two different approved local models in card order. On pure green, create exactly two completely separated small rounded photographic context cards showing two different realistic travel organization and secure planning situations. Card 1 must feature only the first supplied model; card 2 must feature only the second supplied model. Preserve each corresponding identity and never reuse one model in both scenes. Use bright waist-up or close environmental editorial photography. Every card needs a complete clearly visible 10-14 px white outer frame; do not bake a shadow because PIL adds it later. Leave wide pure-green separation so both are independently cuttable. These are small photos that will overlap the outer edge of a dominant phone. No phone, device, UI, screenshot pixels, text, logo, icon, illustration, badge, abstract symbol, connected collage, third object, large panel, or poster background."
+            }
+        },
+        {
+            "id": "p3_context",
+            "type": "gen_cards",
+            "inputs": [
+                "p3_context_prompt",
+                "p3_layout_guide",
+                "screen1",
+                "scene_model3a",
+                "scene_model3b"
+            ],
+            "params": {
+                "count": 2,
+                "card_w_fracs": [
+                    0.052,
+                    0.047
+                ],
+                "centers": [
+                    [
+                        0.425,
+                        0.42
+                    ],
+                    [
+                        0.575,
+                        0.69
+                    ]
+                ],
+                "angles": [
+                    -5,
+                    6
+                ],
+                "z_order": [
+                    0,
+                    1
+                ],
+                "shadow": {
+                    "blur": 24,
+                    "opacity": 145,
+                    "offset": [
+                        8,
+                        12
+                    ],
+                    "grow": 3,
+                    "color": [
+                        35,
+                        67,
+                        105
+                    ]
+                },
+                "size": "1456x3152",
+                "backend": "gemini",
+                "keep_debug_layers": true,
+                "quality_gate": {
+                    "threshold": 84,
+                    "max_attempts": 3,
+                    "strategy": "best_of_all",
+                    "instruction": "Validate 2 independently cuttable small photographic context cards for tile 3. PIL applies final geometry and shadows; judge generated photography, complete white frames, identities, and separation.",
+                    "references": [
+                        "p3_layout_guide",
+                        "screen1",
+                        "scene_model3a",
+                        "scene_model3b"
+                    ],
+                    "dimensions": [
+                        {
+                            "id": "phone_preservation",
+                            "weight": 3,
+                            "min_score": 88,
+                            "instruction": "No phone, device, App UI, screenshot copy, readable text, logo, icon, or badge appears in a card."
+                        },
+                        {
+                            "id": "small_context_images",
+                            "weight": 3,
+                            "min_score": 84,
+                            "instruction": "Exactly 2 separated rounded photographic cards, each with a complete clearly visible white editorial border and no connected panel."
+                        },
+                        {
+                            "id": "photographic_quality",
+                            "weight": 2,
+                            "min_score": 80,
+                            "instruction": "Bright realistic editorial photography with useful environmental context, never illustration or symbolic art."
+                        },
+                        {
+                            "id": "transparent_exterior",
+                            "weight": 1,
+                            "min_score": 84,
+                            "instruction": "Pure-green gaps key to transparent exterior and every object remains independently cuttable."
+                        },
+                        {
+                            "id": "distinct_model_identity",
+                            "weight": 3,
+                            "min_score": 88,
+                            "instruction": "Each card preserves its corresponding supplied local model; no model repeats between cards and no extra person appears."
+                        }
+                    ],
+                    "hard_fail_rules": [
+                        "Any icon, illustration, 3D clip-art, phone, device, UI, screenshot fragment, readable text, or logo",
+                        "Wrong number of photo objects or objects touch as one connected panel",
+                        "Missing, broken, or barely visible white border on any card",
+                        "A supplied local model is missing, repeated in another card, or replaced by a different identity",
+                        "Large opaque panel or poster background",
+                        "Content unrelated to the runtime screenshot"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "g3",
+            "type": "resolve_layout",
+            "inputs": [
+                "screen1"
+            ],
+            "params": {
+                "tile": 2,
+                "layout": {
+                    "phone_anchor": "top",
+                    "phone_top_frac": 0.24,
+                    "phone_height_frac": 0.8,
+                    "phone_overflow": true,
+                    "tilt_angles": [
+                        -4
+                    ],
+                    "title_center": [
+                        0.5,
+                        0.11
+                    ]
+                }
+            }
+        },
+        {
+            "id": "phone3",
+            "type": "place_phone",
+            "inputs": [
+                "with_title2",
+                "screen1",
+                "g3"
+            ],
+            "params": {
+                "mode": "composite"
+            }
+        },
+        {
+            "id": "with_p3_context",
+            "type": "overlay_layer",
+            "inputs": [
+                "phone3",
+                "p3_context"
+            ],
+            "params": {}
+        },
+        {
+            "id": "title3_layer",
+            "type": "gen_title",
+            "inputs": [
+                "with_p3_context",
+                "g3",
+                "theme"
+            ],
+            "params": {
+                "engine": "pil",
+                "text_style_id": "big_first",
+                "slogan_index": 2,
+                "color_mode": "theme_title_text_color",
+                "layer_size": [
+                    1290,
+                    620
+                ],
+                "rotation_deg": 4
+            }
+        },
+        {
+            "id": "with_title3",
+            "type": "overlay_layer",
+            "inputs": [
+                "with_p3_context",
+                "title3_layer"
+            ],
+            "params": {
+                "anchor": "top-left",
+                "offset": [
+                    2580,
+                    0
+                ]
+            }
+        },
+        {
+            "id": "p4_layout_guide",
+            "type": "load_asset",
+            "params": {
+                "path": "references/blue-security-suite/p4-layer-guide.png"
+            }
+        },
+        {
+            "id": "p4_context_prompt",
+            "type": "build_prompt",
+            "inputs": [
+                "theme"
+            ],
+            "params": {
+                "template": "semantic_foreground",
+                "content": "IMAGE 1 is a line-only placement guide, IMAGE 2 is the replaced runtime screenshot used only to infer capability meaning, and IMAGES 3-4 are two different approved local models in card order. On pure green, create exactly two completely separated small rounded photographic context cards showing two different realistic organized packing and luggage readiness situations. Card 1 must feature only the first supplied model; card 2 must feature only the second supplied model. Preserve each corresponding identity and never reuse one model in both scenes. Use bright waist-up or close environmental editorial photography. Every card needs a complete clearly visible 10-14 px white outer frame; do not bake a shadow because PIL adds it later. Leave wide pure-green separation so both are independently cuttable. These are small photos that will overlap the outer edge of a dominant phone. No phone, device, UI, screenshot pixels, text, logo, icon, illustration, badge, abstract symbol, connected collage, third object, large panel, or poster background."
+            }
+        },
+        {
+            "id": "p4_context",
+            "type": "gen_cards",
+            "inputs": [
+                "p4_context_prompt",
+                "p4_layout_guide",
+                "screen2",
+                "scene_model4a",
+                "scene_model4b"
+            ],
+            "params": {
+                "count": 2,
+                "card_w_fracs": [
+                    0.049,
+                    0.054
+                ],
+                "centers": [
+                    [
+                        0.625,
+                        0.43
+                    ],
+                    [
+                        0.775,
+                        0.7
+                    ]
+                ],
+                "angles": [
+                    5,
+                    -5
+                ],
+                "z_order": [
+                    0,
+                    1
+                ],
+                "shadow": {
+                    "blur": 24,
+                    "opacity": 145,
+                    "offset": [
+                        8,
+                        12
+                    ],
+                    "grow": 3,
+                    "color": [
+                        35,
+                        67,
+                        105
+                    ]
+                },
+                "size": "1456x3152",
+                "backend": "gemini",
+                "keep_debug_layers": true,
+                "quality_gate": {
+                    "threshold": 84,
+                    "max_attempts": 3,
+                    "strategy": "best_of_all",
+                    "instruction": "Validate 2 independently cuttable small photographic context cards for tile 4. PIL applies final geometry and shadows; judge generated photography, complete white frames, identities, and separation.",
+                    "references": [
+                        "p4_layout_guide",
+                        "screen2",
+                        "scene_model4a",
+                        "scene_model4b"
+                    ],
+                    "dimensions": [
+                        {
+                            "id": "phone_preservation",
+                            "weight": 3,
+                            "min_score": 88,
+                            "instruction": "No phone, device, App UI, screenshot copy, readable text, logo, icon, or badge appears in a card."
+                        },
+                        {
+                            "id": "small_context_images",
+                            "weight": 3,
+                            "min_score": 84,
+                            "instruction": "Exactly 2 separated rounded photographic cards, each with a complete clearly visible white editorial border and no connected panel."
+                        },
+                        {
+                            "id": "photographic_quality",
+                            "weight": 2,
+                            "min_score": 80,
+                            "instruction": "Bright realistic editorial photography with useful environmental context, never illustration or symbolic art."
+                        },
+                        {
+                            "id": "transparent_exterior",
+                            "weight": 1,
+                            "min_score": 84,
+                            "instruction": "Pure-green gaps key to transparent exterior and every object remains independently cuttable."
+                        },
+                        {
+                            "id": "distinct_model_identity",
+                            "weight": 3,
+                            "min_score": 88,
+                            "instruction": "Each card preserves its corresponding supplied local model; no model repeats between cards and no extra person appears."
+                        }
+                    ],
+                    "hard_fail_rules": [
+                        "Any icon, illustration, 3D clip-art, phone, device, UI, screenshot fragment, readable text, or logo",
+                        "Wrong number of photo objects or objects touch as one connected panel",
+                        "Missing, broken, or barely visible white border on any card",
+                        "A supplied local model is missing, repeated in another card, or replaced by a different identity",
+                        "Large opaque panel or poster background",
+                        "Content unrelated to the runtime screenshot"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "g4",
+            "type": "resolve_layout",
+            "inputs": [
+                "screen2"
+            ],
+            "params": {
+                "tile": 3,
+                "layout": {
+                    "phone_anchor": "top",
+                    "phone_top_frac": 0.24,
+                    "phone_height_frac": 0.8,
+                    "phone_overflow": true,
+                    "tilt_angles": [
+                        -4
+                    ],
+                    "title_center": [
+                        0.5,
+                        0.11
+                    ]
+                }
+            }
+        },
+        {
+            "id": "phone4",
+            "type": "place_phone",
+            "inputs": [
+                "with_title3",
+                "screen2",
+                "g4"
+            ],
+            "params": {
+                "mode": "composite"
+            }
+        },
+        {
+            "id": "with_p4_context",
+            "type": "overlay_layer",
+            "inputs": [
+                "phone4",
+                "p4_context"
+            ],
+            "params": {}
+        },
+        {
+            "id": "title4_layer",
+            "type": "gen_title",
+            "inputs": [
+                "with_p4_context",
+                "g4",
+                "theme"
+            ],
+            "params": {
+                "engine": "pil",
+                "text_style_id": "big_first",
+                "slogan_index": 3,
+                "color_mode": "theme_title_text_color",
+                "layer_size": [
+                    1290,
+                    620
+                ],
+                "rotation_deg": 4
+            }
+        },
+        {
+            "id": "with_title4",
+            "type": "overlay_layer",
+            "inputs": [
+                "with_p4_context",
+                "title4_layer"
+            ],
+            "params": {
+                "anchor": "top-left",
+                "offset": [
+                    3870,
+                    0
+                ]
+            }
+        },
+        {
+            "id": "p5_layout_guide",
+            "type": "load_asset",
+            "params": {
+                "path": "references/blue-security-suite/p5-layer-guide.png"
+            }
+        },
+        {
+            "id": "p5_context_prompt",
+            "type": "build_prompt",
+            "inputs": [
+                "theme"
+            ],
+            "params": {
+                "template": "semantic_foreground",
+                "content": "IMAGE 1 is a line-only placement guide, IMAGE 2 is the replaced runtime screenshot used only to infer capability meaning, and IMAGES 3-4 are two different approved local models in card order. On pure green, create exactly two completely separated small rounded photographic context cards showing two different realistic travel planning and readiness situations. Card 1 must feature only the first supplied model; card 2 must feature only the second supplied model. Preserve each corresponding identity and never reuse one model in both scenes. Use bright waist-up or close environmental editorial photography. Every card needs a complete clearly visible 10-14 px white outer frame; do not bake a shadow because PIL adds it later. Leave wide pure-green separation so both are independently cuttable. These are small photos that will overlap the outer edge of a dominant phone. No phone, device, UI, screenshot pixels, text, logo, icon, illustration, badge, abstract symbol, connected collage, third object, large panel, or poster background."
+            }
+        },
+        {
+            "id": "p5_context",
+            "type": "gen_cards",
+            "inputs": [
+                "p5_context_prompt",
+                "p5_layout_guide",
+                "screen3",
+                "scene_model5a",
+                "scene_model5b"
+            ],
+            "params": {
+                "count": 2,
+                "card_w_fracs": [
+                    0.053,
+                    0.046
+                ],
+                "centers": [
+                    [
+                        0.825,
+                        0.43
+                    ],
+                    [
+                        0.975,
+                        0.69
+                    ]
+                ],
+                "angles": [
+                    -5,
+                    5
+                ],
+                "z_order": [
+                    0,
+                    1
+                ],
+                "shadow": {
+                    "blur": 24,
+                    "opacity": 145,
+                    "offset": [
+                        8,
+                        12
+                    ],
+                    "grow": 3,
+                    "color": [
+                        35,
+                        67,
+                        105
+                    ]
+                },
+                "size": "1456x3152",
+                "backend": "gemini",
+                "keep_debug_layers": true,
+                "quality_gate": {
+                    "threshold": 84,
+                    "max_attempts": 3,
+                    "strategy": "best_of_all",
+                    "instruction": "Validate 2 independently cuttable small photographic context cards for tile 5. PIL applies final geometry and shadows; judge generated photography, complete white frames, identities, and separation.",
+                    "references": [
+                        "p5_layout_guide",
+                        "screen3",
+                        "scene_model5a",
+                        "scene_model5b"
+                    ],
+                    "dimensions": [
+                        {
+                            "id": "phone_preservation",
+                            "weight": 3,
+                            "min_score": 88,
+                            "instruction": "No phone, device, App UI, screenshot copy, readable text, logo, icon, or badge appears in a card."
+                        },
+                        {
+                            "id": "small_context_images",
+                            "weight": 3,
+                            "min_score": 84,
+                            "instruction": "Exactly 2 separated rounded photographic cards, each with a complete clearly visible white editorial border and no connected panel."
+                        },
+                        {
+                            "id": "photographic_quality",
+                            "weight": 2,
+                            "min_score": 80,
+                            "instruction": "Bright realistic editorial photography with useful environmental context, never illustration or symbolic art."
+                        },
+                        {
+                            "id": "transparent_exterior",
+                            "weight": 1,
+                            "min_score": 84,
+                            "instruction": "Pure-green gaps key to transparent exterior and every object remains independently cuttable."
+                        },
+                        {
+                            "id": "distinct_model_identity",
+                            "weight": 3,
+                            "min_score": 88,
+                            "instruction": "Each card preserves its corresponding supplied local model; no model repeats between cards and no extra person appears."
+                        }
+                    ],
+                    "hard_fail_rules": [
+                        "Any icon, illustration, 3D clip-art, phone, device, UI, screenshot fragment, readable text, or logo",
+                        "Wrong number of photo objects or objects touch as one connected panel",
+                        "Missing, broken, or barely visible white border on any card",
+                        "A supplied local model is missing, repeated in another card, or replaced by a different identity",
+                        "Large opaque panel or poster background",
+                        "Content unrelated to the runtime screenshot"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "g5",
+            "type": "resolve_layout",
+            "inputs": [
+                "screen3"
+            ],
+            "params": {
+                "tile": 4,
+                "layout": {
+                    "phone_anchor": "top",
+                    "phone_top_frac": 0.24,
+                    "phone_height_frac": 0.8,
+                    "phone_overflow": true,
+                    "tilt_angles": [
+                        -4
+                    ],
+                    "title_center": [
+                        0.5,
+                        0.11
+                    ]
+                }
+            }
+        },
+        {
+            "id": "phone5",
+            "type": "place_phone",
+            "inputs": [
+                "with_title4",
+                "screen3",
+                "g5"
+            ],
+            "params": {
+                "mode": "composite"
+            }
+        },
+        {
+            "id": "with_p5_context",
+            "type": "overlay_layer",
+            "inputs": [
+                "phone5",
+                "p5_context"
+            ],
+            "params": {}
+        },
+        {
+            "id": "title5_layer",
+            "type": "gen_title",
+            "inputs": [
+                "with_p5_context",
+                "g5",
+                "theme"
+            ],
+            "params": {
+                "engine": "pil",
+                "text_style_id": "big_first",
+                "slogan_index": 4,
+                "color_mode": "theme_title_text_color",
+                "layer_size": [
+                    1290,
+                    620
+                ],
+                "rotation_deg": 4
+            }
+        },
+        {
+            "id": "final",
+            "type": "overlay_layer",
+            "inputs": [
+                "with_p5_context",
+                "title5_layer"
+            ],
+            "params": {
+                "anchor": "top-left",
+                "offset": [
+                    5160,
+                    0
+                ]
+            }
+        },
+        {
+            "id": "tiles",
+            "type": "slice_tiles",
+            "inputs": [
+                "final"
+            ]
+        }
+    ],
+    "outputs": [
+        "tiles"
+    ],
+    "debug_outputs": [
+        "screen0",
+        "screen1",
+        "screen2",
+        "screen3",
+        "bg_tile",
+        "p12_foreground_layer",
+        "p3_context",
+        "p4_context",
+        "p5_context"
+    ]
+}

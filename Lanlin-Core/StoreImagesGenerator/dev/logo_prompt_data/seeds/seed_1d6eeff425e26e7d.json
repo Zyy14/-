@@ -1,0 +1,20 @@
+{
+  "id": "seed_1d6eeff425e26e7d",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Vorin', featuring stylized, inflated, balloon-like lowercase letters in a soft pastel pink. The typography should have a playful and rounded aesthetic, with comfortable letter spacing. Above the 'r', include a white speech bubble containing a vibrant pink play button icon. Above the 'n', place a cute, 3D rendered pink alarm clock. The background should be a vibrant diagonal gradient transitioning from fuchsia pink to deep purple. Scatter small, glowing circular elements around the text to add a whimsical touch. Square canvas, no rounded corners, no circular crop. Clean typography-focused design with a 3D extruded style.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 59
+  },
+  "created_at": "2026-09-10T11:43:46.743219+00:00",
+  "updated_at": "2026-09-10T11:43:46.743219+00:00"
+}

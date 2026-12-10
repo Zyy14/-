@@ -1,0 +1,20 @@
+{
+  "id": "seed_390330fc3705f849",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Elven', featuring stylized, rounded sans-serif typography with a playful and whimsical feel. The letters should have a soft, pillowy 3D extrusion effect in a light, soft pink with a darker pink shadow. Incorporate subtle 'elf ears' extending from the 'E' and 'n', and a curved underline beneath the word. Scatter small, colorful stars, dots, and a crescent moon around the text. The background should be a vibrant, rich green. The overall composition should be cheerful, magical, and enchanting. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 10
+  },
+  "created_at": "2026-09-10T11:43:46.727132+00:00",
+  "updated_at": "2026-09-10T11:43:46.727132+00:00"
+}

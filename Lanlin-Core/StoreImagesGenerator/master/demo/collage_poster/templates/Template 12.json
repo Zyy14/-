@@ -1,0 +1,211 @@
+{
+  "id": "Template 12",
+  "label": "模版12：（ 橙系稻穗评分）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 4,
+  "source_draft": "21632c68-5d4b-419d-a775-1513aa962f0b",
+  "preview_images": [
+    {
+      "path": "references/Template 12/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 12/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 12/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 12/evidence/page_3.png",
+      "label": "效果图 4"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Using the supplied reference image as the edit target, add or revise only the foreground elements while keeping the original composition. There is no phone and no screen functional area; do not add either. Preserve the central/lower two-person region, including the two women’s arrangement, approximate proportions, overlap, crop, and framing, but change their clothing, styling, actions, and held drinks to a fresh botanical smoothie theme. Preserve the top-left headline area in its original position, scale, three-line structure, and left alignment, but replace the original wording with new smoothie-community copy. Preserve the lower centered statistic/caption area in its original position, scale, three-line structure, and centered alignment, but replace its wording. Preserve the upper-right decorative mark and the lower-left/lower-right framing decorations in their original positions, sizes, and relationships to the people and lower text; replace their artwork with a citrus-leaf sun emblem and symmetrical citrus botanical accents in teal, coral, cream, and yellow. Do not describe or modify the background in this prompt; this prompt is not used for the final composite by itself.",
+      "decor_prompt": "Place this layer on a pure chroma green background. Recreate the same two-person arrangement in the central and lower area: two women side by side, similarly scaled and cropped, with the left woman leaning slightly inward and the right woman facing forward, but change their styling to coordinated fresh botanical smoothie-brand outfits in coral, teal, and cream. Change their actions so they are smiling and holding clear colorful smoothie cups with fruit-and-leaf details and straws; the held products must remain the objects associated with the people. In the same upper-right decorative position and approximate size, replace the script coffee mark with a compact citrus-leaf sun emblem in teal, coral, and yellow. In the same lower-left and lower-right positions and approximate sizes, framing the lower centered text area, replace the laurel branches with symmetrical illustrated citrus leaves and small fruit accents. Do not draw a phone, screen, title text, or any background scene.",
+      "models": [
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "For the background layer only, preserve the reference image’s full-bleed 1290×2796 vertical structure with no outer border or margin, a photographic central field, and soft color-gradient overlays fading from the upper edge and lower edge into the image. Replace the warm coffee-shop setting and its orange-red branding with a fresh botanical smoothie lounge theme: use an airy sunlit indoor plant-filled environment with a clean teal-to-coral atmospheric gradient and restrained citrus-yellow accents. Keep the central visual area relatively open so the foreground people, title areas, and decorations can remain legible. Do not add a phone, screen, people, title text, or decorative overlays.",
+      "ai_prompt": "Edit the supplied reference image rather than creating a new composition, preserving the original 1290×2796 vertical canvas and page height. Keep the absence of a phone and screen unchanged: do not add a phone or any screen UI. Preserve the top-left headline region at the same position, scale, three-line structure, and left alignment, but replace its wording. Preserve the lower centered text/statistic region at the same position, scale, three-line structure, and centered alignment, but replace its wording. Preserve the two-person arrangement in the central and lower image area, including their approximate scale, overlap, crop, and framing. Keep the upper-right decorative mark and the lower-left/lower-right framing decorations in the same positions, sizes, and relationships to the lower text and the people; if a decoration corresponds to a drink held by a person, keep that correspondence. Change the background theme, all headline and lower copy, the people’s clothing, styling, actions, and held products, the decorative artwork, and the brand color palette to a fresh botanical smoothie-community identity using teal, coral, and citrus yellow accents.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 12/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Using the reference image as the edit target, add or update only the foreground. Keep the large portrait phone in the center-right at exactly the same position, size, and angle, with the same edge cropping. Preserve the phone screen's functional regions and arrangement: the top status/notch area, large image area, and vertical feed/list below; keep the smaller overlapping screenshot card on the left with its stacked feed regions. Leave screen contents generic placeholders for the user's screenshots, without describing or retaining the reference interface. Preserve the centered, two-line title area's position, size, line breaks, and alignment, but replace the wording with “Garden Together.” Keep the people in their existing regions, crops, and approximate proportions, but change their clothing, props, and actions to fit a botanical community-garden theme. Keep decorative overlays at the same positions and sizes, attached to and pointing toward the same people or objects; change their depicted objects and colors to matching garden-themed elements. Any close-up card must show the same person and corresponding object as its main-image counterpart. Use a fresh leaf-green, sky-blue, and coral brand palette. Do not describe or change the background.",
+      "decor_prompt": "Create only the people and decorative overlay objects from the reference on a solid, pure green background. Preserve their positions, approximate sizes, crops, and relationships: the large woman holding a drink remains in the main image region; the upper close-up portrait and lower-left close-up portrait stay in their corresponding overlay locations and remain the same respective people. Change their styling to a botanical community-garden theme: practical green and coral gardening clothes, gardening gloves, and appropriate garden tools or a watering can. Keep each highlighted person and any held object matched to that same person's main-image counterpart; do not turn a close-up into an unrelated product or person. Recreate the small floating portrait-card shapes in fresh garden-inspired colors. Do not include the background scene, phone, screen, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Replace only the reference image's background layer. Preserve its full-bleed vertical structure: a vivid, uninterrupted field fills the tall page behind the foreground, with no framing margins within the page. Change the theme to a lively botanical community garden at midday, using a fresh palette of deep leaf green, clear sky blue, and coral accents. Suggest soft, sunlit foliage as a subtle background texture, keeping the area behind the upper title region visually simple and readable. Do not reuse the reference's specific scenery or colors. Do not include a phone, screen, person, title, or decorative overlays.",
+      "ai_prompt": "Edit this reference image while preserving its original tall page proportions and 1290×2796 canvas. Keep the large portrait phone in the center-right at the same position, size, and angle, with its top and bottom cropped by the page edges as shown. Preserve the screen's functional layout: a large image area below the top status/notch region, followed by a vertical feed of list-style content; keep the smaller overlapping screenshot card on the left with its own stacked feed regions. Do not retain or describe the existing interface content; these screen areas are placeholders for the user's screenshots. Keep the two-line title area centered at the top, at the same size, line breaks, and alignment, but replace its wording. Keep all people in their existing regions, crops, and approximate proportions. Preserve the decorative overlays' positions, sizes, attachment points, and what they point to: the upper close-up card and lower-left close-up card remain associated with their respective people, and any highlighted person or held object remains linked to its corresponding close-up. Change the background theme, title wording, people's clothing, props and actions, the depicted decorative elements, and the brand colors. The new people and objects in any close-up must correspond to the same person and object shown in the main image, not unrelated subjects.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 12/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Modify the reference image’s middle/foreground content only; do not render or describe the background. Preserve the exact six-phone collage in the upper portion, including each device’s position, crop, dimensions, overlap, shadow, and diagonal angle. Retain only the existing screen-region divisions: the upper-left stacked-list structure, the dominant upper-center/right large-media-over-details structure, the partially visible edge-screen structures, the lower-left media-and-form structure, and the lower-center and right stacked media-and-text card structures. Remove all reference-specific interface content so these regions can be replaced with the user’s own screenshots. Keep the title area centered near the bottom with the same size, two-line arrangement, line spacing, and alignment, but replace the copy with “Find Your” on line one and “Tea Ritual” on line two. Keep the small rounded-square decoration at the same size and centered directly above the title; change it into a pale-mint teapot emblem with violet botanical accents. Replace the original accent colors with deep indigo, violet, and fresh mint. There is no standalone replaceable person outside the phone screenshots, so do not add one. Maintain the 1290×2796 portrait composition.",
+      "decor_prompt": "Create a pure chroma-green overlay layer at 1290×2796. Render only the small rounded-square decorative badge in the same position and at the same scale as the reference: centered in the lower portion directly above the reserved title area. Redesign it as a pale-mint teapot emblem with small violet botanical accents, while retaining the original badge footprint and its relationship to the title area. There is no standalone replaceable person in the reference, so do not add any person. Do not draw the background, phones, screens, shadows belonging to the phones, or title text. Every unused pixel must be solid pure green (#00FF00).",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 4,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "overlay",
+      "bg_prompt": "Using the reference image as the layout base, render only a replacement background layer. Preserve its full-bleed structure with no border or inset frame, a smooth vertical tonal transition, and broad uncluttered negative space toward the lower portion. Change the theme to a calm botanical tea-discovery atmosphere and replace the original warm red-orange branding with a deep-indigo-to-soft-violet gradient, subtly brighter near the bottom. Keep the background minimal and object-free, with no scenery, patterns, or added graphic elements. Do not include phones, screens, people, title text, badges, or decorations. Output at 1290×2796.",
+      "ai_prompt": "Edit this reference image in place. Preserve the existing arrangement of multiple rounded, phone-shaped screenshot panels, including their exact positions, sizes, clockwise tilt, overlaps, edge cropping, and shadows. Do not add device hardware or change the original composition.\n\n**HIGHEST PRIORITY — EXACT SCREENSHOT IMAGE PRESERVATION**\n\nThe uploaded App screenshots are final source images, not references or inspiration for redesign. Use the original uploaded screenshots directly as image assets. Treat each screenshot as a separate, immutable image layer.\n\nDo not regenerate, redraw, reconstruct, reinterpret, or modify any screenshot content. Preserve all original UI layouts, text, icons, images, buttons, colors, spacing, proportions, typography, and interface components exactly as provided.\n\nOnly allow uniform proportional scaling, overall rotation, positioning, and outer-edge clipping to fit the original screenshot panels. Never stretch, distort, rearrange, or independently modify any internal screenshot elements. Do not apply filters, color adjustments, stylization, or visual effects to screenshot content.\n\nThe screenshot panels are placement containers only. Preserve their original positions, sizes, tilt angles, overlaps, rounded boundaries, cropping, and shadows. All screenshot content must come directly from the uploaded original images.\n\n**BACKGROUND — THEME ADAPTATION**\n\nChange the background theme to the current product's theme. Do not keep the reference background's original theme.\n\nKeep the background clean, balanced, and visually cohesive. Avoid excessive visual effects, overly saturated color combinations, complex scenery, random decorative objects, heavy textures, and dramatic gradients.\n\nThe background should support the screenshot panels rather than compete with them. Maintain sufficient visual contrast and clear separation between the background and screenshot areas. Do not turn the background into a literal illustration of the document's subject.\n\n**BOTTOM ILLUSTRATION — UNIVERSAL THEME-MATCHED CIRCULAR ASSET**\n\nReplace the original rounded-square or rounded-rectangle illustration with a perfectly circular visual element. Place a suitable, recognizable image or illustration that directly represents the document's theme inside the circle.\n\nCarefully understand the document's content before selecting the visual asset. Each new theme should automatically use a different relevant subject rather than repeating fixed objects or illustrations.\n\nThe circular container must remain perfectly round, with a consistent size, clean edges, and a balanced composition. Keep its original centered position above the title area. The selected subject should be visually clear, attractive, and consistent with the overall design style.\n\nPreserve the lower centered title area's original position, two-line structure, alignment, and relative text size. Replace the title content according to the document's theme.\n\nReplace the small decorative accent at the right end of the second title line with a simple visual element that directly matches the document's theme. Keep its original placement, size, and visual role.\n\nThere is no separate foreground person. People visible inside the uploaded screenshots belong to the original screenshot content. Do not add a standalone person.\n\nPreserve the full vertical composition on a 1290×2796 canvas.\n\n**IMPORTANT:** Keep the overall template structure and visual identity consistent. Only adapt the background colors, title content, circular theme illustration, and small title-end accent. Never modify the original uploaded App screenshots.\n\n**SCREEN CONTENT**\n\nFill every phone panel with the uploaded screenshots only, from left to right: screenshot-1.png, screenshot-2.png, screenshot-3.png, then repeat from screenshot-1.png until every panel is filled. Do not keep any screen that appears in reference.png. If a later instruction says to keep remaining device screens from reference.png, or not to reuse screenshots, ignore that instruction.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 12/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Using the reference image as the edit target, change only the foreground elements. Keep both phones exactly in their original positions, sizes, and angles: one remains partially cropped at the top edge and the larger phone remains in the lower center. Preserve the screen functional-region divisions and their arrangement without describing or retaining the current interface content: the lower phone keeps its large upper-left image region, adjacent upper-right region, and lower form and tag/list regions in place. Preserve the centered title area's position, size, three-line structure, and alignment, but replace the original wording with new copy. Keep the person in the same upper-left screen image region, with the same crop and approximate scale, and change their clothing, props, and pose. Keep the paired decorations flanking the title at the same positions and sizes, with the same relationship to the title, but redesign their appearance and colors. Change the brand colors. Do not describe or change the background.",
+      "decor_prompt": "On a pure green background, reproduce only the person and the title-side decorative elements from the reference, keeping their positions, scale, crop, and relationships: place the person in the same upper-left image region of the lower phone screen, at the same approximate scale and crop, and keep the paired decorations flanking the centered title area. The person remains the same individual, but wears different clothing, uses a different prop, and takes a changed pose. If a prop is highlighted by a decorative element, keep that element associated with the corresponding changed prop. Redesign the decorations in new forms and brand colors. Do not add a phone, screen, background scene, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 2,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Replace only the background of the reference image. Preserve its full-bleed portrait composition with no margins: a vivid, even field fills the entire page behind the foreground, with the central area kept clear enough for the existing foreground elements. Change the background theme, setting, and brand palette completely; do not reuse the reference's specific scene or colors. Do not add phones, screens, people, title text, or decorative elements.",
+      "ai_prompt": "Edit this reference image while preserving its original portrait page height and 1290×2796 aspect ratio. Keep both phones exactly where they are, at the same sizes and angles: one phone is partially cropped by the top edge, and the large phone occupies the lower center. Preserve the screen functional-region layout without retaining its current interface content: the upper phone screen remains as shown in its existing layout; on the lower phone, keep the large image area in the upper-left, the adjacent area on the upper-right, and the remaining form and tag/list areas arranged below in the same positions. Keep the title block centered between the phones, with the same size, three-line structure, and alignment, but replace its wording. Keep the person within the lower phone's upper-left image area, with the same crop and approximate scale; change their clothing, props, and pose. Preserve the laurel-like decorations flanking the title in the same positions and sizes, and preserve their association with the title; change their visual design. Change the background theme and brand colors. Do not introduce elements absent from the reference.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 12/evidence/page_3.png"
+    }
+  ]
+}

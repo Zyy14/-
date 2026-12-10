@@ -1,0 +1,260 @@
+{
+  "id": "Template 21",
+  "label": "模版21：（ 像素风键盘）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 5,
+  "source_draft": "25682faf-2a0e-4e77-bc16-e02e26b0be3c",
+  "preview_images": [
+    {
+      "path": "references/Template 21/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 21/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 21/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 21/evidence/page_3.png",
+      "label": "效果图 4"
+    },
+    {
+      "path": "references/Template 21/evidence/page_4.png",
+      "label": "效果图 5"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Add only the missing foreground layout over the existing reference-based background. Keep one oversized upright smartphone, front-facing with no rotation, beginning about one-fifth from the top and one-third from the left, filling most of the middle-right area, with its right side cropped by the canvas edge and its bottom edge visible above the lower panel. Preserve one dominant large visual-content region inside the phone with a very narrow footer area near the bottom. Keep the separate full-width lower interface panel, approximately one-sixth of the page height, divided into a shallow horizontal control row above a dense multi-row input/control grid. Keep the large title in the upper area as two centered lines with tight line spacing, a shorter first line, and a second line extending nearly across the full width. Keep the featured person in the middle-right foreground at roughly three-fifths of the page height, visible from head to feet, overlapping the phone and decorations, with the outer right side clipped by the canvas edge. Keep three similarly sized decorative cards stacked vertically along the left side of the person with even spacing and overlap onto the phone area. Where a card is a close-up of the featured person, it must remain linked to that same person and update together. Keep one large decorative element partly cropped at the upper-right corner, overlapping the first title line and pointing inward. Keep a second large decorative element below the title near the upper-left edge of the phone, pointing toward the central composition. Preserve the positions, scales, spacing, and overlaps of the small scattered accent decorations around the phone and person. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Use a pure green background. Place the featured person in the middle-right area at roughly three-fifths of the page height, visible from head to feet, with the outer right side clipped by the canvas edge. Preserve the person's overlap relationships with the three vertically stacked decorative cards along the left side. Keep those three cards similarly sized, evenly spaced, and positioned from the upper-middle to lower-middle left; where a card is a close-up of the featured person, it must remain linked to that same person and update together. Keep one large decorative element partly cropped at the upper-right corner and pointing inward, and another large decorative element below it near the upper-left side of the central composition, pointing inward. Preserve the small scattered accent decorations around the person and cards, including their relative positions, sizes, and overlaps. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not draw any background scene, smartphone, screen interface, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        },
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Redesign reference.png into a distinctive 1290×2796 App Store visual.\n\n### 1. COMPOSITION LOCK\nPreserve the original page proportions, overall composition, visual zones, spatial balance, approximate element positions, scale relationships, spacing, overlaps and visual hierarchy.\n\nKeep the original layout framework, but do not preserve individual objects or their specific shapes.\n\n### 2. PIXEL-ART STYLE\nPreserve the original pixel-art visual identity, including pixelated typography, bold pixel outlines, retro cursor graphics, icons and decorative details.\n\nAll newly designed graphic elements should maintain or creatively reinterpret this pixel-art aesthetic. Keep the recognizable retro pixel-art character while allowing typography layouts and decorative treatments to evolve.\n\n### 3. CREATIVE OBJECT TRANSFORMATION\nTreat all original objects as replaceable visual placeholders.\n\nPreserve their spatial roles and approximate visual weight, but reinterpret their forms according to the current Product document.\n\nThe main centerpiece may become an entirely different product-relevant visual carrier. Supporting decorations, stacked elements and the bottom composition may also transform into new objects, graphics or themed arrangements.\n\nDo not mechanically reproduce the original phone, folders, keyboard or other template objects.\n\n**If a phone or device is retained, completely redesign its physical appearance**, including silhouette, frame structure, proportions, corners, bezel, colors, materials, buttons and details. Never reuse the original device mockup.\n\n### 4. BACKGROUND & COLOR REDESIGN\nCompletely rebuild the background across the entire canvas.\n\nDerive a distinctive color palette, graphic language, textures, patterns, lighting, depth and atmosphere from the current Product document.\n\nIntegrate the background with the centerpiece and decorative elements as one cohesive visual environment. Use sophisticated color relationships, layered details and intentional visual contrast.\n\nAvoid plain gradients, flat recoloring, generic backgrounds and unrelated decorations.\n\n### 5. TYPOGRAPHY & VISUAL VARIATION\nKeep the title within its original visual zone and preserve its overall prominence, but allow creative changes to line arrangement, alignment, framing and typographic composition.\n\nMaintain the pixel-art typographic character while adapting the presentation to the current product.\n\nExplore fresh variations in the centerpiece, device design, decorative objects, bottom composition and background for every generation. Do not repeat the same object arrangement across different designs.\n\n### 6. PRODUCT CONSISTENCY\nUse the current Product document as the sole creative direction for all new visual elements, colors, objects and decorative details.\n\nIf app screenshots are supplied, preserve their actual UI content without modification. Use identity reference images only for their intended facial identities.\n\n### FINAL RESULT\nPreserve the original composition framework and pixel-art identity, not the original object designs.\n\nCreate a completely reinvented, product-specific visual design with a new centerpiece, redesigned decorations, a transformed bottom composition, distinctive typography and a fully integrated background.\n\nThe result should feel like a new creative concept within the same visual design family, never a recolored copy of the original template.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "manual",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 21/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Modify the reference image only by restoring its foreground layout on a 1290×2796 portrait canvas; do not create a new composition and do not describe or generate the background. Keep the main phone in the center-right, occupying approximately 70% of the canvas width and 61% of its height, with its top near 22% of the page and its bottom near 83%; preserve its slight counterclockwise tilt, full-device visibility, and decorative overlaps. Preserve the narrow cropped sliver of a second phone along the left edge from roughly 20% to 77% of the page height. Inside the main screen, retain a narrow top header, a slim row below it, a narrow vertical control rail on the right, a dominant central card with a large image region above a compact information region, and the partially visible next card at the bottom with its image region exposed. Keep the title centered in the top 5%–18% area as two tightly spaced lines, with a larger and wider first line and a smaller second line, both centered and rendered with bold pixel-edged outlined lettering. No separate foreground person is present; do not add one, and treat any imagery inside the screen only as replaceable screenshot content. Keep a large decoration partly cropped by the upper-right edge and aimed toward the first title line. Keep one medium pixel-edged card overlapping the phone’s upper-right side and pointing toward the right-side screen controls, plus another overlapping the phone’s lower-left side and pointing into the lower screen area. Preserve the small accent decorations in the open left-side spaces. Retain the full-width geometric decorative strip across the bottom 16% of the page, including its rounded central field, side controls, lower dense small-cell grid, horizontal divisions, and edge cropping. Replace the title copy with the current product's copy. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create only the overlay layer on a pure chroma-key green background. No person is present; do not add one. Keep a large decoration partly cropped by the upper-right edge, slightly tilted and aimed toward the first-title-line region without drawing any title text. Keep a medium pixel-edged card in the upper-right central area, sized to about one-third of the canvas width, with its tail pointing down-left toward the right-side screen-control position. Keep a second medium pixel-edged card in the lower-left central area, also about one-third of the canvas width, overlapping the main-phone position and pointing up-right into the lower-screen position. Preserve the small accent decorations in the open left-side areas. Keep the full-width geometric decorative strip across the bottom 16% of the canvas, with an upper rounded central field, controls at both sides, a lower dense small-cell grid, layered horizontal divisions, and cropping at the side and bottom edges. Do not draw any phone, screen interface, background artwork, or title text. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Redesign reference.png into a distinctive 1290×2796 App Store visual.\n\n### 1. COMPOSITION LOCK\nPreserve the original page proportions, overall composition, visual zones, spatial balance, approximate element positions, scale relationships, spacing, overlaps and visual hierarchy.\n\nKeep the original layout framework, but do not preserve individual objects or their specific shapes.\n\n### 2. PIXEL-ART STYLE\nPreserve the original pixel-art visual identity, including pixelated typography, bold pixel outlines, retro cursor graphics, icons and decorative details.\n\nAll newly designed graphic elements should maintain or creatively reinterpret this pixel-art aesthetic. Keep the recognizable retro pixel-art character while allowing typography layouts and decorative treatments to evolve.\n\n### 3. CREATIVE OBJECT TRANSFORMATION\nTreat all original objects as replaceable visual placeholders.\n\nPreserve their spatial roles and approximate visual weight, but reinterpret their forms according to the current Product document.\n\nThe main centerpiece may become an entirely different product-relevant visual carrier. Supporting decorations, stacked elements and the bottom composition may also transform into new objects, graphics or themed arrangements.\n\nDo not mechanically reproduce the original phone, folders, keyboard or other template objects.\n\n**If a phone or device is retained, completely redesign its physical appearance**, including silhouette, frame structure, proportions, corners, bezel, colors, materials, buttons and details. Never reuse the original device mockup.\n\n### 4. BACKGROUND & COLOR REDESIGN\nCompletely rebuild the background across the entire canvas.\n\nDerive a distinctive color palette, graphic language, textures, patterns, lighting, depth and atmosphere from the current Product document.\n\nIntegrate the background with the centerpiece and decorative elements as one cohesive visual environment. Use sophisticated color relationships, layered details and intentional visual contrast.\n\nAvoid plain gradients, flat recoloring, generic backgrounds and unrelated decorations.\n\n### 5. TYPOGRAPHY & VISUAL VARIATION\nKeep the title within its original visual zone and preserve its overall prominence, but allow creative changes to line arrangement, alignment, framing and typographic composition.\n\nMaintain the pixel-art typographic character while adapting the presentation to the current product.\n\nExplore fresh variations in the centerpiece, device design, decorative objects, bottom composition and background for every generation. Do not repeat the same object arrangement across different designs.\n\n### 6. PRODUCT CONSISTENCY\nUse the current Product document as the sole creative direction for all new visual elements, colors, objects and decorative details.\n\nIf app screenshots are supplied, preserve their actual UI content without modification. Use identity reference images only for their intended facial identities.\n\n### FINAL RESULT\nPreserve the original composition framework and pixel-art identity, not the original object designs.\n\nCreate a completely reinvented, product-specific visual design with a new centerpiece, redesigned decorations, a transformed bottom composition, distinctive typography and a fully integrated background.\n\nThe result should feel like a new creative concept within the same visual design family, never a recolored copy of the original template.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "manual",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 21/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Use the reference image as the modification target for the second pass and add only the foreground layout. Keep one large portrait phone centered in the middle-lower area, occupying about 70% of the canvas width and 54% of its height, rotated approximately 10 degrees clockwise, fully visible and uncropped. Preserve the screen division: a narrow top header, a large image region in the upper portion, a slim vertical action rail on the right, a compact information section below, a horizontal row of small metric cells, and a lower stacked text-list region. Keep the title in the upper central area as three centered lines with tight line spacing and an overall width of roughly 60% of the canvas; retain the wide shallow decorative backing behind the first line. No separate foreground person is present; do not add one. Keep the small decorative callout overlapping the upper-right edge of the first-line backing and pointing down-left toward the first line. Keep the medium decoration immediately left of the phone's upper-left area, angled toward and pointing down-right at the phone. Keep the second medium decoration beside the phone's lower-right area, angled toward and pointing up-left at the phone. Preserve the scattered small accents and the full-width bottom decorative panel occupying approximately the bottom 16% of the canvas, including its shallow top band, centered rounded label area, side controls, and dense lower control grid. Replace the title copy with the current product's copy. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not generate or modify the background.",
+      "decor_prompt": "Create a pure green-screen overlay containing only the reference image's decorative layers. No person is present; do not add one. Keep a wide shallow decoration behind the first title-line location in the upper center. Keep a small decorative callout overlapping its upper-right edge and pointing down-left toward the first title-line location. Keep a medium decoration immediately left of the underlying phone's upper-left area, angled toward and pointing down-right at that phone area. Keep another medium decoration beside the underlying phone's lower-right area, angled toward and pointing up-left at that phone area. Preserve the scattered small accents around the upper and middle areas. Keep the full-width decorative panel attached to the bottom edge, occupying approximately the bottom 16% of the canvas, with a shallow top band, centered rounded label area, side controls, and dense lower control grid. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not draw the background, phone, screen interface, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Redesign reference.png into a distinctive 1290×2796 App Store visual.\n\n### 1. COMPOSITION LOCK\nPreserve the original page proportions, overall composition, visual zones, spatial balance, approximate element positions, scale relationships, spacing, overlaps and visual hierarchy.\n\nKeep the original layout framework, but do not preserve individual objects or their specific shapes.\n\n### 2. PIXEL-ART STYLE\nPreserve the original pixel-art visual identity, including pixelated typography, bold pixel outlines, retro cursor graphics, icons and decorative details.\n\nAll newly designed graphic elements should maintain or creatively reinterpret this pixel-art aesthetic. Keep the recognizable retro pixel-art character while allowing typography layouts and decorative treatments to evolve.\n\n### 3. CREATIVE OBJECT TRANSFORMATION\nTreat all original objects as replaceable visual placeholders.\n\nPreserve their spatial roles and approximate visual weight, but reinterpret their forms according to the current Product document.\n\nThe main centerpiece may become an entirely different product-relevant visual carrier. Supporting decorations, stacked elements and the bottom composition may also transform into new objects, graphics or themed arrangements.\n\nDo not mechanically reproduce the original phone, folders, keyboard or other template objects.\n\n**If a phone or device is retained, completely redesign its physical appearance**, including silhouette, frame structure, proportions, corners, bezel, colors, materials, buttons and details. Never reuse the original device mockup.\n\n### 4. BACKGROUND & COLOR REDESIGN\nCompletely rebuild the background across the entire canvas.\n\nDerive a distinctive color palette, graphic language, textures, patterns, lighting, depth and atmosphere from the current Product document.\n\nIntegrate the background with the centerpiece and decorative elements as one cohesive visual environment. Use sophisticated color relationships, layered details and intentional visual contrast.\n\nAvoid plain gradients, flat recoloring, generic backgrounds and unrelated decorations.\n\n### 5. TYPOGRAPHY & VISUAL VARIATION\nKeep the title within its original visual zone and preserve its overall prominence, but allow creative changes to line arrangement, alignment, framing and typographic composition.\n\nMaintain the pixel-art typographic character while adapting the presentation to the current product.\n\nExplore fresh variations in the centerpiece, device design, decorative objects, bottom composition and background for every generation. Do not repeat the same object arrangement across different designs.\n\n### 6. PRODUCT CONSISTENCY\nUse the current Product document as the sole creative direction for all new visual elements, colors, objects and decorative details.\n\nIf app screenshots are supplied, preserve their actual UI content without modification. Use identity reference images only for their intended facial identities.\n\n### FINAL RESULT\nPreserve the original composition framework and pixel-art identity, not the original object designs.\n\nCreate a completely reinvented, product-specific visual design with a new centerpiece, redesigned decorations, a transformed bottom composition, distinctive typography and a fully integrated background.\n\nThe result should feel like a new creative concept within the same visual design family, never a recolored copy of the original template.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 21/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Modify the reference image by adding only the missing foreground layout on a 1290×2796 canvas. Keep one large smartphone centered across the middle and lower-middle, occupying roughly 88% of the canvas width and 61% of its height. Keep it rotated clockwise by about 14 degrees, fully visible and uncropped, with its bottom ending just above the bottom decorative panel. Preserve the screen structure: a narrow status and header area at the top; an upper information block split into a small square media region on the left and a wider information region on the right; two compact horizontal control areas below; one dominant large media region in the middle; a lower information and list-style card region; a narrow vertical action rail on the right; and a bottom navigation strip. Keep the title above the phone in two large centered lines, with the first line wider and larger and a compact gap between the lines. There is no standalone person outside the phone screen; do not add one. Preserve one small tilted decoration in the upper-right corner pointing toward the first title line; one medium diagonally tilted decoration to the right of the second title line overlapping the phone's upper-right area; one medium slightly tilted decoration overlapping the phone's lower-left edge; several tiny accent decorations around the phone; and a full-width bottom decorative panel occupying approximately the bottom 16% of the page. Keep the bottom panel divided into an upper bar with a round control at each end and a long centered rounded label area, plus a lower section with a compact central grid and paired oval controls near both outer sides. Replace the title copy with the current product's copy. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create only the overlay layer on a pure green background at 1290×2796. There is no standalone person to add. Preserve one small decoration in the upper-right corner, tilted and pointing toward the upper title area; one medium decoration on the right below it, diagonally tilted and positioned to overlap the phone's upper-right area in the final composite; one medium decoration beside the lower-left portion of the phone, slightly tilted and positioned to overlap the device edge; and several tiny accent decorations in the open areas around the device. Preserve a full-width decorative panel across approximately the bottom 16% of the canvas, with an upper horizontal bar containing a round control at each end and a long centered rounded label area, and a lower section containing a compact central grid with paired oval controls near both outer sides. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not draw the background, phone, phone screen, or title text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Redesign reference.png into a distinctive 1290×2796 App Store visual.\n\n### 1. COMPOSITION LOCK\nPreserve the original page proportions, overall composition, visual zones, spatial balance, approximate element positions, scale relationships, spacing, overlaps and visual hierarchy.\n\nKeep the original layout framework, but do not preserve individual objects or their specific shapes.\n\n### 2. PIXEL-ART STYLE\nPreserve the original pixel-art visual identity, including pixelated typography, bold pixel outlines, retro cursor graphics, icons and decorative details.\n\nAll newly designed graphic elements should maintain or creatively reinterpret this pixel-art aesthetic. Keep the recognizable retro pixel-art character while allowing typography layouts and decorative treatments to evolve.\n\n### 3. CREATIVE OBJECT TRANSFORMATION\nTreat all original objects as replaceable visual placeholders.\n\nPreserve their spatial roles and approximate visual weight, but reinterpret their forms according to the current Product document.\n\nThe main centerpiece may become an entirely different product-relevant visual carrier. Supporting decorations, stacked elements and the bottom composition may also transform into new objects, graphics or themed arrangements.\n\nDo not mechanically reproduce the original phone, folders, keyboard or other template objects.\n\n**If a phone or device is retained, completely redesign its physical appearance**, including silhouette, frame structure, proportions, corners, bezel, colors, materials, buttons and details. Never reuse the original device mockup.\n\n### 4. BACKGROUND & COLOR REDESIGN\nCompletely rebuild the background across the entire canvas.\n\nDerive a distinctive color palette, graphic language, textures, patterns, lighting, depth and atmosphere from the current Product document.\n\nIntegrate the background with the centerpiece and decorative elements as one cohesive visual environment. Use sophisticated color relationships, layered details and intentional visual contrast.\n\nAvoid plain gradients, flat recoloring, generic backgrounds and unrelated decorations.\n\n### 5. TYPOGRAPHY & VISUAL VARIATION\nKeep the title within its original visual zone and preserve its overall prominence, but allow creative changes to line arrangement, alignment, framing and typographic composition.\n\nMaintain the pixel-art typographic character while adapting the presentation to the current product.\n\nExplore fresh variations in the centerpiece, device design, decorative objects, bottom composition and background for every generation. Do not repeat the same object arrangement across different designs.\n\n### 6. PRODUCT CONSISTENCY\nUse the current Product document as the sole creative direction for all new visual elements, colors, objects and decorative details.\n\nIf app screenshots are supplied, preserve their actual UI content without modification. Use identity reference images only for their intended facial identities.\n\n### FINAL RESULT\nPreserve the original composition framework and pixel-art identity, not the original object designs.\n\nCreate a completely reinvented, product-specific visual design with a new centerpiece, redesigned decorations, a transformed bottom composition, distinctive typography and a fully integrated background.\n\nThe result should feel like a new creative concept within the same visual design family, never a recolored copy of the original template.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 21/evidence/page_3.png"
+    },
+    {
+      "index": 4,
+      "prompt": "Using the reference image as the modification target, add only the missing foreground layout on a 1290×2796 portrait canvas. Keep one fully visible smartphone centered in the middle, approximately 56% of the canvas width and 50% of the canvas height, extending from about 24% to 74% of the page height and rotated approximately 9 degrees clockwise. Preserve the screen structure: a narrow top header, a large upper content panel, a slim right-side vertical tool strip, and a lower area split into a stacked list on the left and a two-by-two card grid on the right, plus a narrow control along the far-right edge. Keep the title at the top in three centered lines with tight spacing, using a very large first line, a smaller second line, and a wide medium-large third line. There is no person; do not add one. Keep one wide flattened decoration behind the first title line; one small tilted decoration overlapping its upper-right end and directed back toward it; one medium directional decoration overlapping the phone's upper-right edge and pointing toward the phone; one medium directional decoration beside and slightly overlapping the phone's lower-left side and pointing toward the outer left edge; several small accent decorations around the phone; and a full-width bottom decorative panel occupying approximately the lowest 20% of the page, with a centered rounded bar in its upper row, side controls, and a dense lower grid. Replace the title copy with the current product's copy. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not create or modify the background.",
+      "decor_prompt": "Create a pure chroma-key green background and add only the reference image's overlay decorations. There is no person; do not add one. Preserve one wide flattened decoration across the upper-center area behind the absent first title-line position; one small tilted decoration overlapping its upper-right end, with its tip directed back toward that upper title anchor; one medium directional decoration at approximately 75% of the canvas width and 27% of the canvas height, aimed toward the absent phone's upper-right anchor; one medium directional decoration at approximately 15% of the canvas width and 69% of the canvas height, slightly overlapping the absent phone's lower-left anchor and pointing toward the outer left edge; several small accent decorations around the middle-left, middle-right, lower-right, and lower-center open areas; and one full-width decorative panel attached to the bottom edge, occupying approximately the lowest 20% of the canvas, with a horizontal top boundary, a centered rounded bar in its upper row, compact side controls, and a dense rectangular grid in its lower section. Do not draw the phone, screen, background scene, or title text. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Redesign reference.png into a distinctive 1290×2796 App Store visual.\n\n### 1. COMPOSITION LOCK\nPreserve the original page proportions, overall composition, visual zones, spatial balance, approximate element positions, scale relationships, spacing, overlaps and visual hierarchy.\n\nKeep the original layout framework, but do not preserve individual objects or their specific shapes.\n\n### 2. PIXEL-ART STYLE\nPreserve the original pixel-art visual identity, including pixelated typography, bold pixel outlines, retro cursor graphics, icons and decorative details.\n\nAll newly designed graphic elements should maintain or creatively reinterpret this pixel-art aesthetic. Keep the recognizable retro pixel-art character while allowing typography layouts and decorative treatments to evolve.\n\n### 3. CREATIVE OBJECT TRANSFORMATION\nTreat all original objects as replaceable visual placeholders.\n\nPreserve their spatial roles and approximate visual weight, but reinterpret their forms according to the current Product document.\n\nThe main centerpiece may become an entirely different product-relevant visual carrier. Supporting decorations, stacked elements and the bottom composition may also transform into new objects, graphics or themed arrangements.\n\nDo not mechanically reproduce the original phone, folders, keyboard or other template objects.\n\n**If a phone or device is retained, completely redesign its physical appearance**, including silhouette, frame structure, proportions, corners, bezel, colors, materials, buttons and details. Never reuse the original device mockup.\n\n### 4. BACKGROUND & COLOR REDESIGN\nCompletely rebuild the background across the entire canvas.\n\nDerive a distinctive color palette, graphic language, textures, patterns, lighting, depth and atmosphere from the current Product document.\n\nIntegrate the background with the centerpiece and decorative elements as one cohesive visual environment. Use sophisticated color relationships, layered details and intentional visual contrast.\n\nAvoid plain gradients, flat recoloring, generic backgrounds and unrelated decorations.\n\n### 5. TYPOGRAPHY & VISUAL VARIATION\nKeep the title within its original visual zone and preserve its overall prominence, but allow creative changes to line arrangement, alignment, framing and typographic composition.\n\nMaintain the pixel-art typographic character while adapting the presentation to the current product.\n\nExplore fresh variations in the centerpiece, device design, decorative objects, bottom composition and background for every generation. Do not repeat the same object arrangement across different designs.\n\n### 6. PRODUCT CONSISTENCY\nUse the current Product document as the sole creative direction for all new visual elements, colors, objects and decorative details.\n\nIf app screenshots are supplied, preserve their actual UI content without modification. Use identity reference images only for their intended facial identities.\n\n### FINAL RESULT\nPreserve the original composition framework and pixel-art identity, not the original object designs.\n\nCreate a completely reinvented, product-specific visual design with a new centerpiece, redesigned decorations, a transformed bottom composition, distinctive typography and a fully integrated background.\n\nThe result should feel like a new creative concept within the same visual design family, never a recolored copy of the original template.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 21/evidence/page_4.png"
+    }
+  ]
+}

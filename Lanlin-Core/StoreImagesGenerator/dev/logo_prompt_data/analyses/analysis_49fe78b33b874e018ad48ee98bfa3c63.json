@@ -1,0 +1,64 @@
+{
+  "analysis_id": "analysis_49fe78b33b874e018ad48ee98bfa3c63",
+  "theme": "cartoon",
+  "asset_id": "asset_0eb5d549424b0b3abb2da174d04a3ffc",
+  "mode": "rediscover",
+  "status": "completed",
+  "dimensions": [
+    {
+      "id": "style_direction",
+      "name_zh": "风格方向",
+      "observation_zh": "3D Q版卡通风格，带柔和光泽与粘土质感。",
+      "prompt_fragment": "cute 3D cartoon style, soft glossy texture, claymation render, kawaii aesthetic",
+      "visible_evidence": "The central character has smooth 3D shading, round depth, and soft lighting.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "character_type",
+      "name_zh": "角色类型",
+      "observation_zh": "拟人化圆球形角色，类似可爱的发光表情包。",
+      "prompt_fragment": "circular round character, spherical cute creature, anthropomorphic emoji ball",
+      "visible_evidence": "The central figure is a spherical entity styled with eyes and a mouth.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "expression",
+      "name_zh": "表情神态",
+      "observation_zh": "眯眼大笑，嘴巴张开露出单颗门牙，极其欢乐。",
+      "prompt_fragment": "squinting happy eyes, wide open smile with a single front tooth, joyful expression",
+      "visible_evidence": "Curve lines form squinted eyes, with an open red mouth featuring a tiny white tooth.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "color_palette",
+      "name_zh": "色彩搭配",
+      "observation_zh": "明亮粉色与柔和黄色渐变为主，缀以白、绿、紫色。",
+      "prompt_fragment": "vibrant pink and soft yellow color scheme, accented with white, pastel green, and purple",
+      "visible_evidence": "The hot pink background, pinkish-yellow gradient body, and pastel stars create the palette.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "decorative_elements",
+      "name_zh": "装饰元素",
+      "observation_zh": "白色发光圆环、“wow”字样气泡及漂浮的彩色五角星。",
+      "prompt_fragment": "glowing white ring, pink speech bubble with 'wow' text, scattered colorful pastel stars",
+      "visible_evidence": "A glowing halo rings the character, with a speech bubble at the top right and stars at the margins.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "framing",
+      "name_zh": "构图画幅",
+      "observation_zh": "圆角方形应用图标。 ",
+      "prompt_fragment": "rounded square app icon frame, centered composition",
+      "visible_evidence": "The entire graphic is framed inside a rounded square container suitable for mobile apps.",
+      "confidence": 0.9,
+      "action": "review"
+    }
+  ],
+  "created_at": "2026-09-11T07:17:33.558671+00:00"
+}

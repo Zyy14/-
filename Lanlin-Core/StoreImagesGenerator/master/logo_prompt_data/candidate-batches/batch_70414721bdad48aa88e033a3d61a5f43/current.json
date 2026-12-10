@@ -1,0 +1,28 @@
+{
+  "batch_id": "batch_70414721bdad48aa88e033a3d61a5f43",
+  "theme": "beauty",
+  "version": 1,
+  "analysis_id": null,
+  "seed_ids": [],
+  "dimensions": [
+    {
+      "id": "style_direction",
+      "name_zh": "总体艺术风格",
+      "options": [
+        {
+          "id": "opt-c41eab87",
+          "name_zh": "备选 1",
+          "prompt_fragment": "Glossy 3D Stylized CGI Mascot",
+          "enabled": true,
+          "sources": [
+            "manual_edit"
+          ]
+        }
+      ],
+      "sources": [
+        "published"
+      ]
+    }
+  ],
+  "created_at": "2026-09-18T06:42:12.923124+00:00"
+}

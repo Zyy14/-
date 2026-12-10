@@ -1,0 +1,409 @@
+{
+  "schema_version": 2,
+  "template_id": "journey-map",
+  "reference_images": [
+    "/Users/hql/Downloads/图片/新模板/模板9/20260810-145237.jpeg"
+  ],
+  "background": {
+    "fixed_structure": {
+      "continuity": "five adjacent portrait panels are separated by narrow pale gutters; a blue sky, white-cloud atmosphere and occasional pale cloud banks carry visually across the panel sequence, while the hue and cloud density deliberately vary per panel rather than forming one pixel-continuous panorama",
+      "safe_zones": [
+        {"scene_id": "tile-0", "bbox_norm": [0.04, 0.00, 0.92, 0.22]},
+        {"scene_id": "tile-0", "bbox_norm": [0.02, 0.78, 0.96, 0.21]},
+        {"scene_id": "tile-1", "bbox_norm": [0.61, 0.82, 0.34, 0.13]},
+        {"scene_id": "tile-2", "bbox_norm": [0.05, 0.00, 0.90, 0.21]},
+        {"scene_id": "tile-3", "bbox_norm": [0.04, 0.76, 0.92, 0.23]},
+        {"scene_id": "tile-4", "bbox_norm": [0.05, 0.00, 0.91, 0.21]}
+      ],
+      "density_map": "deep or saturated blue title bands at tile-0 top/bottom, tile-2 top, tile-3 bottom and tile-4 top; tile-1 is an open pale-blue field around a dense four-image collage; clouds cluster at panel edges and behind open title areas without obscuring foreground panels",
+      "contrast_role": "high-key sky field supports white titles, white-framed cards and saturated foreground objects; it must remain visibly subordinate to the globe, screenshots and cards"
+    },
+    "creative_direction": [
+      "optimistic airy blue-sky field with soft, puffy white clouds",
+      "theme-derived micro-illustrations may occupy spare corners, while large thematic subjects stay in foreground composition groups",
+      "allow each scene to shift from cobalt to pale sky blue while retaining the shared light, cheerful atmosphere"
+    ],
+    "forbidden": [
+      "readable background text competing with the foreground title",
+      "a large scenic landmark or photo placed behind a title safe zone",
+      "a dark, heavy or texture-dense background that reduces the cloud-and-sky continuity",
+      "treating the panels as unrelated color fields with no atmospheric connection"
+    ],
+    "evidence": [
+      {"asset": "evidence/overview.png", "observation": "all five narrow panels sit on one repeated blue-sky/cloud visual system with pale separators"},
+      {"asset": "evidence/tile-0.png", "observation": "white cloud banks frame the saturated blue title and globe scene"},
+      {"asset": "evidence/tile-1.png", "observation": "pale sky-blue field leaves open space around the overlapping travel-card collage"},
+      {"asset": "evidence/tile-2.png", "observation": "cloudy sky transitions from the deep-blue headline region into the pale editor-screen surround"},
+      {"asset": "evidence/tile-3.png", "observation": "light clouds remain visible at both vertical sides of the white trip-list panel and behind the lower title"},
+      {"asset": "evidence/tile-4.png", "observation": "large soft clouds support the upper title and continue down the outer margins of the arrival screen"}
+    ],
+    "confidence": {"score": 0.95, "uncertain": []}
+  },
+  "scenes": [
+    {
+      "id": "tile-0",
+      "evidence_asset": "evidence/tile-0.png",
+      "groups": [
+        {
+          "id": "globe-route-portraits",
+          "priority": "P0",
+          "elements": [
+            {"id": "headline", "type": "title", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.10, 0.00, 0.84, 0.22], "rotation_deg_visual": 0, "z_order": 6, "overflow_edges": [], "title_visual": {"case_and_width": "mixed case; broad, compact sans-serif words", "weight": "heavy bold", "serif": "sans serif", "shape": "upright, rounded display sans", "hierarchy": "one emphasized word: the middle word is lime green; the first and third words are white", "line_count": 3, "alignment": "left aligned", "fill": "white outer words and lime green middle word", "stroke": "no distinct stroke visible", "shadow_or_glow": "very subtle dark soft shadow at most", "backplate_or_decor": "small folded-map/pin icon immediately left of the lime word and a small suitcase illustration to its right", "color_relationship": "white and lime title colors contrast against a saturated medium-blue sky band"}},
+            {"id": "globe", "type": "other", "count": 1, "visible_fragment_count": 2, "identity_basis": "cross_scene_continuity", "bbox_norm": [0.07, 0.23, 1.22, 0.51], "rotation_deg_visual": 0, "z_order": 2, "overflow_edges": ["right" ]},
+            {"id": "portrait-circles", "type": "card_group", "count": 3, "visible_fragment_count": 3, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.05, 0.22, 0.91, 0.54], "rotation_deg_visual": 0, "z_order": 5, "overflow_edges": []},
+            {"id": "dotted-route", "type": "decoration", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.00, 0.30, 0.99, 0.53], "rotation_deg_visual": 0, "z_order": 4, "overflow_edges": ["left", "right"]},
+            {"id": "airplane", "type": "decoration", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.51, 0.67, 0.47, 0.17], "rotation_deg_visual": -20, "z_order": 7, "overflow_edges": ["right"]}
+          ],
+          "relations": [
+            {"type": "contains", "source": "globe", "target": "dotted-route"},
+            {"type": "overlaps", "source": "portrait-circles", "target": "globe"},
+            {"type": "in_front_of", "source": "portrait-circles", "target": "globe"},
+            {"type": "bleeds", "source": "globe", "target": null},
+            {"type": "overlaps", "source": "airplane", "target": "dotted-route"}
+          ],
+          "fixed_structure": [
+            "one oversized globe occupies the central 51 percent of scene height and visibly continues as a clipped fragment into tile-1 across the separator",
+            "three circular face cards form an asymmetric triangle over the globe: small left-upper, large right-upper, and medium left-lower",
+            "one thin dotted route arcs from the upper-left portrait through the globe and exits around the lower-right airplane",
+            "the diagonal airplane overlaps the globe's lower-right edge and breaks the otherwise circular composition"
+          ],
+          "creative_direction": [
+            "replace the globe, portraits, route and transport/camping motifs with a current-theme macro world, real themed moments and a connector metaphor",
+            "retain the friendly photo-circle treatment but make the people/content meaningful to the target app"
+          ],
+          "forbidden": [
+            "three same-sized portraits arranged in a straight row",
+            "a globe that stops at the right edge rather than producing the visible cross-panel continuation",
+            "route line placed behind the globe or omitted from the portrait-to-airplane relationship",
+            "a small centered hero object that loses the globe's dominant scale"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-0-2x.png", "observation": "central globe, three differently sized circular portraits, thin dotted route and airplane have clear overlap order"},
+            {"asset": "evidence/overview.png", "observation": "a clipped continuation of the globe is visible at the left edge of tile-1"},
+            {"asset": "evidence/tile-0-grid.png", "observation": "globe spans approximately columns 1-9 and rows 2-7; portraits occupy upper-left, upper-right and lower-left anchors"}
+          ],
+          "confidence": {"score": 0.94, "uncertain": []}
+        },
+        {
+          "id": "closing-tagline",
+          "priority": "P1",
+          "elements": [
+            {"id": "tagline", "type": "title", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.02, 0.78, 0.96, 0.20], "rotation_deg_visual": 0, "z_order": 6, "overflow_edges": [], "title_visual": {"case_and_width": "title case with a small all-caps middle word; wide high-contrast serif", "weight": "regular to semibold with thin and thick serif strokes", "serif": "serif", "shape": "upright editorial serif", "hierarchy": "three-line hierarchy: large first and third words, small centered all-caps middle word", "line_count": 3, "alignment": "first and third lines left aligned; small middle line centered between them", "fill": "white", "stroke": "no distinct stroke visible", "shadow_or_glow": "subtle dark gray drop shadow", "backplate_or_decor": "small illustrated camping/backpack motif sits to the left of the final word", "color_relationship": "white type sits on the saturated deep-blue lower sky, with the small illustration supplying lime and pink accents"}},
+            {"id": "lower-corner-photo", "type": "photo", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.81, 0.75, 0.28, 0.22], "rotation_deg_visual": 15, "z_order": 3, "overflow_edges": ["right", "bottom"]}
+          ],
+          "relations": [
+            {"type": "left_of", "source": "tagline", "target": "lower-corner-photo"},
+            {"type": "in_front_of", "source": "tagline", "target": "lower-corner-photo"}
+          ],
+          "fixed_structure": [
+            "the bottom fifth is a three-line white editorial-serif closing statement",
+            "a clipped, tilted white-framed photo enters from the lower-right behind the title area",
+            "the final word is paired with a small illustrated motif at lower-left"
+          ],
+          "creative_direction": [
+            "replace the travel wording, camping motif and photo content with a theme-appropriate closing promise and supporting miniature object",
+            "preserve the formal serif contrast against the playful foreground collage"
+          ],
+          "forbidden": [
+            "one-line sans-serif footer text",
+            "a lower-right photo fully contained inside the panel",
+            "removing the mixed-scale three-line type hierarchy"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-0-2x.png", "observation": "the large white serif first/final words, smaller middle word and clipped tilted corner photo are visible"},
+            {"asset": "evidence/tile-0-grid.png", "observation": "tagline occupies rows 8-9 while the photo crosses the lower-right boundary"}
+          ],
+          "confidence": {"score": 0.93, "uncertain": []}
+        }
+      ]
+    },
+    {
+      "id": "tile-1",
+      "evidence_asset": "evidence/tile-1.png",
+      "groups": [
+        {
+          "id": "destination-card-collage",
+          "priority": "P0",
+          "elements": [
+            {"id": "destination-screen", "type": "panel", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.11, -0.06, 0.84, 0.70], "rotation_deg_visual": 0, "z_order": 2, "overflow_edges": ["top"]},
+            {"id": "upper-left-photo-card", "type": "photo", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [-0.04, 0.01, 0.42, 0.31], "rotation_deg_visual": 17, "z_order": 4, "overflow_edges": ["left", "top"]},
+            {"id": "right-photo-card", "type": "photo", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.50, 0.24, 0.58, 0.39], "rotation_deg_visual": -15, "z_order": 5, "overflow_edges": ["right"]},
+            {"id": "lower-left-photo-card", "type": "photo", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [-0.12, 0.57, 0.59, 0.42], "rotation_deg_visual": 17, "z_order": 4, "overflow_edges": ["left", "bottom"]}
+          ],
+          "relations": [
+            {"type": "behind", "source": "destination-screen", "target": "upper-left-photo-card"},
+            {"type": "behind", "source": "destination-screen", "target": "right-photo-card"},
+            {"type": "behind", "source": "destination-screen", "target": "lower-left-photo-card"},
+            {"type": "overlaps", "source": "right-photo-card", "target": "destination-screen"},
+            {"type": "overlaps", "source": "lower-left-photo-card", "target": "destination-screen"}
+          ],
+          "fixed_structure": [
+            "one tall rounded white-framed destination screen is the central base and bleeds slightly above the panel",
+            "three white-framed portrait photo cards overlap it asymmetrically: small cropped upper-left, large cropped lower-left, and dominant right-middle",
+            "the two left cards tilt clockwise while the right card tilts counterclockwise",
+            "the central screen retains visible vertical space between the upper and lower card overlaps"
+          ],
+          "creative_direction": [
+            "destination scene, people and in-screen CTA become target-app evidence and an appropriate next action",
+            "keep the cards as real contextual moments rather than generic decorative rectangles"
+          ],
+          "forbidden": [
+            "a regular three-card grid",
+            "photo cards without thick white rounded frames",
+            "all cards contained with even margins",
+            "a screen obscured so heavily that its main destination scene and CTA cannot be read"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-1-2x.png", "observation": "three independently tilted white-framed photos visibly overlap a single upright rounded screen"},
+            {"asset": "evidence/tile-1-grid.png", "observation": "screen spans roughly x1-9/y0-6; photo cards occupy the cropped upper-left, right-middle and cropped lower-left anchors"}
+          ],
+          "confidence": {"score": 0.95, "uncertain": []}
+        },
+        {
+          "id": "travel-object-and-metric-footer",
+          "priority": "P1",
+          "elements": [
+            {"id": "object-cluster", "type": "decoration", "count": 3, "visible_fragment_count": 3, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.58, 0.66, 0.37, 0.13], "rotation_deg_visual": -10, "z_order": 3, "overflow_edges": []},
+            {"id": "metric-badge", "type": "badge", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.50, 0.84, 0.43, 0.11], "rotation_deg_visual": 0, "z_order": 3, "overflow_edges": []}
+          ],
+          "relations": [
+            {"type": "above", "source": "object-cluster", "target": "metric-badge"}
+          ],
+          "fixed_structure": [
+            "a small three-object illustrated cluster floats to the right of the lower composition",
+            "one gold numeric metric with symmetric laurel branches anchors the lower-right corner"
+          ],
+          "creative_direction": [
+            "replace travel objects and the metric with small target-theme objects and a credible, theme-specific proof point"
+          ],
+          "forbidden": [
+            "placing the metric at the top or centered under the main screen",
+            "using a rectangular text badge in place of the bare gold numeral and laurel treatment"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-1-2x.png", "observation": "small illustrated objects sit at lower-right and the yellow metric/laurels occupy the bottom-right"},
+            {"asset": "evidence/tile-1-grid.png", "observation": "metric is contained around columns 5-9 and row 9"}
+          ],
+          "confidence": {"score": 0.90, "uncertain": []}
+        }
+      ]
+    },
+    {
+      "id": "tile-2",
+      "evidence_asset": "evidence/tile-2.png",
+      "groups": [
+        {
+          "id": "map-editor-screen",
+          "priority": "P0",
+          "elements": [
+            {"id": "editor-screen", "type": "panel", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.04, 0.23, 0.92, 0.78], "rotation_deg_visual": 0, "z_order": 3, "overflow_edges": ["bottom"]},
+            {"id": "item-rows", "type": "card_group", "count": 4, "visible_fragment_count": 4, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.12, 0.43, 0.77, 0.56], "rotation_deg_visual": 0, "z_order": 4, "overflow_edges": ["bottom"]},
+            {"id": "transport-icon-row", "type": "decoration", "count": 5, "visible_fragment_count": 5, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.13, 0.35, 0.80, 0.09], "rotation_deg_visual": 0, "z_order": 4, "overflow_edges": []}
+          ],
+          "relations": [
+            {"type": "contains", "source": "editor-screen", "target": "item-rows"},
+            {"type": "contains", "source": "editor-screen", "target": "transport-icon-row"},
+            {"type": "above", "source": "transport-icon-row", "target": "item-rows"}
+          ],
+          "fixed_structure": [
+            "one nearly full-width upright white rounded editor screen starts below the title and bleeds through the lower boundary",
+            "a narrow horizontal row of five small category/transport tiles precedes four stacked itinerary rows",
+            "the row group maintains uniform vertical rhythm, while its fourth item is only partially visible at the bottom",
+            "the screen has a peach header band, white interior cards, and a pale blue lower action strip"
+          ],
+          "creative_direction": [
+            "substitute a real target-app creation/editor workflow, its item thumbnails and category choices",
+            "allow header and interface accent colors to follow the target theme while preserving the warm-header/cool-footer contrast"
+          ],
+          "forbidden": [
+            "a floating phone with black hardware bezel",
+            "a short centered editor card that leaves large empty side margins",
+            "a single large content card replacing the row-and-tile editing rhythm",
+            "removing the partial final row at the lower crop"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-2-2x.png", "observation": "the rounded editor screen contains five category tiles followed by four itinerary rows and is clipped at the bottom"},
+            {"asset": "evidence/tile-2-grid.png", "observation": "screen begins around row 3, spans nearly columns 0-9 and continues beyond row 9"}
+          ],
+          "confidence": {"score": 0.96, "uncertain": []}
+        },
+        {
+          "id": "build-map-title",
+          "priority": "P1",
+          "elements": [
+            {"id": "title", "type": "title", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.11, 0.01, 0.84, 0.19], "rotation_deg_visual": 0, "z_order": 5, "overflow_edges": [], "title_visual": {"case_and_width": "title case; broad classic serif words", "weight": "semibold with pronounced contrast strokes", "serif": "serif", "shape": "upright editorial serif", "hierarchy": "uniform two-line phrase; a numbered circular marker precedes the first line", "line_count": 2, "alignment": "left aligned", "fill": "white", "stroke": "no distinct stroke visible", "shadow_or_glow": "subtle gray-blue shadow", "backplate_or_decor": "outlined circular numeral at upper-left and small white sparkle marks to the right of the editor header", "color_relationship": "white title has high contrast on a rich medium-to-deep blue sky band"}},
+            {"id": "number-circle", "type": "decoration", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.07, 0.01, 0.23, 0.16], "rotation_deg_visual": 0, "z_order": 5, "overflow_edges": []}
+          ],
+          "relations": [
+            {"type": "left_of", "source": "number-circle", "target": "title"}
+          ],
+          "fixed_structure": [
+            "a two-line white editorial-serif title fills the upper fifth above the editor screen",
+            "one outlined circular step number intrudes at the left of the first line",
+            "title and step marker remain over open sky rather than the white interface"
+          ],
+          "creative_direction": [
+            "use a target-app creation or organization statement and its appropriate step number",
+            "retain the ceremonial white serif title treatment for the feature statement"
+          ],
+          "forbidden": [
+            "a sans-serif utility heading inside the interface",
+            "putting the numbered circle on a separate line or below the title",
+            "allowing the title to overlap the editor's white rounded edge"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-2-2x.png", "observation": "large two-line white serif title and outlined number marker occupy the blue upper band"},
+            {"asset": "evidence/tile-2-grid.png", "observation": "title occupies rows 0-2 and the screen begins at row 3"}
+          ],
+          "confidence": {"score": 0.96, "uncertain": []}
+        }
+      ]
+    },
+    {
+      "id": "tile-3",
+      "evidence_asset": "evidence/tile-3.png",
+      "groups": [
+        {
+          "id": "trip-list-and-map-panel",
+          "priority": "P0",
+          "elements": [
+            {"id": "overview-panel", "type": "panel", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.06, -0.05, 0.88, 0.78], "rotation_deg_visual": 0, "z_order": 2, "overflow_edges": ["top"]},
+            {"id": "trip-rows", "type": "card_group", "count": 4, "visible_fragment_count": 4, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.11, 0.05, 0.84, 0.49], "rotation_deg_visual": 0, "z_order": 4, "overflow_edges": ["right"]},
+            {"id": "map-card", "type": "card", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.12, 0.53, 0.76, 0.21], "rotation_deg_visual": 0, "z_order": 3, "overflow_edges": []}
+          ],
+          "relations": [
+            {"type": "contains", "source": "overview-panel", "target": "trip-rows"},
+            {"type": "contains", "source": "overview-panel", "target": "map-card"},
+            {"type": "above", "source": "trip-rows", "target": "map-card"},
+            {"type": "in_front_of", "source": "trip-rows", "target": "overview-panel"}
+          ],
+          "fixed_structure": [
+            "one wide rounded app overview panel begins above the top crop and ends around three quarters of the scene",
+            "four white rounded trip rows stack from the top through the middle, with the last row deliberately breaking farther right than the rows above",
+            "each row carries a square image at left, text in the middle and small action symbols at right",
+            "a single illustrated map card fills the lower section inside the same overview panel"
+          ],
+          "creative_direction": [
+            "replace journey rows, thumbnails, action labels and illustrated map with a credible target-app collection/list plus an appropriate overview visualization",
+            "use themed content to distinguish the four rows without disrupting their repeated rhythm"
+          ],
+          "forbidden": [
+            "four equal rows confined inside the panel's right edge",
+            "separate disconnected cards instead of one continuous app overview",
+            "a map/visualization placed above the list",
+            "removing the top bleed of the overview panel"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-3-2x.png", "observation": "one panel contains four repeating trip rows and a lower illustrated map; the last row protrudes right"},
+            {"asset": "evidence/tile-3-grid.png", "observation": "rows occupy approximately y0-5 while the map occupies y5-7 and the panel begins above y0"}
+          ],
+          "confidence": {"score": 0.95, "uncertain": []}
+        },
+        {
+          "id": "track-trip-title",
+          "priority": "P1",
+          "elements": [
+            {"id": "title", "type": "title", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.08, 0.76, 0.88, 0.22], "rotation_deg_visual": 0, "z_order": 5, "overflow_edges": [], "title_visual": {"case_and_width": "title case; broad classic serif words", "weight": "semibold with high-contrast serif strokes", "serif": "serif", "shape": "upright editorial serif", "hierarchy": "uniform two-line phrase, led by one numbered circular marker", "line_count": 2, "alignment": "left aligned", "fill": "white", "stroke": "no distinct stroke visible", "shadow_or_glow": "subtle gray shadow", "backplate_or_decor": "outlined circular number at lower-left with a short loose line tail beneath it", "color_relationship": "white title is set over a saturated blue lower sky field, with clouds brushing its outer left edge"}},
+            {"id": "number-circle", "type": "decoration", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.04, 0.77, 0.24, 0.16], "rotation_deg_visual": 0, "z_order": 5, "overflow_edges": []}
+          ],
+          "relations": [
+            {"type": "left_of", "source": "number-circle", "target": "title"}
+          ],
+          "fixed_structure": [
+            "a two-line white serif benefit title occupies the bottom quarter immediately below the overview panel",
+            "an outlined circular step number is anchored left of the first line and has a loose flourish/tail below",
+            "the last row of the app list remains visibly above the title rather than overlapping it"
+          ],
+          "creative_direction": [
+            "use a target-app tracking, progress or continuing-value statement and appropriate step number",
+            "preserve the white editorial title as the lower counterweight to the dense app list"
+          ],
+          "forbidden": [
+            "a one-line caption under the panel",
+            "placing the title inside the white app panel",
+            "a filled badge replacing the outlined hand-drawn-style step circle"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-3-2x.png", "observation": "large two-line white serif title, outlined circular number and short tail occupy the lower blue field"},
+            {"asset": "evidence/tile-3-grid.png", "observation": "title spans rows 8-9 and is spatially separated from the map card ending near row 7"}
+          ],
+          "confidence": {"score": 0.95, "uncertain": []}
+        }
+      ]
+    },
+    {
+      "id": "tile-4",
+      "evidence_asset": "evidence/tile-4.png",
+      "groups": [
+        {
+          "id": "arrival-screen-and-modal",
+          "priority": "P0",
+          "elements": [
+            {"id": "arrival-screen", "type": "panel", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.06, 0.23, 0.88, 0.78], "rotation_deg_visual": 0, "z_order": 2, "overflow_edges": ["bottom"]},
+            {"id": "arrival-modal", "type": "card", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.16, 0.48, 0.67, 0.23], "rotation_deg_visual": 0, "z_order": 5, "overflow_edges": []},
+            {"id": "route-sticker", "type": "decoration", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.39, 0.73, 0.30, 0.09], "rotation_deg_visual": 0, "z_order": 4, "overflow_edges": []},
+            {"id": "bottom-cta", "type": "badge", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.22, 0.94, 0.58, 0.05], "rotation_deg_visual": 0, "z_order": 5, "overflow_edges": []}
+          ],
+          "relations": [
+            {"type": "contains", "source": "arrival-screen", "target": "arrival-modal"},
+            {"type": "contains", "source": "arrival-screen", "target": "route-sticker"},
+            {"type": "contains", "source": "arrival-screen", "target": "bottom-cta"},
+            {"type": "in_front_of", "source": "arrival-modal", "target": "arrival-screen"},
+            {"type": "above", "source": "arrival-modal", "target": "route-sticker"}
+          ],
+          "fixed_structure": [
+            "one near-full-width upright rounded arrival screen begins below the title and bleeds through the bottom edge",
+            "the screen contains a two-part vertical scenic composition: an illustrated pastel cloud/landmark upper area above a landmark photo lower area",
+            "a white rounded arrival modal overlays the centre of the scenic composition and contains one full-width blue action button",
+            "a small route/transport sticker crosses the lower scene above a narrow pill CTA near the bottom crop"
+          ],
+          "creative_direction": [
+            "replace landmark, illustrated sky, photo scene, route sticker and arrival wording with a target-theme milestone/outcome scene",
+            "make the central modal report a believable completion or arrival event for the target app"
+          ],
+          "forbidden": [
+            "a modal presented outside the screen rather than over its scenic content",
+            "a flat generic screen with no contrasting illustrated-upper/photo-lower scene structure",
+            "a screen that ends above the bottom crop",
+            "multiple equal CTA buttons in the modal"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-4-2x.png", "observation": "one white-framed screen contains pastel clouds above a landmark photo, a centered white modal, lower route sticker and bottom pill CTA"},
+            {"asset": "evidence/tile-4-grid.png", "observation": "screen begins near row 2, modal occupies rows 5-6 and the screen/CTA reaches row 9"}
+          ],
+          "confidence": {"score": 0.96, "uncertain": []}
+        },
+        {
+          "id": "roam-world-title",
+          "priority": "P1",
+          "elements": [
+            {"id": "title", "type": "title", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.08, 0.01, 0.88, 0.18], "rotation_deg_visual": 0, "z_order": 5, "overflow_edges": [], "title_visual": {"case_and_width": "title case; broad classic serif words", "weight": "semibold with high-contrast serif strokes", "serif": "serif", "shape": "upright editorial serif", "hierarchy": "uniform two-line phrase; first line is led by a numbered circular marker", "line_count": 2, "alignment": "left aligned", "fill": "white", "stroke": "no distinct stroke visible", "shadow_or_glow": "subtle gray-blue shadow", "backplate_or_decor": "large outlined circular numeral at top-left with a loose small flourish above it", "color_relationship": "white title contrasts against rich blue sky while white cloud banks sit behind the title's outer edges"}},
+            {"id": "number-circle", "type": "decoration", "count": 1, "visible_fragment_count": 1, "identity_basis": "direct_visual_evidence", "bbox_norm": [0.01, 0.01, 0.30, 0.16], "rotation_deg_visual": 0, "z_order": 5, "overflow_edges": ["left"]}
+          ],
+          "relations": [
+            {"type": "left_of", "source": "number-circle", "target": "title"}
+          ],
+          "fixed_structure": [
+            "a white editorial-serif two-line title fills the upper fifth above the screen",
+            "the outlined numbered circle is larger than the corresponding markers in tile-2 and tile-3 and clips slightly at the left edge",
+            "the title maintains a clear gap before the screen's rounded top border"
+          ],
+          "creative_direction": [
+            "use a target-app exploration, outcome or next-step statement and its appropriate step number",
+            "retain the formal white serif typography and oversized outlined step marker"
+          ],
+          "forbidden": [
+            "a title inside the arrival screen",
+            "a centered title with no left-leading numeral",
+            "using the same small step-circle scale as tile-2/tile-3"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-4-2x.png", "observation": "white two-line serif title and the unusually large outlined number occupy the upper blue-sky band"},
+            {"asset": "evidence/tile-4-grid.png", "observation": "title fills rows 0-2 while the rounded screen begins below it around row 2"}
+          ],
+          "confidence": {"score": 0.96, "uncertain": []}
+        }
+      ]
+    }
+  ]
+}

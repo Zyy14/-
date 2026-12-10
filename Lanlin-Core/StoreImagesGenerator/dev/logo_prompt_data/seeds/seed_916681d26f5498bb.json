@@ -1,0 +1,20 @@
+{
+  "id": "seed_916681d26f5498bb",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Mirok', featuring stylized geometric sans-serif typography with a vibrant neon pink glow effect. Each letter is constructed from multiple parallel lines, creating a distinctive layered, tube-like appearance. The 'M' is uppercase and angular, while 'i', 'r', 'o', 'k' are lowercase, maintaining the multi-line structure. The 'i' dot and 'o' are perfectly circular. The wordmark is set against a dark, textured cosmic background with subtle purple hues and scattered small, glowing pink and blue stars and dots. A soft, light pink curved element grounds the bottom of the composition. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 30
+  },
+  "created_at": "2026-09-10T11:43:46.733632+00:00",
+  "updated_at": "2026-09-10T11:43:46.733632+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_ac28b849df289cf5",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo for a brand, featuring a cheerful, soft 3D rendered, bright yellow, blob-like character with a star-like shape. The character has large, expressive black eyes with white highlights and a wide, open-mouthed smile showing white teeth and a red tongue. Its small, rounded arms are raised in a welcoming gesture. The background is a vibrant hot pink with subtle halftone dot patterns and glowing, swirling rings in pink and yellow. Include subtle star and lightning bolt accents around the character. The overall style is energetic, playful, and joyful. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 20
+  },
+  "created_at": "2026-09-10T11:43:49.035298+00:00",
+  "updated_at": "2026-09-10T11:43:49.035298+00:00"
+}

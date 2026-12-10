@@ -1,0 +1,20 @@
+{
+  "id": "seed_5ee8fd110f617080",
+  "name": "logo_prompts_word",
+  "prompt": "A playful and sweet wordmark logo for 'Faya', featuring custom, thick, rounded typography with a 'melted' or 'dripping' effect. The letter 'F' creatively integrates a white chef's hat as its ascender. The letters are filled with clean white and outlined with a dark maroon, with the top edges of the letters showing a subtle 'drip' pattern. Small, bright yellow rounded accents are at the base of the 'a' and 'y' letters. The background is a warm gradient transitioning from soft orange to reddish-pink, with subtle white speckles resembling snow or glitter. A gentle, wavy white 'snow' layer forms the bottom edge of the composition. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 12
+  },
+  "created_at": "2026-09-10T11:43:46.727738+00:00",
+  "updated_at": "2026-09-10T11:43:46.727738+00:00"
+}

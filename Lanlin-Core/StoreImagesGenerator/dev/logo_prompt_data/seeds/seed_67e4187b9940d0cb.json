@@ -1,0 +1,20 @@
+{
+  "id": "seed_67e4187b9940d0cb",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Shivo', featuring stylized, playful, and rounded bubble-like typography. The letters should have a soft light pink inner fill, a darker pink outline, and a thin, bright yellow-orange outer stroke, creating a layered, dimensional effect. Above the wordmark, include three glossy, golden-yellow stars with subtle white highlights. Below the wordmark, incorporate a curved, multi-colored rainbow element with pastel stripes of purple, blue, light yellow, and pink. The background should be a vibrant fuchsia pink gradient transitioning into a deep purple, with small scattered white dots and starbursts for a magical, sparkling effect. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 50
+  },
+  "created_at": "2026-09-10T11:43:46.740773+00:00",
+  "updated_at": "2026-09-10T11:43:46.740773+00:00"
+}

@@ -1,0 +1,479 @@
+{
+  "schema_version": 2,
+  "template_id": "journey-map",
+  "reference_images": [
+    "/Users/hql/Downloads/图片/新模板/模板9/20260810-145237.jpeg"
+  ],
+  "background": {
+    "fixed_structure": {
+      "continuity": "continuous_span",
+      "safe_zones": [
+        {"scene_id": "tile-0", "bbox_norm": [0.04, 0.0, 0.92, 0.22]},
+        {"scene_id": "tile-2", "bbox_norm": [0.07, 0.0, 0.88, 0.18]},
+        {"scene_id": "tile-3", "bbox_norm": [0.06, 0.74, 0.89, 0.25]},
+        {"scene_id": "tile-4", "bbox_norm": [0.05, 0.0, 0.90, 0.20]}
+      ],
+      "density_map": "deep cyan-blue field across all five scenes; pale clouds collect at outer and lower edges while the large foreground objects carry the visual density",
+      "contrast_role": "supply a bright sky field behind white typography and pale rounded panels without competing with either"
+    },
+    "creative_direction": [
+      "theme-derived bright blue sky-like field with soft pale cloud texture",
+      "small theme-derived travel or exploration accents placed only as supporting details"
+    ],
+    "forbidden": [
+      "a separate unrelated background per tile",
+      "dark or busy scenic background that reduces white-title contrast",
+      "large foreground objects generated as part of the background"
+    ],
+    "evidence": [
+      {"asset": "evidence/overview.png", "observation": "the five narrow scenes share the same saturated blue sky and pale-cloud visual field, despite thin white separators"}
+    ],
+    "confidence": {"score": 0.9, "uncertain": []}
+  },
+  "scenes": [
+    {
+      "id": "tile-0",
+      "evidence_asset": "evidence/tile-0-2x.png",
+      "groups": [
+        {
+          "id": "journey-globe-poster",
+          "priority": "P0",
+          "elements": [
+            {
+              "id": "frame-journey-title",
+              "type": "title",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.10, 0.00, 0.82, 0.24],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": [],
+              "title_visual": {
+                "case_and_width": "wide mixed case across three compact lines",
+                "weight": "heavy bold",
+                "serif": "sans serif",
+                "shape": "upright rounded display",
+                "hierarchy": "the middle word is emphasized by lime green while the first and third lines are white",
+                "line_count": 3,
+                "alignment": "left aligned",
+                "fill": "opaque white for Frame and Journey; vivid lime green for Your",
+                "stroke": "none visible",
+                "shadow_or_glow": "subtle dark blue shadow or depth edge is visible under the white lettering",
+                "backplate_or_decor": "small folded-map icon precedes the green word; orange luggage and small white doodles sit beside the title",
+                "color_relationship": "white and lime lettering contrast against a saturated cyan-blue sky field; lime repeats the globe land color"
+              }
+            },
+            {
+              "id": "earth-globe",
+              "type": "decoration",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.06, 0.22, 0.91, 0.60],
+              "rotation_deg_visual": 0,
+              "z_order": 2,
+              "overflow_edges": []
+            },
+            {
+              "id": "traveler-portrait-medallions",
+              "type": "photo",
+              "count": 3,
+              "visible_fragment_count": 3,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.10, 0.28, 0.87, 0.48],
+              "rotation_deg_visual": 0,
+              "z_order": 4,
+              "overflow_edges": []
+            },
+            {
+              "id": "flight-route-and-airplane",
+              "type": "decoration",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.00, 0.38, 1.04, 0.47],
+              "rotation_deg_visual": 0,
+              "z_order": 3,
+              "overflow_edges": ["right"]
+            },
+            {
+              "id": "travel-world-title",
+              "type": "title",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.05, 0.79, 0.80, 0.20],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": [],
+              "title_visual": {
+                "case_and_width": "wide title case with a small uppercase connector word",
+                "weight": "medium-to-bold display",
+                "serif": "serif",
+                "shape": "upright editorial",
+                "hierarchy": "Travel and World are large; THE is small uppercase between them",
+                "line_count": 3,
+                "alignment": "left and center mixed composition",
+                "fill": "opaque white",
+                "stroke": "none visible",
+                "shadow_or_glow": "soft cool-gray shadow gives the letters lift from the blue field",
+                "backplate_or_decor": "small colorful travel-bag illustration anchors the lower-left title area",
+                "color_relationship": "white editorial lettering is held against the same cyan-blue sky and is balanced by the colorful bag accent"
+              }
+            }
+          ],
+          "relations": [
+            {"type": "behind", "source": "earth-globe", "target": "traveler-portrait-medallions"},
+            {"type": "overlaps", "source": "traveler-portrait-medallions", "target": "earth-globe"},
+            {"type": "in_front_of", "source": "flight-route-and-airplane", "target": "earth-globe"},
+            {"type": "above", "source": "frame-journey-title", "target": "earth-globe"},
+            {"type": "below", "source": "travel-world-title", "target": "earth-globe"}
+          ],
+          "fixed_structure": [
+            "a single oversized globe dominates the center between the top and bottom titles",
+            "three circular portrait medallions overlap the globe at upper-left, upper-right, and lower-left",
+            "a dotted flight line curves over the lower globe to an airplane that points toward the right edge"
+          ],
+          "creative_direction": [
+            "reinterpret the globe as the current theme's central world, network, or journey symbol",
+            "use current-theme people or moments in the three circular medallions and theme-appropriate tiny travel accents"
+          ],
+          "forbidden": [
+            "replacing the globe with a small icon or a flat text-only layout",
+            "changing the three circular portrait positions into an even grid",
+            "putting the airplane behind the globe or removing its curved route"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-0-2x.png", "observation": "large green-and-blue globe, three circular portraits, curved dotted route, airplane, and two separate title treatments are plainly visible"}
+          ],
+          "confidence": {"score": 0.96, "uncertain": []}
+        }
+      ]
+    },
+    {
+      "id": "tile-1",
+      "evidence_asset": "evidence/tile-1-2x.png",
+      "groups": [
+        {
+          "id": "destination-photo-collage",
+          "priority": "P0",
+          "elements": [
+            {
+              "id": "rounded-destination-photos",
+              "type": "photo",
+              "count": 2,
+              "visible_fragment_count": 2,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [-0.08, 0.00, 1.10, 0.99],
+              "rotation_deg_visual": 0,
+              "z_order": 2,
+              "overflow_edges": ["left", "bottom"]
+            },
+            {
+              "id": "portrait-photo-overlays",
+              "type": "photo",
+              "count": 3,
+              "visible_fragment_count": 3,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [-0.17, 0.05, 1.17, 0.90],
+              "rotation_deg_visual": 12,
+              "z_order": 4,
+              "overflow_edges": ["left"]
+            },
+            {
+              "id": "route-line-and-travel-stickers",
+              "type": "decoration",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.13, 0.46, 0.85, 0.47],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": []
+            },
+            {
+              "id": "community-count-badge",
+              "type": "badge",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.41, 0.89, 0.40, 0.08],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": []
+            }
+          ],
+          "relations": [
+            {"type": "overlaps", "source": "portrait-photo-overlays", "target": "rounded-destination-photos"},
+            {"type": "in_front_of", "source": "route-line-and-travel-stickers", "target": "rounded-destination-photos"},
+            {"type": "below", "source": "community-count-badge", "target": "rounded-destination-photos"}
+          ],
+          "fixed_structure": [
+            "two large white-bordered rounded destination photos stack vertically and fill almost the whole scene",
+            "three smaller portrait cutouts overlap the photo borders; their top edges visibly point to the right",
+            "a thin route curves from the upper destination to a lower travel-sticker cluster, with the count badge at lower right"
+          ],
+          "creative_direction": [
+            "use current-theme destinations, scenes, or evidence in the two major photos",
+            "use current-theme people or content moments in the three overlapping portrait photos and replace travel stickers with related small symbols"
+          ],
+          "forbidden": [
+            "turning the photo collage into evenly sized cards",
+            "removing the white photo borders or the overlapping portraits",
+            "rotating the portrait overlays so their top edges point left"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-1-2x.png", "observation": "two large rounded scenic photos are overlapped by three white-bordered portrait photos and connected by a curved route"}
+          ],
+          "confidence": {"score": 0.92, "uncertain": []}
+        }
+      ]
+    },
+    {
+      "id": "tile-2",
+      "evidence_asset": "evidence/tile-2-2x.png",
+      "groups": [
+        {
+          "id": "build-map-poster",
+          "priority": "P0",
+          "elements": [
+            {
+              "id": "build-map-title",
+              "type": "title",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.10, 0.02, 0.83, 0.15],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": [],
+              "title_visual": {
+                "case_and_width": "wide mixed case in two lines, preceded by a number",
+                "weight": "medium-to-bold display",
+                "serif": "serif",
+                "shape": "upright editorial",
+                "hierarchy": "the circled number is a separate thin-line mark; both text lines have equal large display emphasis",
+                "line_count": 2,
+                "alignment": "left aligned",
+                "fill": "opaque white",
+                "stroke": "none visible",
+                "shadow_or_glow": "soft gray-blue drop shadow offsets the white letters",
+                "backplate_or_decor": "hand-drawn white circle, dot, and short looping tail decorate the number",
+                "color_relationship": "white serif lettering and line art contrast with saturated cyan blue; a cool shadow separates it from cloud texture"
+              }
+            },
+            {
+              "id": "map-editor-panel",
+              "type": "panel",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.08, 0.23, 0.85, 0.79],
+              "rotation_deg_visual": 0,
+              "z_order": 2,
+              "overflow_edges": ["bottom"]
+            }
+          ],
+          "relations": [
+            {"type": "above", "source": "build-map-title", "target": "map-editor-panel"}
+          ],
+          "fixed_structure": [
+            "a two-line numbered title occupies the open top band",
+            "one oversized cream-white rounded application panel sits upright below it and is clipped by the bottom edge",
+            "the panel visibly contains a vertical list of destination rows, small thumbnails, controls, and pale map-color texture"
+          ],
+          "creative_direction": [
+            "render a current-theme planning, editing, or collection interface inside the rounded panel",
+            "derive thumbnails, row labels, small controls, and the panel's internal accent imagery from the active application theme"
+          ],
+          "forbidden": [
+            "placing the title inside the panel",
+            "turning the panel into a floating small card",
+            "removing the bottom bleed or replacing the vertical list with a single hero image"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-2-2x.png", "observation": "a white serif numbered heading sits above one large upright, rounded map-editor interface that is cut by the lower edge"}
+          ],
+          "confidence": {"score": 0.97, "uncertain": []}
+        }
+      ]
+    },
+    {
+      "id": "tile-3",
+      "evidence_asset": "evidence/tile-3-2x.png",
+      "groups": [
+        {
+          "id": "track-list-poster",
+          "priority": "P0",
+          "elements": [
+            {
+              "id": "trip-list-panel",
+              "type": "panel",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.06, -0.02, 0.88, 0.78],
+              "rotation_deg_visual": 0,
+              "z_order": 2,
+              "overflow_edges": ["top"]
+            },
+            {
+              "id": "trip-row-cards",
+              "type": "card_group",
+              "count": 4,
+              "visible_fragment_count": 4,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.06, 0.07, 0.91, 0.48],
+              "rotation_deg_visual": 0,
+              "z_order": 4,
+              "overflow_edges": []
+            },
+            {
+              "id": "track-trip-title",
+              "type": "title",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.10, 0.77, 0.87, 0.22],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": [],
+              "title_visual": {
+                "case_and_width": "wide mixed case in two lines, preceded by a number",
+                "weight": "medium-to-bold display",
+                "serif": "serif",
+                "shape": "upright editorial",
+                "hierarchy": "the separate circled number is smaller than the two equally emphatic text lines",
+                "line_count": 2,
+                "alignment": "left aligned",
+                "fill": "opaque white",
+                "stroke": "none visible",
+                "shadow_or_glow": "soft gray-blue drop shadow offsets the white letters",
+                "backplate_or_decor": "hand-drawn white circle, dot, and looping tail decorate the number",
+                "color_relationship": "white title and thin line art contrast against the deep cyan-blue field and pale cloud texture"
+              }
+            }
+          ],
+          "relations": [
+            {"type": "in_front_of", "source": "trip-row-cards", "target": "trip-list-panel"},
+            {"type": "overlaps", "source": "trip-row-cards", "target": "trip-list-panel"},
+            {"type": "below", "source": "track-trip-title", "target": "trip-list-panel"}
+          ],
+          "fixed_structure": [
+            "one upright rounded list panel enters through the top edge and stops above the lower title",
+            "four white destination row cards run vertically inside the panel; the fourth card protrudes over both side borders",
+            "the numbered two-line title fills the lower open band"
+          ],
+          "creative_direction": [
+            "show current-theme collection or progress records in the four rows with theme-relevant thumbnails",
+            "make the lower title's wording come from the supplied slogan while retaining its numbered editorial treatment"
+          ],
+          "forbidden": [
+            "making all four row cards flush and contained within the panel",
+            "moving the title to the top or letting the panel cover it",
+            "replacing the vertical records with a grid"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-3-2x.png", "observation": "a rounded vertical list panel contains four stacked white rows, with Grand Canyon visibly protruding outside the panel, above a lower numbered title"}
+          ],
+          "confidence": {"score": 0.96, "uncertain": []}
+        }
+      ]
+    },
+    {
+      "id": "tile-4",
+      "evidence_asset": "evidence/tile-4-2x.png",
+      "groups": [
+        {
+          "id": "roam-arrival-poster",
+          "priority": "P0",
+          "elements": [
+            {
+              "id": "roam-world-title",
+              "type": "title",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.05, 0.02, 0.90, 0.16],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": [],
+              "title_visual": {
+                "case_and_width": "wide mixed case in two lines, preceded by a number",
+                "weight": "medium-to-bold display",
+                "serif": "serif",
+                "shape": "upright editorial",
+                "hierarchy": "the small separate circled number precedes two equally prominent lines",
+                "line_count": 2,
+                "alignment": "left aligned",
+                "fill": "opaque white",
+                "stroke": "none visible",
+                "shadow_or_glow": "soft gray-blue drop shadow offsets the white letters",
+                "backplate_or_decor": "hand-drawn white circle, dot, and looping tail decorate the number",
+                "color_relationship": "white serif lettering and line art contrast against cyan-blue sky and pale clouds"
+              }
+            },
+            {
+              "id": "arrival-scene-panel",
+              "type": "panel",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.11, 0.24, 0.83, 0.78],
+              "rotation_deg_visual": 0,
+              "z_order": 2,
+              "overflow_edges": ["bottom"]
+            },
+            {
+              "id": "arrival-modal-card",
+              "type": "card",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.18, 0.49, 0.70, 0.19],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": []
+            },
+            {
+              "id": "route-status-pill",
+              "type": "badge",
+              "count": 1,
+              "visible_fragment_count": 1,
+              "identity_basis": "direct_visual_evidence",
+              "bbox_norm": [0.17, 0.92, 0.65, 0.07],
+              "rotation_deg_visual": 0,
+              "z_order": 5,
+              "overflow_edges": []
+            }
+          ],
+          "relations": [
+            {"type": "above", "source": "roam-world-title", "target": "arrival-scene-panel"},
+            {"type": "in_front_of", "source": "arrival-modal-card", "target": "arrival-scene-panel"},
+            {"type": "in_front_of", "source": "route-status-pill", "target": "arrival-scene-panel"}
+          ],
+          "fixed_structure": [
+            "a numbered two-line title fills the top open band",
+            "one upright rounded destination-scene panel begins beneath it and bleeds beyond the bottom edge",
+            "a large centered white modal obscures the middle of the destination scene, with a blue action strip at its bottom",
+            "a smaller blue route-status pill overlays the lower edge of the scene panel"
+          ],
+          "creative_direction": [
+            "use the current theme's destination, achievement, or completed-state scene inside the panel",
+            "rephrase modal and route-status content from live project inputs while preserving the centered arrival-state hierarchy"
+          ],
+          "forbidden": [
+            "placing the modal outside the rounded scene panel",
+            "showing the destination scene unobstructed with no modal",
+            "removing the lower route-status pill or the bottom bleed"
+          ],
+          "evidence": [
+            {"asset": "evidence/tile-4-2x.png", "observation": "the white serif heading sits above a tall rounded Eiffel Tower scene; a centered white arrival modal and a lower blue route pill sit in front of that scene"}
+          ],
+          "confidence": {"score": 0.97, "uncertain": []}
+        }
+      ]
+    }
+  ]
+}

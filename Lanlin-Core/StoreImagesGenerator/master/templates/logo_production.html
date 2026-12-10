@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logo 生产</title>
+  <link rel="stylesheet" href="/static/logo_production.css">
+</head>
+<body>
+  <main class="production">
+    <header class="page-header">
+      <div><p class="eyebrow">已发布 Prompt</p><h1>Logo 生产</h1><p>按 App 填写产品信息，使用设计已发布的主题生成 Logo。可一次提交多个 App。</p></div>
+      <a class="back-link" href="/">← 返回首页</a>
+    </header>
+    <div class="production-layout">
+      <form id="production-form" class="panel">
+        <h2>生成信息</h2>
+        <label>生成模式
+          <select name="mode">
+            <option value="direct" selected>生硬（默认）</option>
+            <option value="llm">LLM</option>
+          </select>
+        </label>
+        <p class="field-note">生硬：按已发布 Prompt 拼接，产品文档变成约束句。LLM：用产品主题改写最终 Prompt。</p>
+        <label>每个 App 生成数量<input name="count" type="number" min="1" max="8" value="3"></label>
+        <p class="field-note">每个 App 可填飞书产品文档链接，或手填描述与 Logo 要求。</p>
+        <div id="app-list" class="app-list"></div>
+        <button type="button" id="add-app" class="ghost-btn">+ 添加 App</button>
+        <button type="submit">生成 Logo</button>
+        <p id="production-status" role="status" aria-live="polite"></p>
+      </form>
+      <section class="results" aria-labelledby="results-title">
+        <div class="results-header"><h2 id="results-title">生成结果</h2><span id="result-count"></span><button type="button" id="download-all" class="ghost-btn" hidden>一键下载</button></div>
+        <div id="result-grid" class="result-grid"><p class="empty-state">生成后，结果会显示在这里。</p></div>
+        <details class="generation-meta"><summary>本次生成信息</summary><dl id="production-meta"></dl></details>
+      </section>
+    </div>
+    <section class="history panel" aria-labelledby="history-title">
+      <h2 id="history-title">历史任务</h2>
+      <p class="field-note">点击一条即可回看当时的生成图，不会改动左侧表单。</p>
+      <div id="history-list" class="history-list"><p class="empty-state">还没有历史任务。</p></div>
+    </section>
+  </main>
+  <script src="/static/logo_production.js"></script>
+</body>
+</html>

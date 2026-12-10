@@ -1,0 +1,20 @@
+{
+  "id": "seed_ddfb9e617fe00346",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized silhouette of a female character. The character has long, flowing wavy hair and is holding a small teddy bear. She is depicted in a gentle side profile, with a subtle, alluring pose. The silhouette should have a vibrant, glowing outline in bright yellow and orange, with soft internal gradients of purple and orange. The background is a radiant gradient from warm orange to bright yellow, filled with sparkling light effects and soft, out-of-focus bokeh circles. The overall aesthetic is dreamy, warm, and inviting, conveying youthful femininity and confidence. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 28
+  },
+  "created_at": "2026-09-10T11:43:47.527687+00:00",
+  "updated_at": "2026-09-10T11:43:47.527687+00:00"
+}

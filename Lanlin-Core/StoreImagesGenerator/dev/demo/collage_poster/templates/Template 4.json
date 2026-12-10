@@ -1,0 +1,139 @@
+{
+  "id": "Template 4",
+  "label": "模版4：（自拍三拼图粉）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 5,
+  "source_draft": "82ca1bb6-c178-49e4-b5bf-fbb044980a23",
+  "preview_images": [
+    {
+      "path": "references/Template 4/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 4/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 4/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 4/evidence/page_3.png",
+      "label": "效果图 4"
+    },
+    {
+      "path": "references/Template 4/evidence/page_4.png",
+      "label": "效果图 5"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Create a portrait App Store promotional canvas at 1290x2796 using a playful editorial collage structure. Reserve the top 10–18% as a clear title-safe area, positioned slightly right of center, for later typography compositing. Place three photographic portrait panels as the main visual system: two smaller rectangular image panels in the upper-middle area, arranged side by side with slight opposing rotations, each with a thick white border and soft shadow; place one large vertical photographic panel centered below them, occupying approximately 62% of the canvas height and 86–90% of the canvas width, with a clean white frame and shallow depth shadow. Keep the lower dominant panel visually larger than the upper pair and allow small controlled overlaps between panel edges. Use a warm peach, yellow, coral, and pink tiled gradient background with subtle paper grain, faint grid lines, and restrained abstract marks. Surround the collage with 5–8 small flat or glossy sticker-style decorative accents distributed asymmetrically around the margins, using rounded geometric forms, tiny sparkle glints, comic-burst silhouettes, and bold outlines without depicting recognizable objects. Add one large playful sticker-style title treatment in the upper title-safe area, using chunky white display lettering, saturated pink dimensional backing, thick dark outline, and a slight rotation. Add a smaller dark oval label badge near the lower-left edge of the dominant panel with bright outline and compact bold lettering. Maintain generous separation between the title, upper panels, and lower badge; use strong white borders, crisp cutout edges, soft shadows, and a bright polished social-editorial finish. Overall atmosphere: playful, youthful, bright, energetic, and premium-casual.",
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a portrait 1290x2796 background only, with no text, people, devices, photographs, or foreground objects. Use a cheerful warm gradient transitioning vertically and diagonally between soft peach #FFB36A, sunny yellow #FFD66E, coral pink #FF8FAE, and vivid pink #F653AA. Organize the surface into large, slightly irregular rectangular color blocks and a subtle vertical grid, with gentle paper-like grain and soft airbrushed transitions. Add very sparse tiny abstract circular marks and delicate sparkle-like glints in low contrast, keeping the center area readable and the edges slightly more saturated. The overall finish should feel glossy, playful, youthful, and polished, with a clean flat-editorial backdrop and no distinct recognizable objects.",
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 4/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Create a portrait app-store screenshot composition at 1290x2796 with a playful, polished, youthful, glossy premium visual style.\n\nMain visual area: place one large rounded-rectangle device frame in the center of the canvas, slightly inset from the left and right edges, occupying approximately 88% of the canvas width and 72% of the canvas height. Position it from the upper quarter into the lower quarter of the composition. Use a dark charcoal bezel, thick rounded corners, a subtle inner shadow, and a soft pink outer glow. Keep the device front-facing with only a very slight perspective treatment.\n\nInside the device: display a generic app UI screenshot with a light top navigation strip, darkened interface layers, and one prominent centered media-preview panel with rounded corners. The internal screenshot must remain generic and must not imply any particular product category, feature, object, or business scenario. Use layered cards, neutral interface controls, and a large visual preview area treated as abstract user-generated media.\n\nForeground layering inside the device: place the main rounded media-preview panel over the darker interface background, occupying roughly 72% of the device width and 62% of its visible screen height. Add one smaller secondary preview tile overlapping the lower-right edge of the main panel. Render both as clean photographic or media placeholders with soft shadows and restrained interface framing, without specifying their subject matter.\n\nBackground: use a smooth vertical pastel gradient from #F58FAF at the top to #FFD8DB toward the bottom, with a soft brighter glow behind the device, subtle fine grain, sparse luminous particles, and minimal geometric sparkle accents concentrated in the upper-left area.\n\nDecorative layer: add approximately 6–10 tiny four-point sparkle shapes and fine light particles, distributed asymmetrically with most accents in the upper-left and a few low-contrast particles around the device perimeter. Keep them small, airy, and softly glowing so they do not compete with the device.\n\nTitle area: reserve the bottom 12% of the canvas beneath the device for a centered title lockup to be composited later. Leave sufficient clear space around it. Style the title as large bold italic display lettering with a light fill, vivid pink outline, dark offset shadow, and one small glossy accent mark near the final character. Do not place any other major visual element in this reserved area.\n\nMaintain clear separation between the device, title, and background. Preserve generous negative space around the device edges and ensure the full composition remains readable at mobile storefront scale.",
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a clean portrait background for a 1290x2796 mobile app-store composition. Use a smooth vertical pastel gradient from warm blush pink #F58FAF in the upper area to pale pink-cream #FFD8DB near the bottom, with a slightly brighter central glow behind the future foreground object and subtly darker pink toward the outer edges. Add a very fine paper-like grain, sparse tiny white and pale-pink luminous particles, and a few minimal four-point geometric sparkle shapes concentrated in the upper-left quadrant. Keep the center and lower-middle areas visually calm and uncluttered for foreground placement. Use soft diffused light, gentle bloom, polished editorial styling, and no objects, devices, people, text, logos, icons, or business-related imagery.",
+      "title": {
+        "mode": "separate",
+        "text_source": "manual",
+        "style_source": "library",
+        "style": "random",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 4/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Create a 1290x2796 vertical app-store composition using a playful, glossy, youthful editorial style.\n\n- Background: a smooth vertical gradient from soft vivid pink #F58DB7 at the top through blush pink #FFB3C8 to pale peach #FFD0C5 at the bottom, with soft translucent circular color fields, sparse white particle specks, and small four-point sparkle accents.\n- Top 16%: reserve a clean central title area with generous negative space. Add a large display title overlay later; use white lettering with a thick dark plum outline, soft pink glow, and subtle shadow.\n- Primary visual area: place a large rounded device frame on the right side, beginning around the upper-right quadrant and extending beyond the lower-right edge. It should occupy roughly 52% of the canvas width and 78% of the canvas height, with a slight dynamic tilt, polished glass-like edges, realistic depth shadow, and a generic internal UI placeholder.\n- Secondary visual area: place a smaller rounded device frame in the lower-left quadrant, occupying roughly 38% of the canvas width and 44% of the canvas height. Give it a slight opposing tilt, soft shadow, and visual overlap with the primary frame to create layered depth.\n- Foreground interaction layer: add a cropped lifestyle hand entering from the lower edge near the center-right, extending diagonally toward the primary device. Render the skin with natural soft detail and warm studio lighting; allow it to overlap the lower portions of both device frames without covering the title area.\n- Decorative layer: distribute 5–8 small abstract sticker-like accents, translucent rounded shapes, sparkle marks, and tiny glossy graphic details asymmetrically around the devices. Keep the accents secondary, varied in scale, and rendered with soft highlights and subtle shadows. Do not use recognizable object imagery.\n- Composition: preserve clear separation around the top title zone, keep the main visual weight on the right, balance it with the smaller lower-left device, and use magenta accent details sparingly for directional energy.\n- Overall atmosphere: playful, glossy, youthful, editorial, energetic.",
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "ai_edit",
+      "layout_id": "centered_top_bleed",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create a clean vertical background for a 1290x2796 mobile storefront graphic. Use a smooth vertical gradient transitioning from vivid soft pink #F58DB7 in the upper area to warm blush pink #FFB3C8 and pale peach #FFD0C5 toward the bottom. Add a few large, very soft translucent circular color fields concentrated around the upper-left and middle-left areas, with low opacity and feathered edges. Scatter sparse tiny white particle specks and small four-point light sparkles across the canvas, keeping them subtle and irregular. Maintain a bright glossy editorial mood with gentle ambient illumination, smooth airbrushed texture, and ample uncluttered negative space. No devices, people, text, interface elements, recognizable objects, symbols, or business-related imagery.",
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "style_source": "library",
+        "style": "purple_slant_ribbon",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 4/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Create a reusable vertical App Store composition at 1290×2796 with a playful glossy editorial style.\n\n- Background: a soft pastel pink field with a smooth radial-to-diagonal gradient, using approximately #F8C5D3 and #FFDCE5 in the center and #E96A99 toward the outer edges. Add fine paper grain, faint vertical or diagonal brush-like streaks, sparse tiny white light specks, and very subtle translucent highlight patches.\n- Main visual area: place one large portrait-oriented smartphone or device frame in the center-right, occupying approximately 82–90% of the canvas height and 82–90% of the canvas width. Tilt it approximately 6–10° clockwise, crop or extend the top and lower edges close to the canvas boundaries, and use a clean glossy frame with a soft dark drop shadow and a thin bright rim highlight.\n- Device display: show a generic app interface without specifying any business category or screen content. Include a centered human portrait as a polished editorial image within the display, softly lit and tightly cropped, while keeping all interface details abstract and non-readable.\n- Secondary visual: place a second portrait-oriented device frame partially behind the main device along the left edge, visible only as a narrow cropped section occupying roughly 15–22% of the canvas width. Match the same glossy material and shadow treatment.\n- Decorative layer: distribute 4–6 small abstract geometric sparkle accents around the lower center and side margins, using soft blue-violet, pale pink, and white tones with subtle glow and gentle blur. Add one small circular sticker-like accent near the lower-right area, containing only an abstract non-readable graphic treatment.\n- Title-safe area: reserve the bottom 10–14% for a centered title overlay. Keep the area visually legible and avoid dense decoration behind it. The title should use large playful rounded display lettering with a light fill, dark magenta outline, soft shadow, and a slightly raised sticker-like appearance.\n- Overall hierarchy: the tilted primary device is the dominant midground element, the human portrait inside it is the main focal point, the left device provides depth, the abstract sparkles create motion, and the bottom title provides the final high-contrast anchor.\n- Atmosphere: playful, glossy, soft, fashionable, youthful.",
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "layout_decorate",
+      "layout_id": "centered_top_bleed",
+      "frame_style_id": "auto",
+      "decorate_mode": "overlay",
+      "bg_prompt": "Create a vertical 1290x2796 background only. Use a soft pastel pink base with a smooth radial-to-diagonal gradient: warm blush pink #F8C5D3 concentrated toward the center, transitioning to slightly deeper rose pink #E96A99 near the outer corners and side edges. Add a very subtle creamy pink glow behind the central area using #FFDCE5, keeping the middle bright enough for foreground layering. Include delicate fine paper grain, faint vertical and diagonal brush-like streaks, sparse tiny white light specks, and extremely soft translucent highlight patches. Maintain a clean low-contrast texture with no recognizable objects, no text, no devices, no people, no icons, and no subject-specific imagery. Keep the overall mood glossy, playful, soft, youthful, and polished, with uncluttered margins and gentle depth created only through gradient and texture.",
+      "title": {
+        "mode": "separate",
+        "text_source": "ai",
+        "style_source": "library",
+        "style": "purple_slant_ribbon",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 4/evidence/page_3.png",
+      "decor_prompt": "Decoration layer only. The phone and screenshot are already on the page.\n\nPerson: not needed on this page (person is visible inside the phone screen).\n\nStickers: distribute 4–6 small sparkle accents around the lower center and side margins. Use soft blue-violet and pale pink geometric sparkles. Add one small circular emoji-style sticker near the lower-right and one near the upper area. Keep all accents small, glossy, and playful.\n\nDo not draw a phone, device frame, screen, app UI, background, gradient, or title."
+    },
+    {
+      "index": 4,
+      "prompt": "Create a portrait 1290x2796 App Store composition using a playful, glossy, youthful commercial visual language.\n\n- Main visual area: place one large rounded device frame slightly left of center, occupying approximately 88% of the canvas width and extending from around 23% down to the bottom edge. Tilt it approximately 4–6 degrees counterclockwise. Use a clean light device shell, subtle beveled edges, and a soft offset drop shadow for depth.\n- Device content: inside the frame, display a generic mobile app UI screenshot composed of neutral interface blocks, rounded panels, compact labels, and image placeholders. Do not define the app category or any specific screen content. Include one or more embedded human portrait areas only as generic visual media, treated with polished editorial lighting and a commercial finish.\n- Background: use a saturated soft pink field with a gentle vertical-to-radial tonal transition, brighter toward the upper center and slightly deeper toward the outer edges. Add subtle paper grain, sparse white particle dots, faint glow specks, and minimal thin contour accents.\n- Title area: reserve the upper-left 5–20% of the canvas for a large title overlay to be composited later. Keep this area visually clear, with strong contrast and no device overlap behind the primary lettering.\n- Decorative layer: distribute approximately 4–7 small glossy abstract accent glyphs asymmetrically around the upper and side background areas. Keep them secondary to the device, with soft highlights, compact scale, and a playful sticker-like finish. Add one partial circular sticker-style decorative badge near the upper-right corner, cropped slightly by the canvas edge, without readable text or recognizable subject matter.\n- Depth and framing: let the device overlap the lower background and extend beyond the bottom edge if needed. Maintain generous negative space around the title and keep all decorative elements away from the main screenshot focal area.\n- Overall tone: playful, youthful, glossy, friendly, premium.",
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "render_mode": "layout_decorate",
+      "layout_id": "centered_top_bleed",
+      "frame_style_id": "auto",
+      "decorate_mode": "overlay",
+      "bg_prompt": "Create a vertical 1290x2796 background for a polished mobile app store screenshot. Use a vibrant soft pink base with a gentle vertical-to-radial tonal transition: brighter warm pink in the upper and central areas, slightly deeper rose pink toward the outer edges. Add very subtle paper grain, sparse tiny white particle dots, faint soft glow specks, and a few barely visible thin light contour accents. Keep the composition clean and open, with the upper-left region readable and uncluttered for later title placement, and the central-lower region visually calm behind a foreground device frame. Use #F58DB8, #F6A0C3, #FFF8F5, and small touches of #FFD34F as the palette. Playful, glossy, youthful, commercial finish. No devices, people, text, logos, interface elements, recognizable objects, or business-specific imagery.",
+      "title": {
+        "mode": "separate",
+        "text_source": "manual",
+        "style_source": "library",
+        "style": "purple_slant_ribbon",
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 4/evidence/page_4.png",
+      "decor_prompt": "Decoration layer only. The phone and screenshot are already on the page.\n\nPerson: not needed on this page (person is visible inside the phone screen).\n\nStickers: add approximately 4–7 small glossy abstract accent glyphs around the edges. Place one partial circular emoji-style sticker badge near the upper-right corner, cropped slightly by the canvas edge. Add a few star sparkle marks. Keep all accents small, glossy, playful, and high-contrast.\n\nDo not draw a phone, device frame, screen, app UI, background, gradient, or title."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "template_id": "Template 2",
+  "items": [
+    {
+      "id": "page-0-layout-far-from-reference",
+      "status": "resolved",
+      "source": "user-feedback",
+      "feedback": "Pavior - Puzzle & Piece 今天的 模板2 生成，第一张图和参考图差别有点大",
+      "target": {
+        "step_id": "pages[0]",
+        "fields": ["pages[0].ai_prompt", "pages[0].prompt"]
+      },
+      "acceptance_test": "第一张成图保持参考图的无手机拼贴：顶部居中小字加品牌行、左中三行大标题、标题右上三枚重叠圆头像、底部三张圆角人像卡且中间更宽。不得变成右上小手机加大手机、单人坐姿的生活照。",
+      "created_at": "2026-11-13T12:29:00+08:00",
+      "updated_at": "2026-11-13T12:42:00+08:00",
+      "verification": {
+        "run_path": "outputs/238844e9d2/collage/20261113_100813711841/v1/01.png",
+        "report_path": "/tmp/pavior-template2-page0/prompt.txt",
+        "evidence": "重跑后的第一张没有手机。顶部居中眉题 Your Table Journal 与品牌 Pavior，左中三行 Every / Piece / Counts，标题右上三枚重叠圆头像，底部三张圆角人像卡且中间更宽。送出的 Prompt 含 no phone，不含 both phones，也不含 Explore / Learn。"
+      }
+    }
+  ]
+}

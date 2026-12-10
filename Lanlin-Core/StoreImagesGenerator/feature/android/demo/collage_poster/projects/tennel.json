@@ -1,0 +1,23 @@
+{
+  "id": "Tennel",
+  "label": "Tennel(窗口观察app)",
+  "project_name": "Tennel",
+  "app_desc": "Tennel 是一款本地窗景观察日记 App。用户为固定观察位（厨房窗、阳台、庭院、办公室窗、小屋窗等）建立「窗」，持续拍摄同一画面在不同天气与季节下的变化，并在 Season Window 中按时间叠层回看。",
+  "slogan": "Flicker soft sun",
+  "slogans": [
+    "Flicker soft sun",
+    "Yoke four epochs",
+    "Loom vast vistas",
+    "Wall local stats"
+  ],
+  "screenshots": [
+    "screenshots/tennel_1.png",
+    "screenshots/tennel_2.png",
+    "screenshots/tennel_3.png",
+    "screenshots/tennel_4.png"
+  ],
+  "canvas": {
+    "w": 1290,
+    "h": 2796
+  }
+}

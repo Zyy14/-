@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>模特工坊 · 透明背景模特图</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v={{ asset_version }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='model_studio.css') }}?v={{ asset_version }}">
+</head>
+<body>
+  <header class="top-nav">
+    <a href="/" class="nav-link">← 商店图生成</a>
+    <span class="nav-title">模特工坊</span>
+  </header>
+
+  {% if not api_enabled %}
+  <div class="banner-warn">未配置任何生成引擎。请在 .env 中配置 GCP_PROJECT_ID（Gemini）或 OPENAI_IMAGE_API_KEY（ChatGPT）后重启。</div>
+  {% endif %}
+
+  <main class="ms-main" data-api-enabled="{{ 'true' if api_enabled else 'false' }}" data-polish-enabled="{{ 'true' if polish_enabled else 'false' }}">
+    <section class="ms-intro">
+      <h2>生成说明</h2>
+      <ul class="ms-intro-list">
+        <li>每个项目上传若干张<b>参考图</b>，工坊会为<b>每张参考图各生成 3 张</b>透明背景模特图。</li>
+        <li>生成会<b>保留参考人物的五官与风格</b>，按你填写的<b>主题</b>更换场景、服装、光感与氛围。</li>
+        <li>底层用「<b>纯绿幕出图 → 自动去背景</b>」得到透明 PNG，可直接叠到商店图等版式上。</li>
+        <li>最终提示词 = <b>默认基底模板</b>（人像与绿幕等核心约束）+ 你填的<b>主题描述</b>。</li>
+        <li>不确定主题怎么写？填个大概，点「<b>AI 润色</b>」让模型帮你扩写成规范的英文描述。</li>
+      </ul>
+      <details class="ms-base-editor">
+        <summary>查看 / 编辑默认基底模板</summary>
+        <p class="ms-hint">这是所有项目共用的底板（英文），主题会拼接在它之后。改动会即时保存并对后续生成生效。</p>
+        <textarea id="ms-base-prompt" rows="8" placeholder="加载中…"></textarea>
+        <input id="ms-base-instruction" type="text" placeholder="用中文写修改要求，例：换成户外自然光、模特更成熟、加上极简背景（留空则只优化措辞）" {% if not polish_enabled %}disabled{% endif %}>
+        <div class="ms-base-actions">
+          <button id="ms-base-save">保存模板</button>
+          <button id="ms-base-polish" class="ms-btn-ghost" {% if not polish_enabled %}disabled title="未配置 GCP_PROJECT_ID，AI 润色不可用"{% endif %}>AI 改写模板</button>
+          <span id="ms-base-status" class="ms-inline-status"></span>
+        </div>
+      </details>
+    </section>
+
+    <section class="ms-create">
+      <h2>新建项目</h2>
+      <input id="ms-name" type="text" placeholder="项目名（可选）">
+      <textarea id="ms-theme" rows="3" placeholder="主题描述（必填），例：在海边穿白色连衣裙，日落暖光"></textarea>
+      <div class="ms-theme-actions">
+        <button id="ms-theme-polish" class="ms-btn-ghost" {% if not polish_enabled %}disabled title="未配置 GCP_PROJECT_ID，AI 润色不可用"{% endif %}>✨ AI 润色主题</button>
+        <span id="ms-theme-status" class="ms-inline-status"></span>
+      </div>
+      <input id="ms-files" type="file" accept=".png,.jpg,.jpeg,.webp" multiple>
+      <div id="ms-thumbs" class="ms-thumbs"></div>
+      <button id="ms-save">保存项目</button>
+    </section>
+
+    <section class="ms-projects">
+      <h2>项目列表</h2>
+      <label class="ms-backend-row">生成引擎
+        <select id="ms-backend">
+          {% for b in backends %}
+          <option value="{{ b.id }}"
+                  {% if not b.enabled %}disabled{% endif %}
+                  {% if b.id == default_backend and b.enabled %}selected{% endif %}>
+            {{ b.label }}{% if not b.enabled %}（未配置）{% endif %}
+          </option>
+          {% endfor %}
+        </select>
+      </label>
+      <button id="ms-generate" disabled>批量生成所选项目</button>
+      <div id="ms-progress" class="ms-progress" hidden></div>
+      <div id="ms-project-list"></div>
+    </section>
+
+    <section class="ms-gallery">
+      <h2>生成结果<span id="ms-gallery-label" class="ms-gallery-label"></span></h2>
+      <div id="ms-gallery-empty" class="ms-gallery-empty" hidden>还没有生成结果，勾选项目后点「批量生成」。</div>
+      <div id="ms-gallery-grid" class="ms-gallery-grid"></div>
+    </section>
+  </main>
+
+  <div id="ms-lightbox" class="ms-lightbox" hidden><img id="ms-lightbox-img"></div>
+
+  <script src="{{ url_for('static', filename='model_studio.js') }}?v={{ asset_version }}"></script>
+</body>
+</html>

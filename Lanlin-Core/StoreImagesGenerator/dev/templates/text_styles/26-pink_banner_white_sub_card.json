@@ -1,0 +1,44 @@
+{
+  "id": "pink_banner_white_sub_card",
+  "label": "粉斜横幅白字（副标题深红字白卡）",
+  "font_id": "Jellee-Bold",
+  "emphasis_mode": "first_n",
+  "emphasis_n": 1,
+  "main_size_frac": 0.155,
+  "sub_size_frac": 0.08,
+  "line_gap_frac": 0.4,
+  "block_rotate_deg": 0.0,
+  "effects": [
+    {
+      "type": "decor", "source": "shape", "shape": "pill", "mode": "band",
+      "which": "emphasis", "z": -30,
+      "fill": [240, 90, 165, 255],
+      "quad_offsets": [[0, -0.1], [0, 0.2], [0.1, 0], [0, 0]],
+      "corner_radii": [0.15, 0.15, 0.15, 0.15],
+      "pad_x_frac": 0.2, "pad_y_frac": 0.1,
+      "shadow_blur": 18, "shadow_alpha": 55
+    },
+    {
+      "type": "decor", "source": "shape", "shape": "pill", "mode": "band",
+      "which": "normal", "z": -31,
+      "fill": [255, 255, 255, 255],
+      "radius_frac": 0.1,
+      "pad_x_frac": 0.7, "pad_y_frac": 0.3,
+      "shadow_blur": 16, "shadow_alpha": 45
+    },
+    {
+      "type": "decor", "source": "shape", "shape": "star", "z": -20,
+      "anchor": "main.top_right", "offset_frac": [0.04, -0.01],
+      "size_frac": 0.055, "color": [255, 255, 255]
+    },
+    {
+      "type": "fill", "z": 20, "kind": "solid", "which": "main",
+      "color": [255, 255, 255]
+    },
+    {
+      "type": "fill", "z": 20, "kind": "solid", "which": "sub",
+      "color": [130, 25, 45]
+    }
+  ],
+  "enabled": true
+}

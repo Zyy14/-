@@ -1,0 +1,20 @@
+{
+  "id": "seed_7dd860d0f70c80cf",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo for a brand, featuring a stylized female silhouette with long, flowing hair, gently holding a fluffy cat. The character should be rendered in a gradient glow style, with the silhouette outlined by a soft, ethereal light. The background should be a vibrant vertical gradient, transitioning from a rich fuchsia pink at the top to a soft, warm peach-orange at the bottom. Scattered sparkling star elements should be subtly integrated into the background, adding a magical and dreamy touch. The overall aesthetic should be elegant, feminine, and warm, conveying a sense of gentle beauty and aspiration. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 34
+  },
+  "created_at": "2026-09-10T11:43:47.529243+00:00",
+  "updated_at": "2026-09-10T11:43:47.529243+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_e6a886fa79010651",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized anime-style female character. She has long, flowing dark purple hair and is wearing a strapless, form-fitting short purple dress. Her pose is elegant and inviting, with a soft, alluring smile. The background is a cosmic scene with glowing, swirling neon pink and purple rings, surrounded by numerous sparkling stars, creating a magical and ethereal ambiance. The color palette is rich and luxurious, dominated by vibrant purples, neon pinks, and subtle gold accents. The overall design should be sophisticated and captivating, with a gradient glow effect that enhances the magical feel. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 50
+  },
+  "created_at": "2026-09-10T11:43:47.533926+00:00",
+  "updated_at": "2026-09-10T11:43:47.533926+00:00"
+}

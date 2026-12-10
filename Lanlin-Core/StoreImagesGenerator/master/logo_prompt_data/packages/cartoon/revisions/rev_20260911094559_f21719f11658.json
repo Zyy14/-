@@ -1,0 +1,216 @@
+{
+  "revision_id": "rev_20260911094559_f21719f11658",
+  "theme": "cartoon",
+  "package": {
+    "theme": "cartoon",
+    "base_prompt": "Create a polished app logo.",
+    "dimensions": [
+      {
+        "id": "style_direction",
+        "name_zh": "风格方向",
+        "options": [
+          {
+            "id": "style_direction-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Y2K潮萌卡通：A vibrant 2D chibi-style Y2K pop cartoon logo featuring bold rounded black outer outlines and soft inner strokes. This cel-shaded flat illustration pops with high-saturation vivid colors, plump translucent volumes, and delicate glossy highlights.",
+            "enabled": true,
+            "sources": [
+              "analysis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "color_palette",
+        "name_zh": "色彩搭配",
+        "options": [
+          {
+            "id": "color_palette-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "A dynamic, ever-changing spectrum of vibrant cartoon colors, featuring shifting multi-color gradients, bold warm-and-cool contrasts, and rich lighting layers. The palette fluidly combines hues from electric blue and magenta to liquid gold and deep forest green, ensuring a uniquely distinct, high-contrast background every time.",
+            "enabled": false,
+            "sources": [
+              "analysis"
+            ]
+          },
+          {
+            "id": "opt-6d6f674d",
+            "name_zh": "百变幻彩",
+            "prompt_fragment": "A dynamic, ever-changing spectrum of vibrant cartoon colors, featuring shifting multi-color gradients, bold warm-and-cool contrasts, and rich lighting layers. The palette fluidly combines hues from electric blue and magenta to liquid gold and deep forest green, ensuring a uniquely distinct, high-contrast background every time.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "character_type",
+        "name_zh": "IP角色类型",
+        "options": [
+          {
+            "id": "character_type-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Q版潮玩IP：A whimsical, chibi-style cartoon mascot with exaggerated proportions, featuring a prominent head and a soft, rounded body. This adorable IP character boasts distinct, playful features—such as stylized horns, wings, or expressive eyes—rendered with clean vector-like contours and soft 3D shading for a highly recognizable, modern toy aesthetic.",
+            "enabled": false,
+            "sources": [
+              "analysis"
+            ]
+          },
+          {
+            "id": "opt-6923eac1",
+            "name_zh": "Q版潮玩IP",
+            "prompt_fragment": "A whimsical, chibi-style cartoon mascot with exaggerated proportions, featuring a prominent head and a soft, rounded body. This adorable IP character boasts distinct, playful features—such as stylized horns, wings, or expressive eyes—rendered with clean vector-like contours and soft 3D shading for a highly recognizable, modern toy aesthetic.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "analysis-c34cd657",
+            "name_zh": "分析建议：角色类型",
+            "prompt_fragment": "adorable anthropomorphic white bunny character with floppy ears and small paws peeking up",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "expression",
+        "name_zh": "表情神态",
+        "options": [
+          {
+            "id": "expression-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Featuring a dynamic and non-repeating variety of whimsical cartoon expressions, characterized by playful winking or wide-eyed glances, diverse mouth shapes, and unique facial structures that radiate lively, animated personality.",
+            "enabled": false,
+            "sources": [
+              "analysis"
+            ]
+          },
+          {
+            "id": "opt-cb03320d",
+            "name_zh": "灵动百变表情",
+            "prompt_fragment": "Featuring a dynamic and non-repeating variety of whimsical cartoon expressions, characterized by playful winking or wide-eyed glances, diverse mouth shapes, and unique facial structures that radiate lively, animated personality.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "analysis-dfed6233",
+            "name_zh": "分析建议：面部表情",
+            "prompt_fragment": "playful expression, winking eye, happy open-mouthed smile, red heart-shaped nose, rosy cheeks",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "framing",
+        "name_zh": "画面构图与边框",
+        "options": [
+          {
+            "id": "framing-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "rounded square app icon framing, close-up portrait composition, bold white outlines on characters",
+            "enabled": true,
+            "sources": [
+              "analysis"
+            ]
+          },
+          {
+            "id": "analysis-a908bfda",
+            "name_zh": "分析建议：构图画幅",
+            "prompt_fragment": "rounded square app icon frame, centered composition",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "background_style",
+        "name_zh": "背景风格",
+        "options": [
+          {
+            "id": "background_style-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "译\n选用\n缤纷幻彩渐变：A vibrant cartoon-style background featuring a dynamically randomized gradient with unpredictable color schemes, shifting seamlessly from soft monochromatic pastels to high-contrast, rich-textured cool and warm clashes with varied lighting depths.",
+            "enabled": false,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-8cf31684",
+            "name_zh": "缤纷幻彩渐变",
+            "prompt_fragment": "A vibrant cartoon-style background featuring a dynamically randomized gradient with unpredictable color schemes, shifting seamlessly from soft monochromatic pastels to high-contrast, rich-textured cool and warm clashes with varied lighting depths.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "decorative_elements",
+        "name_zh": "装饰点缀",
+        "options": [
+          {
+            "id": "decorative_elements-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "随机潮流点缀：A playful, randomized assortment of floating decorative accents, featuring scattered sparkling stars, glossy bubbles, micro geometric shapes, and trendy pop-art symbols. These whimsical elements are dynamically dispersed in varied sizes and positions, creating a lively and spontaneous cartoon atmosphere.",
+            "enabled": false,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-915853e2",
+            "name_zh": "随机潮流点缀",
+            "prompt_fragment": "A playful, randomized assortment of floating decorative accents, featuring scattered sparkling stars, glossy bubbles, micro geometric shapes, and trendy pop-art symbols. These whimsical elements are dynamically dispersed in varied sizes and positions, creating a lively and spontaneous cartoon atmosphere.",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shape-style",
+        "name_zh": "动作与互动",
+        "options": [
+          {
+            "id": "shape-style-default",
+            "name_zh": "默认表达",
+            "prompt_fragment": "A charming cartoon character dynamically interacting with a vibrant speech bubble, showcased in a randomized playful pose such as peeking out, hugging, or wrapping around the bubble with clean 3D rendering and soft lighting.",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "template": [
+      "product_context",
+      "base_prompt",
+      "dimensions",
+      "rules",
+      "logo_requirement"
+    ],
+    "candidate_batch_id": "batch_fc81cecedbd34f309415f0156c0eca97",
+    "candidate_version": 67
+  },
+  "package_hash": "95065b11bf9ad7881a21e83bc58dcdacd424f15507fd969cd4fb488caecdce5d",
+  "publisher": "舒鹏",
+  "change_note": "修改啦背景方向",
+  "published_at": "2026-09-11T09:45:59.104582+00:00"
+}

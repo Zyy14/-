@@ -1,0 +1,41 @@
+{
+  "revision_id": "rev_20260917101034_39eee6b7d0b5",
+  "theme": "beauty",
+  "package": {
+    "theme": "beauty",
+    "base_prompt": "Create a polished app logo.",
+    "dimensions": [
+      {
+        "id": "style_direction",
+        "name_zh": "总体艺术风格",
+        "options": [
+          {
+            "id": "opt-c41eab87",
+            "name_zh": "备选 1",
+            "prompt_fragment": "Glossy 3D Stylized CGI Mascot",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "negative_constraints": "Sharp square corners, no rounded corners, no rounded-rectangle app-icon frame, no circular crop.",
+    "template": [
+      "product_context",
+      "base_prompt",
+      "dimensions",
+      "rules",
+      "logo_requirement",
+      "negative_constraints"
+    ],
+    "candidate_batch_id": "batch_60a4f8254be9470093e97156cbe60274",
+    "candidate_version": 472
+  },
+  "package_hash": "f10bba9d68914d3f71571a07bf94b1b932dbb510b798ef90d24227dfaf05af92",
+  "publisher": "舒鹏",
+  "change_note": "风格维度",
+  "published_at": "2026-09-17T10:10:34.978689+00:00"
+}

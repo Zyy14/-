@@ -1,0 +1,14 @@
+{
+  "id": "magenta_italic",
+  "label": "洋红斜体白描边",
+  "emphasis_n": 1,
+  "italic_shear": 0.2,
+  "main_size_frac": 0.15,
+  "main_stroke_frac": 0.04,
+  "main_stroke_rgba": [255, 255, 255, 255],
+  "main_fill_gradient": [[214, 51, 132], [214, 51, 132]],
+  "sub_size_frac": 0.06,
+  "sub_color_rgb": [255, 255, 255],
+  "block_rotate_deg": -4.0,
+  "enabled": false
+}

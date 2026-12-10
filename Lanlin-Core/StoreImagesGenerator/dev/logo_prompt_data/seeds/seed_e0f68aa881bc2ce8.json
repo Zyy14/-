@@ -1,0 +1,20 @@
+{
+  "id": "seed_e0f68aa881bc2ce8",
+  "name": "logo_prompts_word",
+  "prompt": "A playful wordmark logo for 'Glova', featuring thick, rounded sans-serif typography with a prominent 3D extruded effect. The letters should have a bright, warm yellow-orange gradient fill with a soft glow. The 3D extrusion should be a rich purple-pink. The final 'a' in 'Glova' is replaced by a stylized, glowing candle with a vibrant yellow-orange flame. The background is a deep, vibrant purple with radiating light rays in yellow and orange, and scattered bokeh-like particles in various bright colors (pink, blue, orange). The overall design should be energetic, celebratory, and magical. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 15
+  },
+  "created_at": "2026-09-10T11:43:46.728606+00:00",
+  "updated_at": "2026-09-10T11:43:46.728606+00:00"
+}

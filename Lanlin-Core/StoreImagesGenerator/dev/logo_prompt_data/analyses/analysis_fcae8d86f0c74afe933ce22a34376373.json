@@ -1,0 +1,64 @@
+{
+  "analysis_id": "analysis_fcae8d86f0c74afe933ce22a34376373",
+  "theme": "cartoon",
+  "asset_id": "asset_c5c86eee178f98500e3138ffd9b70df9",
+  "mode": "rediscover",
+  "status": "completed",
+  "dimensions": [
+    {
+      "id": "style_direction",
+      "name_zh": "风格方向",
+      "observation_zh": "3D卡通风格，角色带有柔和的体积感和阴影效果，边缘有干净的白色描边",
+      "prompt_fragment": "3D cartoon style, soft rendering with clay-like textures and gentle shading, clean white outline",
+      "visible_evidence": "The rabbit head and paws have a smooth 3D depth and volume, and the character is outlined with a thick white border.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "color_palette",
+      "name_zh": "色彩搭配",
+      "observation_zh": "主色调为粉色与白色，辅以明黄色的文字和红色的心形鼻子",
+      "prompt_fragment": "vibrant pink gradient background, white rabbit, bright yellow text, red heart-shaped details",
+      "visible_evidence": "The background features a pink to coral-pink gradient, the rabbit is white with pink inner ears and rosy cheeks, and the \"Hi~\" text is bright yellow.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "character_type",
+      "name_zh": "角色类型",
+      "observation_zh": "一只可爱的白色长耳兔子，露出两个圆润的爪子",
+      "prompt_fragment": "cute white long-eared rabbit, showing rounded paws peeking from the bottom",
+      "visible_evidence": "A white rabbit head with long ears and two small white paws resting at the bottom border.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "expression",
+      "name_zh": "表情神态",
+      "observation_zh": "眨眼、张嘴大笑，红色的心形小鼻子，两颊有红晕，显得十分活泼和友好",
+      "prompt_fragment": "winking expression, happy open mouth smile, rosy blushing cheeks, red heart-shaped nose",
+      "visible_evidence": "One eye is open and shiny black, the other is winking (an inverted V-shape), the mouth is open in a wide smile showing a red tongue, and the cheeks are pink.",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "background_style",
+      "name_zh": "背景样式",
+      "observation_zh": "粉红色渐变背景，带有模糊的浅色几何图形（圆形、三角形）",
+      "prompt_fragment": "pink gradient background decorated with subtle, soft-focus geometric patterns like circles and triangles",
+      "visible_evidence": "The background transitions from peach/pink to magenta, with semi-transparent circles and triangles scattered in the background.",
+      "confidence": 0.9,
+      "action": "review"
+    },
+    {
+      "id": "decorative_elements",
+      "name_zh": "装饰元素",
+      "observation_zh": "右上方有一个对话框，里面写着黄色的“Hi~”，兔子左侧有白色发光/动感线条",
+      "prompt_fragment": "speech bubble with the text 'Hi~' in yellow, action dynamic lines on the left side of the rabbit",
+      "visible_evidence": "A white comic-style speech bubble at the top-right contains the word 'Hi~' in yellow with a black outline. On the left side of the rabbit, three white dashed lines represent movement or excitement.",
+      "confidence": 0.9,
+      "action": "review"
+    }
+  ],
+  "created_at": "2026-09-11T07:15:04.439343+00:00"
+}

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logo 主题工作台</title>
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='logo_prompt_studio.css') }}?v={{ asset_version }}">
+</head>
+<body>
+  <main id="logo-prompt-studio" class="lps-app" aria-busy="true">
+    <header class="lps-topbar">
+      <div class="lps-brand">
+        <a class="lps-icon-button" href="/" title="返回 Logo 工作台" aria-label="返回 Logo 工作台">
+          <i data-lucide="arrow-left" aria-hidden="true">&#8592;</i>
+        </a>
+        <div class="lps-brand-copy">
+          <h1>Logo 主题工作台</h1>
+          <span id="lps-revision-label">正在连接</span>
+        </div>
+      </div>
+
+      <div class="lps-theme-control">
+        <label for="lps-theme-select">主题</label>
+        <select id="lps-theme-select" disabled aria-label="选择 Logo 主题"></select>
+        <span id="lps-workspace-badge" class="lps-badge lps-badge-production">生产版</span>
+      </div>
+
+      <div class="lps-toolbar" aria-label="工作台命令">
+        <span id="lps-save-status" class="lps-save-status" role="status" aria-live="polite">已保存</span>
+        <button type="button" class="lps-icon-button" id="lps-history-button" title="历史版本" aria-label="历史版本">
+          <i data-lucide="history" aria-hidden="true">H</i>
+        </button>
+        <button type="button" class="lps-icon-button" id="lps-analysis-button" title="分析 Logo" aria-label="分析 Logo">
+          <i data-lucide="scan-search" aria-hidden="true">A</i>
+        </button>
+        <button type="button" class="lps-icon-button" id="lps-compare-button" title="对比当前生产版" aria-label="对比当前生产版">
+          <i data-lucide="columns-2" aria-hidden="true">C</i>
+        </button>
+        <button type="button" class="lps-button lps-button-primary" id="lps-publish-button">
+          <i data-lucide="send" aria-hidden="true">&#8593;</i><span>发布</span>
+        </button>
+      </div>
+    </header>
+
+    <section id="lps-access-banner" class="lps-access-banner" hidden></section>
+    <section id="lps-conflict-banner" class="lps-conflict-banner" hidden>
+      <span>草稿已在其他页面更新，本地修改仍保留。</span>
+      <div>
+        <button type="button" class="lps-button lps-button-quiet" id="lps-conflict-reload">重新载入</button>
+        <button type="button" class="lps-button" id="lps-conflict-merge">合并本地修改</button>
+      </div>
+    </section>
+
+    <div class="lps-workspace">
+      <nav class="lps-module-pane" aria-label="调整项目">
+        <div class="lps-pane-heading">
+          <h2>调整项目</h2>
+          <span id="lps-blocker-count" class="lps-count" hidden></span>
+        </div>
+        <div id="lps-theme-overview" class="lps-theme-overview" aria-live="polite">
+          <div class="lps-theme-overview-heading">
+            <span>当前主题</span>
+            <strong id="lps-theme-overview-title">正在加载</strong>
+          </div>
+          <p id="lps-theme-overview-description">主题信息加载后，这里会说明哪些内容适合设计调整。</p>
+          <div id="lps-theme-overview-stats" class="lps-theme-overview-stats"></div>
+        </div>
+        <div id="lps-module-list" class="lps-module-list" role="tablist" aria-orientation="vertical"></div>
+      </nav>
+
+      <section class="lps-editor-pane" aria-label="设计方向编辑器">
+        <div id="lps-editor" class="lps-editor"></div>
+      </section>
+
+      <aside class="lps-inspector-pane" aria-label="预览与参考图">
+        <div id="lps-inspector" class="lps-inspector"></div>
+      </aside>
+    </div>
+  </main>
+
+  <div id="lps-dialog-backdrop" class="lps-dialog-backdrop" hidden>
+    <section id="lps-dialog" class="lps-dialog" role="dialog" aria-modal="true" aria-labelledby="lps-dialog-title" tabindex="-1">
+      <header>
+        <h2 id="lps-dialog-title"></h2>
+        <button type="button" class="lps-icon-button" id="lps-dialog-close" title="关闭" aria-label="关闭">
+          <i data-lucide="x" aria-hidden="true">&#215;</i>
+        </button>
+      </header>
+      <div id="lps-dialog-body" class="lps-dialog-body"></div>
+    </section>
+  </div>
+
+  <div id="lps-toast" class="lps-toast" role="status" aria-live="polite" hidden></div>
+
+  <script>window.LOGO_PROMPT_STUDIO_BOOTSTRAP={{ bootstrap | safe }};</script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="{{ url_for('static', filename='logo_prompt_studio_contract.js') }}?v={{ asset_version }}"></script>
+  <script src="{{ url_for('static', filename='logo_prompt_studio.js') }}?v={{ asset_version }}"></script>
+</body>
+</html>

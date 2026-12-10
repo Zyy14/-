@@ -1,0 +1,20 @@
+{
+  "id": "seed_efd22a8490837524",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female silhouette. The silhouette has long, wavy hair and wears a strapless dress, holding a sparkling necklace with a teardrop pendant. The figure should have a subtle internal gradient from light pink to purple and a strong, soft outer glow. The background is a vibrant vertical gradient from fuchsia pink to deep purple, framed by delicate sparkling dots and stars. The overall aesthetic is glamorous and luxurious, emphasizing elegance and adornment. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 32
+  },
+  "created_at": "2026-09-10T11:43:47.528696+00:00",
+  "updated_at": "2026-09-10T11:43:47.528696+00:00"
+}

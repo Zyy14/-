@@ -1,0 +1,20 @@
+{
+  "id": "seed_2763d443e31be472",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character with long, flowing blonde hair, styled in soft waves. She has large, expressive purple eyes with long lashes, a small nose, and full, glossy pink lips forming a gentle smile. She wears a white off-the-shoulder top and a delicate silver chain necklace. The character is looking over her shoulder, engaging directly with the viewer. The background is a vibrant gradient from bright pink to soft purple, adorned with sparkling starbursts and small pink heart icons. The overall style is a gradient glow illustration, emphasizing femininity, glamour, and a playful mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 51
+  },
+  "created_at": "2026-09-10T11:43:47.534188+00:00",
+  "updated_at": "2026-09-10T11:43:47.534188+00:00"
+}

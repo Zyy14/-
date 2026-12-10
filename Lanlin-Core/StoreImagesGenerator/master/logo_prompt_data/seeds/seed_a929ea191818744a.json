@@ -1,0 +1,20 @@
+{
+  "id": "seed_a929ea191818744a",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo featuring a stylized, plump peach. The peach is depicted from a slightly rear view, showcasing its characteristic cleft and rounded form. It has a soft, glossy texture with subtle highlights, rendered in a soft 3D cartoon style. Two vibrant green leaves are positioned beneath the peach, cradling it. The entire peach and leaves are outlined with a thick, clean white border. The background is a vibrant vertical gradient transitioning from bright magenta at the top to deep purple at the bottom, overlaid with a subtle halftone dot pattern. Scattered white sparkle elements are present in the background. The overall aesthetic is playful, sweet, and energetic. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 0
+  },
+  "created_at": "2026-09-10T11:43:48.274103+00:00",
+  "updated_at": "2026-09-10T11:43:48.274103+00:00"
+}

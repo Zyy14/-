@@ -1,0 +1,842 @@
+{
+  "revision_id": "rev_20260917115939_e932ef488bb2",
+  "theme": "beauty",
+  "package": {
+    "theme": "beauty",
+    "base_prompt": "Create a polished app logo.",
+    "dimensions": [
+      {
+        "id": "style_direction",
+        "name_zh": "总体艺术风格",
+        "options": [
+          {
+            "id": "opt-c41eab87",
+            "name_zh": "备选 1",
+            "prompt_fragment": "High-End 3D Digital Beauty Render (高端 3D 数字美型角色渲染)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hairstyle-makeup-styling",
+        "name_zh": "美妆与发型造型",
+        "options": [
+          {
+            "id": "hairstyle-makeup-styling-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "High-fashion European features with sharp jawline and almond eyes",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-1bb9d591",
+            "name_zh": "备选 1",
+            "prompt_fragment": "Sun-kissed Mediterranean woman with defined bone structure and amber eyes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-8913d1a5",
+            "name_zh": "备选 2",
+            "prompt_fragment": "Glamorous Anglo-Saxon woman with high nose bridge and green eyes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d0a958b4",
+            "name_zh": "备选 3",
+            "prompt_fragment": "Sophisticated Slavic beauty with striking facial angles and gray eyes",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-589afa39",
+            "name_zh": "备选 4",
+            "prompt_fragment": "Alluring Latina woman with bronzed skin tone and full lips",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6566e849",
+            "name_zh": "备选 5",
+            "prompt_fragment": "Shoulder-Length Beach Waves & Sun-Kissed Bronzer (锁骨波浪发 + 阳光古铜修容)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b439534c",
+            "name_zh": "备选 6",
+            "prompt_fragment": "Retro Pin-Up Curls & Bold Matte Lip (复古 Pin-Up 卷发 + 哑光深色唇膏)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-8eaa965c",
+            "name_zh": "备选 7",
+            "prompt_fragment": "Braided Crown Updo & Dewy Glass Skin Glow (编发盘发 + 水光玻璃肌)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-53f1877d",
+            "name_zh": "备选 8",
+            "prompt_fragment": "Soft Side-Swept Waves & Cut-Crease Eyeshadow (偏分柔和卷发 + 欧式截断眼妆)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a7361be9",
+            "name_zh": "备选 9",
+            "prompt_fragment": "Fluffy Afro-Puffs & Glossy Pink Lip Tint (蓬松双丸子头 + 水润粉嫩唇彩)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a9886453",
+            "name_zh": "备选 10",
+            "prompt_fragment": "Chic American West-Coast woman with golden tan and sharp profile",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-08e50a0c",
+            "name_zh": "备选 11",
+            "prompt_fragment": "Glamorous Southern European woman with dark eyes and elegant profile",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2e2d07a7",
+            "name_zh": "备选 12",
+            "prompt_fragment": "Striking Platinum-blonde European woman with regal facial structure",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "expression-camera-pose",
+        "name_zh": "表情与镜头动态",
+        "options": [
+          {
+            "id": "expression-camera-pose-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Winking with Confidence, Head Tilted Angle (自信眨眼，头部微倾斜角度)",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-fe742eeb",
+            "name_zh": "备选 1",
+            "prompt_fragment": "Charming Direct Gaze, Subtle Side Smile (迷人正面凝视，微侧唇角浅笑)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-086222f0",
+            "name_zh": "备选 2",
+            "prompt_fragment": "Over-the-Shoulder Glance with Flirty Smile (回眸侧视，带着俏皮魅惑笑意)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e019e40f",
+            "name_zh": "备选 3",
+            "prompt_fragment": "Playful Hand-to-Cheek Pose, Wide Bright Eyes (手轻抚脸颊，睁大明亮双眼)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-84039cad",
+            "name_zh": "备选 4",
+            "prompt_fragment": "Dynamic Head Tilt, Blowing a Kiss Gesture (头部倾斜，做出飞吻动作表情)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-835e3b85",
+            "name_zh": "备选 5",
+            "prompt_fragment": "Finger-Gently-On-Lips, Mysterious Smile (手指轻抵唇边，带有一丝神秘笑容)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d9bf6dc0",
+            "name_zh": "备选 6",
+            "prompt_fragment": "Open-Mouth Laugh, Radiant & Energetic (张口大笑，充满阳光与活力)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-486c3ade",
+            "name_zh": "备选 7",
+            "prompt_fragment": "Chin-Resting-on-Hand, Pensive & Sweet (单手托腮，甜美凝视前方)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b1856c6a",
+            "name_zh": "备选 8",
+            "prompt_fragment": "Sassy Eyebrow Raise, Confident Smirk (挑眉表情，带着干练自信的微讽与笑意)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-262c4166",
+            "name_zh": "备选 9",
+            "prompt_fragment": "Gentle Head Slant, Closed-Eye Soft Smile (微微歪头，闭眼享受的温柔微笑)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-43eb8b0a",
+            "name_zh": "备选 10",
+            "prompt_fragment": "Confident direct gaze with subtle alluring smile",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c3dc16f3",
+            "name_zh": "备选 11",
+            "prompt_fragment": "Elegant over-the-shoulder glance with mysterious smile",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6da02524",
+            "name_zh": "备选 12",
+            "prompt_fragment": "Full-body power stance, standing confidently with hand on hip and long legs emphasized",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e6dc2c88",
+            "name_zh": "备选 13",
+            "prompt_fragment": "Three-quarter length shot, dynamic high-fashion runway walk with sweeping stride",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2c4e48d0",
+            "name_zh": "备选 14",
+            "prompt_fragment": "Full-length seated pose on a high stool, legs crossed with elegant statuesque posture",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-1282c2f8",
+            "name_zh": "备选 15",
+            "prompt_fragment": "Full-body shot, leaning back gracefully with a commanding presence and sleek silhouette",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b0b0ea9c",
+            "name_zh": "备选 16",
+            "prompt_fragment": "Three-quarter back-view turned toward camera, highlighting alluring body curves and fierce glance",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-aecaed89",
+            "name_zh": "备选 17",
+            "prompt_fragment": "Full-body lounging pose on a sleek armchair, casual luxury stance with striking presence",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-cfff6ee1",
+            "name_zh": "备选 18",
+            "prompt_fragment": "Full-length strut forward toward camera, low camera angle for a tall authoritative impression",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-2001c485",
+            "name_zh": "备选 19",
+            "prompt_fragment": "Three-quarter low-angle perspective, hands placed firmly on hips with a tall fierce posture",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-e35d0625",
+            "name_zh": "备选 20",
+            "prompt_fragment": "Full-body cross-legged standing pose, one arm poised gracefully near waist with high-fashion poise",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-76cce82b",
+            "name_zh": "备选 21",
+            "prompt_fragment": "Three-quarter side-profile stance, regal spine alignment with poised posture and captivating gaze",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "color-palette-lighting-effects",
+        "name_zh": "色彩与霓虹光影",
+        "options": [
+          {
+            "id": "color-palette-lighting-effects-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Neon Magenta & Electric Violet Backlight (霓虹洋红与电光紫背光)",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-dbf8fb4d",
+            "name_zh": "备选 1",
+            "prompt_fragment": "Vibrant Crimson & Golden Glow Contrast (鲜艳绯红与暖金发光对比)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-888142c5",
+            "name_zh": "备选 2",
+            "prompt_fragment": "Cyberpunk Turquoise & Hot Pink Lighting (赛博蓝绿与热烈粉红双色光)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-009d07aa",
+            "name_zh": "备选 3",
+            "prompt_fragment": "Imperial Purple & Metallic Gold Halo (高贵帝王紫与金色金属光环)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-59341d60",
+            "name_zh": "备选 4",
+            "prompt_fragment": "Sunset Amber & Coral Peach Gradient (落日琥珀与珊瑚蜜桃暖色渐变)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d3361763",
+            "name_zh": "备选 5",
+            "prompt_fragment": "Deep Midnight Blue & Neon Cyan Edge Light (深邃午夜蓝与霓虹青强边缘光)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-c7519e3d",
+            "name_zh": "备选 6",
+            "prompt_fragment": "Rose Gold & Pastel Lavender Ambient Glow (玫瑰金与柔粉薰衣草环境发光)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d1b1e09d",
+            "name_zh": "备选 7",
+            "prompt_fragment": "High-Contrast Neon Yellow & Violet Rim Light (高对比霓虹黄与紫色轮廓光)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-11c26a27",
+            "name_zh": "备选 8",
+            "prompt_fragment": "Soft Electric Pink & Ultramarine Blue Halo (柔和电光粉与群青色光晕)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d22742fb",
+            "name_zh": "备选 9",
+            "prompt_fragment": "Radiant Warm Tangerine & Fuchsia Gradient (明亮蜜橘与洋红炫彩渐变)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ccript-typography-3d",
+        "name_zh": "3D 艺术花体字造型",
+        "options": [
+          {
+            "id": "ccript-typography-3d-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Bold 3D Cursive Script, Gold & Hot Pink Gradient (粗体 3D 连笔花体字，金粉渐变，高光包边)",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-aaacca17",
+            "name_zh": "备选 1",
+            "prompt_fragment": "Glossy 3D Calligraphy, Electric Purple with White Outline (亮面 3D 手写体，电光紫配白色外描边)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-cd3ad836",
+            "name_zh": "备选 2",
+            "prompt_fragment": "Dynamic Volumetric Cursive, Crimson & Amber Metal Gloss (动态体积感连笔字，绯红琥珀金属光泽)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b0cf2241",
+            "name_zh": "备选 3",
+            "prompt_fragment": "Sleek Metallic Script, Chrome Edge & Rose Gold Fill (干练金属花体，镀铬边框 + 玫瑰金填充)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-957a6e4a",
+            "name_zh": "备选 4",
+            "prompt_fragment": "Playful Bubble Cursive Text, Neon Cyan Glow Finish (活泼泡泡连笔字，霓虹青发光质感",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-13493433",
+            "name_zh": "备选 5",
+            "prompt_fragment": "Regal Calligraphy Script, Radiant Gold & Dark Shadow (高贵手写花体，耀眼黄金质感 + 深色立体投影)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a90e13a6",
+            "name_zh": "备选 6",
+            "prompt_fragment": "Vibrant 3D Cursive, Violet & Yellow High-Gloss Gradient (炫彩 3D 连笔字，紫黄高光渐变)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-56887a36",
+            "name_zh": "备选 7",
+            "prompt_fragment": "Modern Script Font, Glowing Neon Tube Effect (现代艺术花体，霓虹灯管发光效果)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-47212293",
+            "name_zh": "备选 8",
+            "prompt_fragment": "Elegant Sweeping Cursive, Silver Metallic & Soft Shadow (优雅飘逸连笔字，银色金属质感 + 柔和阴影)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-513c1382",
+            "name_zh": "备选 9",
+            "prompt_fragment": "Bold Stylized Script, Coral Pink with Golden Stroke (粗体风格化花体，珊瑚粉配金光描边)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "full-bleed-abstract",
+        "name_zh": "全屏抽象背景与构图",
+        "options": [
+          {
+            "id": "full-bleed-abstract-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Full-bleed radial gradient backdrop with soft ambient light and vibrant rim glow\n(全屏放射渐变背景 + 柔和环境光与鲜艳边缘光)",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-8548dcdb",
+            "name_zh": "备选 1",
+            "prompt_fragment": "Seamless full-screen bokeh backdrop with dark radiant base and soft luminous light orbs (全屏无缝虚化光斑背景 + 暗色发光底衬与柔光球体)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f3a7cfe1",
+            "name_zh": "备选 2",
+            "prompt_fragment": "Edge-to-edge 3D abstract fluid wave background with high-contrast neon depth (全屏 3D 抽象流体波浪背景 + 高对比霓虹景深)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6e8c4ffc",
+            "name_zh": "备选 3",
+            "prompt_fragment": "Full-bleed radiant starburst backlight with volumetric rays extending to all edges (全屏放射状星芒背光 + 延伸至屏幕四周的体积光束)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-39bee7e8",
+            "name_zh": "备选 4",
+            "prompt_fragment": "Seamless edge-to-edge dark studio backdrop with vibrant dual-tone spotlighting (全屏无缝暗色摄影棚背景 + 鲜艳双色聚光灯)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6d924008",
+            "name_zh": "备选 5",
+            "prompt_fragment": "Full-screen faceted geometric abstract backdrop with glowing neon line accents (全屏切面几何抽象背景 + 发光霓虹线条点缀)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-a9ced8e2",
+            "name_zh": "备选 6",
+            "prompt_fragment": "Edge-to-edge holographic gradient wave background with soft depth-of-field blur (全屏全息渐变波纹背景 + 柔和景深虚化)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-59465491",
+            "name_zh": "备选 7",
+            "prompt_fragment": "Full-bleed deep cosmic space backdrop with radiant edge-to-edge nebulae glow (全屏深邃宇宙星云背景 + 铺满屏幕的发光星云)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-91464f9c",
+            "name_zh": "备选 8",
+            "prompt_fragment": "Seamless full-screen cyber neon grid backdrop with rich gradient depth (全屏无缝赛博霓虹网格背景 + 丰富渐变景深)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-ddb51bb4",
+            "name_zh": "备选 9",
+            "prompt_fragment": "Edge-to-edge smooth 3D ribbon curves backdrop with vibrant glow and seamless framing (全屏光滑 3D 丝带曲线背景 + 鲜艳发光无缝构图)",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "light-effects",
+        "name_zh": "通用粒子装饰",
+        "options": [
+          {
+            "id": "light-effects-default",
+            "name_zh": "原始表达",
+            "prompt_fragment": "Shimmering golden stardust particles and bright 4-point lens flares",
+            "enabled": true,
+            "sources": [
+              "imported"
+            ]
+          },
+          {
+            "id": "opt-88da4e1b",
+            "name_zh": "备选 1",
+            "prompt_fragment": "Halftone dot matrix pattern background with vibrant radial backlight glow",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-09af9d40",
+            "name_zh": "备选 2",
+            "prompt_fragment": "Dynamic swirling neon light swooshes and fluid glowing curves",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f20ed251",
+            "name_zh": "备选 3",
+            "prompt_fragment": "Dynamic swirling neon light swooshes and fluid glowing curves",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-07ab174b",
+            "name_zh": "备选 4",
+            "prompt_fragment": "Circular glowing neon ring halo with outer edge radiance",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-b4dd3021",
+            "name_zh": "备选 5",
+            "prompt_fragment": "Ornate golden metallic scrollwork flourishes with sparkling accent lights",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-da7f7dea",
+            "name_zh": "备选 6",
+            "prompt_fragment": "Curved comic-style speed swooshes with floating line-art heart icons",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-8492e092",
+            "name_zh": "备选 7",
+            "prompt_fragment": "Radiant stardust burst particles with floating soft bokeh orbs",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-39ec34d9",
+            "name_zh": "备选 8",
+            "prompt_fragment": "Bright yellow starburst flare with camera-flash light bloom",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d9182387",
+            "name_zh": "备选 9",
+            "prompt_fragment": "Glowing curved bottom sweep line with soft neon accent light",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-560a1576",
+            "name_zh": "备选 10",
+            "prompt_fragment": "Floating holographic glitter flakes with anamorphic horizontal streak flares",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-3fea9d6b",
+            "name_zh": "备选 11",
+            "prompt_fragment": "Dual-tone neon pulse rings with trailing spark particle trails",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-6c124916",
+            "name_zh": "备选 12",
+            "prompt_fragment": "Prismatic rainbow light-leak rays with shimmering particle dust",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-d7c8dff8",
+            "name_zh": "备选 13",
+            "prompt_fragment": "Floating 3D neon emoji icons with miniature sparkle bursts",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-4ac50285",
+            "name_zh": "备选 14",
+            "prompt_fragment": "Swirling golden energy ribbons with floating diamond glints",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f40fe471",
+            "name_zh": "备选 15",
+            "prompt_fragment": "Electric cyan edge rim-light with pulsing neon sparks",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-87d87fa9",
+            "name_zh": "备选 16",
+            "prompt_fragment": "Radiant pink energy aura halo with starburst light particles",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-f5c7e450",
+            "name_zh": "备选 17",
+            "prompt_fragment": "Volumetric spotlight beams with floating ambient bokeh orbs",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-bde92bde",
+            "name_zh": "备选 18",
+            "prompt_fragment": "Glossy chrome light arcs with golden sparkle star accents",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          },
+          {
+            "id": "opt-10701f7f",
+            "name_zh": "备选 19",
+            "prompt_fragment": "Cyberpunk light streaks with floating glowing neon dots",
+            "enabled": true,
+            "sources": [
+              "manual_edit"
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "negative_constraints": "Sharp square corners, no rounded corners, no rounded-rectangle app-icon frame, no circular crop.",
+    "template": [
+      "product_context",
+      "base_prompt",
+      "dimensions",
+      "rules",
+      "logo_requirement",
+      "negative_constraints"
+    ],
+    "candidate_batch_id": "batch_60a4f8254be9470093e97156cbe60274",
+    "candidate_version": 576
+  },
+  "package_hash": "b6b5a35f854aee6dd84646c0de96b80b56f43164b37c36cba1a08153aed4ca78",
+  "publisher": " 舒鹏",
+  "change_note": "改啦单一维度",
+  "published_at": "2026-09-17T11:59:39.405630+00:00"
+}

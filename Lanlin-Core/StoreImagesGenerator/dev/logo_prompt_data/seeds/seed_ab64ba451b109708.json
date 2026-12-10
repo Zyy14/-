@@ -1,0 +1,20 @@
+{
+  "id": "seed_ab64ba451b109708",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Dsia', featuring stylized, rounded, and slightly bubbly sans-serif typography. The letters are white with a soft, pillowy 3D extrusion effect. Beneath the main letters, there's a vibrant gradient outline/shadow layer that transitions from bright blue to vivid pink/magenta. The background also features a smooth gradient from bright blue on the top left to vivid pink on the bottom right. The 'D' is uppercase, and 'sia' are lowercase, with tight letter spacing. The overall composition is dynamic and playful, with the wordmark slightly angled upwards. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 7
+  },
+  "created_at": "2026-09-10T11:43:46.726193+00:00",
+  "updated_at": "2026-09-10T11:43:46.726193+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_d4199e6c4b88727c",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo for LemonBurst, featuring two stylized lemons in a soft 3D cartoon style. One lemon is whole, and the other is sliced in half, revealing juicy segments, both with a glossy finish and subtle outlines. Vibrant green leaves are attached to a small stem connecting the lemons. The color scheme is dominated by bright yellow for the lemons and leaves, set against a warm orange-yellow gradient background with playful purple speckles. The overall mood is cheerful, fresh, and energetic. The composition is clean and balanced, with the lemons centrally placed. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 25
+  },
+  "created_at": "2026-09-10T11:43:48.283442+00:00",
+  "updated_at": "2026-09-10T11:43:48.283442+00:00"
+}

@@ -1,0 +1,216 @@
+{
+  "id": "Template 20",
+  "label": "模版20：（ 千禧线条红黄）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 4,
+  "source_draft": "ccadf4e5-fa41-41d0-928a-c5638d4cacfa",
+  "preview_images": [
+    {
+      "path": "references/Template 20/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 20/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 20/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 20/evidence/page_3.png",
+      "label": "效果图 4"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Use the reference image as the modification source. Keep the three upright smartphones across the lower half: one at the lower left, one near the lower center, and one partially cropped at the lower right. Preserve their sizes, vertical orientation, overlaps, and cropping. Keep each screen divided into a large visual panel above a stacked list/detail area, with a narrow vertical navigation strip along the left side. Keep the main person in the upper-center tall rounded-arch portrait region, cropped from head to upper torso, with the lower edge overlapping the title area. Keep the title layout as one large single-line title in a tilted rounded capsule beneath the portrait, plus a separate lower-left two-line title block with a large first line and a smaller second line inside a long rounded capsule; preserve position, scale, line spacing, and alignment. Keep the small rounded accents along the top, the circular accent overlapping the upper-right of the portrait, the middle horizontal rounded strip with two sparkle marks, the circular accent attached to the right side of the center phone, and the rounded outline behind the lower title block. Preserve all decorative positions, sizes, angles, overlaps, and attachment points. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create a pure green background for the overlay layer. Place the replaceable person in the upper-center portrait region, cropped from head to upper torso inside the tall rounded-arch area, with the lower edge overlapping the area directly beneath the portrait. Keep the circular decoration overlapping the upper-right side of the person, the small rounded horizontal accents near the top edge, the long rounded decorative strip spanning the middle above the phones with two sparkle marks, the circular decoration attached to the right side of the center-phone area, and the rounded outline behind the lower-left title area. Preserve the decorations' positions, sizes, angles, overlaps, and attachment points. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not draw phones, screens, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 3,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Modify the reference image while preserving its original vertical composition on a 1290×2796 canvas. Keep three upright smartphones across the lower half: one at the lower left, one larger phone near the lower center, and one partially cropped by the right edge at the lower right. Preserve their approximate sizes, straight vertical orientation, overlaps, and cropping. Each screen keeps a large visual panel in the upper portion, a stacked list/detail area below it, and a narrow vertical navigation strip along the left side. Keep the main portrait in the upper center inside a tall rounded-arch frame, showing the person from head to upper torso with the lower edge overlapping the upper title area. Keep the title layout: one large single-line title centered in a tilted rounded capsule directly beneath and overlapping the portrait, plus a separate lower-left two-line title block with a large first line and a smaller second line inside a long rounded capsule; preserve their scale, spacing, and left alignment. Keep the small rounded horizontal accents in a row near the top edge, the circular accent overlapping the upper-right side of the portrait, the long horizontal rounded decorative strip spanning the middle above the phones with two sparkle marks, the circular decorative accent attached to the right side of the center phone, and the rounded outline behind the lower title block. Preserve all overlaps, approximate sizes, angles, and attachment points. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 20/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Use the reference image as the modification base and add only the foreground layout while preserving the existing placement and proportions: three upright phones remain across the lower half, with one at the lower-left touching the left edge, the largest one centered and higher, and one at the lower-right positioned lower and partially cropped by the page edges. Each phone keeps a narrow vertical navigation area on the left side and a larger main content area on the right, with an upper image region and lower list or text region. Keep one person in the upper-center rounded portrait crop with the same size, framing, and position. Keep the lower-left two-line title area with its larger first line, smaller second line, tight line spacing, left alignment, and rounded outlined container. Keep the four top rounded marks, the two angled decorations around the portrait crop, and the long middle rounded outline with its attached or overlapping right-side rounded decoration in the same positions, sizes, angles, and overlaps. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create only the foreground overlay on a pure green background. Place one person in the upper-center area within the same large vertically oriented rounded portrait crop, preserving the crop size, position, and framing. Place four short horizontal rounded decoration marks across the top edge, one angled decoration near the upper-right of the portrait crop, one angled decoration near its lower-left, and a long outlined rounded decoration across the middle-left toward the right edge behind the phone row, with a larger rounded outlined decoration attached or overlapping on the right and partially cropped by the page edge. Preserve all decoration positions, sizes, angles, overlaps, and relationships to the person and phone area. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not add a background scene, phones, screens, or title text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 3,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Use the reference image as the modification base and preserve its original vertical composition on a 1290×2796 canvas. Keep three upright smartphone mockups in the lower half: a smaller phone at the lower-left touching the left edge, the largest phone centered and positioned higher than the other two, and another smaller phone at the lower-right positioned lower and partially cropped by the right and bottom edges. Keep the same phone proportions, scale relationships, and placement. Each screen retains a narrow vertical navigation area along the left side and a larger main content column on the right, with a large image area in the upper portion and list or text content arranged below it. Keep one person in the upper-center area inside a large vertically oriented rounded portrait crop, occupying roughly the upper third of the page, with the same crop range and no overlap with the phones. Keep the title in the lower-left area as a large two-line block inside a rounded outlined container: the first line is substantially larger, the second line is smaller, both are tightly spaced and left-aligned. Keep four short horizontal rounded decoration marks spaced across the top edge. Keep one angled decoration near the upper-right edge of the portrait crop, one angled decoration near the lower-left edge of the portrait crop, and a long outlined rounded decoration running from the middle-left toward the right edge behind the phone row, with a larger rounded outlined decoration attached or overlapping on the right side and partially cropped by the page edge. Keep all decoration sizes, angles, overlaps, and target relationships unchanged. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 20/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Modify the reference image rather than creating a new composition. Use a 1290×2796 portrait canvas and add only the foreground layout. Keep three upright phone mockups across the lower half: a smaller left phone at approximately x 4–34% and y 57–84%, fully visible and unrotated; the largest phone at approximately x 35–74% and y 54–100%, unrotated and cropped by the bottom edge; and a smaller right phone at approximately x 73–100% and y 70–100%, unrotated and cropped by the right and bottom edges. Preserve each screen’s regional division: a slim top header, a narrow vertical navigation area on the left, and a wider main area on the right with a compact control row followed by vertically stacked image-and-text card regions. Keep the person inside a large vertical oval mask in the upper center, approximately x 21–82% and y 8–52%, cropped from the top of the hair through the upper torso. Keep the two-line title block in the lower-left area, approximately x 5–67% and y 86–97%, with large type, tight line spacing, and left alignment. Preserve four short horizontal decorations in one row near the top edge; one small decoration overlapping the upper-left of the person mask; one small decoration overlapping its lower-right; one long horizontal decoration spanning approximately x 26–100% at y 49–56%; one medium attached decoration at the right edge below that long element; and one wide rounded decoration behind the title’s second line, overlapping the lower portion of the central phone. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Create a pure chroma-key green background and include only the person and decoration overlay layer. Keep the person inside a large vertical oval region in the upper center, approximately x 21–82% and y 8–52%, cropped from the top of the hair through the upper torso. Keep four short horizontal decorations aligned near the top edge; a small decoration overlapping the upper-left of the person region; a second small decoration overlapping the lower-right of the same person region; a long horizontal decoration spanning approximately x 26–100% at y 49–56%; a medium decoration attached to its right end and extending downward along the right edge; and a wide rounded decoration in the lower-left at approximately x 4–67% and y 92–98%. Preserve all overlaps and relative scale. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not draw phones, screen content, or title text.",
+      "models": [
+        {
+          "gender": "male"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "male",
+      "has_screenshot": true,
+      "screenshot_count": 3,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Modify the reference image as a complete 1290×2796 portrait page without creating a new composition. Preserve three upright phone mockups across the lower half. Keep the smaller left phone at approximately x 4–34% and y 57–84%, fully visible with no rotation. Keep the largest phone at approximately x 35–74% and y 54–100%, with no rotation and its bottom cropped by the canvas. Keep the smaller right phone at approximately x 73–100% and y 70–100%, with no rotation and cropped by both the right and bottom edges. On every phone screen, preserve only the functional region structure: a slim top header, a narrow vertical navigation area on the left, and a wider main area on the right containing a compact control row above vertically stacked image-and-text card regions. Keep one person in a large vertical oval mask in the upper center, approximately x 21–82% and y 8–52%, cropped from the top of the hair through the upper torso. Keep the title in the lower-left area, approximately x 5–67% and y 86–97%, arranged as two large left-aligned lines with tight line spacing. Preserve four short horizontal decorations aligned near the top edge; a small decoration overlapping the upper-left of the person mask; another small decoration overlapping its lower-right; a long horizontal decoration spanning approximately x 26–100% at y 49–56%; a medium decoration attached to the long element at the right edge and extending downward; and a wide rounded decoration behind the title’s second line at approximately x 4–67% and y 92–98%, overlapping the lower portion of the central phone. Preserve the full-bleed background structure with an upper field covering about 56% of the height and a cleaner lower field covering about 44%, divided by a straight horizontal transition, with subtle texture above and broad open space around the foreground. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 20/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Edit the reference image rather than creating a new composition. On a 1290×2796 vertical canvas, keep three upright, front-facing phone mockups across the lower section with no rotation: a smaller phone at the lower left, the largest phone slightly right of center, and a smaller phone at the lower right cropped by the right edge. Preserve their relative sizes and overlaps. In each screen, retain a dominant upper image area and a lower information area made of stacked rows or list sections, replacing the contents with the current product screenshots. Keep the title in the lower-left area beside the center phone, spanning two large left-aligned lines with generous line spacing. Keep the same person in the upper-central tall rounded portrait area, cropped from the head through the upper torso at roughly 63% of the canvas width and 38% of its height. Preserve one small decorative element overlapping the portrait's upper-left edge and another overlapping its lower-right edge. Keep the four short horizontal decorative elements near the top, with the rightmost one longer. Keep the long outlined decorative band across the middle, right-middle, and lower areas, including its bends, its overlaps around the phones, and its position behind the lower-left title region. Keep the attached medium decorative callout in the right-middle open area. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "decor_prompt": "Use a solid pure green background and create only the removable person-and-decoration overlay. Keep the same person in the upper-central area, occupying about 63% of the canvas width and 38% of its height, cropped from the head through the upper torso within the same tall rounded boundary. Place one small decorative element over the upper-left edge of this portrait and a second small decorative element over its lower-right edge. Keep four short horizontal decorative elements in one row close to the top edge, with the first three similarly sized and the rightmost one longer. Keep a long outlined decorative band beginning near 49% of the canvas height, extending horizontally, bending downward through the right-middle area, and continuing through the lower section. Keep a medium decorative callout attached to the bend in the right-middle open area. Preserve the decorative band's additional lower-left horizontal segment and its edge relationships at the bottom. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors. Do not draw any phones, screens, title text, or background artwork.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "",
+      "ai_prompt": "Edit the reference image as a complete App Store page while preserving its composition on a 1290×2796 vertical canvas. Keep three upright, front-facing phone mockups across the lower section with no rotation: a smaller phone at the lower left, approximately 30% of the canvas width and 28% of the height; the largest phone slightly right of center, approximately 41% of the width and 42% of the height; and a smaller phone at the lower right, approximately 29% of the visible width and 28% of the height, cropped by the right canvas edge. Keep the center phone in front of the surrounding decorative bands. Within every screen, retain the same vertical division: a dominant image area in the upper portion and a lower information area composed of stacked rows or list sections; use the current product screenshots without preserving any reference interface copy or imagery. Keep the main title in the lower-left region beside the center phone, occupying roughly 30% of the canvas width and 12% of the height. It remains two lines, left-aligned, with a large display scale and generous line spacing. Keep the same person in the upper-central portrait area, occupying about 63% of the canvas width and 38% of the height, cropped from the head through the upper torso inside the same tall rounded portrait boundary. Keep the portrait unobstructed except for one small decorative element overlapping its upper-left edge and another overlapping its lower-right edge. Preserve the row of four short horizontal decorative elements near the top edge, with the first three similarly sized and the rightmost one longer. Preserve the long outlined decorative band beginning around the middle of the page, running horizontally and then bending through the right-middle and lower sections; keep its overlaps around the phones and behind the lower-left title region. Preserve the medium decorative callout in the right-middle open area above the lower-right phone, attached to the bending band. Replace the background theme with the current product's theme. Replace the title copy with the current product's copy. Replace the clothing, props, and actions with the current product's styling. Replace what the decorations depict with the current product's decorations. Replace the brand colors with the current product's brand colors.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 20/evidence/page_3.png"
+    }
+  ]
+}

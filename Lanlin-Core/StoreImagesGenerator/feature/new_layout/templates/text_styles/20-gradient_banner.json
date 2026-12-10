@@ -1,0 +1,51 @@
+{
+  "id": "gradient_banner",
+  "label": "渐变横幅（左透右实+羽化+左直角）",
+  "emphasis_mode": "first_n",
+  "emphasis_n": 1,
+  "main_size_frac": 0.16,
+  "main_stroke_frac": 0.0,
+  "line_gap_frac": 0.9,
+  "effects": [
+    {
+      "type": "decor", "source": "shape", "shape": "pill", "mode": "band",
+      "which": "main", "z": -30,
+      "fill_gradient": [[255, 214, 140], [245, 175, 90]],
+      "alpha_gradient": {"start": 0, "end": 255, "angle": "horizontal"},
+      "edge_blur": 6,
+      "corner_radii": [0, 0.5, 0.5, 0],
+      "pad_left_frac": 0.1, "pad_right_frac": 0.1,
+      "pad_top_frac": 0.0, "pad_bottom_frac": 0.3,
+      "shadow_alpha": 0
+    },
+
+    {
+      "type": "shadow", "z": -5, "which": "main",
+      "color": [0, 0, 0, 150], "offset": [0, 6], "blur": 0,
+      "stroke_width_frac": 0.1
+    },
+    {
+      "type": "stroke", "z": 10, "width_frac": 0.06, "which": "main",
+      "gradient": {"colors": [[255, 40, 40], [40, 80, 255]]}
+    },
+    {
+      "type": "fill", "z": 20, "kind": "gradient", "which": "main",
+      "colors": [[255, 255, 255], [255, 200, 90]]
+    },
+
+    {
+      "type": "shadow", "z": -5, "which": "sub",
+      "color": [0, 0, 0, 140], "offset": [0, 5], "blur": 5,
+      "stroke_width_frac": 0.06
+    },
+    {
+      "type": "stroke", "z": 10, "width_frac": 0.06, "which": "sub",
+      "color": [58, 40, 72, 255]
+    },
+    {
+      "type": "fill", "z": 20, "kind": "solid", "which": "sub",
+      "color": [255, 255, 255]
+    }
+  ],
+  "enabled": true
+}

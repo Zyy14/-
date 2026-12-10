@@ -1,0 +1,20 @@
+{
+  "id": "seed_2c781000c65cc67e",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female silhouette in a graceful, elegant pose, looking to the right with one hand slightly extended. She has long, flowing hair and is wearing an off-the-shoulder dress. The silhouette is outlined with a vibrant neon pink and purple glow. Behind her, a large, glowing circular neon ring emits a warm orange and yellow light. The background is a smooth gradient from deep purple to magenta, with subtle glowing particles and two prominent starbursts on either side of the circle. The overall aesthetic is luxurious, enchanting, and sophisticated, with a strong emphasis on neon glow and vibrant color contrast. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 40
+  },
+  "created_at": "2026-09-10T11:43:47.530725+00:00",
+  "updated_at": "2026-09-10T11:43:47.530725+00:00"
+}

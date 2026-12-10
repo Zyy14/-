@@ -1,0 +1,20 @@
+{
+  "id": "seed_7b63803fa95aae3a",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Eira', featuring stylized 3D extruded typography with a vibrant neon glow outline in shades of purple and magenta. The letters are bold, sans-serif, and have a clean, geometric form. The initial 'E' is uppercase, followed by lowercase 'ira'. Subtle sparkling particle effects emanate from the letters, especially on the left. Thin, glowing lines extend from the 'i' and 'r' towards a small, stylized browser window icon in the upper right, which displays a colorful, abstract data visualization. The background is a deep, dark purple, creating a strong contrast. The overall aesthetic is futuristic, energetic, and sophisticated, suitable for a tech or data-focused brand. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 8
+  },
+  "created_at": "2026-09-10T11:43:46.726533+00:00",
+  "updated_at": "2026-09-10T11:43:46.726533+00:00"
+}

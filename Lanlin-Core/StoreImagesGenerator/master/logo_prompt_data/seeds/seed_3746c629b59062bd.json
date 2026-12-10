@@ -1,0 +1,20 @@
+{
+  "id": "seed_3746c629b59062bd",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a cute, round, white blob-like character with small, dark eyes, a tiny black nose, and an open mouth with a pink tongue, winking with one eye. The character is nestled inside a light blue envelope with a pink heart on its flap. The background is a vibrant radial gradient from bright pink to purple, with glowing yellow stars, small pink hearts, and a speech bubble with three pink dots. Glowing light trails subtly circle the envelope. The overall style is soft 3D rendering with smooth, glossy textures and a cheerful, friendly aesthetic. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 11
+  },
+  "created_at": "2026-09-10T11:43:49.032434+00:00",
+  "updated_at": "2026-09-10T11:43:49.032434+00:00"
+}

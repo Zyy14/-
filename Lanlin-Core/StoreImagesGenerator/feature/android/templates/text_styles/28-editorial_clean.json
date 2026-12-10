@@ -1,0 +1,14 @@
+{
+  "id": "editorial_clean",
+  "label": "编辑式简洁标题",
+  "font_id": "MontserratAlternates-Bold",
+  "emphasis_mode": "uniform",
+  "main_size_frac": 0.085,
+  "main_stroke_frac": 0.0,
+  "sub_stroke_frac": 0.0,
+  "line_gap_frac": 0.16,
+  "side_margin_frac": 0.2,
+  "shadow_alpha": 36,
+  "shadow_blur": 6,
+  "shadow_offsets": [[0, 2]]
+}

@@ -1,0 +1,1031 @@
+{
+  "blocking_conflicts": 36,
+  "conflicts": [
+    {
+      "scene": "tile-0",
+      "field": "group_count",
+      "draft": 2,
+      "review": 1,
+      "blocking": true
+    },
+    {
+      "scene": "tile-0",
+      "field": "group_priorities",
+      "draft": [
+        "P0",
+        "P1"
+      ],
+      "review": [
+        "P0"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-0",
+      "field": "element_type_counts",
+      "draft": {
+        "headline:title:1": 1,
+        "globe:other:1": 1,
+        "portrait-circles:card_group:3": 1,
+        "dotted-route:decoration:1": 1,
+        "airplane:decoration:1": 1,
+        "tagline:title:1": 1,
+        "lower-corner-photo:photo:1": 1
+      },
+      "review": {
+        "frame-journey-title:title:1": 1,
+        "earth-globe:decoration:1": 1,
+        "traveler-portrait-medallions:photo:3": 1,
+        "flight-route-and-airplane:decoration:1": 1,
+        "travel-world-title:title:1": 1
+      },
+      "blocking": true
+    },
+    {
+      "scene": "tile-0",
+      "field": "visible_fragment_counts",
+      "draft": [
+        [
+          "airplane",
+          1
+        ],
+        [
+          "dotted-route",
+          1
+        ],
+        [
+          "globe",
+          2
+        ],
+        [
+          "headline",
+          1
+        ],
+        [
+          "lower-corner-photo",
+          1
+        ],
+        [
+          "portrait-circles",
+          3
+        ],
+        [
+          "tagline",
+          1
+        ]
+      ],
+      "review": [
+        [
+          "earth-globe",
+          1
+        ],
+        [
+          "flight-route-and-airplane",
+          1
+        ],
+        [
+          "frame-journey-title",
+          1
+        ],
+        [
+          "travel-world-title",
+          1
+        ],
+        [
+          "traveler-portrait-medallions",
+          3
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-0",
+      "field": "overflow",
+      "draft": [
+        [
+          "airplane",
+          [
+            "right"
+          ]
+        ],
+        [
+          "dotted-route",
+          [
+            "left",
+            "right"
+          ]
+        ],
+        [
+          "globe",
+          [
+            "right"
+          ]
+        ],
+        [
+          "headline",
+          []
+        ],
+        [
+          "lower-corner-photo",
+          [
+            "bottom",
+            "right"
+          ]
+        ],
+        [
+          "portrait-circles",
+          []
+        ],
+        [
+          "tagline",
+          []
+        ]
+      ],
+      "review": [
+        [
+          "earth-globe",
+          []
+        ],
+        [
+          "flight-route-and-airplane",
+          [
+            "right"
+          ]
+        ],
+        [
+          "frame-journey-title",
+          []
+        ],
+        [
+          "travel-world-title",
+          []
+        ],
+        [
+          "traveler-portrait-medallions",
+          []
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-0",
+      "field": "rotation_directions",
+      "draft": [
+        [
+          "airplane",
+          -1
+        ],
+        [
+          "dotted-route",
+          0
+        ],
+        [
+          "globe",
+          0
+        ],
+        [
+          "headline",
+          0
+        ],
+        [
+          "lower-corner-photo",
+          1
+        ],
+        [
+          "portrait-circles",
+          0
+        ],
+        [
+          "tagline",
+          0
+        ]
+      ],
+      "review": [
+        [
+          "earth-globe",
+          0
+        ],
+        [
+          "flight-route-and-airplane",
+          0
+        ],
+        [
+          "frame-journey-title",
+          0
+        ],
+        [
+          "travel-world-title",
+          0
+        ],
+        [
+          "traveler-portrait-medallions",
+          0
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-0",
+      "field": "relation_types",
+      "draft": [
+        "bleeds",
+        "contains",
+        "in_front_of",
+        "in_front_of",
+        "left_of",
+        "overlaps",
+        "overlaps"
+      ],
+      "review": [
+        "above",
+        "behind",
+        "below",
+        "in_front_of",
+        "overlaps"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "group_count",
+      "draft": 2,
+      "review": 1,
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "group_priorities",
+      "draft": [
+        "P0",
+        "P1"
+      ],
+      "review": [
+        "P0"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "element_type_counts",
+      "draft": {
+        "destination-screen:panel:1": 1,
+        "upper-left-photo-card:photo:1": 1,
+        "right-photo-card:photo:1": 1,
+        "lower-left-photo-card:photo:1": 1,
+        "object-cluster:decoration:3": 1,
+        "metric-badge:badge:1": 1
+      },
+      "review": {
+        "rounded-destination-photos:photo:2": 1,
+        "portrait-photo-overlays:photo:3": 1,
+        "route-line-and-travel-stickers:decoration:1": 1,
+        "community-count-badge:badge:1": 1
+      },
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "visible_fragment_counts",
+      "draft": [
+        [
+          "destination-screen",
+          1
+        ],
+        [
+          "lower-left-photo-card",
+          1
+        ],
+        [
+          "metric-badge",
+          1
+        ],
+        [
+          "object-cluster",
+          3
+        ],
+        [
+          "right-photo-card",
+          1
+        ],
+        [
+          "upper-left-photo-card",
+          1
+        ]
+      ],
+      "review": [
+        [
+          "community-count-badge",
+          1
+        ],
+        [
+          "portrait-photo-overlays",
+          3
+        ],
+        [
+          "rounded-destination-photos",
+          2
+        ],
+        [
+          "route-line-and-travel-stickers",
+          1
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "overflow",
+      "draft": [
+        [
+          "destination-screen",
+          [
+            "top"
+          ]
+        ],
+        [
+          "lower-left-photo-card",
+          [
+            "bottom",
+            "left"
+          ]
+        ],
+        [
+          "metric-badge",
+          []
+        ],
+        [
+          "object-cluster",
+          []
+        ],
+        [
+          "right-photo-card",
+          [
+            "right"
+          ]
+        ],
+        [
+          "upper-left-photo-card",
+          [
+            "left",
+            "top"
+          ]
+        ]
+      ],
+      "review": [
+        [
+          "community-count-badge",
+          []
+        ],
+        [
+          "portrait-photo-overlays",
+          [
+            "left"
+          ]
+        ],
+        [
+          "rounded-destination-photos",
+          [
+            "bottom",
+            "left"
+          ]
+        ],
+        [
+          "route-line-and-travel-stickers",
+          []
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "rotation_directions",
+      "draft": [
+        [
+          "destination-screen",
+          0
+        ],
+        [
+          "lower-left-photo-card",
+          1
+        ],
+        [
+          "metric-badge",
+          0
+        ],
+        [
+          "object-cluster",
+          -1
+        ],
+        [
+          "right-photo-card",
+          -1
+        ],
+        [
+          "upper-left-photo-card",
+          1
+        ]
+      ],
+      "review": [
+        [
+          "community-count-badge",
+          0
+        ],
+        [
+          "portrait-photo-overlays",
+          1
+        ],
+        [
+          "rounded-destination-photos",
+          0
+        ],
+        [
+          "route-line-and-travel-stickers",
+          0
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-1",
+      "field": "relation_types",
+      "draft": [
+        "above",
+        "behind",
+        "behind",
+        "behind",
+        "overlaps",
+        "overlaps"
+      ],
+      "review": [
+        "below",
+        "in_front_of",
+        "overlaps"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-2",
+      "field": "group_count",
+      "draft": 2,
+      "review": 1,
+      "blocking": true
+    },
+    {
+      "scene": "tile-2",
+      "field": "group_priorities",
+      "draft": [
+        "P0",
+        "P1"
+      ],
+      "review": [
+        "P0"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-2",
+      "field": "element_type_counts",
+      "draft": {
+        "editor-screen:panel:1": 1,
+        "item-rows:card_group:4": 1,
+        "transport-icon-row:decoration:5": 1,
+        "title:title:1": 1,
+        "number-circle:decoration:1": 1
+      },
+      "review": {
+        "build-map-title:title:1": 1,
+        "map-editor-panel:panel:1": 1
+      },
+      "blocking": true
+    },
+    {
+      "scene": "tile-2",
+      "field": "visible_fragment_counts",
+      "draft": [
+        [
+          "editor-screen",
+          1
+        ],
+        [
+          "item-rows",
+          4
+        ],
+        [
+          "number-circle",
+          1
+        ],
+        [
+          "title",
+          1
+        ],
+        [
+          "transport-icon-row",
+          5
+        ]
+      ],
+      "review": [
+        [
+          "build-map-title",
+          1
+        ],
+        [
+          "map-editor-panel",
+          1
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-2",
+      "field": "overflow",
+      "draft": [
+        [
+          "editor-screen",
+          [
+            "bottom"
+          ]
+        ],
+        [
+          "item-rows",
+          [
+            "bottom"
+          ]
+        ],
+        [
+          "number-circle",
+          []
+        ],
+        [
+          "title",
+          []
+        ],
+        [
+          "transport-icon-row",
+          []
+        ]
+      ],
+      "review": [
+        [
+          "build-map-title",
+          []
+        ],
+        [
+          "map-editor-panel",
+          [
+            "bottom"
+          ]
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-2",
+      "field": "rotation_directions",
+      "draft": [
+        [
+          "editor-screen",
+          0
+        ],
+        [
+          "item-rows",
+          0
+        ],
+        [
+          "number-circle",
+          0
+        ],
+        [
+          "title",
+          0
+        ],
+        [
+          "transport-icon-row",
+          0
+        ]
+      ],
+      "review": [
+        [
+          "build-map-title",
+          0
+        ],
+        [
+          "map-editor-panel",
+          0
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-2",
+      "field": "relation_types",
+      "draft": [
+        "above",
+        "contains",
+        "contains",
+        "left_of"
+      ],
+      "review": [
+        "above"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-3",
+      "field": "group_count",
+      "draft": 2,
+      "review": 1,
+      "blocking": true
+    },
+    {
+      "scene": "tile-3",
+      "field": "group_priorities",
+      "draft": [
+        "P0",
+        "P1"
+      ],
+      "review": [
+        "P0"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-3",
+      "field": "element_type_counts",
+      "draft": {
+        "overview-panel:panel:1": 1,
+        "trip-rows:card_group:4": 1,
+        "map-card:card:1": 1,
+        "title:title:1": 1,
+        "number-circle:decoration:1": 1
+      },
+      "review": {
+        "trip-list-panel:panel:1": 1,
+        "trip-row-cards:card_group:4": 1,
+        "track-trip-title:title:1": 1
+      },
+      "blocking": true
+    },
+    {
+      "scene": "tile-3",
+      "field": "visible_fragment_counts",
+      "draft": [
+        [
+          "map-card",
+          1
+        ],
+        [
+          "number-circle",
+          1
+        ],
+        [
+          "overview-panel",
+          1
+        ],
+        [
+          "title",
+          1
+        ],
+        [
+          "trip-rows",
+          4
+        ]
+      ],
+      "review": [
+        [
+          "track-trip-title",
+          1
+        ],
+        [
+          "trip-list-panel",
+          1
+        ],
+        [
+          "trip-row-cards",
+          4
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-3",
+      "field": "overflow",
+      "draft": [
+        [
+          "map-card",
+          []
+        ],
+        [
+          "number-circle",
+          []
+        ],
+        [
+          "overview-panel",
+          [
+            "top"
+          ]
+        ],
+        [
+          "title",
+          []
+        ],
+        [
+          "trip-rows",
+          [
+            "right"
+          ]
+        ]
+      ],
+      "review": [
+        [
+          "track-trip-title",
+          []
+        ],
+        [
+          "trip-list-panel",
+          [
+            "top"
+          ]
+        ],
+        [
+          "trip-row-cards",
+          []
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-3",
+      "field": "rotation_directions",
+      "draft": [
+        [
+          "map-card",
+          0
+        ],
+        [
+          "number-circle",
+          0
+        ],
+        [
+          "overview-panel",
+          0
+        ],
+        [
+          "title",
+          0
+        ],
+        [
+          "trip-rows",
+          0
+        ]
+      ],
+      "review": [
+        [
+          "track-trip-title",
+          0
+        ],
+        [
+          "trip-list-panel",
+          0
+        ],
+        [
+          "trip-row-cards",
+          0
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-3",
+      "field": "relation_types",
+      "draft": [
+        "above",
+        "contains",
+        "contains",
+        "in_front_of",
+        "left_of"
+      ],
+      "review": [
+        "below",
+        "in_front_of",
+        "overlaps"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-4",
+      "field": "group_count",
+      "draft": 2,
+      "review": 1,
+      "blocking": true
+    },
+    {
+      "scene": "tile-4",
+      "field": "group_priorities",
+      "draft": [
+        "P0",
+        "P1"
+      ],
+      "review": [
+        "P0"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-4",
+      "field": "element_type_counts",
+      "draft": {
+        "arrival-screen:panel:1": 1,
+        "arrival-modal:card:1": 1,
+        "route-sticker:decoration:1": 1,
+        "bottom-cta:badge:1": 1,
+        "title:title:1": 1,
+        "number-circle:decoration:1": 1
+      },
+      "review": {
+        "roam-world-title:title:1": 1,
+        "arrival-scene-panel:panel:1": 1,
+        "arrival-modal-card:card:1": 1,
+        "route-status-pill:badge:1": 1
+      },
+      "blocking": true
+    },
+    {
+      "scene": "tile-4",
+      "field": "visible_fragment_counts",
+      "draft": [
+        [
+          "arrival-modal",
+          1
+        ],
+        [
+          "arrival-screen",
+          1
+        ],
+        [
+          "bottom-cta",
+          1
+        ],
+        [
+          "number-circle",
+          1
+        ],
+        [
+          "route-sticker",
+          1
+        ],
+        [
+          "title",
+          1
+        ]
+      ],
+      "review": [
+        [
+          "arrival-modal-card",
+          1
+        ],
+        [
+          "arrival-scene-panel",
+          1
+        ],
+        [
+          "roam-world-title",
+          1
+        ],
+        [
+          "route-status-pill",
+          1
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-4",
+      "field": "overflow",
+      "draft": [
+        [
+          "arrival-modal",
+          []
+        ],
+        [
+          "arrival-screen",
+          [
+            "bottom"
+          ]
+        ],
+        [
+          "bottom-cta",
+          []
+        ],
+        [
+          "number-circle",
+          [
+            "left"
+          ]
+        ],
+        [
+          "route-sticker",
+          []
+        ],
+        [
+          "title",
+          []
+        ]
+      ],
+      "review": [
+        [
+          "arrival-modal-card",
+          []
+        ],
+        [
+          "arrival-scene-panel",
+          [
+            "bottom"
+          ]
+        ],
+        [
+          "roam-world-title",
+          []
+        ],
+        [
+          "route-status-pill",
+          []
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-4",
+      "field": "rotation_directions",
+      "draft": [
+        [
+          "arrival-modal",
+          0
+        ],
+        [
+          "arrival-screen",
+          0
+        ],
+        [
+          "bottom-cta",
+          0
+        ],
+        [
+          "number-circle",
+          0
+        ],
+        [
+          "route-sticker",
+          0
+        ],
+        [
+          "title",
+          0
+        ]
+      ],
+      "review": [
+        [
+          "arrival-modal-card",
+          0
+        ],
+        [
+          "arrival-scene-panel",
+          0
+        ],
+        [
+          "roam-world-title",
+          0
+        ],
+        [
+          "route-status-pill",
+          0
+        ]
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "tile-4",
+      "field": "relation_types",
+      "draft": [
+        "above",
+        "contains",
+        "contains",
+        "contains",
+        "in_front_of",
+        "left_of"
+      ],
+      "review": [
+        "above",
+        "in_front_of",
+        "in_front_of"
+      ],
+      "blocking": true
+    },
+    {
+      "scene": "background",
+      "field": "continuity",
+      "draft": "five adjacent portrait panels are separated by narrow pale gutters; a blue sky, white-cloud atmosphere and occasional pale cloud banks carry visually across the panel sequence, while the hue and cloud density deliberately vary per panel rather than forming one pixel-continuous panorama",
+      "review": "continuous_span",
+      "blocking": true
+    }
+  ]
+}

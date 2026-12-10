@@ -1,0 +1,20 @@
+{
+  "id": "seed_9ad5223e75f8b914",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Sena', featuring playful, rounded, and slightly italicized script-like typography. The letters are bright yellow with a subtle gradient, giving them a soft, glossy finish, and have a thick, rich purple 3D extrusion effect. The background is a vibrant gradient from magenta on the left to bright blue on the right. Surrounding the wordmark are scattered decorative elements including small pink and yellow stars, pink and purple hearts, and two emoji-style speech bubbles (one with a happy face, one with a heart). The overall design is cheerful, energetic, and inviting, with a clean, typography-focused composition. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 48
+  },
+  "created_at": "2026-09-10T11:43:46.740067+00:00",
+  "updated_at": "2026-09-10T11:43:46.740067+00:00"
+}

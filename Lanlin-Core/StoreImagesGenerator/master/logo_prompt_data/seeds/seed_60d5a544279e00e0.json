@@ -1,0 +1,20 @@
+{
+  "id": "seed_60d5a544279e00e0",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Grúa', featuring stylized, thick, rounded, bubble-like letterforms with a glossy, liquid appearance. The letters are white with strong blue outlines and subtle inner blue gradients, creating a 3D effect. The wordmark is integrated with flowing, wave-like blue elements that extend around the text. The background is a vibrant blue gradient, transitioning from a deeper purple-blue at the top to a lighter, brighter blue at the bottom. Include small white stars, hearts, a speech bubble icon, and a thumbs-up icon scattered around the text. The overall style should be playful, friendly, and dynamic. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 17
+  },
+  "created_at": "2026-09-10T11:43:46.729134+00:00",
+  "updated_at": "2026-09-10T11:43:46.729134+00:00"
+}

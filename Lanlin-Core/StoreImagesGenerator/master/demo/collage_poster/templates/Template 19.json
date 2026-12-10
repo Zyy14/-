@@ -1,0 +1,208 @@
+{
+  "id": "Template 19",
+  "label": "模版19：（圆圈四环粉紫黄）",
+  "engine": "designer_ai",
+  "toolflow_enabled": true,
+  "tiles": 4,
+  "source_draft": "be4071dc-b5fa-4719-bc0a-e0e8d14d5678",
+  "preview_images": [
+    {
+      "path": "references/Template 19/evidence/page_0.png",
+      "label": "效果图 1"
+    },
+    {
+      "path": "references/Template 19/evidence/page_1.png",
+      "label": "效果图 2"
+    },
+    {
+      "path": "references/Template 19/evidence/page_2.png",
+      "label": "效果图 3"
+    },
+    {
+      "path": "references/Template 19/evidence/page_3.png",
+      "label": "效果图 4"
+    }
+  ],
+  "pages": [
+    {
+      "index": 0,
+      "prompt": "Edit the reference image by adding only the revised foreground; do not describe or alter the background in this pass. There is no phone and no app-screen functional region in the reference, so do not add either. Preserve the exact placement, size, angle, and alignment of all foreground regions: the centered wide one-line title plaque near the top, the wide decorative plaque immediately below it, the large central circular portrait, the dashed circular orbit with four small medallions at the top, left, right, and bottom, the centered one-line greeting plaque in the lower-middle area, and the two bottom metric groups. Replace the upper title with “ROAMLY” and the lower greeting with “Find Your Next Story,” keeping their original line counts, approximate text scale, and centered alignment; remove all original wording. Keep the same person within the same circular area and approximate upper-body crop, but change her styling to a coral windbreaker and beige bucket hat and change her action to holding an unfolded travel map at chest level. Replace the five stars in the upper decorative plaque with five compass-rose emblems. Replace the four orbit decorations with a compass, passport, trail marker, and folded-map icon while preserving their positions, sizes, and attachment to the orbit. Redesign the two bottom badges as travel-planning metrics with new copy. Apply a new deep-teal, coral, warm-sand, and cream brand palette to all foreground elements.",
+      "decor_prompt": "On a solid pure chroma green (#00FF00) background, create only the isolated person and decorative overlay elements from the reference layout. Keep the same person in the same large central circular region, at the same approximate scale and upper-body crop, but dress her in a coral windbreaker and beige bucket hat and change her action to holding an unfolded travel map at chest level. Retain the white circular portrait border. Preserve the large dashed circular orbit around her and the four small circular medallions at its exact top, left, right, and bottom anchor points. Replace their contents with a compass, passport, trail marker, and folded-map symbol in deep teal, coral, warm sand, and cream. Preserve the top wide decorative plaque and replace its five stars with five compass-rose emblems. Keep the two bottom circular badge icons in their original positions but redesign them as travel-planning symbols. Any title plaques included must remain blank, with no lettering. Do not draw a background scene, phone, app screen, interface, title text, greeting text, or metric text.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": false,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create only the replacement background layer based on the reference structure, at 1290×2796. Preserve the broad outer margin and the tall inset panel with large rounded corners rather than making the artwork full bleed. Use a modern outdoor travel-journal theme with a warm ivory outer field and a vertical gradient inside the rounded panel, transitioning from pale sandy peach near the top to deep teal near the bottom. Maintain generous visual breathing room behind the upper title area, the central portrait area, and the lower information area. Replace the original grid and light effects with subtle topographic contour lines and restrained map-like route textures, using coral, warm sand, cream, and teal brand colors. Do not include any phone, interface, person, title, text, badge, icon, orbit, or foreground decoration.",
+      "ai_prompt": "Modify the reference artwork as a complete 1290×2796 App Store page.\n\n**STRICT LAYOUT PRESERVATION:**\nKeep the exact original composition, proportions, and element positions. Preserve the tall inset rounded rectangular panel, the centered one-line title plaque near the top, the wide decorative plaque directly below it, and the centered greeting plaque in the lower-middle area.\n\nKeep the main person inside the same large central circular region, maintaining the original portrait scale, circular crop, and approximate upper-body proportions.\n\nPreserve the large dashed circular orbit and its four small circular decorations at the exact top, left, right, and bottom positions. Keep both bottom metric groups in their original positions and maintain their visual hierarchy.\n\nDo not add any phone, app interface, functional screen, or unrelated layout elements.\n\n**BACKGROUND — ADAPTIVE THEME GRADIENT:**\nPreserve the original rounded background panel and its subtle, semi-transparent fine grid texture.\n\nThe grid pattern must remain visible and evenly distributed, with a delicate translucent appearance. Do not remove, replace, or exaggerate the grid.\n\nIMPORTANT: The background color must NOT remain fixed to the original reference palette. Automatically derive a beautiful, harmonious gradient palette from the current target theme.\n\nChoose a suitable dominant color based on the actual target theme, then create a visually pleasing gradient using complementary lighter and darker shades of that color, with carefully selected supporting accent tones.\n\nDifferent target themes must be allowed to produce noticeably different background color combinations. For example, do not repeatedly default to purple, yellow, or the original reference colors.\n\nKeep the background bright, clean, modern, and visually rich. Avoid muddy colors, excessive saturation, harsh color clashes, or random multi-color gradients.\n\nThe same theme-derived color direction should also influence the title plaque, greeting plaque, decorative elements, and bottom details to create one cohesive visual identity.\n\n**FIVE-STAR RATING — MUST BE PRESERVED:**\nKeep the original five-star rating row directly below the top title plaque.\n\nPreserve its original position, horizontal arrangement, approximate size, spacing, and decorative plaque structure.\n\nThe five stars must remain recognizable, conventional rating stars. They must NOT be replaced with theme-related objects, icons, symbols, badges, or other decorative elements.\n\nShow either five completely filled stars or four completely filled stars with the fifth star approximately half-filled, creating a premium 4.5–5.0 star rating appearance.\n\nNever show fewer than four and a half stars. Do not remove, reduce, distort, or rearrange the five-star rating display.\n\n**COMPLETE REPLACEMENT OF ALL FOUR CIRCULAR ICONS — HIGHEST PRIORITY:**\nThe four small circular decorations surrounding the central person's dashed orbit must ALL be completely redesigned according to the current target theme.\n\nThis is a mandatory full replacement, NOT a recoloring task.\n\nIdentify four distinct, recognizable objects, symbols, or miniature illustrations that directly represent the current target app's actual theme and purpose.\n\nEach of the four circles must contain a different theme-relevant visual element. All four must belong to the SAME target theme.\n\nCompletely remove every original source-theme object, icon, illustration, and visual reference from all four circles.\n\nDo not retain any original map, location pin, compass, travel symbol, or navigation-related material unless it is explicitly relevant to the new target theme.\n\nDo not simply change the colors of the old icons. Replace their actual visual content with entirely new theme-specific assets.\n\nKeep the original four circular containers, their exact anchor positions, scale, and overall visual treatment. Only replace the content inside them.\n\n**CENTRAL PERSON AND THEME REPLACEMENT:**\nCompletely restyle the central person's clothing, accessories, pose details, and any held objects to naturally represent the current target theme.\n\nReplace all recognizable original theme-specific styling and props. Do not retain source-theme accessories or objects that conflict with the new target theme.\n\nMaintain the original central portrait composition, circular crop, and approximate body proportions.\n\n**TEXT AND BOTTOM METRICS:**\nReplace the top title and lower greeting with suitable wording for the current target app.\n\nUpdate both bottom metric groups with relevant promotional metrics and wording that accurately fit the target app category.\n\nKeep all text short, readable, and visually consistent with the overall promotional design.\n\n**GLOBAL THEME CONSISTENCY — ABSOLUTE PRIORITY:**\nThe current target theme is the ONLY valid source of thematic content.\n\nEvery person, outfit, accessory, object, decorative icon, and visual element must belong to the same target theme.\n\nBefore generating, identify the actual target app category and its defining visual objects. Use that understanding to replace every source-theme element individually.\n\nNever retain old theme-specific content simply because it exists in the reference image. Never introduce unrelated app categories, random lifestyle objects, or mixed thematic concepts.\n\nPreserve the original template's layout and visual design language, but completely replace its theme-specific content.\n\n**FINAL REQUIREMENTS:**\nMaintain the original composition, visual hierarchy, rounded shapes, and polished promotional style.\n\nThe background grid may remain consistent in structure, but its gradient colors must adapt beautifully to each new target theme.\n\nThe five-star rating must remain a five-star rating.\n\nAll four circular orbit icons must be fully replaced with new, distinct elements from the current target theme.\n\nOutput at exactly 1290×2796.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 19/evidence/page_0.png"
+    },
+    {
+      "index": 1,
+      "prompt": "Using the reference image as the modification target, add or revise only the foreground elements; do not describe or alter the background. Keep the phone on the right side of the person with the same size and nearly upright angle. Keep the phone screen's functional layout: one large primary visual/content region in the upper and central screen, plus a compact horizontal control/navigation strip along the bottom, with the actual interface replaced by the user's own screenshot. Keep the single-line title area in the upper-right with the same position, size, and alignment, but replace the original wording with the new title “Grow Happy”. Keep the person in the central-lower area with the same approximate scale and crop. Keep the decorative placements and relationships: the upper-left feature graphic remains linked to the product shown on the phone, the small accents remain around the title area, and the lower interaction pill and two circular avatar elements remain in their original lower positions and proportions. Change the person into the same woman wearing a coral utility jacket over a mint top, presenting the phone with a welcoming gesture and a small botanical accessory. Replace the upper feature graphic with a stylized seedling-and-planter feature corresponding to the new botanical-wellness product, redraw the accents as mint and coral leaf-shaped glints, and change the lower interaction content and avatar styling to match the botanical community theme. Use a new teal, mint, coral, and warm-cream brand palette. Do not include any background instructions in this prompt, and do not use this prompt alone to generate the complete image.",
+      "decor_prompt": "On a pure solid green chroma-key background, add only the foreground person and the decorative elements from the reference composition. Keep the person in the same central-lower region, with the same approximate scale and crop, and keep the phone in the same right-side position, size, and nearly upright angle. Change the person's styling to a bright coral utility jacket over a mint top, with a small botanical accessory, and change the pose so she presents the phone while making a confident welcoming gesture. Keep the phone screen as a replaceable screen with the same large upper/main content region and compact bottom control/navigation strip, without reproducing the reference UI. In the upper-left decorative position, place a stylized floating seedling-and-planter feature graphic that corresponds to the botanical feature highlighted on the phone, preserving its relationship to the phone rather than making it an unrelated object. Keep the small sparkle accents around the upper-right title area but redraw them as mint and coral leaf-shaped glints. Keep the lower interaction pill in the same position and size, replacing its contents with a coral heart and small leaf icons. Keep the two lower circular avatar elements in their original positions and approximate sizes, but give them botanical-wellness community portraits with teal and coral borders. Use the new teal, mint, coral, and warm-cream brand colors. Do not add a background, phone body, title text, or any other elements.",
+      "models": [
+        {
+          "gender": "female"
+        }
+      ],
+      "has_person": true,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create only the background layer for the existing 1290×2796 vertical composition. Preserve the reference background structure: a tall inset rounded panel with generous white outer margins, a large open light central area, a colored rounded upper section with a diagonal transition into the open center, and a colored rounded lower section rising diagonally from the bottom. Change the theme to a fresh urban greenhouse and botanical-wellness atmosphere, using a new brand palette of deep teal, mint, coral, and warm cream, with a soft tonal gradient flowing from mint-teal in the upper area toward warmer coral-teal near the lower area. Keep the broad negative space in the center so the foreground elements remain unobstructed. Do not draw or describe a phone, screen, person, title, text, or decorations.",
+      "ai_prompt": "\nModify the reference artwork as a complete 1290×2796 App Store page.\n\nSTRICT LAYOUT PRESERVATION:\nPreserve the original composition, proportions, and placement of all major elements. Keep the upper decorative area, the large starburst greeting element on the upper-right side, the central person with the same approximate scale and pose, and the smartphone held beside the person.\n\nKeep the original diagonal triangular composition at the bottom, including the two overlapping geometric triangular sections, their angles, positions, proportions, and overall silhouette. Preserve the bottom chat bubble, avatar placements, and decorative arrangement.\n\nDo not redesign the overall layout or introduce additional sections.\n\n3D THEME OBJECT REPLACEMENT:\nCompletely replace the original top decorative 3D object with a new high-quality 3D object that directly represents the current target theme.\n\nThe object must be selected according to the actual input theme, not copied from the original reference. Use a recognizable, attractive, polished 3D representation of the target theme's most suitable signature object.\n\nAll small decorative objects surrounding it must also belong to the same theme. Do not reuse the original map, location pin, or other source-specific objects unless they genuinely match the new target theme.\n\nGREETING STAR TEXT:\nThe large starburst must contain a short, friendly greeting expression rather than an app name, brand name, or product title.\n\nUse natural greeting words such as \"Hi!\", \"Hey!\", \"Hello!\" or another similarly short conversational expression. Keep the text bold, playful, highly readable, and visually centered inside the star.\n\nDo not place the app name inside the starburst.\n\nCOLOR AND GEOMETRY:\nThe two bottom triangular sections must share a coordinated gradient palette. Derive their colors from the same target-theme primary palette used throughout the four-image set.\n\nUse harmonious transitions between the primary hue, lighter tonal variations, and complementary accent colors. Avoid unrelated color combinations, excessive contrast, or random neon colors.\n\nThe two triangles should look like parts of one cohesive design system, not two independently colored shapes.\n\nPERSON AND SMARTPHONE:\nRestyle the person's clothing, accessories, and overall visual appearance to suit the current target theme while preserving the original person placement, body proportions, and approximate pose.\n\nKeep the smartphone in the same hand and position. Its visible screen must display a believable app interface that belongs exclusively to the current target theme. Replace all original screen content, imagery, icons, labels, and interface details with relevant target-theme content.\n\nCHAT AND AVATAR DETAILS:\nReplace the chat message with a short, friendly expression that naturally fits the target app's context. Update the avatar styling and any visible decorative stickers to complement the same theme.\n\nTHEME CONSISTENCY — ABSOLUTE PRIORITY:\nEvery visible object, 3D decoration, person styling, smartphone screen, chat element, avatar, and geometric color must support one unified target theme.\n\nDo not mix unrelated app categories, lifestyle objects, or visual concepts. Never retain recognizable source-theme elements simply because they appeared in the original reference.\n\nFINAL REQUIREMENTS:\nMaintain the original layout, visual hierarchy, dimensional depth, and polished promotional style. Ensure the 3D object, starburst, person, smartphone, and bottom triangles form one visually harmonious composition.\n\nOutput at exactly 1290×2796.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "manual",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 19/evidence/page_1.png"
+    },
+    {
+      "index": 2,
+      "prompt": "Use the reference as the edit base and add only the revised foreground elements for the second pass. There is no phone or hardware frame in the reference, so do not add one. Preserve the centered, upright large rounded app-screen panel at exactly the same position and scale. Preserve only its functional region structure: a compact social row at the top, a centered single-line internal heading beneath it, a large primary visual region, an overlapping information card, a horizontal thumbnail/gallery strip, and a lower stacked summary/list region; do not reproduce the reference’s specific interface content. Keep the main title region in the same upper position, with the same size, one-line centered alignment, and slightly tilted rounded container, but replace its wording with “DISCOVER THE WILD!” and restyle it in deep navy and teal. Keep the internal title pill in its original position and size with one centered line reading “Your Next Trail Awaits.” Retain the two small circular head-and-shoulders portrait regions at the upper left and upper right of the panel. Restyle the left woman in a teal trail jacket, smiling while adjusting a binocular strap, and the right man in a coral shell jacket, raising a compact compass. Keep the small rounded reaction chip directly to the right of the left portrait, but replace its symbols with a hiking boot and mountain flag. Keep the large decoration attached to and protruding from the lower-right edge of the panel, still pointing toward the large primary visual region, but turn it into a coral-and-mint 3D compass beacon. Replace all purple-and-yellow branding with seafoam, deep navy, teal, and coral. Remove all original text. Do not describe or alter the background.",
+      "decor_prompt": "Create a foreground overlay only on a perfectly solid chroma-key green background, #00FF00, at 1290×2796. Preserve the reference placement and scale of the two people: one small circular head-and-shoulders portrait at the upper-left area of the app panel and one matching circular head-and-shoulders portrait at the upper-right area. Keep the same two corresponding subjects, but restyle the left woman in a teal trail jacket, smiling while adjusting a visible binocular strap, and the right man in a coral shell jacket, raising a compact compass near his shoulder. Retain the circular portrait crops and change their accents to the new teal, navy, mint, and coral branding. In the exact position immediately to the right of the left portrait, place a small rounded reaction chip containing a stylized hiking boot and mountain flag instead of the original symbols. At the same lower-right-edge position and size as the original protruding marker, add a coral-and-mint 3D compass beacon, maintaining its attachment to the panel edge and its inward pointing relationship to the large primary visual region. Do not draw any background scene, phone, device frame, app-screen panel, interface content, title container, title text, or other text.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create only the replacement background layer for the reference layout at 1290×2796. Use a full-bleed vertical canvas with no border or outer margin, following the reference’s top-to-bottom gradient structure. Change the theme to a fresh alpine-expedition atmosphere with a pale seafoam upper area transitioning vertically into deep ocean navy toward the bottom. Replace the original regular grid treatment with subtle low-contrast topographic contour lines and sparse tonal ridge patterns. Keep the central area visually restrained and readable, with detail mainly visible across the exposed upper field and narrow side areas; do not introduce a separate white blank section. Use a new seafoam, teal, navy, and restrained coral brand palette. Do not include a phone, app screen, interface regions, people, portraits, headline, text, title container, reaction chip, marker, or any foreground decoration.",
+      "ai_prompt": "BACKGROUND — ADAPTIVE THEME GRADIENT:\n\nPreserve the original background structure, geometric grid texture, and overall visual composition.\n\nKeep a subtle, semi-transparent fine grid pattern across the entire background. The grid must remain evenly distributed, delicate, and clearly visible without overpowering the design.\n\nIMPORTANT: Do NOT lock the background to the original purple color or any fixed color combination.\n\nAutomatically derive a beautiful, harmonious gradient palette from the current target theme. Choose a suitable dominant hue based on the actual target app category, then create an attractive gradient using coordinated lighter and darker shades, with carefully selected complementary accent colors.\n\nAllow the background hue and gradient colors to change noticeably when the target theme changes. Do not repeatedly generate purple-yellow, purple-pink, or other fixed combinations.\n\nThe background should feel bright, modern, polished, and visually appropriate for the target theme.\n\nThe headline plaque, decorative elements, chat bubbles, and other interface accents should use coordinated colors derived from the same target-theme palette.\n\n**UNIFIED COLOR SYSTEM:**\n\nUse one adaptive color palette for the entire screenshot.\n\nThe background, headline plaque, interface accents, chat bubbles, icons, and decorative objects must share the same overall color direction.\n\nUse the target theme's primary color as the foundation, supported by harmonious lighter and darker variations, restrained complementary accents, and suitable neutral tones.\n\nDo not independently invent unrelated dominant colors for different interface sections.\n\nThe final result should have a cohesive, professionally art-directed color identity while allowing different target themes to produce distinctly different color combinations.\n\nThe grid texture remains consistent, but the gradient colors must adapt to the new theme.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "library",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 19/evidence/page_2.png"
+    },
+    {
+      "index": 3,
+      "prompt": "Using the reference image as the modification source, add or revise only the preserved foreground structure on a 1290×2796 canvas: keep the centered phone in the same position, size, and angle; keep its screen's functional regions in the same arrangement, including the compact top header, wide upper visualization area, two horizontal control rows, large central image/content area, lower metrics-and-list area, and bottom navigation bar, with all interface content replaced by the user's screenshots. Keep the centered title area above the phone at the same size, position, one-line structure, and alignment, but replace the original wording with new title copy. The reference has no person, so add no person. There are no separate decorative objects to preserve or replace; add no unrelated decorations. Change the title treatment's rendering, the title copy, and the brand color palette. Do not describe or modify the background in this pass.",
+      "decor_prompt": "Create a pure green-screen overlay layer only. The reference contains no replaceable person and no separate decorative objects apart from the title treatment, so do not add any person, prop, callout card, arrow, or other decoration. Keep the layer completely pure chroma green with no background, phone, screen, title text, or extra graphics.",
+      "models": [],
+      "has_person": false,
+      "model_gender": "female",
+      "has_screenshot": true,
+      "screenshot_count": 1,
+      "render_mode": "ai_edit",
+      "layout_id": "",
+      "frame_style_id": "auto",
+      "decorate_mode": "edit",
+      "bg_prompt": "Create the background layer for the existing 1290×2796 vertical composition. Keep the same full-bleed background structure with no outer margin, the same centered content column, and clear negative space around the phone and above it for the title area. Replace the reference's purple grid look with a fresh, distinct editorial wellness-tech theme using a warm sunrise-to-soft-cream gradient and a restrained coral, sage, and deep-teal brand palette. Use only subtle abstract tonal variation and texture suited to the preserved foreground layout; do not reproduce the reference grid, its colors, or its specific visual motifs. Do not include a phone, screen, person, title, text, or decorative foreground objects.",
+      "ai_prompt": "BACKGROUND AND GRID TEXTURE — ADAPTIVE COLORS:\n\nPreserve the original successful grid-pattern background structure.\n\nKeep the fine, evenly distributed, semi-transparent grid lines, subtle texture, and clean geometric appearance.\n\nIMPORTANT: Preserve the grid design, NOT the original background colors.\n\nDo not lock the background to the original brown, purple, yellow, or any fixed color palette.\n\nAutomatically extract the most suitable dominant color from the current target theme and generate a beautiful, coordinated gradient background.\n\nUse harmonious tonal variations of the selected primary color, including lighter and darker shades, with restrained complementary accents.\n\nDifferent target themes must produce noticeably different background color combinations while maintaining the same clean grid-based visual style.\n\nKeep the gradient smooth, balanced, bright, and visually refined. Avoid muddy colors, excessive saturation, harsh color clashes, or random multicolor backgrounds.\n\n**COLOR COORDINATION:**\n\nDerive the headline plaque, smartphone interface accents, buttons, icons, and decorative details from the same target-theme color palette.\n\nMaintain a cohesive visual identity throughout the screenshot.\n\nScreenshots 1, 2, 3, and 4 should share the same overall target-theme color direction, but individual elements may use different lightness, darkness, and accent variations to create visual depth.\n\nDo not force every screenshot to use identical colors or fixed color combinations.\n\nThe same target theme should determine the color identity of the entire four-image set, rather than the original reference artwork.\n\nThe grid structure must remain recognizable, while its background gradient adapts naturally to every new target theme.",
+      "lock_layout": false,
+      "title": {
+        "mode": "ai_integrated",
+        "text_source": "ai",
+        "titles": [
+          {
+            "text": "",
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "style_source": "ai_mimic_reference",
+        "style": "random",
+        "main_title": "",
+        "subtitle": "",
+        "placements": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1.0
+          }
+        ],
+        "x": 0,
+        "y": 0
+      },
+      "ref_image": "references/Template 19/evidence/page_3.png"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_25d6f7819bd6c4fc",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Zelo', featuring stylized typography with a playful and rounded aesthetic. The letters are thick, bubble-like, and lowercase, with a white core transitioning to a soft light pink gradient, outlined by a vibrant hot pink stroke. Subtle white highlights on the top-left of each letter suggest a light source. The background is a dynamic, swirling gradient of bright pink and yellow. Small, simple decorative elements like four-pointed stars, 'x' shapes, circles, and squiggly lines in white, light pink, and light yellow are scattered around the wordmark, enhancing the whimsical feel. The overall design is cheerful, energetic, and inviting. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 62
+  },
+  "created_at": "2026-09-10T11:43:46.744014+00:00",
+  "updated_at": "2026-09-10T11:43:46.744014+00:00"
+}

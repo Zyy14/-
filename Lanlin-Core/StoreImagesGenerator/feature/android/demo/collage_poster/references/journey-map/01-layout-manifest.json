@@ -1,0 +1,52 @@
+{
+  "template_id": "journey-map",
+  "scenes": [
+    {
+      "id": "tile-0",
+      "canvas": {"w": 1290, "h": 2796},
+      "elements": [
+        {"id": "hero-title", "label": "Hero title (3 lines)", "role": "P1", "kind": "title_zone", "rect_norm": [0.10, 0.00, 0.84, 0.22], "z_order": 6},
+        {"id": "globe", "label": "Theme world / route globe", "role": "P0", "kind": "ai_region", "rect_norm": [0.07, 0.23, 0.93, 0.51], "z_order": 2},
+        {"id": "portraits", "label": "Three portrait medallions", "role": "P0", "kind": "group", "rect_norm": [0.05, 0.22, 0.91, 0.54], "z_order": 5},
+        {"id": "route-plane", "label": "Dotted route and moving motif", "role": "P0", "kind": "ai_region", "rect_norm": [0.00, 0.30, 0.99, 0.53], "z_order": 4},
+        {"id": "tagline", "label": "Lower editorial title", "role": "P1", "kind": "title_zone", "rect_norm": [0.02, 0.78, 0.76, 0.20], "z_order": 6},
+        {"id": "corner-photo", "label": "Bleeding tilted corner photo", "role": "P1", "kind": "card", "rect_norm": [0.81, 0.75, 0.19, 0.22], "z_order": 3, "rotation_visual": "top points right", "rotation_deg_visual": 15}
+      ]
+    },
+    {
+      "id": "tile-1",
+      "canvas": {"w": 1290, "h": 2796},
+      "elements": [
+        {"id": "destination-screen", "label": "Tall rounded screenshot panel; top bleed clipped", "role": "P0", "kind": "frame", "rect_norm": [0.11, 0.00, 0.84, 0.64], "z_order": 2},
+        {"id": "photo-upper-left", "label": "Portrait card upper-left; left bleed clipped", "role": "P0", "kind": "card", "rect_norm": [0.00, 0.01, 0.38, 0.31], "z_order": 4, "rotation_visual": "top points right", "rotation_deg_visual": 17},
+        {"id": "photo-right", "label": "Portrait card right", "role": "P0", "kind": "card", "rect_norm": [0.50, 0.24, 0.50, 0.39], "z_order": 5, "rotation_visual": "top points right", "rotation_deg_visual": 15},
+        {"id": "photo-lower-left", "label": "Portrait card lower-left", "role": "P0", "kind": "card", "rect_norm": [0.00, 0.57, 0.47, 0.42], "z_order": 4, "rotation_visual": "top points right", "rotation_deg_visual": 17},
+        {"id": "footer-metric", "label": "Theme object cluster and metric badge", "role": "P1", "kind": "ai_region", "rect_norm": [0.50, 0.66, 0.45, 0.29], "z_order": 3}
+      ]
+    },
+    {
+      "id": "tile-2",
+      "canvas": {"w": 1290, "h": 2796},
+      "elements": [
+        {"id": "title", "label": "Numbered editorial title", "role": "P1", "kind": "title_zone", "rect_norm": [0.07, 0.01, 0.88, 0.19], "z_order": 5},
+        {"id": "screenshot", "label": "Editor screenshot, bottom bleed", "role": "P0", "kind": "frame", "rect_norm": [0.04, 0.23, 0.92, 0.78], "z_order": 3}
+      ]
+    },
+    {
+      "id": "tile-3",
+      "canvas": {"w": 1290, "h": 2796},
+      "elements": [
+        {"id": "screenshot", "label": "Overview screenshot; top bleed clipped", "role": "P0", "kind": "frame", "rect_norm": [0.06, 0.00, 0.88, 0.73], "z_order": 2},
+        {"id": "title", "label": "Numbered editorial title", "role": "P1", "kind": "title_zone", "rect_norm": [0.04, 0.76, 0.92, 0.22], "z_order": 5}
+      ]
+    },
+    {
+      "id": "tile-4",
+      "canvas": {"w": 1290, "h": 2796},
+      "elements": [
+        {"id": "title", "label": "Numbered editorial title", "role": "P1", "kind": "title_zone", "rect_norm": [0.01, 0.01, 0.95, 0.18], "z_order": 5},
+        {"id": "screenshot", "label": "Arrival screenshot, bottom bleed", "role": "P0", "kind": "frame", "rect_norm": [0.06, 0.23, 0.88, 0.78], "z_order": 2}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_f9446e6450017aab",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a super cute, cheerful, cartoonish fox-like creature with bright yellow fur, white belly, and teal accents on its ears, back, and bushy tail. The creature has large, sparkling black eyes, rosy cheeks, and a wide, open-mouthed smile, conveying immense joy. It is depicted in a dynamic, playful pose, with its paws raised as if in mid-air. A glowing yellow star with a subtle trailing arc is positioned above and to the left, suggesting a magical element. Swirling, luminous light trails in pink and white encircle the character, adding to the sense of motion and wonder. The background is a vibrant gradient from electric purple to deep blue, adorned with scattered, glowing, colorful orbs (pink, yellow, light blue) and a subtle halftone dot pattern. The design should be in a soft 3D render style with smooth, rounded edges and a luminous quality. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 22
+  },
+  "created_at": "2026-09-10T11:43:49.035871+00:00",
+  "updated_at": "2026-09-10T11:43:49.035871+00:00"
+}

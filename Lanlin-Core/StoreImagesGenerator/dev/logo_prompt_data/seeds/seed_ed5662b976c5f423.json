@@ -1,0 +1,20 @@
+{
+  "id": "seed_ed5662b976c5f423",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Liri', featuring stylized, thick, rounded, bubble-like letterforms. Each letter should have a prominent outline that transitions from a warm orange at the top to a vibrant fuchsia at the bottom, with a light cream fill and subtle inner highlights. The wordmark should be slightly tilted upwards to the right. The background should be a soft, flowing gradient of pastel pinks, blues, and yellows, reminiscent of cotton candy. Scatter small, colorful confetti-like dots in pink, orange, blue, and purple around the letters. The overall design should be playful, sweet, and whimsical. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 22
+  },
+  "created_at": "2026-09-10T11:43:46.730505+00:00",
+  "updated_at": "2026-09-10T11:43:46.730505+00:00"
+}

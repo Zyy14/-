@@ -1,0 +1,369 @@
+{
+  "id": "pixelart-cards",
+  "label": "作品卡破框手持",
+  "steps": [
+    {
+      "id": "shot1",
+      "type": "load_asset",
+      "params": {
+        "from": "screenshots",
+        "index": 0
+      }
+    },
+    {
+      "id": "ref_cards",
+      "type": "load_asset",
+      "params": {
+        "path": "references/pixelart-cards/hero.png"
+      }
+    },
+    {
+      "id": "theme",
+      "type": "analyze_theme",
+      "inputs": [
+        "shot1"
+      ]
+    },
+    {
+      "id": "bg_prompt",
+      "type": "build_prompt",
+      "params": {
+        "template": "clean_bg",
+        "prompt_hint": "以随后提供的App截图提取的同系主题色，做一张干净的竖版渐变背景：柔和同系色由浅到深自然过渡，简约高级、有呼吸感，顶部与底部留出大片干净留白；不含任何人物、卡片、手机、手部、文字、UI控件与水印——这是一张纯净的底图，后续会在其上叠加内容。"
+      }
+    },
+    {
+      "id": "bg",
+      "type": "ai_image",
+      "inputs": [
+        "bg_prompt",
+        "shot1"
+      ],
+      "params": {
+        "size": "canvas"
+      }
+    },
+    {
+      "id": "phone",
+      "type": "place_phone",
+      "inputs": [
+        "bg",
+        "shot1"
+      ],
+      "params": {
+        "mode": "composite",
+        "anchor": "bottom",
+        "height_frac": 0.7,
+        "top_frac": 0.24,
+        "tilt": -3
+      }
+    },
+    {
+      "id": "cards_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "foreground",
+        "content": "这一步只出【素材】，不排版：请在纯绿色背景上画【三张各自独立、彼此完全分开的作品卡片】，一共三张。三张卡请端正摆放（都不要倾斜）、上下或左右**明显分开、互不接触、互不重叠**，每两张之间留出宽阔的纯绿间隙——它们之后会被程序逐张裁切出来重新摆位，所以卡片之间**必须不相连**，这一点最重要。每张卡片的宽度约占画面宽度的三分之一、高度约占画面高度的五分之一，三张卡尺寸完全一致。绝对不要把任何一张卡画满整幅画面，也绝对不要把画面画成一整幅大的像素画/拼豆作品——那是错的。第 1 个文件是版式示意图，只用来参考『一张卡片长什么样』（白底圆角小卡 + 卡内一幅方形作品缩略图 + 卡片下方一行作品名文字）以及卡片的尺寸比例，不要照搬它的排列位置，也不要画示意图里那个淡色手机轮廓。第 2 个文件是 App 截图，参考它作品卡的视觉样式（圆角、描边、作品名的排法）。请依据 App 主题重新生成三张卡的内容：每张卡内是一幅拼豆/像素画作品缩略图，三张的图案各不相同、配色贴合主题，不要照抄截图里的任何一张作品。三张卡片的外观、圆角、描边、样式必须完全一致，只有卡内图案不同。除这三张卡片以外的所有区域都必须是纯绿色，不要画手机、不要画手部、不要画阴影、不要画背景装饰。"
+      }
+    },
+    {
+      "id": "cards",
+      "type": "gen_cards",
+      "inputs": [
+        "cards_prompt",
+        "ref_cards",
+        "shot1"
+      ],
+      "params": {
+        "size": "canvas",
+        "count": 3,
+        "card_w_frac": 0.34,
+        "centers": [
+          [
+            0.28,
+            0.5939
+          ],
+          [
+            0.5,
+            0.5539
+          ],
+          [
+            0.72,
+            0.5939
+          ]
+        ],
+        "angles": [
+          -11,
+          0,
+          11
+        ],
+        "z_order": [
+          0,
+          2,
+          1
+        ],
+        "shadow": {
+          "blur": 20,
+          "opacity": 115,
+          "offset": [
+            8,
+            16
+          ],
+          "grow": 2
+        }
+      }
+    },
+    {
+      "id": "hero_fg",
+      "type": "overlay_layer",
+      "inputs": [
+        "phone",
+        "cards"
+      ]
+    },
+    {
+      "id": "hero_title_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decorate",
+        "instruction": "在画面顶部留白处写上这句标题文案，主标题放进一条黑色缎带/横幅里、白色粗体字，副标题另起一行居中、白色较小字、不带底；标题符合当前主题调性；可在标题旁点缀一个与主题相符的小图标，并在四周点缀少量与主题相关的小装饰，疏密克制、不喧宾夺主。"
+      }
+    },
+    {
+      "id": "hero_dec",
+      "type": "ai_image",
+      "inputs": [
+        "hero_title_prompt",
+        "hero_fg"
+      ]
+    },
+    {
+      "id": "heroF",
+      "type": "bottom_mask",
+      "inputs": [
+        "hero_dec",
+        "theme"
+      ],
+      "params": {
+        "color_key": "primary_color",
+        "height_frac": 0.22,
+        "max_alpha": 200
+      }
+    },
+    {
+      "id": "sc1g",
+      "type": "resolve_layout",
+      "inputs": [
+        "shot1"
+      ],
+      "params": {
+        "layout_id": "centered_top_bleed"
+      }
+    },
+    {
+      "id": "sc1p",
+      "type": "place_phone",
+      "inputs": [
+        "bg",
+        "shot1",
+        "sc1g"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "sc1t",
+      "type": "gen_title",
+      "inputs": [
+        "sc1p",
+        "sc1g",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "big_first"
+      }
+    },
+    {
+      "id": "sc1_decor_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decorate_only",
+        "instruction": "在手机四周与画面留白处点缀少量与主题相关的小装饰（像素小方块、拼豆珠粒、细小色点），疏密克制、不喧宾夺主。"
+      }
+    },
+    {
+      "id": "sc1_dec",
+      "type": "ai_image",
+      "inputs": [
+        "sc1_decor_prompt",
+        "sc1t"
+      ]
+    },
+    {
+      "id": "sc1F",
+      "type": "bottom_mask",
+      "inputs": [
+        "sc1_dec",
+        "theme"
+      ],
+      "params": {
+        "color_key": "primary_color",
+        "height_frac": 0.22,
+        "max_alpha": 200
+      }
+    },
+    {
+      "id": "sc2g",
+      "type": "resolve_layout",
+      "inputs": [
+        "shot1"
+      ],
+      "params": {
+        "layout_id": "centered_top_tilt_left"
+      }
+    },
+    {
+      "id": "sc2p",
+      "type": "place_phone",
+      "inputs": [
+        "bg",
+        "shot1",
+        "sc2g"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "sc2t",
+      "type": "gen_title",
+      "inputs": [
+        "sc2p",
+        "sc2g",
+        "theme"
+      ],
+      "params": {
+        "engine": "ai_artword",
+        "style_id": "chat_bubble_gradient",
+        "text_style_id": "big_first"
+      }
+    },
+    {
+      "id": "sc2_decor_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decorate_only",
+        "instruction": "在手机四周与画面留白处点缀少量与主题相关的小装饰（像素小方块、拼豆珠粒、细小色点），疏密克制、不喧宾夺主。"
+      }
+    },
+    {
+      "id": "sc2_dec",
+      "type": "ai_image",
+      "inputs": [
+        "sc2_decor_prompt",
+        "sc2t"
+      ]
+    },
+    {
+      "id": "sc2F",
+      "type": "bottom_mask",
+      "inputs": [
+        "sc2_dec",
+        "theme"
+      ],
+      "params": {
+        "color_key": "primary_color",
+        "height_frac": 0.22,
+        "max_alpha": 200
+      }
+    },
+    {
+      "id": "sc3g",
+      "type": "resolve_layout",
+      "inputs": [
+        "shot1"
+      ],
+      "params": {
+        "layout_id": "phone_bottom"
+      }
+    },
+    {
+      "id": "sc3p",
+      "type": "place_phone",
+      "inputs": [
+        "bg",
+        "shot1",
+        "sc3g"
+      ],
+      "params": {
+        "mode": "composite"
+      }
+    },
+    {
+      "id": "sc3t",
+      "type": "gen_title",
+      "inputs": [
+        "sc3p",
+        "sc3g",
+        "theme"
+      ],
+      "params": {
+        "engine": "pil",
+        "text_style_id": "big_first"
+      }
+    },
+    {
+      "id": "sc3_decor_prompt",
+      "type": "build_prompt",
+      "inputs": [
+        "theme"
+      ],
+      "params": {
+        "template": "decorate_only",
+        "instruction": "在手机四周与画面留白处点缀少量与主题相关的小装饰（像素小方块、拼豆珠粒、细小色点），疏密克制、不喧宾夺主。"
+      }
+    },
+    {
+      "id": "sc3_dec",
+      "type": "ai_image",
+      "inputs": [
+        "sc3_decor_prompt",
+        "sc3t"
+      ]
+    },
+    {
+      "id": "sc3F",
+      "type": "bottom_mask",
+      "inputs": [
+        "sc3_dec",
+        "theme"
+      ],
+      "params": {
+        "color_key": "primary_color",
+        "height_frac": 0.22,
+        "max_alpha": 200
+      }
+    }
+  ],
+  "outputs": [
+    "heroF",
+    "sc1F",
+    "sc2F",
+    "sc3F"
+  ],
+  "debug_outputs": []
+}

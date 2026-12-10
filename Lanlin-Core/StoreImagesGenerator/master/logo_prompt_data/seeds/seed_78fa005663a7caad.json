@@ -1,0 +1,20 @@
+{
+  "id": "seed_78fa005663a7caad",
+  "name": "logo_prompts_fruit",
+  "prompt": "A modern app logo for PeachPop, featuring a stylized peach in a flat vector art style. The peach should have a distinct heart-like shape with a prominent cleft and two small, simple green leaves at the top. Use a thick, bold black outline for the peach and leaves. Incorporate a subtle white highlight on the left side of the peach for a touch of dimension. The background should be a vibrant gradient from bright magenta to a deeper pink/purple, with a pop art-inspired halftone dot pattern. The overall aesthetic should be playful, energetic, and sweet. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "fruit"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_fruit.json",
+    "index": 1
+  },
+  "created_at": "2026-09-10T11:43:48.274831+00:00",
+  "updated_at": "2026-09-10T11:43:48.274831+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_d29f74eee62327ed",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for Koret, featuring stylized typography. The letters are bold, rounded, and bubble-like, with a soft, inflated 3D appearance. Each letter has a creamy white gradient fill, subtly transitioning to light pink, and is outlined with a thick, vibrant hot pink stroke. The letters are lowercase and slightly overlapping, creating a cohesive and playful look. The background is a dynamic gradient, transitioning from a bright fuchsia pink at the top to a deep purple-blue at the bottom, with subtle hints of orange/yellow in the top right. Small, colorful, abstract shapes like stars, circles, and squiggles are scattered around the wordmark, adding to the festive and cheerful mood. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 20
+  },
+  "created_at": "2026-09-10T11:43:46.729989+00:00",
+  "updated_at": "2026-09-10T11:43:46.729989+00:00"
+}

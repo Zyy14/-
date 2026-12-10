@@ -1,0 +1,20 @@
+{
+  "id": "seed_a7b2a0344d325a53",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character. She has long, wavy, dark magenta hair and is wearing an elegant white dress with a low-cut back. She is looking over her shoulder with a confident expression. Her hands rest on a dark railing. The background is a vibrant gradient of purple and pink with soft bokeh lights and subtle light streaks, creating a dreamy, nocturnal atmosphere. The character has a distinct white outline. The overall style is flat illustration, conveying modern elegance and femininity. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 57
+  },
+  "created_at": "2026-09-10T11:43:47.536106+00:00",
+  "updated_at": "2026-09-10T11:43:47.536106+00:00"
+}

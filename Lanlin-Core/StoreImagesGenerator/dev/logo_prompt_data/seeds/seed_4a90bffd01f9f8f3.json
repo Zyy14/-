@@ -1,0 +1,20 @@
+{
+  "id": "seed_4a90bffd01f9f8f3",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a cheerful, anthropomorphic robot character. The robot has a glossy dark blue screen-like face with bright blue smiling eyes, a wide open-mouthed smile showing a white tooth, and pink blush spots. Its body is a vibrant, glossy yellow, rounded and helmet-like, with two small, glossy blue spheres on top and two dark blue, rounded limbs. One limb is raised in an excited gesture. The background is a warm, glowing gradient of orange and yellow, with subtle light rays and small sparkling elements. The style is soft 3D rendering with a playful, candy-like aesthetic. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 19
+  },
+  "created_at": "2026-09-10T11:43:49.034986+00:00",
+  "updated_at": "2026-09-10T11:43:49.034986+00:00"
+}

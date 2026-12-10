@@ -1,0 +1,13 @@
+{
+  "id": "italic_neon",
+  "label": "斜体霓虹渐变",
+  "italic_shear": 0.22,
+  "main_fill_gradient": [[255, 255, 255], [255, 78, 168]],
+  "main_glow_rgba": [255, 78, 168, 200],
+  "main_glow_blur": 20,
+  "main_size_frac": 0.16,
+  "main_stroke_frac": 0.08,
+  "sub_stroke_frac" : 0.08,
+  "sub_size_frac": 0.10,
+  "line_gap_frac": 0.10
+}

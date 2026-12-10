@@ -1,0 +1,20 @@
+{
+  "id": "seed_d0f75b4aa434f210",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'picoo', featuring stylized, plump, and rounded 3D letterforms with a soft, marshmallow-like appearance. The letters should have a gradient fill transitioning from light pink to light blue, with subtle white highlights for a pearlescent effect. The wordmark is set on a slightly darker purple, cloud-like base, enhancing the 3D extrusion. The dot over the 'i' is a simple white sphere. A bright yellow lightning bolt icon is integrated into the top right of the second 'o'. The background is a magical gradient from deep blue to light purple, adorned with scattered white and multi-colored glitter and sparkling stars. The overall mood is whimsical, energetic, and playful. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 41
+  },
+  "created_at": "2026-09-10T11:43:46.737860+00:00",
+  "updated_at": "2026-09-10T11:43:46.737860+00:00"
+}

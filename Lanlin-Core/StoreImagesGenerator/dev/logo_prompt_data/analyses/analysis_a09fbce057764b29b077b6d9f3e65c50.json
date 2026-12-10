@@ -1,0 +1,19 @@
+{
+  "analysis_id": "analysis_a09fbce057764b29b077b6d9f3e65c50",
+  "theme": "word",
+  "asset_id": "asset_7d001f8fab18d1119fc5976ea2f71692",
+  "mode": "rediscover",
+  "status": "completed",
+  "dimensions": [
+    {
+      "id": "background_color",
+      "name_zh": "背景颜色",
+      "observation_zh": "整张图片是一个纯白色的背景，没有任何其他图形、文字或可见的Logo元素。",
+      "prompt_fragment": "plain white background, solid white color, minimalist empty space",
+      "visible_evidence": "The entire image canvas is completely white (#FFFFFF) with no visible shapes or marks.",
+      "confidence": 0.95,
+      "action": "review"
+    }
+  ],
+  "created_at": "2026-09-10T11:49:30.070405+00:00"
+}

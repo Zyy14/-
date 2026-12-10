@@ -1,0 +1,20 @@
+{
+  "id": "seed_b4e5dfe037b586eb",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo featuring a stylized female character. The character should have a slender, elegant silhouette with long, flowing dark hair, wearing a chic, form-fitting strappy dress with a high slit. Her face should be intentionally featureless to maintain a mysterious and universal appeal. The character is outlined with a vibrant, glowing neon effect, transitioning from fuchsia to orange. The background is a dynamic, swirling vortex of deep purples, magentas, and oranges, creating an energetic and cosmic atmosphere. The overall design should exude glamour, confidence, and modern elegance. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 33
+  },
+  "created_at": "2026-09-10T11:43:47.528972+00:00",
+  "updated_at": "2026-09-10T11:43:47.528972+00:00"
+}

@@ -1,0 +1,64 @@
+{
+  "analysis_id": "analysis_17bd6637d57a4ccebe23d5efe9fa80c6",
+  "theme": "beauty",
+  "asset_id": "asset_c0375919c03086f67be9e7c55f56b689",
+  "mode": "rediscover",
+  "status": "completed",
+  "dimensions": [
+    {
+      "id": "style_direction",
+      "name_zh": "视觉风格",
+      "observation_zh": "现代精致的日漫/Webtoon插画风格，带有柔和的阴影和高光处理，极具现代潮流感。",
+      "prompt_fragment": "modern anime webtoon illustration style, highly detailed with soft shading and vibrant highlights, trendy and polished look",
+      "visible_evidence": "人物的面部刻画、发丝的精细线条以及柔和的渐变光影体现了现代高质感动漫风格。",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "color_palette",
+      "name_zh": "色彩搭配",
+      "observation_zh": "以暖金色、粉色、橙色和黄色为主色调，搭配白红色相间的字体与黑色的吊带衣，整体色彩亮丽、温暖而富有活力。",
+      "prompt_fragment": "warm color palette, dominated by golden yellow, bright orange, soft pink, with a contrasting black top and bold red-and-white stylized text",
+      "visible_evidence": "背景的金色与粉色渐变、人物的金发、以及醒目的红白渐变字体共同构成了明亮的主色调。",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "background_style",
+      "name_zh": "背景样式",
+      "observation_zh": "粉色到橙黄色的渐变背景，点缀着大量闪烁的金色星光、光斑和发光的线条，营造出梦幻、闪耀的舞台感。",
+      "prompt_fragment": "vibrant pink to orange gradient background, embellished with sparkling golden stars, light bokeh, and glowing energy lines",
+      "visible_evidence": "人物背后的背景中充斥着亮黄色的十字星光、圆形光晕以及流线型的发光轨迹。",
+      "confidence": 0.9,
+      "action": "review"
+    },
+    {
+      "id": "figure_style",
+      "name_zh": "人物特征",
+      "observation_zh": "一名拥有金色长卷发、蓝色眼眸的年轻时尚女性，涂着黄色指甲油，戴着金色耳环，正回头微笑，姿态自信优雅。",
+      "prompt_fragment": "a beautiful young woman with long wavy blonde hair, sparkling blue eyes, wearing gold earrings, yellow nail polish, looking back with a confident smile",
+      "visible_evidence": "画面中心是一位金发碧眼的女性，其手部姿势、美甲细节及回眸微笑的神态清晰可见。",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "decorative_elements",
+      "name_zh": "装饰元素",
+      "observation_zh": "左上角有一个带有“Hi”文字的黄色对话框，底部是带有立体发光边缘的“Glosso”花体字，周围伴有星光粒子特效。",
+      "prompt_fragment": "a cute speech bubble with 'Hi' text in the upper left, stylized 3D 'Glosso' typography at the bottom with a glowing red and white stroke, surrounded by magical sparkles",
+      "visible_evidence": "左上角的对话框、底部的艺术字体“Glosso”以及遍布画面各处的星光效果构成了丰富的装饰要素。",
+      "confidence": 0.9,
+      "action": "review"
+    },
+    {
+      "id": "beauty_mood",
+      "name_zh": "氛围调性",
+      "observation_zh": "整体散发出一种欢快、时尚、闪耀和亲切的氛围，非常适合作为社交、娱乐或美妆类应用的头像或图标。",
+      "prompt_fragment": "cheerful, glamorous, friendly, and sparkling atmosphere, vibrant idol energy, welcoming and highly attractive visual tone",
+      "visible_evidence": "人物的眨眼微笑、高饱和度的温暖色彩以及大量的星光特效营造出极具吸引力的闪耀氛围。",
+      "confidence": 0.9,
+      "action": "review"
+    }
+  ],
+  "created_at": "2026-09-16T09:19:36.533600+00:00"
+}

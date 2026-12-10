@@ -1,0 +1,64 @@
+{
+  "analysis_id": "analysis_759dd463c1da4a8db0a12d8e9a8f6c1d",
+  "theme": "word",
+  "asset_id": "asset_18b3e7f8543163f5c8c71853a947705e",
+  "mode": "rediscover",
+  "status": "completed",
+  "dimensions": [
+    {
+      "id": "style_direction",
+      "name_zh": "风格方向",
+      "observation_zh": "可爱、甜美、日系卡通泡泡糖风格，带有Y2K和卡哇伊元素。",
+      "prompt_fragment": "cute kawaii bubblegum style, Y2K aesthetic, playful cartoon design",
+      "visible_evidence": "粉色调为主，饱满圆润的字体，周围点缀着星星和爱心等可爱元素。",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "color_palette",
+      "name_zh": "色彩搭配",
+      "observation_zh": "以粉色、粉蓝色、亮黄色、黑色和白色为主。字体带有粉色到浅粉黄的渐变，并配有蓝黑色的粗轮廓。",
+      "prompt_fragment": "vibrant color palette of candy pink, pastel blue, soft yellow, black, and white, with gradients",
+      "visible_evidence": "字体内部为粉色至黄色的渐变，边缘有深蓝色和明亮白色的描边，背景为粉色渐变。",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "background_style",
+      "name_zh": "背景样式",
+      "observation_zh": "干净的粉红色渐变背景，上方稍深，下方稍浅，带有微弱的纹理感。",
+      "prompt_fragment": "solid pastel pink gradient background",
+      "visible_evidence": "整个标志主体背后是均匀且温和的粉红色渐变色块。",
+      "confidence": 0.9,
+      "action": "review"
+    },
+    {
+      "id": "decorative_elements",
+      "name_zh": "装饰元素",
+      "observation_zh": "字体周围点缀着许多彩色的小星星、小爱心以及闪烁的光芒符号，带有白色的描边。",
+      "prompt_fragment": "decorated with cute stars, small hearts, and sparkle icons scattered around the text, with white outlines",
+      "visible_evidence": "字母四周有粉色爱心、淡黄色星星、淡蓝色星星以及黑色和白色的迷你星星图形。",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "text_form",
+      "name_zh": "文字形态",
+      "observation_zh": "手写体风格的“ciope”英文字母，字形极度圆润、饱满，像充气的气球或泡泡糖一样。",
+      "prompt_fragment": "bubbly, rounded, puffy 3D handwritten typography spelling 'ciope'",
+      "visible_evidence": "字母“c”, “i”, “o”, “p”, “e”相互连接，转角处圆滑，形似胖乎乎的软糖。",
+      "confidence": 0.95,
+      "action": "review"
+    },
+    {
+      "id": "text_effect",
+      "name_zh": "文字特效",
+      "observation_zh": "字体具有三维立体和果冻般的质感，表面有高光反射，多层描边（黑色、蓝色、白色、粉色）形成了强烈的堆叠效果。",
+      "prompt_fragment": "glossy jelly-like texture, 3D puff effect, with prominent shiny highlights, multi-layered thick outlines in blue, black, and pink",
+      "visible_evidence": "字母顶部有明显的白色圆形高光，边缘由粗黑、浅蓝和外围的粉色等多重粗轮廓包裹。",
+      "confidence": 0.95,
+      "action": "review"
+    }
+  ],
+  "created_at": "2026-09-14T02:56:59.904442+00:00"
+}

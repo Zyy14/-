@@ -1,0 +1,30 @@
+{
+  "id": "palette_semantic",
+  "label": "语义配色（主标题渐变+副标题跟随本页配色）",
+  "emphasis_mode": "first_n",
+  "emphasis_n": 1,
+  "main_size_frac": 0.16,
+  "main_stroke_frac": 0.0,
+  "sub_size_frac": 0.10,
+  "line_gap_frac": 0.10,
+  "effects": [
+    {
+      "type": "shadow", "z": -5,
+      "color": "palette.shadow", "offset": [0, 6], "blur": 6,
+      "stroke_width_frac": 0.06
+    },
+    {
+      "type": "stroke", "z": 10, "width_frac": 0.06,
+      "color": "palette.main_stroke"
+    },
+    {
+      "type": "fill", "z": 20, "kind": "gradient",
+      "colors": ["palette.main_fill_top", "palette.main_fill_bottom"]
+    },
+    {
+      "type": "fill", "z": 20, "which": "sub", "kind": "solid",
+      "color": "palette.sub_color"
+    }
+  ],
+  "enabled": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_4650106c44a10bea",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo for a brand, featuring a stylized female character with long, flowing dark brown hair, large golden hoop earrings, and a confident, alluring expression. She wears an elegant, off-the-shoulder, form-fitting white dress with long sleeves. The character is framed by a glowing golden circular halo and a golden ribbon-like element. The background is a vibrant radial gradient from warm orange-yellow in the center to hot pink and purple at the edges, with sparkling light effects and bokeh. The overall style is glamorous and inviting, with a gradient glow effect. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 53
+  },
+  "created_at": "2026-09-10T11:43:47.534817+00:00",
+  "updated_at": "2026-09-10T11:43:47.534817+00:00"
+}

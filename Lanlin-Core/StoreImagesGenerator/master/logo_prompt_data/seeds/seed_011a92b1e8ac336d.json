@@ -1,0 +1,20 @@
+{
+  "id": "seed_011a92b1e8ac336d",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Marri', featuring stylized, rounded, script-like sans-serif typography with a playful and energetic feel. Each letter should have a soft pink 3D extrusion with a bright white-pink neon glow outline. The dot of the 'i' should be replaced by a small, slightly tilted camera icon, similar to Instagram's, with a vibrant orange, purple, and blue gradient. Scatter small, four-pointed starbursts in yellow, pink, and white around the text. The background should be a vibrant red with a subtle gradient. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 27
+  },
+  "created_at": "2026-09-10T11:43:46.732716+00:00",
+  "updated_at": "2026-09-10T11:43:46.732716+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_724ae721c6795ec5",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo for a brand, featuring a super cute, anthropomorphic orange fox with large, sparkling black eyes and a playful wink. The fox is holding a smaller, cheerful yellow star character. A white speech bubble icon with three pink dots floats on the top left, and a golden envelope icon flies on the top right, suggesting communication. The background is a vibrant gradient from bright pink to orange and purple, filled with glowing white and yellow particles. The overall style is soft 3D with a gentle glow, creating a friendly and inviting atmosphere. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 10
+  },
+  "created_at": "2026-09-10T11:43:49.032120+00:00",
+  "updated_at": "2026-09-10T11:43:49.032120+00:00"
+}

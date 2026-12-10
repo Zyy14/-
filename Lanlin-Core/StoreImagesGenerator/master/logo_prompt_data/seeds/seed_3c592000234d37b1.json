@@ -1,0 +1,20 @@
+{
+  "id": "seed_3c592000234d37b1",
+  "name": "logo_prompts_cartoon_logo4",
+  "prompt": "A modern app logo featuring a friendly, translucent, light blue blob-like character with a wide, happy smile and rosy cheeks, waving cheerfully. The character should have large, round black eyes with white highlights, rendered in a soft 3D style with a glossy finish. It is surrounded by soft, pastel-colored, cloud-like shapes and small, glowing stars and circles. The background is a deep, vibrant blue with a subtle neon glow emanating from behind the character and other elements. The overall aesthetic is playful, dreamy, and inviting, using a palette of pastel blues, pinks, purples, and yellows. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "cartoon"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_cartoon_logo4.json",
+    "index": 14
+  },
+  "created_at": "2026-09-10T11:43:49.033440+00:00",
+  "updated_at": "2026-09-10T11:43:49.033440+00:00"
+}

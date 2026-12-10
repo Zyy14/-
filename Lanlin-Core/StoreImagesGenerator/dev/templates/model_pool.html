@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>模特池管理</title>
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}" />
+  <style>
+    :root {
+      --bg: #0f1117; --panel: #1a1d27; --panel2: #232735; --line: #2e3344;
+      --text: #e6e8ef; --muted: #9aa0b4; --accent: #6c8cff; --accent2: #4b6bff;
+      --danger: #ff5d6c; --ok: #35c98a; --radius: 10px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Microsoft YaHei", sans-serif; font-size: 14px; line-height: 1.5;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 24px; border-bottom: 1px solid var(--line); background: var(--panel);
+    }
+    .topbar h1 { font-size: 18px; margin: 0; }
+    .topbar .sub { color: var(--muted); font-size: 12px; margin: 2px 0 0; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 24px; }
+    .hint { color: var(--muted); font-size: 12px; margin: 4px 0 12px; }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    @media (max-width: 860px) { .cols { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--panel); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 18px;
+    }
+    .card h2 { font-size: 15px; margin: 0 0 8px; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    button, input[type="file"] {
+      font-family: inherit; font-size: 13px;
+    }
+    button {
+      padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px;
+      background: var(--panel2); color: var(--text); cursor: pointer;
+    }
+    button:hover { border-color: var(--accent); }
+    button.primary { background: var(--accent2); border-color: var(--accent2); color: #fff; }
+    button.danger { color: var(--danger); }
+    button.small { padding: 4px 9px; font-size: 12px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 12px; margin-top: 14px;
+    }
+    .tile {
+      background: var(--panel2); border: 1px solid var(--line); border-radius: 8px;
+      overflow: hidden;
+    }
+    .tile img {
+      display: block; width: 100%; aspect-ratio: 3/4; object-fit: cover; background: #111;
+    }
+    .tile .meta { padding: 8px; font-size: 11px; color: var(--muted); word-break: break-all; }
+    .tile.unavailable { border-color: var(--danger); }
+    .tile.unavailable img { opacity: .35; filter: grayscale(.8); }
+    .tile .imgwrap { position: relative; }
+    .tile .ribbon {
+      position: absolute; top: 6px; left: 6px; padding: 2px 8px; border-radius: 4px;
+      background: var(--danger); color: #fff; font-size: 11px; font-weight: 600;
+    }
+    .tile .badges { display: flex; gap: 6px; flex-wrap: wrap; padding: 6px 8px 0; }
+    .badge {
+      padding: 1px 7px; border-radius: 10px; font-size: 11px;
+      border: 1px solid var(--line); color: var(--muted); background: var(--panel);
+    }
+    .badge.warn { border-color: #e0a63a; color: #e0a63a; }
+    .badge.full { border-color: var(--danger); color: var(--danger); }
+    .count-stat .bad { color: var(--danger); }
+    .empty { color: var(--muted); font-size: 13px; padding: 20px 0; }
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
+      background: var(--panel2); border: 1px solid var(--line); color: var(--text);
+      padding: 10px 18px; border-radius: 8px; opacity: 0; transition: opacity .2s;
+      pointer-events: none; z-index: 50;
+    }
+    .toast.show { opacity: 1; }
+    .toast.err { border-color: var(--danger); color: var(--danger); }
+    .toast.ok { border-color: var(--ok); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>🧍 模特池</h1>
+      <p class="sub">上传库存参考图到女/男池，供生成时抽取。与「模特工坊」不同：这里不生成，只管理本地模特文件。</p>
+    </div>
+    <a href="/">← 返回生成器</a>
+  </header>
+  <div class="wrap">
+    <p class="hint">支持 png / jpg / jpeg / webp。同内容重复上传会跳过。删除后立即从抽取池消失。</p>
+    <p class="hint">
+      角标说明：「采用 n/3」＝被确认选套次数，满 3 次不再抽取；「审核拦截 n/3」＝被 OpenAI 内容审核拦截次数，满 3 次永久拉黑。
+      变暗并带红色标记的图已被剔除出抽取池。
+    </p>
+    <div class="cols">
+      <section class="card" data-gender="female">
+        <h2>女模特 <span class="hint" id="count-female"></span></h2>
+        <div class="row">
+          <input type="file" accept=".png,.jpg,.jpeg,.webp" multiple data-upload="female" />
+          <button class="primary" type="button" data-upload-btn="female">上传到女池</button>
+        </div>
+        <div class="grid" id="grid-female"></div>
+      </section>
+      <section class="card" data-gender="male">
+        <h2>男模特 <span class="hint" id="count-male"></span></h2>
+        <div class="row">
+          <input type="file" accept=".png,.jpg,.jpeg,.webp" multiple data-upload="male" />
+          <button class="primary" type="button" data-upload-btn="male">上传到男池</button>
+        </div>
+        <div class="grid" id="grid-male"></div>
+      </section>
+    </div>
+    <section class="card" style="margin-top: 18px;">
+      <h2>🎲 生成种子自检</h2>
+      <p class="hint">
+        模拟一次「模板生成未显式传 seed」时的真实抽取路径：每点一次都会现场派生一个新随机种子去抽模特
+        （只读，不计入黑名单/采用计数，不影响正式生成）。多点几次——正常情况下应该很少连续抽到同一张；
+        如果稳定卡在同一张，说明这台服务上的模特池缓存/黑名单值得再排查。
+      </p>
+      <div class="row">
+        <select id="test-pick-gender">
+          <option value="female">女</option>
+          <option value="male">男</option>
+        </select>
+        <button class="primary" type="button" id="test-pick-btn">模拟抽一次</button>
+        <button type="button" id="test-pick-clear">清空记录</button>
+      </div>
+      <div class="grid" id="test-pick-history"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script>
+    const toastEl = document.getElementById('toast');
+    function toast(msg, ok) {
+      toastEl.textContent = msg;
+      toastEl.className = 'toast show ' + (ok ? 'ok' : 'err');
+      setTimeout(() => { toastEl.className = 'toast'; }, 2200);
+    }
+    function fileUrl(gender, filename) {
+      return '/api/model_pool/file/' + encodeURIComponent(gender) + '/' + encodeURIComponent(filename);
+    }
+    const REASON_TEXT = { exhausted: '已用满', blocked: '审核拉黑', both: '用满+拉黑' };
+    function badgeHtml(label, count, threshold) {
+      if (!count) return '';
+      const cls = count >= threshold ? 'full' : (count >= threshold - 1 ? 'warn' : '');
+      return '<span class="badge ' + cls + '">' + label + ' ' + count + '/' + threshold + '</span>';
+    }
+    function renderCol(gender, items) {
+      const bad = items.filter((it) => it.unavailable).length;
+      document.getElementById('count-' + gender).innerHTML = '(' + items.length + ')'
+        + (items.length
+          ? ' <span class="count-stat">· 可用 ' + (items.length - bad) + ' / <span class="bad">不可用 ' + bad + '</span></span>'
+          : '');
+      const grid = document.getElementById('grid-' + gender);
+      if (!items.length) {
+        grid.innerHTML = '<div class="empty">还没有模特，从上方上传。</div>';
+        return;
+      }
+      grid.innerHTML = items.map((it) => `
+        <div class="tile${it.unavailable ? ' unavailable' : ''}">
+          <div class="imgwrap">
+            <img src="${fileUrl(gender, it.filename)}" alt="${it.filename}" />
+            ${it.unavailable ? '<span class="ribbon">' + (REASON_TEXT[it.unavailable_reason] || '不可用') + '</span>' : ''}
+          </div>
+          <div class="badges">
+            ${badgeHtml('采用', it.usage_count, it.usage_threshold)}
+            ${badgeHtml('审核拦截', it.block_count, it.block_threshold)}
+          </div>
+          <div class="meta" title="${it.usage_last ? '最近采用 ' + it.usage_last : ''}${it.block_last ? ' 最近拦截 ' + it.block_last : ''}">${it.filename}</div>
+          <div class="meta"><button class="small danger" data-del="${gender}" data-file="${it.filename}">删除</button></div>
+        </div>`).join('');
+    }
+    async function reload() {
+      const r = await fetch('/api/model_pool');
+      const data = await r.json();
+      renderCol('female', data.female || []);
+      renderCol('male', data.male || []);
+    }
+    async function upload(gender) {
+      const inp = document.querySelector('input[data-upload="' + gender + '"]');
+      if (!inp.files.length) { toast('请先选择图片', false); return; }
+      const fd = new FormData();
+      fd.append('gender', gender);
+      for (const f of inp.files) fd.append('files', f);
+      const r = await fetch('/api/model_pool/upload', { method: 'POST', body: fd });
+      const body = await r.json();
+      if (!r.ok) { toast(body.error || '上传失败', false); return; }
+      inp.value = '';
+      const skipped = (body.added || []).filter((x) => x.skipped).length;
+      toast('已处理 ' + body.count + ' 张' + (skipped ? '（跳过重复 ' + skipped + '）' : ''), true);
+      await reload();
+    }
+    document.querySelectorAll('[data-upload-btn]').forEach((btn) => {
+      btn.addEventListener('click', () => upload(btn.getAttribute('data-upload-btn')));
+    });
+    document.addEventListener('click', async (ev) => {
+      const btn = ev.target.closest('[data-del]');
+      if (!btn) return;
+      const gender = btn.getAttribute('data-del');
+      const filename = btn.getAttribute('data-file');
+      if (!confirm('从' + (gender === 'female' ? '女' : '男') + '池删除这张？')) return;
+      const r = await fetch('/api/model_pool/delete', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ gender, filename }),
+      });
+      const body = await r.json();
+      if (!r.ok) { toast(body.error || '删除失败', false); return; }
+      toast('已删除', true);
+      await reload();
+    });
+    reload().catch((e) => toast(String(e), false));
+
+    const testPickHistory = [];
+    function renderTestPickHistory() {
+      const grid = document.getElementById('test-pick-history');
+      if (!testPickHistory.length) {
+        grid.innerHTML = '<div class="empty">还没抽过，点上面的按钮试一下。</div>';
+        return;
+      }
+      grid.innerHTML = testPickHistory.map((it) => `
+        <div class="tile">
+          <img src="${fileUrl(it.gender, it.filename)}" alt="${it.filename}" />
+          <div class="meta">seed=${it.seed}</div>
+          <div class="meta">${it.filename}</div>
+        </div>`).join('');
+    }
+    async function testPick() {
+      const gender = document.getElementById('test-pick-gender').value;
+      const r = await fetch('/api/model_pool/test_pick?gender=' + encodeURIComponent(gender));
+      const body = await r.json();
+      if (!r.ok) { toast(body.error || '抽取失败', false); return; }
+      const picks = body.picks || [];
+      if (!picks.length) { toast('该性别池为空，无法抽取', false); return; }
+      testPickHistory.unshift({ gender, seed: body.seed, filename: picks[0].filename });
+      if (testPickHistory.length > 12) testPickHistory.length = 12;
+      renderTestPickHistory();
+    }
+    document.getElementById('test-pick-btn').addEventListener('click', () => {
+      testPick().catch((e) => toast(String(e), false));
+    });
+    document.getElementById('test-pick-clear').addEventListener('click', () => {
+      testPickHistory.length = 0;
+      renderTestPickHistory();
+    });
+    renderTestPickHistory();
+  </script>
+</body>
+</html>

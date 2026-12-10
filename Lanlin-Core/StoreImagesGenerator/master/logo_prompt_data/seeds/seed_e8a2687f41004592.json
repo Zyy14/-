@@ -1,0 +1,20 @@
+{
+  "id": "seed_e8a2687f41004592",
+  "name": "logo_prompts_word",
+  "prompt": "A modern wordmark logo for 'Saro', featuring playful, rounded, and volumetric sans-serif typography. The letters should have a soft, inflated, and glowing appearance in a luminous light green, almost white, with subtle internal gradients. The background is a vibrant green gradient, transitioning from a slightly darker shade at the bottom to a brighter, more luminous shade at the top. Incorporate small, sparkling starbursts and tiny dots around the letters to enhance the magical and clean aesthetic. Soft, cloud-like shapes should be present at the bottom of the composition. Square canvas, no rounded corners, no circular crop. Clean typography-focused design.",
+  "tags": [],
+  "themes": [
+    "word"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_word.json",
+    "index": 44
+  },
+  "created_at": "2026-09-10T11:43:46.738624+00:00",
+  "updated_at": "2026-09-10T11:43:46.738624+00:00"
+}

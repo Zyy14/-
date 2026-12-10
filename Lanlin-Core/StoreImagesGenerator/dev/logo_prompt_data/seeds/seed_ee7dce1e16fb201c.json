@@ -1,0 +1,20 @@
+{
+  "id": "seed_ee7dce1e16fb201c",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo for a brand, featuring a stylized female character with long, flowing dark hair, wearing a form-fitting fuchsia pink dress. Her face is featureless, emphasizing a generic feminine ideal. She extends one hand forward in an inviting gesture, while the other rests on her hip. The character is framed within a glowing circular outline, surrounded by dynamic glowing lines and small star-like sparkles, creating an energetic and alluring feel. The color scheme is vibrant fuchsia pink, deep purple, and black, with a strong neon-like gradient glow effect. The overall mood is trendy, confident, and playful. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 4
+  },
+  "created_at": "2026-09-10T11:43:47.521320+00:00",
+  "updated_at": "2026-09-10T11:43:47.521320+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "seed_2700ac85c163d619",
+  "name": "logo_prompts_beauty",
+  "prompt": "A modern beauty app logo, featuring a stylized female character with long, flowing purple hair, styled with soft waves. She has large, expressive purple eyes, defined eyebrows, and full red lips. She wears a sleeveless black turtleneck top, adorned with a delicate gold chain necklace with a purple gemstone pendant, and a longer, thicker gold chain. She also wears pearl drop earrings. The background features glowing purple crescent moon shapes and sparkling stars, creating a celestial and magical ambiance. The overall aesthetic should be a vibrant gradient glow, with a primary color palette of deep purples, magentas, and gold accents. The character should be elegant and confident, looking directly at the viewer. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+  "tags": [],
+  "themes": [
+    "beauty"
+  ],
+  "dimensions": [],
+  "quality_score": 0,
+  "notes": "",
+  "enabled": true,
+  "source": {
+    "kind": "legacy_local_prompt",
+    "path": ".worktrees/chatgpt-image/refer/logo_prompts_beauty.json",
+    "index": 58
+  },
+  "created_at": "2026-09-10T11:43:47.536424+00:00",
+  "updated_at": "2026-09-10T11:43:47.536424+00:00"
+}

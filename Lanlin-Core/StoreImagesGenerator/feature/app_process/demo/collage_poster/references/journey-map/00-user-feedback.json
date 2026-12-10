@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "template_id": "journey-map",
+  "items": [
+    {
+      "id": "feedback-autonomous-reference-template",
+      "status": "resolved",
+      "source": "user-request",
+      "feedback": "这是参考图，这次创建我不做介入，你自己去跑完全程，只有你认为好了之后再停下来，我再来检查",
+      "target": {
+        "step_id": "wide_final",
+        "fields": [
+          "steps",
+          "debug_outputs"
+        ]
+      },
+      "acceptance_test": "A real five-tile generation has no P0/P1 visual failures against the accepted visual signatures, all AI quality gates pass, screenshot replacement evidence is explicit, and the final output is judged ready for user inspection.",
+      "created_at": "2026-08-16T23:13:46+08:00",
+      "updated_at": "2026-08-17T01:07:46+08:00",
+      "verification": {
+        "run": "demo/collage_poster/outputs/journey-map_20260817-005350_s1",
+        "quality_report": "demo/collage_poster/outputs/journey-map_20260817-005350_s1/quality_reports.json",
+        "visual_qa": "demo/collage_poster/references/journey-map/05-visual-qa.md",
+        "result": "PASS",
+        "notes": "All five AI quality gates pass and manual inspection accepts the five-tile output. screen0 was replaced; screen1..3 are explicit no_qualifying_photo safe fallbacks."
+      }
+    }
+  ]
+}
