@@ -1,0 +1,16 @@
+{
+  "branches": {
+    "main": {
+      "active": true,
+      "commit": "333b42382186e17ddf88598a8f3cb77c0d4acfc1",
+      "files": 78,
+      "tree": "3fad8a94262c34042e957988867229cbb62f7403"
+    }
+  },
+  "bundle_sha256": "f158a23b6403347cb23377704607c7faefd8c982c8a96cab2ce09b8d75a9ed2a",
+  "source": "https://codeup.aliyun.com/6366640f0cd435624679b545/Lanlin-Core/OneClickConfiguration.git",
+  "source_commits": 17,
+  "source_refs": [
+    "refs/heads/main 333b42382186e17ddf88598a8f3cb77c0d4acfc1"
+  ]
+}

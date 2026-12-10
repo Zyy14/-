@@ -1,0 +1,34 @@
+env: test
+api:
+  baseUrl: "https://test-dyadm-api.iohubonline.club"
+auth:
+  username: "huangwenhao"
+  password: "huangwenhao"
+package:
+  templatePkgCode: "test.bigegg.android"
+  templateNormalGoodsRange: "com.qlive.thirdand 394200-394210"
+  templateSubscriptionGoodsRange: "com.jumpeight.android 131-133"
+  defaultStrategyNameContains: "激进策略"
+  team:
+    - "蓝麟"
+  longTermGift:
+    teamLabel: "蓝麟安卓"
+    title: "Special Offer"
+  overrides:
+    # agentNames 不填时调用 getMarketTeam，筛选 agentNamesPrefix 开头的团队
+    agentNamesPrefix: "Blue"
+    attributionSdk: "AJ"
+  strategyNameContains:
+    - "蓝麟测试策略"
+    - "快进快出策略"
+    - "激进策略"
+prices:
+  defaultPromotionPrice: 1.99
+  activityProductPrice: 9.99
+  triggerProductPrice: 11.99
+feishu:
+  appId: "cli_aa97d85c4ff81bb5"
+  appSecret: "jjXvrz3vO1Vn2p9XH2oOvbTqCeTOUp7a"
+  bitable:
+    url: "https://uag96dwdynp.feishu.cn/wiki/I8A8woQ61iIlThk7F1vcFN3KnOF?table=tblPvmG6H5h33iHH&view=vewuvYqz08"
+    groupFieldName: "任务日期"   # 可选，默认自动识别「分组 / 日期」等列

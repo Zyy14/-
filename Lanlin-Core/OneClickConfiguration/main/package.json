@@ -1,0 +1,19 @@
+{
+  "name": "be-config",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @be-config/shared build && pnpm -r --parallel --filter @be-config/server --filter @be-config/web run dev",
+    "dev:test": "BE_CONFIG=test pnpm dev",
+    "dev:prod": "BE_CONFIG=prod pnpm dev",
+    "dev:server": "pnpm --filter @be-config/server dev",
+    "dev:web": "pnpm --filter @be-config/web dev",
+    "build": "pnpm run -r build",
+    "start": "pnpm --filter @be-config/shared build && pnpm --filter @be-config/server start",
+    "start:test": "BE_CONFIG=test pnpm start",
+    "start:prod": "BE_CONFIG=prod pnpm start",
+    "test": "pnpm --filter @be-config/shared build && pnpm --filter @be-config/shared test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

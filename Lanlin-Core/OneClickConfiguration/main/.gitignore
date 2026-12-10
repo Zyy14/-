@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Local config & secrets
+config/config.local.yaml
+config/config.test.yaml
+config/config.prod.yaml
+config/config.*.yaml
+!config/config.example.yaml
+*.local.yaml
+.env
+.env.*
+
+# Runtime cache
+.cache/
+
+# Logs
+*.log
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo

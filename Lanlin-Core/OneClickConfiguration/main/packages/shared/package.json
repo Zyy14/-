@@ -1,0 +1,39 @@
+{
+  "name": "@be-config/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./formal-domains": {
+      "types": "./dist/formal-domains.d.ts",
+      "import": "./dist/formal-domains.js"
+    },
+    "./code-range": {
+      "types": "./dist/code-range.d.ts",
+      "import": "./dist/code-range.js"
+    },
+    "./validate-input": {
+      "types": "./dist/validate-input.d.ts",
+      "import": "./dist/validate-input.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node --test dist/**/*.test.js"
+  },
+  "dependencies": {
+    "yaml": "^2.7.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}
