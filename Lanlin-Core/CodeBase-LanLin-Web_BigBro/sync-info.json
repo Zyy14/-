@@ -1,0 +1,198 @@
+{
+  "branches": {
+    "A_Stage/1.0": {
+      "active": true,
+      "commit": "8d6af728ffda3b1a7eb7e047d14828bb484ab3b2",
+      "files": 49,
+      "tree": "b0ad0bab0979c23875d7244d26406e8e8e93bdcf"
+    },
+    "A_Stage/1.1": {
+      "active": true,
+      "commit": "ab36a9bcedcd3e35c4ee3417b18fbff8bbc6feba",
+      "files": 43,
+      "tree": "c14c0951cca103f8d90cdaf4f4dcccd073f2a8b6"
+    },
+    "B_Stage/2.0": {
+      "active": true,
+      "commit": "80ec13e3e7fb2582df72fea48c853e860a06e138",
+      "files": 48,
+      "tree": "f5578068d09d4bce3296031c76f824e5e9aac739"
+    },
+    "B_Stage/2.0_base": {
+      "active": true,
+      "commit": "571524627ae2f9be514dbbd64e12b1763d7bb00a",
+      "files": 51,
+      "tree": "6b9be419add5bcdaaf16ec748264954d5096e1e6"
+    },
+    "C_Stage/3.0": {
+      "active": true,
+      "commit": "e81c3e2cd4b46b508be313de0e2da78c13b70147",
+      "files": 71,
+      "tree": "a1981d03626b0434f4df3a9fc0a9fe22e00ba62c"
+    },
+    "C_Stage/3.0_base": {
+      "active": true,
+      "commit": "be2b14ce73d240e14c323d2445bf39b1b6a9f647",
+      "files": 72,
+      "tree": "5e7dae38b737a5060421d843438e539d56fe93bb"
+    },
+    "C_Stage/3.0_tf": {
+      "active": true,
+      "commit": "3dbb40ccdd3502ae62861157c50aa36e4a9fde7c",
+      "files": 77,
+      "tree": "f8b659d7bf69780981b4e1b73ec292dae4907514"
+    },
+    "C_Stage/3.1": {
+      "active": true,
+      "commit": "0891381f0951d64971aba746357e7d1eac0b9687",
+      "files": 72,
+      "tree": "8cd2e28b064301fd1883cc21e4de87cbd6749674"
+    },
+    "C_Stage/3.1_tf": {
+      "active": true,
+      "commit": "f8b2a7ebfc495a95bfcb4800cf6ec97bd38ac993",
+      "files": 68,
+      "tree": "4acf7803e482b553776009ca364b6e0e415d7337"
+    },
+    "C_Stage/3.2": {
+      "active": true,
+      "commit": "a364ca29d4296086806e4b6fabe2fbb60ad441fa",
+      "files": 68,
+      "tree": "4d570cc72c878ad60f52c634a5cf531dc363366e"
+    },
+    "C_Stage/3.2_tf": {
+      "active": true,
+      "commit": "fbee8becc4e4a6f24ede2fcbf55263a801f2d0d5",
+      "files": 68,
+      "tree": "06374684a8194766167f27500c257adba9dbd8d5"
+    },
+    "C_Stage/3.3": {
+      "active": true,
+      "commit": "e6724ae0c6d0a4c70cb937a8c5ac001872ce3385",
+      "files": 72,
+      "tree": "01e88ef7d5d7f47e5f687242bd7753248bac922e"
+    },
+    "C_Stage/3.4": {
+      "active": true,
+      "commit": "cb952f0cc51c5f971890bcf4c049054044e0efeb",
+      "files": 69,
+      "tree": "653985149fa0d252e201d84eea7792ff4fc23ac1"
+    },
+    "C_Stage/3.5": {
+      "active": true,
+      "commit": "ccc4bc19d052361c0e6bdd057863211c576996ad",
+      "files": 72,
+      "tree": "0d0932f3f52f67c61c0a8c790945710e86ec8f67"
+    },
+    "D_Stage/4.0": {
+      "active": true,
+      "commit": "55e94367fa23ae21b7a5ab6903995c35b2e857bc",
+      "files": 93,
+      "tree": "d1f52184a5844482d9c8673970f0fe95383cd942"
+    },
+    "D_Stage/4.0_base": {
+      "active": true,
+      "commit": "752b00afdcec978c40fe9f5d9cc486bc7fb5e34c",
+      "files": 92,
+      "tree": "d7805244db899b18b93d739a67b96908253020e0"
+    },
+    "D_Stage/4.1": {
+      "active": true,
+      "commit": "6b9f7266ab67bba16eaacd843be0d6fc0e16b127",
+      "files": 84,
+      "tree": "560d98d6c8438021d3ba8e9623d997dbd6bbcc51"
+    },
+    "D_Stage/4.2": {
+      "active": true,
+      "commit": "597f87dd5e8ebbd9118b149cce3baf1bbb71faca",
+      "files": 86,
+      "tree": "d77858ebd874d473d00bd79c73ff71232e5c75eb"
+    },
+    "D_Stage/4.3": {
+      "active": true,
+      "commit": "634633aff0a0d0eb6dfa7cdd7572e5d5df3c2bfc",
+      "files": 88,
+      "tree": "6ba3ee9715e5a0a88e867ff9656b91600fec2422"
+    },
+    "D_Stage/4.4": {
+      "active": true,
+      "commit": "80b77acbf890ac087d3443d797cd8e9ced33138f",
+      "files": 88,
+      "tree": "871aff2d0757845700d17b02454ad712469c2c4a"
+    },
+    "D_Stage/4.5": {
+      "active": true,
+      "commit": "257a242c9dca1ad1edb50bbbf42b00919baba112",
+      "files": 92,
+      "tree": "4e204142ca502ef4790bfac622fd3c9ed09ca50d"
+    },
+    "E_Stage/5.0": {
+      "active": true,
+      "commit": "003fa24200e62af98a6f586700612d209a478376",
+      "files": 100,
+      "tree": "ae798259136918ffce6f5fea0c55733a5fdbaea3"
+    },
+    "E_Stage/5.0_base": {
+      "active": true,
+      "commit": "f8559e5bda6f0b0252093a9cc069e6e67e57ebcb",
+      "files": 106,
+      "tree": "342e881d6646c45d2c23baac6a76272ccb00d87f"
+    },
+    "E_Stage/5.1": {
+      "active": true,
+      "commit": "4c800c1e5865e2a31749d5dc28d10388fd4e5132",
+      "files": 102,
+      "tree": "84251bdda7f28e983b321ad55009b9502def6e1e"
+    },
+    "E_Stage/5.2": {
+      "active": true,
+      "commit": "917b4fc50406404492a6a45e3e7a03c8455b87fd",
+      "files": 102,
+      "tree": "c62235e5f0c4340de7b57f07b3d770488c9658b2"
+    },
+    "E_Stage/5.3": {
+      "active": true,
+      "commit": "7878513a37e52308b6f2ed9ad5b36068f1272c94",
+      "files": 104,
+      "tree": "22188e4d7e215858b9dd7d80378670719139eb52"
+    },
+    "master": {
+      "active": true,
+      "commit": "4d30585c067b99c85a4f3510715e8ddd8ce1740f",
+      "files": 43,
+      "tree": "02df26ceeaed35d64238c64d637f01ef1f8f4c4f"
+    }
+  },
+  "bundle_sha256": "01964b821771430439aee48a25a452e176baed50872e21587726f44db6b5069e",
+  "source": "https://codeup.aliyun.com/6366640f0cd435624679b545/Lanlin-Core/CodeBase-LanLin-Web_BigBro.git",
+  "source_commits": 669,
+  "source_refs": [
+    "refs/heads/A_Stage/1.0 8d6af728ffda3b1a7eb7e047d14828bb484ab3b2",
+    "refs/heads/A_Stage/1.1 ab36a9bcedcd3e35c4ee3417b18fbff8bbc6feba",
+    "refs/heads/B_Stage/2.0 80ec13e3e7fb2582df72fea48c853e860a06e138",
+    "refs/heads/B_Stage/2.0_base 571524627ae2f9be514dbbd64e12b1763d7bb00a",
+    "refs/heads/C_Stage/3.0 e81c3e2cd4b46b508be313de0e2da78c13b70147",
+    "refs/heads/C_Stage/3.0_base be2b14ce73d240e14c323d2445bf39b1b6a9f647",
+    "refs/heads/C_Stage/3.0_tf 3dbb40ccdd3502ae62861157c50aa36e4a9fde7c",
+    "refs/heads/C_Stage/3.1 0891381f0951d64971aba746357e7d1eac0b9687",
+    "refs/heads/C_Stage/3.1_tf f8b2a7ebfc495a95bfcb4800cf6ec97bd38ac993",
+    "refs/heads/C_Stage/3.2 a364ca29d4296086806e4b6fabe2fbb60ad441fa",
+    "refs/heads/C_Stage/3.2_tf fbee8becc4e4a6f24ede2fcbf55263a801f2d0d5",
+    "refs/heads/C_Stage/3.3 e6724ae0c6d0a4c70cb937a8c5ac001872ce3385",
+    "refs/heads/C_Stage/3.4 cb952f0cc51c5f971890bcf4c049054044e0efeb",
+    "refs/heads/C_Stage/3.5 ccc4bc19d052361c0e6bdd057863211c576996ad",
+    "refs/heads/D_Stage/4.0 55e94367fa23ae21b7a5ab6903995c35b2e857bc",
+    "refs/heads/D_Stage/4.0_base 752b00afdcec978c40fe9f5d9cc486bc7fb5e34c",
+    "refs/heads/D_Stage/4.1 6b9f7266ab67bba16eaacd843be0d6fc0e16b127",
+    "refs/heads/D_Stage/4.2 597f87dd5e8ebbd9118b149cce3baf1bbb71faca",
+    "refs/heads/D_Stage/4.3 634633aff0a0d0eb6dfa7cdd7572e5d5df3c2bfc",
+    "refs/heads/D_Stage/4.4 80b77acbf890ac087d3443d797cd8e9ced33138f",
+    "refs/heads/D_Stage/4.5 257a242c9dca1ad1edb50bbbf42b00919baba112",
+    "refs/heads/E_Stage/5.0 003fa24200e62af98a6f586700612d209a478376",
+    "refs/heads/E_Stage/5.0_base f8559e5bda6f0b0252093a9cc069e6e67e57ebcb",
+    "refs/heads/E_Stage/5.1 4c800c1e5865e2a31749d5dc28d10388fd4e5132",
+    "refs/heads/E_Stage/5.2 917b4fc50406404492a6a45e3e7a03c8455b87fd",
+    "refs/heads/E_Stage/5.3 7878513a37e52308b6f2ed9ad5b36068f1272c94",
+    "refs/heads/master 4d30585c067b99c85a4f3510715e8ddd8ce1740f"
+  ]
+}

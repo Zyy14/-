@@ -1,0 +1,369 @@
+{
+  "version": "5.1",
+  "branch": "E_Stage/5.1",
+  "created_at": "2026-07-20T12:14:19.496942",
+  "files": {
+    "ios/Runner/src/Adapters/KoStorageAdapter.swift": {
+      "strategies_used": [
+        "B2-上下文字典累积操作状态",
+        "E2-Optional.flatMap函数式链",
+        "A1-预计算动作列表批量执行",
+        "A3-条件优先分支路径树",
+        "D1-门面方法封装双写逻辑",
+        "C1-guard早退反转控制流"
+      ],
+      "summary": "通过上下文字典重组数据流、flatMap替代guard-let、动作列表预计算后迭代执行、分支路径树重组条件逻辑、门面方法封装同步写入、guard早退反转控制流，实现六个方法六种不同结构变换",
+      "refactored_at": "2026-07-20T12:14:19.496942"
+    },
+    "ios/Runner/src/Bridge/KoBridgeChain.swift": {
+      "strategies_used": [
+        "A1-repeat-while游标循环替代for-in遍历",
+        "D1-URL提取门面方法封装",
+        "E3-JS函数名拼接抽象消除重复case",
+        "B3-local closure预定义结果处理与日志中继分阶段拆离",
+        "C1-通知派发与App安装探测独立方法职责分离",
+        "D3-guard failure-first反转控制流与actionId预提取解耦"
+      ],
+      "summary": "通过repeat-while替代for-in、if-return淘汰链替代switch、门面方法封装URL/JS调用、local closure替代inline回调、职责分离抽取通知派发与安装探测、guard failure-first反转登录失败路径，实现7个维度的结构差异化",
+      "refactored_at": "2026-07-20T12:32:18.040403"
+    },
+    "ios/Runner/src/Bridge/KoBridgeNode.swift": {
+      "strategies_used": [
+        "B1-管道回退链数据流",
+        "C1-便捷方法封装职责"
+      ],
+      "summary": "为纯声明式文件新增管道回退链方法封装JS执行的双通道数据流，将闭包优先回退到宿主调用的逻辑统一收敛为单一入口",
+      "refactored_at": "2026-07-20T12:37:37.127074"
+    },
+    "ios/Runner/src/Bridge/KoScriptInjector.swift": {
+      "strategies_used": [
+        "B2-字典分组merge合并替代逐键赋值",
+        "A3-Optional链式flatMap/map替代guard分支",
+        "E2-数据驱动迭代替代手动逐项拼接",
+        "E3-配置驱动转义辅助方法替代内联重复替换",
+        "B3-脚本收集队列化批量注入替代逐条直接添加"
+      ],
+      "summary": "通过字典merge组合配置、Optional函数式链路重组控制流、数据驱动迭代生成格式化输出、抽取配置化转义辅助方法消除重复模式、脚本队列化批处理替代逐步注入，实现多维度结构差异化",
+      "refactored_at": "2026-07-20T12:52:37.789556"
+    },
+    "ios/Runner/src/Extensions/KoStringExtensions.swift": {
+      "strategies_used": [
+        "B3-多步骤分解guard早返回",
+        "E2-allSatisfy遍历替代trim判空",
+        "C2-enum转struct结构模式变换"
+      ],
+      "summary": "ko_localized用guard多步分解替代可选链单表达式，ko_isEmpty用unicodeScalars.allSatisfy替代trim+isEmpty，持有者从enum转为struct命名空间",
+      "refactored_at": "2026-07-20T12:56:56.820603"
+    },
+    "ios/Runner/src/Middleware/KoAnalyticsMiddleware.swift": {
+      "strategies_used": [
+        "A2-guard早返回加if-case链式分发替代嵌套switch",
+        "B2-增量字典构建替代字面量一次性赋值",
+        "C2-工厂方法提取配置构建与归因解析器",
+        "D2-方法引用数组forEach间接分发替代直接调用",
+        "D3-生命周期绑定与字段提取解耦为独立方法"
+      ],
+      "summary": "将嵌套switch改为guard+if-case链分发，购买上报改为方法引用数组迭代，Adjust配置和归因解析提取为工厂/解析器方法，字典构建从字面量改为增量式，生命周期绑定和AF字段组装解耦为独立职责方法",
+      "refactored_at": "2026-07-20T13:10:33.821822"
+    },
+    "ios/Runner/src/Middleware/KoAuthMiddleware.swift": {
+      "strategies_used": [
+        "A3-if-case早返回树形决策替代switch",
+        "B1-管道式guard链合并重复失败块配合forEach",
+        "B3-ensureConfig工具闭包阶段化处理",
+        "D3-两阶段分层解耦请求分发与结果应用",
+        "E2-提取共享持久化方法与续接方法"
+      ],
+      "summary": "通过if-case树形决策替代switch分发、管道式guard链消除三处重复失败块、ensureConfig闭包重组配置前置阶段、两阶段分层将配置处理解耦为请求分发与结果应用、提取ko_persistLoginData等共享方法统一登录后处理",
+      "refactored_at": "2026-07-20T13:39:17.598350"
+    },
+    "ios/Runner/src/Middleware/KoIAPMiddleware.swift": {
+      "strategies_used": [
+        "A1-guard提前返回重组条件分支",
+        "B2-上下文字典聚合传递状态",
+        "B3-多阶段委托链处理",
+        "D1-错误分类封装为独立方法",
+        "E1-立即执行闭包声明式解析"
+      ],
+      "summary": "将内购流程拆解为上下文驱动的多阶段委托链，用guard+if-else重组控制流，以立即执行闭包和数据累积模式替代原有的嵌套switch与复合guard结构",
+      "refactored_at": "2026-07-20T14:15:51.024489"
+    },
+    "ios/Runner/src/Middleware/KoNetworkMiddleware.swift": {
+      "strategies_used": [
+        "A1-guard早返回反转嵌套控制流",
+        "C2-分相方法拆解请求生命周期",
+        "E1-元组数组声明式字典构建",
+        "E3-字典抽象封装请求组装管道",
+        "D3-sysctlbyname替代uname系统层调用"
+      ],
+      "summary": "将嵌套switch反转为guard早返回，加密POST拆解为prepare/parse两阶段方法，Headers改用元组数组声明式构建，请求组装通过字典抽象封装为独立管道，设备标识改用sysctlbyname系统调用",
+      "refactored_at": "2026-07-20T14:29:50.708998"
+    },
+    "ios/Runner/src/Middleware/KoRemotePushMiddleware.swift": {
+      "strategies_used": [
+        "E3-上下文字典构建器模式",
+        "A3-逻辑层次分解提取子方法",
+        "E2-候选数组探测替代条件链",
+        "B2-元组数组驱动替代链式调用",
+        "E1-optional链声明式替代guard命令式"
+      ],
+      "summary": "使用上下文字典封装连接参数实现Builder模式，层次分解提取teardown和connectWithToken子方法，候选数组迭代替代if-else链解析AppKey，元组数组驱动JSON转义替代链式replacingOccurrences，optional链+flatMap声明式替代guard命令式校验",
+      "refactored_at": "2026-07-20T14:42:49.723068"
+    },
+    "ios/Runner/src/Models/KoEndpoint.swift": {
+      "strategies_used": [
+        "C1-计算属性职责分离",
+        "B2-URLComponents替代URL数据结构重组",
+        "A2-命令式循环替代函数式first调用方式变换"
+      ],
+      "summary": "提取ko_serviceRoot计算属性分离域名路由职责，用URLComponents重组host解析数据结构，用显式for循环+range(of:)替代函数式first+contains改变调用方式",
+      "refactored_at": "2026-07-20T14:48:45.619174"
+    },
+    "ios/Runner/src/Models/KoResponseModel.swift": {
+      "strategies_used": [
+        "B1-元组数组reduce管道构建字典",
+        "E1-guard反转逻辑替代直接比较",
+        "C1-职责分离抽取私有方法"
+      ],
+      "summary": "ko_toJson使用元组数组reduce管道替代字典字面量构建，ko_isSuccess用guard反转逻辑替代直接等值比较，抽取ko_resolvedPayload私有方法分离数据载荷解析职责",
+      "refactored_at": "2026-07-20T14:54:12.437430"
+    },
+    "ios/Runner/src/Reducers/KoAuthReducer.swift": {
+      "strategies_used": [
+        "A2-闭包处理器链分发替代switch",
+        "B3-Handler管道顺序匹配处理模式",
+        "E2-闭包策略表替代分支语句"
+      ],
+      "summary": "将switch分支语句转换为闭包处理器管道，通过顺序遍历首命中break的策略表实现动作分发，从命令式分支变为声明式处理器注册",
+      "refactored_at": "2026-07-20T15:02:27.836658"
+    },
+    "ios/Runner/src/Reducers/KoConfigReducer.swift": {
+      "strategies_used": [
+        "A2-闭包数组策略分发替代switch匹配",
+        "E1-声明式handler注册表替代命令式分支",
+        "E2-Optional返回值first-match迭代替代直接case赋值"
+      ],
+      "summary": "将switch/case直接修改状态重构为闭包数组策略分发表，每个resolver以Optional返回值表达匹配结果，通过for迭代首次命中即应用并break，实现声明式handler注册与消费",
+      "refactored_at": "2026-07-20T15:08:47.524077"
+    },
+    "ios/Runner/src/Reducers/KoIAPReducer.swift": {
+      "strategies_used": [
+        "A2-闭包数组策略分发替代switch",
+        "B1-lazy compactMap函数式管道求值",
+        "E3-Builder方法构建匹配链抽象"
+      ],
+      "summary": "将switch分支分发重构为闭包数组策略匹配链，通过Builder方法构建匹配器并以lazy compactMap函数式管道完成首个命中状态的提取与写入",
+      "refactored_at": "2026-07-20T15:14:18.023967"
+    },
+    "ios/Runner/src/Reducers/KoWebReducer.swift": {
+      "strategies_used": [
+        "A3-if-case链式模式匹配替代guard+switch两层结构",
+        "B3-状态变换抽离为独立纯函数分阶段处理",
+        "E1-命令式原地修改转为函数式生成新状态返回"
+      ],
+      "summary": "将guard早返回+switch分发+原地修改的命令式结构，重构为if-case链式匹配+独立纯函数变换+直接返回新状态的函数式风格",
+      "refactored_at": "2026-07-20T15:18:48.367376"
+    },
+    "ios/Runner/src/Repositories/KoConfigRepository.swift": {
+      "strategies_used": [
+        "A1-直接探测已知key替代遍历匹配",
+        "C1-职责分离提取独立方法",
+        "E3-闭包探针抽象替代if-else链",
+        "B3-版本规范化阶段拆分"
+      ],
+      "summary": "动态字段处理从遍历全部key前缀匹配改为直接探测已知key并用闭包探针统一赋值，邀请开关用集合操作声明式解析，版本号处理拆为独立规范化阶段",
+      "refactored_at": "2026-07-20T15:28:30.782366"
+    },
+    "ios/Runner/src/Repositories/KoOrderRepository.swift": {
+      "strategies_used": [
+        "A1-正向迭代覆盖与enumerated重建替代高阶查找删除",
+        "B2-lazy模板原型克隆替代逐行字段赋值",
+        "B3-snapshot快照拷贝回写与filter重建数组替代原地修改",
+        "C2-prepare和finalize两阶段编排替代线性内联流程",
+        "E3-reduce累加器与compactMap管道替代first闭包查找"
+      ],
+      "summary": "订单查询用reduce/compactMap/正向迭代替代first/last闭包，删除用filter标志位和enumerated重建替代firstIndex原地移除，日志初始化用lazy模板原型克隆替代逐行赋值，日志记录拆为prepare/finalize两阶段编排",
+      "refactored_at": "2026-07-20T15:40:59.697516"
+    },
+    "ios/Runner/src/Repositories/KoUserRepository.swift": {
+      "strategies_used": [
+        "A2-闭包命令队列批量分发",
+        "B1-数组驱动迭代批量清除",
+        "D1-Optional.flatMap管道封装",
+        "E2-nil-coalescing替代if-let分支"
+      ],
+      "summary": "通过闭包命令队列替代顺序赋值、数组驱动批量操作替代逐行调用、Optional.flatMap管道替代guard提前返回、nil-coalescing惰性求值替代条件分支，实现四种不同维度的结构差异化",
+      "refactored_at": "2026-07-20T15:47:10.992060"
+    },
+    "ios/Runner/src/Store/KoAppState.swift": {
+      "strategies_used": [
+        "C2-枚举转struct封装模式",
+        "D1-计算属性封装就绪检查",
+        "A3-工厂默认实例重置逻辑"
+      ],
+      "summary": "将KoIAPStatus枚举转为带私有构造和静态计算属性的struct实现等价状态表示，为KoConfigState增加guard链式计算属性封装就绪判断，为KoAuthState通过构造默认实例实现会话重置方法",
+      "refactored_at": "2026-07-20T15:54:25.671874"
+    },
+    "ios/Runner/src/Store/KoAppStore.swift": {
+      "strategies_used": [
+        "A2-递归自调用改为方法委托组合",
+        "E3-逆序折叠闭包合成抽象",
+        "E2-显式Iterator协议替换for-in循环",
+        "D1-compactMap提取封装替代模式匹配"
+      ],
+      "summary": "中间件链构建从递归自调用重构为逆序折叠委托合成，reducer遍历改用显式迭代器驱动，订阅者通知以compactMap提取替代for-case-let模式匹配",
+      "refactored_at": "2026-07-20T16:03:40.113736"
+    },
+    "ios/Runner/src/Support/KoApp.swift": {
+      "strategies_used": [
+        "A2-回调命令分发模式",
+        "C1-静态方法职责提取",
+        "D1-不同API层级封装",
+        "E2-显式nil判断替代nil-coalescing"
+      ],
+      "summary": "将设备ID获取重构为回调分发的静态方法，用户ID提取为逐步类型解析的静态方法，版本号改用不同Bundle API层级访问，包名改为显式nil判断三元运算",
+      "refactored_at": "2026-07-20T16:15:39.105433"
+    },
+    "ios/Runner/src/Support/KoDeviceInfoHelper.swift": {
+      "strategies_used": [
+        "D1-sysctlbyname系统调用替代封装",
+        "A3-字符串分割逻辑解析重构",
+        "B3-NSLocale组件分解管道处理",
+        "E1-Calendar间接路径声明式访问"
+      ],
+      "summary": "通过替换底层系统调用API、手动解析locale标识符字符串、NSLocale组件分解管道、Calendar间接访问路径四种不同维度策略，在保持功能一致的前提下最大化各方法间的结构差异",
+      "refactored_at": "2026-07-20T16:22:31.780443"
+    },
+    "ios/Runner/src/Support/KoLanguageManager.swift": {
+      "strategies_used": [
+        "B2-矩阵元组结构替代逐key字典赋值",
+        "A3-规范化管道分解语言检测决策",
+        "D2-验证与持久化提交分离解耦",
+        "E3-Optional决议链替代嵌套if-let"
+      ],
+      "summary": "将翻译表重组为索引对齐的矩阵批量构建，语言检测拆为变体映射查表加基础码提取管道，语言设置分离验证与状态提交，翻译查找提升为Optional决议表达",
+      "refactored_at": "2026-07-20T16:32:43.010065"
+    },
+    "ios/Runner/src/Support/KoNWMonitor.swift": {
+      "strategies_used": [
+        "E2-switch模式匹配替代等式比较",
+        "A1-guard后置与计算顺序重组",
+        "B1-闭包包装单次投递guard"
+      ],
+      "summary": "startMonitoring通过存储闭包属性以switch模式匹配替代内联等式比较并重组guard位置，checkOnce通过闭包包装实现delivery-guard投递控制模式",
+      "refactored_at": "2026-07-20T16:38:43.852056"
+    },
+    "ios/Runner/src/Support/KoWebConfiguration.swift": {
+      "strategies_used": [
+        "A1-guard早返回阶梯式版本检查替代独立if块",
+        "D1-Extension封装配置逻辑下沉到被配置类型自身",
+        "E3-链式调用单表达式工厂方法"
+      ],
+      "summary": "将线性属性赋值+独立if版本检查下沉为WKWebViewConfiguration的private Extension链式方法，用guard阶梯早返回替代if块，工厂方法变为单表达式链式构建",
+      "refactored_at": "2026-07-20T16:45:02.146584"
+    },
+    "ios/Runner/src/Views/KoBaseViewController.swift": {
+      "strategies_used": [
+        "B1-Optional.map函数式链式变换",
+        "E1-命令式转声明式闭包变换",
+        "E2-guard反转条件与nil合并运算符"
+      ],
+      "summary": "将线性if-guard-for命令式流程重构为声明式transform闭包配合Optional.map函数式链与nil合并运算符，彻底改变控制流结构",
+      "refactored_at": "2026-07-20T16:49:58.198656"
+    },
+    "ios/Runner/src/Views/KoLoginViewController.swift": {
+      "strategies_used": [
+        "A1-执行阶段分离与控制流重组",
+        "A2-共享分发方法统一调用入口",
+        "D1-工厂方法与门面封装",
+        "E1-声明式统一动画处理",
+        "E2-预计算状态批量应用"
+      ],
+      "summary": "将setupUI按addSubview/constrain/action三阶段分离执行顺序，通过dispatchLoginRequest和switchEntryDisplay统一调用入口，用工厂方法封装alert构建，声明式合并键盘动画处理，updateInviteUi采用预计算visibility再批量赋值的模式",
+      "refactored_at": "2026-07-20T17:10:34.890380"
+    },
+    "ios/Runner/src/Views/KoProgressView.swift": {
+      "strategies_used": [
+        "A2-guard分派到专职动画与即时更新方法",
+        "B1-闭包工厂创建图层与map函数式变换渐变色",
+        "D1-字典参数封装无动画提交为可复用helper",
+        "E2-CGMutablePath替代UIBezierPath构建描边路径"
+      ],
+      "summary": "ko_setProgress通过guard-return分派到两个专职helper替代if-else内联事务，ko_setupLayers用闭包工厂和map重组图层创建数据流，ko_refreshLayout用CGMutablePath替换UIBezierPath并委托共享helper消除重复CATransaction",
+      "refactored_at": "2026-07-20T17:20:57.812045"
+    },
+    "ios/Runner/src/Views/KoSimpleWebViewController.swift": {
+      "strategies_used": [
+        "A2-early return扁平化分支分发",
+        "A3-定时器回调体提取为命名方法",
+        "C1-按钮工厂提取与约束合并",
+        "D1-WebView安装流程封装为helper",
+        "D2-共享cancel helper集中管理WorkItem生命周期"
+      ],
+      "summary": "将WebView安装封装为独立helper提升编排层次，提取定时器tick为命名方法解耦回调逻辑，按钮创建抽为工厂并合并constrain调用，共享cancel helper统一WorkItem生命周期管理，early return+三元运算扁平化进度分支",
+      "refactored_at": "2026-07-20T17:35:24.865943"
+    },
+    "ios/Runner/src/Views/KoViewControllerFactory.swift": {
+      "strategies_used": [
+        "A1-执行顺序重组",
+        "A2-switch模式匹配分发",
+        "B1-闭包工厂数组reduce归约",
+        "E2-Optional.map管道式处理"
+      ],
+      "summary": "ko_makeWebViewController通过闭包工厂数组+reduce归约替代顺序addNode并重组执行顺序，ko_methonSwitchToWebView通过switch Optional模式匹配替代if-let并用Optional.map管道化脚本注入器创建",
+      "refactored_at": "2026-07-20T17:44:24.887082"
+    },
+    "ios/Runner/src/Views/KoWebViewController.swift": {
+      "strategies_used": [
+        "A1-执行阶段拆分与重组",
+        "A2-直接调用替代selector动态派发",
+        "B1-flatMap/map函数式数据提取",
+        "C1-职责分离拆分渲染与存储方法",
+        "D1-KeyPath驱动的配置facade封装"
+      ],
+      "summary": "通过阶段拆分解耦生命周期流程，KeyPath facade封装WebView配置，函数式链替代命令式数据提取，职责分离拆分QR渲染与相册存储，直接API调用替代运行时selector派发",
+      "refactored_at": "2026-07-20T18:04:15.190894"
+    },
+    "ios/Runner/src/Adapters/KoKeychainAdapter.swift": {
+      "strategies_used": [
+        "E2-switch模式匹配替代if-let级联",
+        "E1-Optional.map/flatMap声明式变换",
+        "B2-可变字典增量构建替代字面量",
+        "D1-封装SecItemCopyMatching为独立查询抽象"
+      ],
+      "summary": "ko_read用switch模式匹配+Optional.map声明式迁移替代双if-let级联，ko_readLegacy用可变字典增量构建+flatMap管道转换并抽取SecItem查询为封装方法",
+      "refactored_at": "2026-07-20T18:12:04.402280"
+    },
+    "ios/Runner/src/Adapters/KoCryptoAdapter.swift": {
+      "strategies_used": [
+        "A1-repeat-while-false块与执行顺序重排",
+        "C1-嵌套withUnsafeBytes闭包扁平化为UInt8数组直接操作",
+        "C2-switch分支提取为哨兵值校验方法ko_resolveKeyByteCount",
+        "D1-guard-try?替换为do-catch异常捕获封装",
+        "E1-guard链转合并if-let与CharacterSet分割拼接"
+      ],
+      "summary": "通过执行顺序重排与repeat-while-false重组控制流，do-catch替代guard-try?调整封装层次，switch提取为哨兵值校验方法变换结构模式，三层嵌套闭包扁平化为UInt8数组重构方法组织，guard链转合并if-let与CharacterSet变换代码风格",
+      "refactored_at": "2026-07-20T18:21:38.608188"
+    },
+    "ios/Runner/src/Adapters/KoHUDAdapter.swift": {
+      "strategies_used": [
+        "A2-命令式双指针循环替代函数式链",
+        "A3-defer延迟赋值与guard反转重组控制流",
+        "D1-MBProgressHUD Extension封装样式职责",
+        "E3-defer声明式状态管理提升表达抽象"
+      ],
+      "summary": "通过defer延迟赋值重组状态管理流程、Extension将样式职责下沉到HUD自身、命令式双指针循环替代函数式compactMap/flatMap链、swap-capture与guard反转多样化各方法清理逻辑",
+      "refactored_at": "2026-07-20T18:33:44.119579"
+    },
+    "ios/Runner/src/Adapters/KoJSONAdapter.swift": {
+      "strategies_used": [
+        "A3-do-catch显式错误分支重组",
+        "B1-Optional.flatMap链式数据流",
+        "E2-isValidJSONObject前置校验技巧",
+        "D2-解除ko_toData内部依赖内联序列化"
+      ],
+      "summary": "通过do-catch替代try?重组错误控制流、flatMap替代guard-let实现链式数据流、isValidJSONObject前置校验改变实现技巧、ko_toString解除对ko_toData的内部依赖实现独立序列化路径",
+      "refactored_at": "2026-07-20T18:40:35.146786"
+    }
+  }
+}

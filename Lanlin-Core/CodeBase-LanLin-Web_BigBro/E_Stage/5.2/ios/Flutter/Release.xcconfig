@@ -1,0 +1,6 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"
+#include "Generated.xcconfig"
+
+// Flutter release/profile 不支持模拟器（AOT 仅限真机）。仅在模拟器 SDK 下回退为 debug，
+// 使 Release 配置也能在模拟器上完成构建；真机（iphoneos）不匹配此条件，仍按 release 构建。
+FLUTTER_BUILD_MODE[sdk=iphonesimulator*]=debug

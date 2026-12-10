@@ -1,0 +1,368 @@
+{
+  "version": "3.3",
+  "branch": "C_Stage/3.3",
+  "created_at": "2026-03-13T22:00:00.000000",
+  "files": {
+    "ios/Runner/src/Application/KoDependencyContainer.swift": {
+      "strategies_used": [
+        "C2-Service Locator泛型工厂解析器替代lazy var",
+        "B2-字典缓存池替代Swift lazy存储机制",
+        "D1-泛型resolve门面方法统一封装实例化与缓存"
+      ],
+      "summary": "将12个lazy var存储属性改为computed property，通过泛型ko_resolve方法以类型名为键在字典缓存池中查找或创建实例，用Service Locator模式替代Swift语言层面的lazy初始化机制，实现等价的首次访问创建、后续复用单例语义",
+      "refactored_at": "2026-03-13T22:00:00.000000"
+    },
+    "ios/Runner/src/Core/Network/KoNetworkClient.swift": {
+      "strategies_used": [
+        "B2-上下文字典对象传递请求参数替代多局部变量线性传递",
+        "B1-元组数组收集器+forEach+reduce管道替代逐行字典赋值",
+        "B3-请求流程拆分为resolve/prepare/decode三阶段Pipeline",
+        "C1-ko_buildHeaders职责切片拆分鉴权和归因头信息",
+        "A2-shouldRetry闭包策略分发替代重复if-else重试",
+        "E1-声明式元组数组+reduce替代命令式逐行赋值"
+      ],
+      "summary": "将ko_post的URL解析和密钥选择逻辑抽取为ko_resolveEndpoint通过上下文字典驱动；ko_buildHeaders从逐行字典赋值改为元组数组收集器+forEach+reduce管道模式，鉴权和归因头信息拆分为独立方法；ko_buildRiskParameters改为声明式元组数组+reduce聚合；ko_executeRequest拆分为ko_prepareRequest和ko_decodeResponse两个阶段，重试逻辑统一为shouldRetry闭包策略；设备标识读取抽取为ko_readMachineIdentifier消除重复代码。新增6个私有方法，属性ko_retryCount改为计算属性ko_maxAttempts",
+      "refactored_at": "2026-03-13T23:30:00.000000"
+    },
+    "ios/Runner/src/Core/Network/KoNetworkResponse.swift": {
+      "strategies_used": [
+        "B1-元组数组+reduce聚合替代字典字面量"
+      ],
+      "summary": "ko_toJson从字典字面量直接返回改为元组数组pairs通过reduce聚合为字典；ko_isSuccess增加中间变量绑定",
+      "refactored_at": "2026-03-13T23:30:00.000000"
+    },
+    "ios/Runner/src/Core/Network/KoNetworkError.swift": {
+      "strategies_used": [
+        "C2-统一工厂委托方法ko_buildError内聚化4个工厂方法"
+      ],
+      "summary": "4个工厂方法ko_createEncryptError/ko_createNetworkError/ko_createResponseError/ko_createDecryptError统一委托给新增的私有方法ko_buildError，集中实例化逻辑",
+      "refactored_at": "2026-03-13T23:30:00.000000"
+    },
+    "ios/Runner/src/Core/Network/KoNetworkClient.swift(二次重构)": {
+      "strategies_used": [
+        "B2-KoRequestPipeline上下文容器对象替代多参数散列传递",
+        "B2-KoDecodedEnvelope响应解析包装替代字典键值直接读取",
+        "B3-Pipeline对象驱动fillEndpoint/buildURLRequest/dispatchPipeline阶段化流程",
+        "C1-ko_buildHeaders字典直写+切片方法替代元组收集器+reduce",
+        "E1-inout副作用方法改为纯函数返回值模式collectAuthPairs/collectAttributionPairs",
+        "A1-ko_resolveEndpoint闭包立即求值表达式替代if-else",
+        "D1-ko_configurePostRequest/ko_extractResponseText封装请求配置和响应提取",
+        "C1-ko_executeRequest回调逻辑提取为ko_handleDataTaskResult"
+      ],
+      "new_classes": ["KoRequestPipeline", "KoDecodedEnvelope"],
+      "new_methods": ["ko_fillEndpoint", "ko_dispatchPipeline", "ko_buildURLRequest", "ko_handleDataTaskResult", "ko_writeDeviceSlice", "ko_writeLocaleSlice", "ko_collectAuthPairs", "ko_collectAttributionPairs", "ko_mergeUserContext", "ko_configurePostRequest", "ko_extractResponseText"],
+      "summary": "ko_post改为KoRequestPipeline对象驱动阶段化请求；ko_buildHeaders改为字典直写+切片方法，鉴权归因改为纯函数返回值模式；ko_buildRiskParameters改为逐步赋值+mergeUserContext；ko_resolveEndpoint改为闭包立即求值；ko_executeRequest回调提取为ko_handleDataTaskResult+KoDecodedEnvelope；ko_prepareRequest逐级guard+configurePostRequest；ko_decodeResponse提取extractResponseText",
+      "refactored_at": "2026-03-14T00:30:00.000000"
+    },
+    "ios/Runner/src/Core/Security/KoEncryption.swift": {
+      "strategies_used": [
+        "B2-KoCryptoContext上下文对象封装密钥/数据/操作替代多局部变量",
+        "D1-ko_executeCryptoContext通过上下文对象统一调用ko_aesCrypt",
+        "C1-JSON序列化反序列化抽取为ko_serializeToJSON/ko_deserializeJSON",
+        "B3-ko_aes128Encrypt核心加密逻辑提取为ko_performAES128Encrypt",
+        "E2-buffer.prefix改为removeSubrange截断/三重OR改为数组contains"
+      ],
+      "new_classes": ["KoCryptoContext"],
+      "new_methods": ["ko_executeCryptoContext", "ko_serializeToJSON", "ko_deserializeJSON", "ko_performAES128Encrypt"],
+      "summary": "ko_aesDecryptToJSON和ko_aesEncryptToBase64Data改为KoCryptoContext上下文对象驱动加解密；JSON序列化反序列化提取为独立方法；ko_aes128Encrypt密钥校验改为数组contains，核心CCCrypt提取为ko_performAES128Encrypt；ko_aesCrypt返回值从prefix切片改为removeSubrange原地截断",
+      "refactored_at": "2026-03-14T00:30:00.000000"
+    },
+    "ios/Runner/src/Core/Security/KoKeychain.swift": {
+      "strategies_used": [
+        "D1-ko_baseQuery门面方法统一构造Keychain查询字典消除三处重复",
+        "C1-ko_save调用ko_delete替代内联SecItemDelete",
+        "A1-ko_read从if-let改为guard-let链式早返回"
+      ],
+      "new_properties": ["ko_serviceTag"],
+      "new_methods": ["ko_baseQuery"],
+      "summary": "新增ko_serviceTag缓存bundleIdentifier，ko_baseQuery统一构造基础查询字典三方法共享；ko_save改为调用ko_delete先删后写；ko_read改为guard-let链式早返回",
+      "refactored_at": "2026-03-14T00:30:00.000000"
+    },
+    "ios/Runner/src/Domain/Models/KoUser.swift": {
+      "strategies_used": [
+        "B1-元组数组+reduce函数式管道替代逐行字典赋值(ko_toDictionary)",
+        "A2-策略表闭包分发+forEach遍历替代逐行属性赋值(ko_fromDictionary)"
+      ],
+      "new_methods": [],
+      "summary": "ko_toDictionary从逐行dict[key]=value命令式赋值改为(String,Any?)元组数组通过reduce(into:)函数式管道聚合为字典；ko_fromDictionary从逐行属性赋值改为(String,(Any)->Void)策略表+forEach遍历分发，每个字段的类型转换逻辑封装为独立闭包由统一遍历器驱动",
+      "refactored_at": "2026-03-14T01:00:00.000000"
+    },
+    "ios/Runner/src/Domain/Models/KoAppStrategy.swift": {
+      "strategies_used": [
+        "C1-审核标记解析逻辑提取为ko_resolveReviewFlag独立方法(init重构)",
+        "A1-单行三元表达式改为多层guard+类型检查决策树"
+      ],
+      "new_methods": ["ko_resolveReviewFlag"],
+      "summary": "init(strategyData:)中ko_isReviewPkg的赋值逻辑从内联单行as?Bool??false改为提取至私有方法ko_resolveReviewFlag，通过多层guard let早返回+if let类型检查的决策树结构解析审核包标记",
+      "refactored_at": "2026-03-14T01:00:00.000000"
+    },
+    "ios/Runner/src/Domain/Repositories/KoConfigRepository.swift": {
+      "strategies_used": [
+        "C2-ko_fieldWriters闭包字典分发表替代逐行属性赋值",
+        "B1-reduce函数式管道展平items数组替代for循环逐行赋值",
+        "C1-ko_parseConfigItems拆分为ko_flattenConfigItems/ko_dispatchFieldValues/ko_processExtensionBlock三阶段Pipeline",
+        "C1-ko_parseInviteConfig拆分为ko_buildVersionSegments/ko_buildInviteLookupKeys/ko_resolveFirstMatch三步骤",
+        "D1-ko_applySlotAndSync/ko_readSlot泛型门面封装存储槽读写",
+        "E2-ko_resolveFirstMatch用while游标遍历替代if-let链式查找"
+      ],
+      "new_properties": ["ko_fieldWriters"],
+      "new_methods": ["ko_applySlotAndSync", "ko_readSlot", "ko_flattenConfigItems", "ko_dispatchFieldValues", "ko_processExtensionBlock", "ko_buildVersionSegments", "ko_buildInviteLookupKeys", "ko_resolveFirstMatch"],
+      "renamed_properties": {"ko_config": "ko_configSlot", "ko_encConfig": "ko_encSlot", "ko_strategy": "ko_strategySlot"},
+      "summary": "ko_saveConfig/ko_saveStrategy通过ko_applySlotAndSync闭包驱动统一存储槽写入与全局同步；ko_getConfig/ko_getStrategy通过泛型ko_readSlot门面封装读取；ko_parseConfigItems拆分为三阶段Pipeline：ko_flattenConfigItems用reduce展平items数组，ko_dispatchFieldValues通过ko_fieldWriters闭包字典分发表写入5个配置字段，ko_processExtensionBlock处理扩展数据块；ko_parseInviteConfig拆分为ko_buildVersionSegments/ko_buildInviteLookupKeys/ko_resolveFirstMatch三步骤",
+      "refactored_at": "2026-03-14T02:00:00.000000"
+    },
+    "ios/Runner/src/Domain/Repositories/KoOrderRepository.swift": {
+      "strategies_used": [
+        "A2-ko_mutateOrders闭包命令模式封装锁保护+持久化替代重复lock/unlock/save",
+        "A1-ko_locateOrder参数化统一三个查询方法while游标+reversed替代.first/.last",
+        "A1-ko_eraseOrder参数化统一两个删除方法while游标替代firstIndex",
+        "B2-ko_logTemplate懒加载模板+数组驱动批量初始化替代逐行字典赋值",
+        "C1-ko_logNextStep拆分为ko_advanceTimeline/ko_normalizeResultField/ko_emitLogEntry三阶段",
+        "E2-ko_advanceTimeline三元表达式+isFirst布尔标记替代if-else分支"
+      ],
+      "new_properties": ["ko_logTemplate"],
+      "new_methods": ["ko_mutateOrders", "ko_locateOrder", "ko_eraseOrder", "ko_advanceTimeline", "ko_normalizeResultField", "ko_emitLogEntry"],
+      "summary": "ko_addOrder通过ko_mutateOrders闭包命令模式封装锁保护和持久化；三个查询方法统一委托给ko_locateOrder参数化+while游标+reversed；两个删除方法统一委托给ko_eraseOrder+while游标；ko_createLog改为ko_logTemplate懒加载模板+值拷贝；ko_logNextStep拆分为ko_advanceTimeline/ko_normalizeResultField/ko_emitLogEntry三阶段；ko_loadOrders改为object(forKey:)+双重guard",
+      "refactored_at": "2026-03-14T02:00:00.000000"
+    },
+    "ios/Runner/src/Domain/Repositories/KoUserRepository.swift": {
+      "strategies_used": [
+        "C2-ko_sessionBindings闭包数组绑定表统一ko_saveUser和ko_clearUser全局状态同步",
+        "B1-元组数组+forEach管道替代逐行UserDefaults写入",
+        "B2-ko_readSessionSnapshot快照字典聚合UserDefaults多键读取",
+        "A1-ko_getDeviceId从if-let/else改为guard反转控制流",
+        "E2-ko_clearUser构造空白KoUser对象+复用绑定表替代逐行属性重置"
+      ],
+      "new_properties": ["ko_sessionBindings"],
+      "new_methods": ["ko_readSessionSnapshot"],
+      "summary": "新增ko_sessionBindings闭包数组统一ko_saveUser和ko_clearUser对KoApp.default四属性的同步；ko_saveUser改为元组数组+forEach管道；ko_getCurrentUser通过ko_readSessionSnapshot快照字典聚合读取；ko_getDeviceId改为guard反转控制流；ko_clearUser构造空白KoUser()+复用绑定表实现等价清零",
+      "refactored_at": "2026-03-14T02:00:00.000000"
+    },
+    "ios/Runner/src/Domain/Services/KoAuthService.swift": {
+      "strategies_used": [
+        "A2-ko_autoLogin字典闭包分发表proceed/abort替代if/else",
+        "B2-ko_prepareBindContext上下文字典封装绑定参数和来源标记",
+        "C1-ko_performLogin拆分为ko_resolveLoginEndpoint+ko_appendRiskInfo",
+        "C1-ko_handleBindResult拆分为ko_dispatchBindNavigation+ko_composeBindResultMessage",
+        "B1-ko_switchToWebView用flatMap替代if let赋值",
+        "D1-ko_assembleUser封装登录数据到KoUser对象组装"
+      ],
+      "new_methods": ["ko_buildFailureResult", "ko_prepareBindContext", "ko_extractBindSuccess", "ko_resolveLoginEndpoint", "ko_appendRiskInfo", "ko_assembleUser", "ko_dispatchBindNavigation", "ko_composeBindResultMessage"],
+      "summary": "ko_autoLogin改为字典闭包分发表；ko_manualLogin通过wrappedCompletion包装回调；ko_bindInviteCode通过ko_prepareBindContext封装参数+ko_extractBindSuccess提取状态；ko_performLogin拆分为ko_resolveLoginEndpoint+ko_appendRiskInfo；ko_handleLoginSuccess通过ko_assembleUser封装用户组装；ko_handleBindResult拆分为ko_dispatchBindNavigation+ko_composeBindResultMessage；ko_switchToWebView用flatMap替代if let",
+      "refactored_at": "2026-03-14T03:00:00.000000"
+    },
+    "ios/Runner/src/Domain/Services/KoConfigService.swift": {
+      "strategies_used": [
+        "B2-KoConfigContext上下文对象封装密钥解码和解密结果",
+        "C1-ko_getConfig拆分为ko_checkConfigCacheOrEnqueue+ko_broadcastResult",
+        "C1-ko_processConfigResponse拆分为ko_decodeConfigKeys+ko_persistConfig",
+        "D1-ko_parseStrategyResponse封装策略响应解析和结果构建"
+      ],
+      "new_classes": ["KoConfigContext"],
+      "new_methods": ["ko_checkConfigCacheOrEnqueue", "ko_decodeConfigKeys", "ko_persistConfig", "ko_broadcastResult", "ko_parseStrategyResponse"],
+      "summary": "ko_getConfig通过ko_checkConfigCacheOrEnqueue提取缓存和排队逻辑，ko_broadcastResult统一结果广播；ko_processConfigResponse引入KoConfigContext上下文对象，拆分为ko_decodeConfigKeys+ko_persistConfig两阶段；ko_getStrategy通过ko_parseStrategyResponse封装响应解析",
+      "refactored_at": "2026-03-14T03:00:00.000000"
+    },
+    "ios/Runner/src/Domain/Services/KoIAPService.swift": {
+      "strategies_used": [
+        "B2-KoPurchaseTracker跟踪器对象封装交易信息查找和订单填充",
+        "A2-ko_paymentQueue字典映射SKPaymentTransactionState到处理闭包替代switch",
+        "C1-ko_startPurchase拆分为ko_recordLog+ko_handleCreateOrderResult",
+        "C1-ko_handlePurchased拆分为ko_handleVerifyResult",
+        "D1-ko_cleanupOrder封装订单清理+ko_classifyTransactionError封装错误分类",
+        "C2-ko_parseCreateOrderResponse静态工厂方法封装订单响应解析"
+      ],
+      "new_classes": ["KoPurchaseTracker"],
+      "new_methods": ["ko_recordLog", "ko_handleCreateOrderResult", "ko_handleVerifyResult", "ko_cleanupOrder", "ko_classifyTransactionError", "ko_parseCreateOrderResponse"],
+      "summary": "KoPurchaseTracker封装交易查找和logUUid补全，三处复用；ko_startPurchase通过ko_recordLog统一日志+ko_handleCreateOrderResult处理订单结果；ko_handlePurchased通过ko_handleVerifyResult处理验证结果；ko_handleFailed通过ko_cleanupOrder+ko_classifyTransactionError封装清理和错误分类；ko_paymentQueue改为字典映射；ko_createOrder通过ko_parseCreateOrderResponse封装响应解析",
+      "refactored_at": "2026-03-14T03:00:00.000000"
+    },
+    "ios/Runner/src/Domain/Services/KoAnalyticsManager.swift": {
+      "strategies_used": [
+        "A2-ko_register/ko_trackPurchase闭包数组+forEach替代顺序直接调用",
+        "B2-KoAttributionPayloadBuilder构建器对象封装归因上报参数构建",
+        "C1-ko_fbInitialize拆分为ko_resolveFbCredentials+ko_resolveAppDisplayName",
+        "C1-ko_afHitAscribeRecordy拆分为ko_cacheAfData+ko_resolveAfData+Builder",
+        "C1-ko_ajInit拆分为ko_buildAdjustConfig+ko_flushPendingEvents+ko_registerLifecycleObservers",
+        "D1-ko_dispatchAjEvent统一Adjust事件延迟队列分发",
+        "B1-adjustAttributionChanged用fields元组数组+forEach替代逐行赋值",
+        "E1-ko_afHitAscribeRecordy用afKeyMapping映射表+forEach声明式替代逐行赋值"
+      ],
+      "new_classes": ["KoAttributionPayloadBuilder"],
+      "new_methods": ["ko_resolveFbCredentials", "ko_resolveAppDisplayName", "ko_configureAfInstance", "ko_cacheAfData", "ko_resolveAfData", "ko_buildAdjustConfig", "ko_flushPendingEvents", "ko_dispatchAjEvent", "ko_registerLifecycleObservers", "ko_cacheAjData", "ko_resolveAjAttribution"],
+      "summary": "ko_register/ko_trackPurchase改为闭包数组+forEach；ko_fbInitialize拆分为ko_resolveFbCredentials+ko_resolveAppDisplayName；ko_afInitialize通过ko_configureAfInstance封装；ko_afHitAscribeRecordy通过ko_cacheAfData/ko_resolveAfData+Builder+afKeyMapping构建参数；ko_ajInit拆分为ko_buildAdjustConfig/ko_flushPendingEvents/ko_registerLifecycleObservers；ko_ajLoginEvent/ko_ajRegisterEvent委托给ko_dispatchAjEvent；adjustAttributionChanged用fields+forEach；ko_ajHitAscribeRecordy通过ko_cacheAjData/ko_resolveAjAttribution+Builder构建",
+      "refactored_at": "2026-03-14T03:00:00.000000"
+    },
+    "ios/Runner/src/Domain/Services/KoLanguageManager.swift": {
+      "strategies_used": [
+        "B2-KoLocaleAdapter适配器对象封装设备语言解析逻辑",
+        "C1-ko_getSavedLanguageCode/ko_setLanguageCode拆分为ko_readStoredLanguage+ko_writeStoredLanguage",
+        "D1-ko_lookupTranslation封装翻译查找逻辑"
+      ],
+      "new_classes": ["KoLocaleAdapter"],
+      "new_methods": ["ko_readStoredLanguage", "ko_writeStoredLanguage", "ko_lookupTranslation"],
+      "summary": "ko_getDeviceLanguageCode通过KoLocaleAdapter.ko_extractCode封装语言解析；ko_getSavedLanguageCode/ko_setLanguageCode通过ko_readStoredLanguage/ko_writeStoredLanguage封装UserDefaults读写；ko_localizedText通过ko_lookupTranslation封装翻译查找",
+      "refactored_at": "2026-03-14T03:00:00.000000"
+    },
+    "ios/Runner/src/Domain/Services/KoRemotePushService.swift": {
+      "strategies_used": [
+        "B2-KoAreaCodeMapper映射器对象封装融云区域码映射替代if/else链",
+        "C1-ko_registerPush提取ko_applyPushAuthorization封装授权结果应用",
+        "C1-ko_onWebJsReady拆分为ko_drainPendingJs+ko_drainPendingLocalPush",
+        "C1-ko_connect拆分为ko_resolveAppKey+ko_installTimeoutTimer",
+        "D1-ko_extractToken封装Token提取+ko_invalidateTimer封装定时器失效",
+        "A1-userNotificationCenter拆分为ko_checkIsLocalPush+ko_handleLocalPush+ko_handleRemotePush",
+        "D1-ko_evaluateAuthorizationStatus封装通知授权状态评估"
+      ],
+      "new_classes": ["KoAreaCodeMapper"],
+      "new_methods": ["ko_applyPushAuthorization", "ko_drainPendingJs", "ko_drainPendingLocalPush", "ko_evaluateAuthorizationStatus", "ko_resolveAppKey", "ko_installTimeoutTimer", "ko_invalidateTimer", "ko_extractToken", "ko_checkIsLocalPush", "ko_handleLocalPushNotification", "ko_handleRemotePushNotification"],
+      "summary": "ko_registerPush通过ko_applyPushAuthorization封装授权结果应用四步操作；ko_onWebJsReady拆分为ko_drainPendingJs+ko_drainPendingLocalPush；ko_onEnterForeground通过ko_evaluateAuthorizationStatus封装状态评估；ko_connect通过ko_resolveAppKey+ko_installTimeoutTimer+KoAreaCodeMapper重构；ko_finish通过ko_invalidateTimer封装；ko_startConnect通过ko_extractToken封装Token提取；userNotificationCenter通过ko_checkIsLocalPush/ko_handleLocalPush/ko_handleRemotePush三路分发",
+      "refactored_at": "2026-03-14T03:00:00.000000"
+    },
+    "ios/Runner/src/Presentation/Common/Base/KoBaseViewModel.swift": {
+      "strategies_used": [
+        "C2-KoViewModelSignalRouter路由器对象代理回调分发替代直接闭包调用",
+        "D2-闭包捕获[weak vm]间接读取回调属性替代self直接访问"
+      ],
+      "new_classes": ["KoViewModelSignalRouter"],
+      "new_methods": ["ko_bindCallbacks", "ko_dispatchLoading", "ko_dispatchError"],
+      "new_properties": ["ko_signalRouter", "ko_loadingRelay", "ko_errorRelay"],
+      "summary": "ko_showLoading/ko_hideLoading/ko_showError从直接调用self.ko_onLoading?/ko_onError?改为委托给KoViewModelSignalRouter路由器对象，路由器通过ko_bindCallbacks创建[weak vm]闭包中继，ko_dispatchLoading/ko_dispatchError在dispatch时刻动态读取vm的ko_onLoading/ko_onError当前值并调用",
+      "refactored_at": "2026-03-14T04:00:00.000000"
+    },
+    "ios/Runner/src/Presentation/Common/Base/KoBaseViewController.swift": {
+      "strategies_used": [
+        "C2-KoSecureViewFabricator构建器对象封装防截屏视图创建四阶段管道",
+        "E3-链式调用Builder模式替代线性if-guard-for控制流",
+        "B3-单方法拆分为evaluateCompatibility/extractProtectedLayer/prepareCandidate/produceResult四阶段Pipeline",
+        "E2-contains(where:)闭包匹配替代==直接比较;Array(reversed()).forEach替代for-in正序遍历"
+      ],
+      "new_classes": ["KoSecureViewFabricator"],
+      "new_methods": ["ko_evaluateCompatibility", "ko_extractProtectedLayer", "ko_prepareCandidate", "ko_produceResult"],
+      "new_properties": ["ko_candidateView", "ko_shouldFallback"],
+      "summary": "ko_createSafeView从单一方法内线性if-guard-for逻辑改为KoSecureViewFabricator构建器对象驱动四阶段链式管道：ko_evaluateCompatibility通过contains(where:)检测系统兼容性；ko_extractProtectedLayer创建安全文本域提取受保护视图；ko_prepareCandidate通过Array(reversed()).forEach清理子视图并配置属性；ko_produceResult根据ko_shouldFallback标记返回结果",
+      "refactored_at": "2026-03-14T04:00:00.000000"
+    },
+    "ios/Runner/src/Presentation/Common/Base/KoBaseNavigationController.swift": {
+      "strategies_used": [],
+      "summary": "未重构-文件内所有方法(viewDidLoad/gestureRecognizerShouldBegin)均无ko_前缀按规则跳过",
+      "refactored_at": "2026-03-14T04:00:00.000000"
+    },
+    "ios/Runner/src/Presentation/Common/Views/KoProgressView.swift": {
+      "strategies_used": [
+        "A2-字典闭包策略分发withAnim/noAnim替代if/else动画分支(ko_setProgress)",
+        "C2-KoProgressLayerConfigurator工厂类集中管理四个子层创建配置替代内联创建(ko_setupLayers)",
+        "C1-ko_refreshLayout拆分为ko_buildStrokePath路径构建+ko_applyStrokeAndLabel进度同步"
+      ],
+      "new_classes": ["KoProgressLayerConfigurator"],
+      "new_properties": ["ko_layerConfigurator"],
+      "new_methods": ["ko_buildStrokePath", "ko_applyStrokeAndLabel"],
+      "summary": "ko_setProgress从if/else改为字典闭包策略分发表withAnim/noAnim，strokeEnd和percentLabel更新统一委托给ko_applyStrokeAndLabel；ko_setupLayers改为委托给KoProgressLayerConfigurator工厂类的四个工厂方法；ko_refreshLayout路径构建提取为ko_buildStrokePath，进度同步复用ko_applyStrokeAndLabel",
+      "refactored_at": "2026-03-14T05:00:00.000000"
+    },
+    "ios/Runner/src/Presentation/Login/KoLoginViewModel.swift": {
+      "strategies_used": [
+        "C1-ko_performAutoLogin/ko_performManualLogin成功失败分发提取为ko_routeLoginOutcome统一路由",
+        "E2-ko_trackLoginEvents从顺序if调用改为(Bool,()->Void)元组数组+forEach数据驱动遍历",
+        "D1-KoTranslateRequestBuilder封装Google翻译API请求构建和响应解析替代内联URL拼接"
+      ],
+      "new_classes": ["KoTranslateRequestBuilder"],
+      "new_properties": ["ko_translateRequestBuilder"],
+      "new_methods": ["ko_routeLoginOutcome"],
+      "summary": "ko_performAutoLogin和ko_performManualLogin的成功/失败判断+事件追踪+信号分发统一提取为ko_routeLoginOutcome；ko_trackLoginEvents改为元组数组+forEach条件遍历；ko_googleTranslate的URL拼接和JSON解析委托给KoTranslateRequestBuilder",
+      "refactored_at": "2026-03-14T05:00:00.000000"
+    },
+    "ios/Runner/src/Presentation/Login/KoLoginViewController.swift": {
+      "strategies_used": [
+        "E1-ko_observeNotification从5次addObserver改为元组数组+forEach声明式注册",
+        "A3-ko_checkPasteboard从嵌套if改为guard链式早返回+ko_triggerAutoStartIfEligible",
+        "D1-ko_extractKeyboardMetrics封装键盘通知userInfo解析共享",
+        "C2-KoLoginUIAssembler布局辅助器封装三种常用约束模式",
+        "C1-ko_setupUI拆分为ko_setupSwitchOtherConstraints/ko_setupSwitchBackConstraints/ko_setupFastAreaConstraints/ko_bindButtonActions",
+        "C1-ko_handleStartTapped拆分为ko_validateInviteInput+ko_executeManualLogin",
+        "B2-ko_updateInviteUi通过ko_computeVisibilityState+ko_applyVisibilityState字典驱动替代分散isHidden赋值",
+        "A1-ko_handleNextTapped/ko_handleBackTapped用状态字典+ko_applyVisibilityState替代逐行isHidden",
+        "C1-ko_autoLoginIfNeeded拆分为ko_hideLoginPanels+ko_launchToCWebView+guard反转",
+        "C1-ko_onFirstStart通过ko_presentConnectivityFeedback封装网络反馈",
+        "C1-ko_handleLoginResp拆分为ko_handleLoginSuccess+ko_handleLoginFailure",
+        "D1-ko_showNetworkAlert通过ko_buildNetworkAlertController封装弹窗构建",
+        "D1-ko_isNetworkAvailable通过ko_applyNetworkState封装状态更新和弹窗清理"
+      ],
+      "new_classes": ["KoLoginUIAssembler"],
+      "new_properties": ["ko_uiAssembler"],
+      "new_methods": ["ko_setupSwitchOtherConstraints", "ko_setupSwitchBackConstraints", "ko_setupFastAreaConstraints", "ko_bindButtonActions", "ko_validateInviteInput", "ko_executeManualLogin", "ko_computeVisibilityState", "ko_applyVisibilityState", "ko_triggerAutoStartIfEligible", "ko_extractKeyboardMetrics", "ko_hideLoginPanels", "ko_launchToCWebView", "ko_presentConnectivityFeedback", "ko_handleLoginSuccess", "ko_handleLoginFailure", "ko_buildNetworkAlertController", "ko_applyNetworkState"],
+      "summary": "ko_observeNotification改为元组数组+forEach声明式注册；ko_checkPasteboard改为guard链+ko_triggerAutoStartIfEligible；键盘通知通过ko_extractKeyboardMetrics共享解析；ko_setupUI通过KoLoginUIAssembler+三个约束子方法+ko_bindButtonActions重构；ko_handleStartTapped拆分为校验+执行；ko_updateInviteUi通过可见性字典驱动；ko_autoLoginIfNeeded拆分为面板隐藏+toC跳转；ko_handleLoginResp拆分为成功导航+失败处理；ko_showNetworkAlert/ko_isNetworkAvailable通过封装方法重构",
+      "refactored_at": "2026-03-14T05:00:00.000000"
+    },
+    "ios/Runner/src/Presentation/Web/KoWebViewController.swift": {
+      "strategies_used": [
+        "A2-ko_scriptDispatchTable字典闭包分发表替代switch15个case消息路由",
+        "A2-ko_webActionDispatchTable字典闭包分发表+ko_handleAppSchemeCheck统一URLScheme检测替代switch10个case",
+        "C1-ko_setupInitialUI拆分为ko_assembleWebView/ko_applyScrollViewPolicy/ko_assembleLaunchOverlay/ko_assembleProgressIndicator/ko_assembleEdgePanRecognizer",
+        "C1-ko_openInAppPurchase拆分为ko_buildPurchaseParam+ko_handlePurchaseResult",
+        "C1-ko_handleLoginResp拆分为ko_processLoginFailure失败分支处理",
+        "C1-ko_processMainPageReady提取ko_registerRemotePushHandlers推送注册",
+        "D1-ko_evaluateShareOutcome封装分享结果评估",
+        "D1-ko_resolveRootNavigation封装根导航控制器获取",
+        "E1-ko_setupNotifications从6次addObserver改为元组数组+forEach声明式注册",
+        "E2-ko_updateEdgePanGesture从if/else改为三元表达式+统一赋值",
+        "E2-ko_presentAppStoreReview从.firstAs?改为compactMap+.first管道",
+        "B2-ko_handleAppSchemeCheck用schemeMap字典聚合3个URLScheme检测",
+        "B2-ko_processLoginFailure用[String:Any]上下文字典传递失败参数"
+      ],
+      "new_classes": [],
+      "new_properties": ["ko_scriptDispatchTable", "ko_webActionDispatchTable"],
+      "new_methods": ["ko_buildScriptDispatchTable", "ko_buildWebActionDispatchTable", "ko_processMainPageReady", "ko_registerRemotePushHandlers", "ko_handleAppSchemeCheck", "ko_assembleWebView", "ko_applyScrollViewPolicy", "ko_assembleLaunchOverlay", "ko_assembleProgressIndicator", "ko_assembleEdgePanRecognizer", "ko_buildPurchaseParam", "ko_handlePurchaseResult", "ko_processLoginFailure", "ko_evaluateShareOutcome", "ko_resolveRootNavigation"],
+      "summary": "ko_setupInitialUI拆分为5个组装方法；ko_handleScriptMessage从switch改为字典闭包分发表+ko_processMainPageReady+ko_registerRemotePushHandlers；ko_handleWebAction从switch改为字典闭包分发表+ko_handleAppSchemeCheck统一URLScheme检测；ko_setupNotifications改为元组数组+forEach；ko_openInAppPurchase拆分为参数构建+结果处理；ko_handleLoginResp通过guard反转+ko_processLoginFailure；ko_shareToNotes通过ko_evaluateShareOutcome封装；ko_navigateToSimpleWeb通过ko_resolveRootNavigation封装",
+      "refactored_at": "2026-03-14T06:00:00.000000"
+    },
+    "ios/Runner/src/Presentation/Web/KoWebViewModel.swift": {
+      "strategies_used": [
+        "C1-ko_loginConfigJson拆分为ko_collectBaseUrls/ko_collectPackageInfo/ko_populateConfigFlags",
+        "C1-ko_imageWithName拆分为ko_loadBundleResource+ko_isStandardImageFormat",
+        "C1-ko_generateAndSaveQRCodeImage拆分为ko_renderQRCodeImage+ko_composeQRWithText+ko_saveImageToAlbum+ko_findOrCreateAlbum",
+        "C2-KoJSCallbackBuilder类封装JS回调脚本构建逻辑",
+        "B1-ko_createUserContentController用scripts数组+compactMap+forEach管道替代逐行addUserScript",
+        "B1-ko_createSafeAreaScript用pairs元组数组+map+joined管道替代逐行字符串拼接",
+        "B2-ko_composeQRWithText/ko_saveImageToAlbum用[String:Any]上下文字典传参",
+        "D1-ko_serializeToJsonString/ko_escapeSingleQuoteJs/ko_escapeDoubleQuoteJs封装JSON序列化和JS转义",
+        "E2-ko_deliverAfConversionIfNeeded用allSatisfy替代多条件guard",
+        "A1-ko_handleLoginResponse从if/else改为guard反转控制流",
+        "A1-ko_getInitialURL用闭包立即求值表达式替代if/else赋值"
+      ],
+      "new_classes": ["KoJSCallbackBuilder"],
+      "new_properties": ["ko_jsCallbackBuilder"],
+      "new_methods": ["ko_collectBaseUrls", "ko_collectPackageInfo", "ko_populateConfigFlags", "ko_loadBundleResource", "ko_isStandardImageFormat", "ko_renderQRCodeImage", "ko_composeQRWithText", "ko_saveImageToAlbum", "ko_findOrCreateAlbum", "ko_serializeToJsonString", "ko_escapeSingleQuoteJs", "ko_escapeDoubleQuoteJs"],
+      "summary": "ko_loginConfigJson拆分为3个数据收集方法；ko_createUserContentController改为scripts数组+compactMap+forEach管道；ko_createSafeAreaScript改为pairs+map+joined管道；ko_imageWithName拆分为资源加载+格式检测；ko_handleBind/ko_handleLoginResponse提取转义和序列化方法；ko_buildNativeActionResult委托给KoJSCallbackBuilder；ko_generateAndSaveQRCodeImage拆分为渲染+合成+保存+相册查找4步；ko_deliverAfConversionIfNeeded用allSatisfy替代多条件guard",
+      "refactored_at": "2026-03-14T06:00:00.000000"
+    },
+    "ios/Runner/src/Presentation/Web/KoSimpleWebViewController.swift": {
+      "strategies_used": [
+        "C1-ko_setupViews拆分为ko_createConfiguredWebView+ko_layoutWebViewWithNavBar+ko_createBackButton",
+        "C1-ko_startInitialProgress提取ko_tickInitialProgress处理每帧进度",
+        "C1-observeValue提取ko_handleEstimatedProgressChange处理进度变化",
+        "C1-KoWebConfiguration.ko_config拆分为ko_applyJSPreferences+ko_applyMediaPolicy",
+        "A1-observeValue从if/else改为guard早返回反转控制流",
+        "A1-ko_handleEstimatedProgressChange从if/else改为guard早返回",
+        "A1-ko_layoutWebViewWithNavBar从if/else改为guard早返回反转hidden分支"
+      ],
+      "new_classes": [],
+      "new_properties": [],
+      "new_methods": ["ko_createConfiguredWebView", "ko_layoutWebViewWithNavBar", "ko_createBackButton", "ko_tickInitialProgress", "ko_handleEstimatedProgressChange", "ko_applyJSPreferences", "ko_applyMediaPolicy"],
+      "summary": "ko_setupViews拆分为WebView创建+布局+返回按钮3个方法；ko_startInitialProgress提取ko_tickInitialProgress处理进度计算；observeValue改为guard早返回+ko_handleEstimatedProgressChange；KoWebConfiguration.ko_config拆分为JS偏好+媒体策略两个静态配置方法",
+      "refactored_at": "2026-03-14T06:00:00.000000"
+    },
+    "ios/Runner/src/KoApp.swift": {
+      "strategies_used": [
+        "A2-ko_pkg委托ko_resolveBundleIdentifier闭包候选链遍历替代单行三元表达式",
+        "C1-ko_userId/ko_user/ko_token属性初始化提取为ko_extractPersistedString/ko_loadPersistedDict/ko_loadPersistedString三个静态方法",
+        "D1-ko_uuid初始化提取为ko_resolveDeviceIdentifier静态门面方法",
+        "B1-ko_extractPersistedString用guard链式解包替代可选链+as?单行表达式",
+        "E2-ko_loadPersistedDict从dictionary(forKey:)改为object(forKey:)+as?;ko_loadPersistedString从string(forKey:)改为object(forKey:)+guard+as?"
+      ],
+      "new_methods": ["ko_resolveBundleIdentifier", "ko_extractPersistedString", "ko_loadPersistedDict", "ko_loadPersistedString", "ko_resolveDeviceIdentifier"],
+      "summary": "ko_pkg从直接Bundle.main.bundleIdentifier??\"\"改为委托ko_resolveBundleIdentifier闭包候选链数组遍历；ko_userId从内联可选链改为静态方法ko_extractPersistedString双层guard解包；ko_user从dictionary(forKey:)改为ko_loadPersistedDict通过object(forKey:)+as?等价替换；ko_token从string(forKey:)??\"\"改为ko_loadPersistedString通过object(forKey:)+guard+as?等价替换；ko_uuid从内联KoDependencyContainer调用改为ko_resolveDeviceIdentifier静态门面方法，调用链和初始化时序完全一致",
+      "refactored_at": "2026-03-14T07:00:00.000000"
+    }
+  }
+}

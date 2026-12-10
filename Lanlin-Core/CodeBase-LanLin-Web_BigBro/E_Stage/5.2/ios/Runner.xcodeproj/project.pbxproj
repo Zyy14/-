@@ -1,0 +1,908 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; fileRef = 1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */; };
+		18C246052E558415003588EA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 18C246042E558415003588EA /* PrivacyInfo.xcprivacy */; };
+		18DB2EC02EE7C58600C2BA1C /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18DB2EBF2EE7C58600C2BA1C /* StoreKit.framework */; };
+		1B3C3AF3749C18D690583E8B /* Pods_Runner.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8760D7F2C19E6DDC5D9B236D /* Pods_Runner.framework */; };
+		309CCF4F2FC923E800D4822E /* KoBaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF442FC923E800D4822E /* KoBaseViewController.swift */; };
+		309CCF502FC923E800D4822E /* KoWebConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF422FC923E800D4822E /* KoWebConfiguration.swift */; };
+		309CCF512FC923E800D4822E /* KoStringExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF262FC923E800D4822E /* KoStringExtensions.swift */; };
+		309CCF522FC923E800D4822E /* KoConfigRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF372FC923E800D4822E /* KoConfigRepository.swift */; };
+		309CCF532FC923E800D4822E /* KoDeviceInfoHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF3F2FC923E800D4822E /* KoDeviceInfoHelper.swift */; };
+		309CCF542FC923E800D4822E /* KoAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF132FC923E800D4822E /* KoAction.swift */; };
+		309CCF552FC923E800D4822E /* KoUserRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF392FC923E800D4822E /* KoUserRepository.swift */; };
+		309CCF562FC923E800D4822E /* KoNetworkMiddleware.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF2B2FC923E800D4822E /* KoNetworkMiddleware.swift */; };
+		309CCF572FC923E800D4822E /* KoBridgeAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF162FC923E800D4822E /* KoBridgeAction.swift */; };
+		309CCF582FC923E800D4822E /* KoNavigationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF462FC923E800D4822E /* KoNavigationController.swift */; };
+		309CCF592FC923E800D4822E /* KoNetworkAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF192FC923E800D4822E /* KoNetworkAction.swift */; };
+		309CCF5A2FC923E800D4822E /* KoConfigReducer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF332FC923E800D4822E /* KoConfigReducer.swift */; };
+		309CCF5B2FC923E800D4822E /* KoViewControllerFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF492FC923E800D4822E /* KoViewControllerFactory.swift */; };
+		309CCF5C2FC923E800D4822E /* KoAuthAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF152FC923E800D4822E /* KoAuthAction.swift */; };
+		309CCF5D2FC923E800D4822E /* KoWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF4A2FC923E800D4822E /* KoWebView.swift */; };
+		309CCF5E2FC923E800D4822E /* KoHUDAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF1C2FC923E800D4822E /* KoHUDAdapter.swift */; };
+		309CCF5F2FC923E800D4822E /* KoLoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF452FC923E800D4822E /* KoLoginViewController.swift */; };
+		309CCF602FC923E800D4822E /* KoConfigAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF172FC923E800D4822E /* KoConfigAction.swift */; };
+		309CCF612FC923E800D4822E /* KoBridgeChain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF212FC923E800D4822E /* KoBridgeChain.swift */; };
+		309CCF622FC923E800D4822E /* KoAuthReducer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF322FC923E800D4822E /* KoAuthReducer.swift */; };
+		309CCF632FC923E800D4822E /* KoSimpleWebViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF482FC923E800D4822E /* KoSimpleWebViewController.swift */; };
+		309CCF642FC923E800D4822E /* KoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF3E2FC923E800D4822E /* KoApp.swift */; };
+		309CCF652FC923E800D4822E /* KoBridgeNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF222FC923E800D4822E /* KoBridgeNode.swift */; };
+		309CCF662FC923E800D4822E /* KoUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF302FC923E800D4822E /* KoUser.swift */; };
+		309CCF672FC923E800D4822E /* KoProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF472FC923E800D4822E /* KoProgressView.swift */; };
+		309CCF682FC923E800D4822E /* KoJSONAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF1D2FC923E800D4822E /* KoJSONAdapter.swift */; };
+		309CCF692FC923E800D4822E /* KoAppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF3C2FC923E800D4822E /* KoAppStore.swift */; };
+		309CCF6A2FC923E800D4822E /* KoAnalyticsMiddleware.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF282FC923E800D4822E /* KoAnalyticsMiddleware.swift */; };
+		309CCF6B2FC923E800D4822E /* KoKeychainAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF1E2FC923E800D4822E /* KoKeychainAdapter.swift */; };
+		309CCF6C2FC923E800D4822E /* KoIAPMiddleware.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF2A2FC923E800D4822E /* KoIAPMiddleware.swift */; };
+		309CCF6D2FC923E800D4822E /* KoMessageCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF232FC923E800D4822E /* KoMessageCenter.swift */; };
+		309CCF6E2FC923E800D4822E /* KoRemotePushMiddleware.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF2C2FC923E800D4822E /* KoRemotePushMiddleware.swift */; };
+		309CCF6F2FC923E800D4822E /* KoAnalyticsAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF142FC923E800D4822E /* KoAnalyticsAction.swift */; };
+		309CCF702FC923E800D4822E /* KoScriptInjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF242FC923E800D4822E /* KoScriptInjector.swift */; };
+		309CCF712FC923E800D4822E /* KoCryptoAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF1B2FC923E800D4822E /* KoCryptoAdapter.swift */; };
+		309CCF722FC923E800D4822E /* KoAuthMiddleware.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF292FC923E800D4822E /* KoAuthMiddleware.swift */; };
+		309CCF732FC923E800D4822E /* KoWebViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF4B2FC923E800D4822E /* KoWebViewController.swift */; };
+		309CCF742FC923E800D4822E /* KoWebReducer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF352FC923E800D4822E /* KoWebReducer.swift */; };
+		309CCF752FC923E800D4822E /* KoOrderRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF382FC923E800D4822E /* KoOrderRepository.swift */; };
+		309CCF762FC923E800D4822E /* KoStorageAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF1F2FC923E800D4822E /* KoStorageAdapter.swift */; };
+		309CCF772FC923E800D4822E /* KoIAPAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF182FC923E800D4822E /* KoIAPAction.swift */; };
+		309CCF782FC923E800D4822E /* KoEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF2E2FC923E800D4822E /* KoEndpoint.swift */; };
+		309CCF792FC923E800D4822E /* KoLanguageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF402FC923E800D4822E /* KoLanguageManager.swift */; };
+		309CCF7A2FC923E800D4822E /* KoNWMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF412FC923E800D4822E /* KoNWMonitor.swift */; };
+		309CCF7B2FC923E800D4822E /* KoIAPReducer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF342FC923E800D4822E /* KoIAPReducer.swift */; };
+		309CCF7C2FC923E800D4822E /* KoAppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF3B2FC923E800D4822E /* KoAppState.swift */; };
+		309CCF7D2FC923E800D4822E /* KoResponseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309CCF2F2FC923E800D4822E /* KoResponseModel.swift */; };
+		309CCF7E2FC923E800D4822E /* StartupImage.webp in Resources */ = {isa = PBXBuildFile; fileRef = 309CCF4D2FC923E800D4822E /* StartupImage.webp */; };
+		3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */; };
+		74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74858FAE1ED2DC5600515810 /* AppDelegate.swift */; };
+		97C146FC1CF9000F007C117D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FA1CF9000F007C117D /* Main.storyboard */; };
+		97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
+		97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9705A1C41CF9048500538489 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0D7F6910225003B8F0AF1F71 /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.release.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
+		1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GeneratedPluginRegistrant.h; sourceTree = "<group>"; };
+		1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GeneratedPluginRegistrant.m; sourceTree = "<group>"; };
+		18C246042E558415003588EA /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		18CF44032E49D67C00F4CB04 /* Runner.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Runner.entitlements; sourceTree = "<group>"; };
+		18DB2EBF2EE7C58600C2BA1C /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		309CCF132FC923E800D4822E /* KoAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoAction.swift; sourceTree = "<group>"; };
+		309CCF142FC923E800D4822E /* KoAnalyticsAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoAnalyticsAction.swift; sourceTree = "<group>"; };
+		309CCF152FC923E800D4822E /* KoAuthAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoAuthAction.swift; sourceTree = "<group>"; };
+		309CCF162FC923E800D4822E /* KoBridgeAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoBridgeAction.swift; sourceTree = "<group>"; };
+		309CCF172FC923E800D4822E /* KoConfigAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoConfigAction.swift; sourceTree = "<group>"; };
+		309CCF182FC923E800D4822E /* KoIAPAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoIAPAction.swift; sourceTree = "<group>"; };
+		309CCF192FC923E800D4822E /* KoNetworkAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoNetworkAction.swift; sourceTree = "<group>"; };
+		309CCF1B2FC923E800D4822E /* KoCryptoAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoCryptoAdapter.swift; sourceTree = "<group>"; };
+		309CCF1C2FC923E800D4822E /* KoHUDAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoHUDAdapter.swift; sourceTree = "<group>"; };
+		309CCF1D2FC923E800D4822E /* KoJSONAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoJSONAdapter.swift; sourceTree = "<group>"; };
+		309CCF1E2FC923E800D4822E /* KoKeychainAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoKeychainAdapter.swift; sourceTree = "<group>"; };
+		309CCF1F2FC923E800D4822E /* KoStorageAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoStorageAdapter.swift; sourceTree = "<group>"; };
+		309CCF212FC923E800D4822E /* KoBridgeChain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoBridgeChain.swift; sourceTree = "<group>"; };
+		309CCF222FC923E800D4822E /* KoBridgeNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoBridgeNode.swift; sourceTree = "<group>"; };
+		309CCF232FC923E800D4822E /* KoMessageCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoMessageCenter.swift; sourceTree = "<group>"; };
+		309CCF242FC923E800D4822E /* KoScriptInjector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoScriptInjector.swift; sourceTree = "<group>"; };
+		309CCF262FC923E800D4822E /* KoStringExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoStringExtensions.swift; sourceTree = "<group>"; };
+		309CCF282FC923E800D4822E /* KoAnalyticsMiddleware.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoAnalyticsMiddleware.swift; sourceTree = "<group>"; };
+		309CCF292FC923E800D4822E /* KoAuthMiddleware.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoAuthMiddleware.swift; sourceTree = "<group>"; };
+		309CCF2A2FC923E800D4822E /* KoIAPMiddleware.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoIAPMiddleware.swift; sourceTree = "<group>"; };
+		309CCF2B2FC923E800D4822E /* KoNetworkMiddleware.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoNetworkMiddleware.swift; sourceTree = "<group>"; };
+		309CCF2C2FC923E800D4822E /* KoRemotePushMiddleware.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoRemotePushMiddleware.swift; sourceTree = "<group>"; };
+		309CCF2E2FC923E800D4822E /* KoEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoEndpoint.swift; sourceTree = "<group>"; };
+		309CCF2F2FC923E800D4822E /* KoResponseModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoResponseModel.swift; sourceTree = "<group>"; };
+		309CCF302FC923E800D4822E /* KoUser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoUser.swift; sourceTree = "<group>"; };
+		309CCF322FC923E800D4822E /* KoAuthReducer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoAuthReducer.swift; sourceTree = "<group>"; };
+		309CCF332FC923E800D4822E /* KoConfigReducer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoConfigReducer.swift; sourceTree = "<group>"; };
+		309CCF342FC923E800D4822E /* KoIAPReducer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoIAPReducer.swift; sourceTree = "<group>"; };
+		309CCF352FC923E800D4822E /* KoWebReducer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoWebReducer.swift; sourceTree = "<group>"; };
+		309CCF372FC923E800D4822E /* KoConfigRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoConfigRepository.swift; sourceTree = "<group>"; };
+		309CCF382FC923E800D4822E /* KoOrderRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoOrderRepository.swift; sourceTree = "<group>"; };
+		309CCF392FC923E800D4822E /* KoUserRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoUserRepository.swift; sourceTree = "<group>"; };
+		309CCF3B2FC923E800D4822E /* KoAppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoAppState.swift; sourceTree = "<group>"; };
+		309CCF3C2FC923E800D4822E /* KoAppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoAppStore.swift; sourceTree = "<group>"; };
+		309CCF3E2FC923E800D4822E /* KoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoApp.swift; sourceTree = "<group>"; };
+		309CCF3F2FC923E800D4822E /* KoDeviceInfoHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoDeviceInfoHelper.swift; sourceTree = "<group>"; };
+		309CCF402FC923E800D4822E /* KoLanguageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoLanguageManager.swift; sourceTree = "<group>"; };
+		309CCF412FC923E800D4822E /* KoNWMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoNWMonitor.swift; sourceTree = "<group>"; };
+		309CCF422FC923E800D4822E /* KoWebConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoWebConfiguration.swift; sourceTree = "<group>"; };
+		309CCF442FC923E800D4822E /* KoBaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoBaseViewController.swift; sourceTree = "<group>"; };
+		309CCF452FC923E800D4822E /* KoLoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoLoginViewController.swift; sourceTree = "<group>"; };
+		309CCF462FC923E800D4822E /* KoNavigationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoNavigationController.swift; sourceTree = "<group>"; };
+		309CCF472FC923E800D4822E /* KoProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoProgressView.swift; sourceTree = "<group>"; };
+		309CCF482FC923E800D4822E /* KoSimpleWebViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoSimpleWebViewController.swift; sourceTree = "<group>"; };
+		309CCF492FC923E800D4822E /* KoViewControllerFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoViewControllerFactory.swift; sourceTree = "<group>"; };
+		309CCF4A2FC923E800D4822E /* KoWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoWebView.swift; sourceTree = "<group>"; };
+		309CCF4B2FC923E800D4822E /* KoWebViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoWebViewController.swift; sourceTree = "<group>"; };
+		309CCF4D2FC923E800D4822E /* StartupImage.webp */ = {isa = PBXFileReference; lastKnownFileType = file; path = StartupImage.webp; sourceTree = "<group>"; };
+		353A360769E74F744E51641C /* Pods-Runner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.debug.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"; sourceTree = "<group>"; };
+		3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = AppFrameworkInfo.plist; path = Flutter/AppFrameworkInfo.plist; sourceTree = "<group>"; };
+		74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Runner-Bridging-Header.h"; sourceTree = "<group>"; };
+		74858FAE1ED2DC5600515810 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		7AFA3C8E1D35360C0083082E /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Release.xcconfig; path = Flutter/Release.xcconfig; sourceTree = "<group>"; };
+		8760D7F2C19E6DDC5D9B236D /* Pods_Runner.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Runner.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9740EEB21CF90195004384FC /* Debug.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Debug.xcconfig; path = Flutter/Debug.xcconfig; sourceTree = "<group>"; };
+		9740EEB31CF90195004384FC /* Generated.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Generated.xcconfig; path = Flutter/Generated.xcconfig; sourceTree = "<group>"; };
+		97C146EE1CF9000F007C117D /* Runner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Runner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		97C146FB1CF9000F007C117D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		97C146FD1CF9000F007C117D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		97C147001CF9000F007C117D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		97C147021CF9000F007C117D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A64FA0369548C7A7CDF7E7B4 /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.profile.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		97C146EB1CF9000F007C117D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B3C3AF3749C18D690583E8B /* Pods_Runner.framework in Frameworks */,
+				18DB2EC02EE7C58600C2BA1C /* StoreKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		18CF43392E4993DB00F4CB04 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				18DB2EBF2EE7C58600C2BA1C /* StoreKit.framework */,
+				8760D7F2C19E6DDC5D9B236D /* Pods_Runner.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		309CCF1A2FC923E800D4822E /* Actions */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF132FC923E800D4822E /* KoAction.swift */,
+				309CCF142FC923E800D4822E /* KoAnalyticsAction.swift */,
+				309CCF152FC923E800D4822E /* KoAuthAction.swift */,
+				309CCF162FC923E800D4822E /* KoBridgeAction.swift */,
+				309CCF172FC923E800D4822E /* KoConfigAction.swift */,
+				309CCF182FC923E800D4822E /* KoIAPAction.swift */,
+				309CCF192FC923E800D4822E /* KoNetworkAction.swift */,
+			);
+			path = Actions;
+			sourceTree = "<group>";
+		};
+		309CCF202FC923E800D4822E /* Adapters */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF1B2FC923E800D4822E /* KoCryptoAdapter.swift */,
+				309CCF1C2FC923E800D4822E /* KoHUDAdapter.swift */,
+				309CCF1D2FC923E800D4822E /* KoJSONAdapter.swift */,
+				309CCF1E2FC923E800D4822E /* KoKeychainAdapter.swift */,
+				309CCF1F2FC923E800D4822E /* KoStorageAdapter.swift */,
+			);
+			path = Adapters;
+			sourceTree = "<group>";
+		};
+		309CCF252FC923E800D4822E /* Bridge */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF212FC923E800D4822E /* KoBridgeChain.swift */,
+				309CCF222FC923E800D4822E /* KoBridgeNode.swift */,
+				309CCF232FC923E800D4822E /* KoMessageCenter.swift */,
+				309CCF242FC923E800D4822E /* KoScriptInjector.swift */,
+			);
+			path = Bridge;
+			sourceTree = "<group>";
+		};
+		309CCF272FC923E800D4822E /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF262FC923E800D4822E /* KoStringExtensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		309CCF2D2FC923E800D4822E /* Middleware */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF282FC923E800D4822E /* KoAnalyticsMiddleware.swift */,
+				309CCF292FC923E800D4822E /* KoAuthMiddleware.swift */,
+				309CCF2A2FC923E800D4822E /* KoIAPMiddleware.swift */,
+				309CCF2B2FC923E800D4822E /* KoNetworkMiddleware.swift */,
+				309CCF2C2FC923E800D4822E /* KoRemotePushMiddleware.swift */,
+			);
+			path = Middleware;
+			sourceTree = "<group>";
+		};
+		309CCF312FC923E800D4822E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF2E2FC923E800D4822E /* KoEndpoint.swift */,
+				309CCF2F2FC923E800D4822E /* KoResponseModel.swift */,
+				309CCF302FC923E800D4822E /* KoUser.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		309CCF362FC923E800D4822E /* Reducers */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF322FC923E800D4822E /* KoAuthReducer.swift */,
+				309CCF332FC923E800D4822E /* KoConfigReducer.swift */,
+				309CCF342FC923E800D4822E /* KoIAPReducer.swift */,
+				309CCF352FC923E800D4822E /* KoWebReducer.swift */,
+			);
+			path = Reducers;
+			sourceTree = "<group>";
+		};
+		309CCF3A2FC923E800D4822E /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF372FC923E800D4822E /* KoConfigRepository.swift */,
+				309CCF382FC923E800D4822E /* KoOrderRepository.swift */,
+				309CCF392FC923E800D4822E /* KoUserRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		309CCF3D2FC923E800D4822E /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF3B2FC923E800D4822E /* KoAppState.swift */,
+				309CCF3C2FC923E800D4822E /* KoAppStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		309CCF432FC923E800D4822E /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF3E2FC923E800D4822E /* KoApp.swift */,
+				309CCF3F2FC923E800D4822E /* KoDeviceInfoHelper.swift */,
+				309CCF402FC923E800D4822E /* KoLanguageManager.swift */,
+				309CCF412FC923E800D4822E /* KoNWMonitor.swift */,
+				309CCF422FC923E800D4822E /* KoWebConfiguration.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		309CCF4C2FC923E800D4822E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF442FC923E800D4822E /* KoBaseViewController.swift */,
+				309CCF452FC923E800D4822E /* KoLoginViewController.swift */,
+				309CCF462FC923E800D4822E /* KoNavigationController.swift */,
+				309CCF472FC923E800D4822E /* KoProgressView.swift */,
+				309CCF482FC923E800D4822E /* KoSimpleWebViewController.swift */,
+				309CCF492FC923E800D4822E /* KoViewControllerFactory.swift */,
+				309CCF4A2FC923E800D4822E /* KoWebView.swift */,
+				309CCF4B2FC923E800D4822E /* KoWebViewController.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		309CCF4E2FC923E800D4822E /* src */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF1A2FC923E800D4822E /* Actions */,
+				309CCF202FC923E800D4822E /* Adapters */,
+				309CCF252FC923E800D4822E /* Bridge */,
+				309CCF272FC923E800D4822E /* Extensions */,
+				309CCF2D2FC923E800D4822E /* Middleware */,
+				309CCF312FC923E800D4822E /* Models */,
+				309CCF362FC923E800D4822E /* Reducers */,
+				309CCF3A2FC923E800D4822E /* Repositories */,
+				309CCF3D2FC923E800D4822E /* Store */,
+				309CCF432FC923E800D4822E /* Support */,
+				309CCF4C2FC923E800D4822E /* Views */,
+				309CCF4D2FC923E800D4822E /* StartupImage.webp */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		9740EEB11CF90186004384FC /* Flutter */ = {
+			isa = PBXGroup;
+			children = (
+				3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */,
+				9740EEB21CF90195004384FC /* Debug.xcconfig */,
+				7AFA3C8E1D35360C0083082E /* Release.xcconfig */,
+				9740EEB31CF90195004384FC /* Generated.xcconfig */,
+			);
+			name = Flutter;
+			sourceTree = "<group>";
+		};
+		97C146E51CF9000F007C117D = {
+			isa = PBXGroup;
+			children = (
+				9740EEB11CF90186004384FC /* Flutter */,
+				97C146F01CF9000F007C117D /* Runner */,
+				97C146EF1CF9000F007C117D /* Products */,
+				18CF43392E4993DB00F4CB04 /* Frameworks */,
+				A63D1F1F7C1CDB7191AD2E4B /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+		97C146EF1CF9000F007C117D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				97C146EE1CF9000F007C117D /* Runner.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		97C146F01CF9000F007C117D /* Runner */ = {
+			isa = PBXGroup;
+			children = (
+				309CCF4E2FC923E800D4822E /* src */,
+				18C246042E558415003588EA /* PrivacyInfo.xcprivacy */,
+				74858FAE1ED2DC5600515810 /* AppDelegate.swift */,
+				97C146FA1CF9000F007C117D /* Main.storyboard */,
+				97C146FD1CF9000F007C117D /* Assets.xcassets */,
+				97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */,
+				18CF44032E49D67C00F4CB04 /* Runner.entitlements */,
+				97C147021CF9000F007C117D /* Info.plist */,
+				1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */,
+				1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */,
+				74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */,
+			);
+			path = Runner;
+			sourceTree = "<group>";
+		};
+		A63D1F1F7C1CDB7191AD2E4B /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				353A360769E74F744E51641C /* Pods-Runner.debug.xcconfig */,
+				0D7F6910225003B8F0AF1F71 /* Pods-Runner.release.xcconfig */,
+				A64FA0369548C7A7CDF7E7B4 /* Pods-Runner.profile.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		97C146ED1CF9000F007C117D /* Runner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 97C147051CF9000F007C117D /* Build configuration list for PBXNativeTarget "Runner" */;
+			buildPhases = (
+				CB8BBD52BBA91BB4121552A5 /* [CP] Check Pods Manifest.lock */,
+				9740EEB61CF901F6004384FC /* Run Script */,
+				97C146EA1CF9000F007C117D /* Sources */,
+				97C146EB1CF9000F007C117D /* Frameworks */,
+				97C146EC1CF9000F007C117D /* Resources */,
+				9705A1C41CF9048500538489 /* Embed Frameworks */,
+				3B06AD1E1E4923F5004D2608 /* Thin Binary */,
+				87635A9339F10886353752AB /* [CP] Embed Pods Frameworks */,
+				1386B343616A6297E07CE18F /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Runner;
+			productName = Runner;
+			productReference = 97C146EE1CF9000F007C117D /* Runner.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		97C146E61CF9000F007C117D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1510;
+				ORGANIZATIONNAME = "";
+				TargetAttributes = {
+					97C146ED1CF9000F007C117D = {
+						CreatedOnToolsVersion = 7.3.1;
+						LastSwiftMigration = 1100;
+					};
+				};
+			};
+			buildConfigurationList = 97C146E91CF9000F007C117D /* Build configuration list for PBXProject "Runner" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 97C146E51CF9000F007C117D;
+			productRefGroup = 97C146EF1CF9000F007C117D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				97C146ED1CF9000F007C117D /* Runner */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		97C146EC1CF9000F007C117D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18C246052E558415003588EA /* PrivacyInfo.xcprivacy in Resources */,
+				97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */,
+				3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */,
+				309CCF7E2FC923E800D4822E /* StartupImage.webp in Resources */,
+				97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */,
+				97C146FC1CF9000F007C117D /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1386B343616A6297E07CE18F /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		3B06AD1E1E4923F5004D2608 /* Thin Binary */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}",
+			);
+			name = "Thin Binary";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" embed_and_thin";
+		};
+		87635A9339F10886353752AB /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9740EEB61CF901F6004384FC /* Run Script */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Run Script";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" build";
+		};
+		CB8BBD52BBA91BB4121552A5 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Runner-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		97C146EA1CF9000F007C117D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				309CCF4F2FC923E800D4822E /* KoBaseViewController.swift in Sources */,
+				309CCF502FC923E800D4822E /* KoWebConfiguration.swift in Sources */,
+				309CCF512FC923E800D4822E /* KoStringExtensions.swift in Sources */,
+				309CCF522FC923E800D4822E /* KoConfigRepository.swift in Sources */,
+				309CCF532FC923E800D4822E /* KoDeviceInfoHelper.swift in Sources */,
+				309CCF542FC923E800D4822E /* KoAction.swift in Sources */,
+				309CCF552FC923E800D4822E /* KoUserRepository.swift in Sources */,
+				309CCF562FC923E800D4822E /* KoNetworkMiddleware.swift in Sources */,
+				309CCF572FC923E800D4822E /* KoBridgeAction.swift in Sources */,
+				309CCF582FC923E800D4822E /* KoNavigationController.swift in Sources */,
+				309CCF592FC923E800D4822E /* KoNetworkAction.swift in Sources */,
+				309CCF5A2FC923E800D4822E /* KoConfigReducer.swift in Sources */,
+				309CCF5B2FC923E800D4822E /* KoViewControllerFactory.swift in Sources */,
+				309CCF5C2FC923E800D4822E /* KoAuthAction.swift in Sources */,
+				309CCF5D2FC923E800D4822E /* KoWebView.swift in Sources */,
+				309CCF5E2FC923E800D4822E /* KoHUDAdapter.swift in Sources */,
+				309CCF5F2FC923E800D4822E /* KoLoginViewController.swift in Sources */,
+				309CCF602FC923E800D4822E /* KoConfigAction.swift in Sources */,
+				309CCF612FC923E800D4822E /* KoBridgeChain.swift in Sources */,
+				309CCF622FC923E800D4822E /* KoAuthReducer.swift in Sources */,
+				309CCF632FC923E800D4822E /* KoSimpleWebViewController.swift in Sources */,
+				309CCF642FC923E800D4822E /* KoApp.swift in Sources */,
+				309CCF652FC923E800D4822E /* KoBridgeNode.swift in Sources */,
+				309CCF662FC923E800D4822E /* KoUser.swift in Sources */,
+				309CCF672FC923E800D4822E /* KoProgressView.swift in Sources */,
+				309CCF682FC923E800D4822E /* KoJSONAdapter.swift in Sources */,
+				309CCF692FC923E800D4822E /* KoAppStore.swift in Sources */,
+				309CCF6A2FC923E800D4822E /* KoAnalyticsMiddleware.swift in Sources */,
+				309CCF6B2FC923E800D4822E /* KoKeychainAdapter.swift in Sources */,
+				309CCF6C2FC923E800D4822E /* KoIAPMiddleware.swift in Sources */,
+				309CCF6D2FC923E800D4822E /* KoMessageCenter.swift in Sources */,
+				309CCF6E2FC923E800D4822E /* KoRemotePushMiddleware.swift in Sources */,
+				309CCF6F2FC923E800D4822E /* KoAnalyticsAction.swift in Sources */,
+				309CCF702FC923E800D4822E /* KoScriptInjector.swift in Sources */,
+				309CCF712FC923E800D4822E /* KoCryptoAdapter.swift in Sources */,
+				309CCF722FC923E800D4822E /* KoAuthMiddleware.swift in Sources */,
+				309CCF732FC923E800D4822E /* KoWebViewController.swift in Sources */,
+				309CCF742FC923E800D4822E /* KoWebReducer.swift in Sources */,
+				309CCF752FC923E800D4822E /* KoOrderRepository.swift in Sources */,
+				309CCF762FC923E800D4822E /* KoStorageAdapter.swift in Sources */,
+				309CCF772FC923E800D4822E /* KoIAPAction.swift in Sources */,
+				309CCF782FC923E800D4822E /* KoEndpoint.swift in Sources */,
+				309CCF792FC923E800D4822E /* KoLanguageManager.swift in Sources */,
+				309CCF7A2FC923E800D4822E /* KoNWMonitor.swift in Sources */,
+				309CCF7B2FC923E800D4822E /* KoIAPReducer.swift in Sources */,
+				309CCF7C2FC923E800D4822E /* KoAppState.swift in Sources */,
+				309CCF7D2FC923E800D4822E /* KoResponseModel.swift in Sources */,
+				74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */,
+				1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		97C146FA1CF9000F007C117D /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				97C146FB1CF9000F007C117D /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				97C147001CF9000F007C117D /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		249021D3217E4FDB00AE95B9 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Profile;
+		};
+		249021D4217E4FDB00AE95B9 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 995HYU84B7;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Runner/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = test.duckegg.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Profile;
+		};
+		97C147031CF9000F007C117D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		97C147041CF9000F007C117D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		97C147061CF9000F007C117D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9740EEB21CF90195004384FC /* Debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = 995HYU84B7;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Runner/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = test.duckegg.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		97C147071CF9000F007C117D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 995HYU84B7;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Runner/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = test.duckegg.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		97C146E91CF9000F007C117D /* Build configuration list for PBXProject "Runner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				97C147031CF9000F007C117D /* Debug */,
+				97C147041CF9000F007C117D /* Release */,
+				249021D3217E4FDB00AE95B9 /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		97C147051CF9000F007C117D /* Build configuration list for PBXNativeTarget "Runner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				97C147061CF9000F007C117D /* Debug */,
+				97C147071CF9000F007C117D /* Release */,
+				249021D4217E4FDB00AE95B9 /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 97C146E61CF9000F007C117D /* Project object */;
+}

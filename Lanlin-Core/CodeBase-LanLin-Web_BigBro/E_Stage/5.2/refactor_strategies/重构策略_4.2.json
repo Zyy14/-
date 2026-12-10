@@ -1,0 +1,367 @@
+{
+  "version": "4.2",
+  "branch": "D_Stage/4.2",
+  "created_at": "2026-04-07T19:03:42.299878",
+  "files": {
+    "ios/Runner/src/AppShell/KoCompositionRoot.swift": {
+      "strategies_used": [
+        "B2-上下文结构体封装多参数依赖",
+        "C2-工厂方法模式组装用例",
+        "A1-执行顺序重组拆分窗口切换步骤",
+        "E1-Optional声明式map替代命令式if-let"
+      ],
+      "summary": "通过私有Struct聚合多参数依赖、工厂方法分离组装逻辑、辅助方法重组窗口切换流程，将命令式参数传递转为声明式上下文驱动的装配模式",
+      "refactored_at": "2026-04-07T19:03:42.299878"
+    },
+    "ios/Runner/src/ApplicationCore/Adapters/Primary/KoLoginPresentationPrimaryAdapter.swift": {
+      "strategies_used": [
+        "A2-路由表策略分发模式",
+        "D3-私有方法层次解耦",
+        "C1-职责切片方法拆分"
+      ],
+      "summary": "用 lazy 路由表替代直接调用实现策略分发，并通过私有辅助方法将手动登录参数封装、钥匙串读写、用户标识提取各自独立成层，降低调用侧与场景层的直接耦合",
+      "refactored_at": "2026-04-07T19:06:51.715585"
+    },
+    "ios/Runner/src/ApplicationCore/Adapters/Primary/KoLoginScenePrimaryAdapter.swift": {
+      "strategies_used": [
+        "E2-路由表策略替代直接调用",
+        "C1-Extension扩展方法分离职责",
+        "D3-中间分发层解耦facade调用",
+        "D1-封装分发方法隔离config请求"
+      ],
+      "summary": "通过字符串键路由表替代直接facade调用，并将分发逻辑抽取到Extension中实现职责分离与层次解耦",
+      "refactored_at": "2026-04-07T19:10:32.493147"
+    },
+    "ios/Runner/src/ApplicationCore/Adapters/Primary/KoWebPresentationPrimaryAdapter.swift": {
+      "strategies_used": [
+        "A1-生命周期阶段字符串路由替代顺序直接调用",
+        "C2-字符串键策略表分发替代直接方法调用",
+        "D3-私有辅助方法层次解耦壳状态与会话路由",
+        "E2-白名单校验决策表替代无条件直接执行"
+      ],
+      "summary": "通过私有辅助方法分层解耦生命周期与状态管理，以阶段字符串路由和白名单策略表替代原有的直接顺序调用",
+      "refactored_at": "2026-04-07T19:13:19.056413"
+    },
+    "ios/Runner/src/ApplicationCore/Facades/KoAuthService.swift": {
+      "strategies_used": [
+        "B1-闭包管道转发模式",
+        "C1-职责分离私有方法拆分",
+        "A1-执行顺序重组为工厂获取后执行"
+      ],
+      "summary": "将直接委托调用改造为闭包工厂管道模式，通过私有方法拆分职责，形成获取执行体再触发的两阶段控制流",
+      "refactored_at": "2026-04-07T19:15:14.723499"
+    },
+    "ios/Runner/src/ApplicationCore/Facades/KoConfigService.swift": {
+      "strategies_used": [
+        "A2-handler注册分发替代直接委托调用",
+        "C2-注册表模式将操作映射为闭包handler",
+        "D2-通过闭包属性解耦调用方与useCase直接依赖"
+      ],
+      "summary": "将门面类的直接委托调用改为init时注册handler闭包的分发表模式，通过闭包属性间接持有useCase引用，解耦调用方与具体实现的直接依赖",
+      "refactored_at": "2026-04-07T19:18:47.992225"
+    },
+    "ios/Runner/src/ApplicationCore/UseCases/KoAuthenticateUseCase.swift": {
+      "strategies_used": [
+        "B3-pipeline阶段处理替代线性回调嵌套",
+        "C2-策略表字典分发替代if-else分支",
+        "D3-中介者action数组调度解耦副作用",
+        "E2-状态键索引dispatchTable替代条件分支"
+      ],
+      "summary": "以pipeline阶段化自动登录流程、策略表分发登录路由与布尔分支、dispatchTable状态键索引导航行为，整体以数据驱动替代命令式条件控制",
+      "refactored_at": "2026-04-07T19:24:39.547643"
+    },
+    "ios/Runner/src/ApplicationCore/UseCases/KoLoadAppConfigUseCase.swift": {
+      "strategies_used": [
+        "A2-策略字典分发替代switch状态分支",
+        "B2-KoConfigPersistPayload聚合结构封装中间状态",
+        "D1-ko_base64Field门面封装Base64解码访问",
+        "D3-ko_buildPersistPayload与ko_persistConfig层次分解持久化流程"
+      ],
+      "summary": "用策略字典表驱动状态分发，引入聚合结构体封装解密中间载荷，并通过门面方法和层次分解将持久化流程拆分为独立阶段",
+      "refactored_at": "2026-04-07T19:28:01.509942"
+    },
+    "ios/Runner/src/ApplicationCore/WebBridge/KoWebJavaScriptCallbackBuilder.swift": {
+      "strategies_used": [
+        "B2-Struct上下文对象封装转义规则",
+        "C2-策略字典替代if-else分支",
+        "E2-Optional map管道替代guard链式调用",
+        "A3-reduce函数式合并替代for循环字典赋值"
+      ],
+      "summary": "用私有Struct封装转义上下文、策略字典驱动登录分支、Optional map管道处理序列化失败传播、reduce函数式合并extraData，整体从命令式线性流程转向数据驱动与函数式组合风格",
+      "refactored_at": "2026-04-07T19:31:05.008098"
+    },
+    "ios/Runner/src/ApplicationCore/WebBridge/KoWebNativeCapabilityService.swift": {
+      "strategies_used": [
+        "B1-compactMap管道提取字段替代guard链",
+        "C2-工厂闭包封装实例创建",
+        "E2-签名校验函数数组策略表替代条件分支",
+        "D2-局部闭包解耦通知构建与投递",
+        "A2-block回调链驱动相册查找与写入"
+      ],
+      "summary": "通过函数式管道、策略表、工厂闭包、局部回调闭包链等手法，将原有命令式顺序代码重组为数据流驱动和职责分离的结构形式",
+      "refactored_at": "2026-04-07T19:35:20.469238"
+    },
+    "ios/Runner/src/ApplicationCore/WebBridge/KoWebScriptInjectionBuilder.swift": {
+      "strategies_used": [
+        "C2-配置驱动+结构体入口替代顺序调用",
+        "B2-元组数组聚合数据结构替代逐键赋值",
+        "D1-纯字符串方法封装与WKUserScript创建层上移",
+        "E1-声明式二维数组替代命令式逐行append",
+        "E3-Optional链式flatMap决策替代if-let分支"
+      ],
+      "summary": "以配置驱动+结构体统一脚本注入入口，元组数组聚合JSON构建数据，纯字符串方法分离渲染职责，声明式分组替代逐行append，Optional链式表达URL决策逻辑",
+      "refactored_at": "2026-04-07T19:39:55.094276"
+    },
+    "ios/Runner/src/ApplicationCore/WebBridge/KoWebShellMessageOrchestrator.swift": {
+      "strategies_used": [
+        "A2-字典查找表策略分发替代switch直接调用",
+        "B1-函数式flatMap链式管道处理URL解析",
+        "B2-Builder结构体封装IAP购买参数构建",
+        "C1-职责切片拆分为多个私有方法",
+        "E2-策略表驱动IAP结果状态处理"
+      ],
+      "summary": "用字典查找表+策略分发替代单一大switch，引入Builder结构体封装参数构建，通过职责切片将核心方法拆分为多个私有方法，并以函数式管道和策略表替代命令式分支",
+      "refactored_at": "2026-04-07T19:45:10.604102"
+    },
+    "ios/Runner/src/Infrastructure/Network/KoNetworkClient.swift": {
+      "strategies_used": [
+        "A1-门面元组封装替代顺序调用",
+        "D1-inout参数门面分段合并替代内联条件",
+        "E2-reduce策略表替代逐条赋值",
+        "A3-三层分层分解替代单一map构建"
+      ],
+      "summary": "用门面元组聚合URL解析与key选取、reduce策略表批量注入静态头、inout分段合并替代内联条件块、三层字典分层reduce替代单一map逐条赋值，从调用结构和数据处理两个维度实现本质差异。",
+      "refactored_at": "2026-04-07T19:48:54.921451"
+    },
+    "ios/Runner/src/Infrastructure/Network/KoNetworkResponse.swift": {
+      "strategies_used": [
+        "A1-键值对序列聚合替代字典字面量直接构造",
+        "C1-private Extension职责分离",
+        "D1-决策表封装级别替代内联等值比较"
+      ],
+      "summary": "通过private Extension分离序列化逻辑，用键值对元组序列+reduce聚合替代字典字面量构造，用决策表查找替代直接等值比较",
+      "refactored_at": "2026-04-07T19:50:55.436964"
+    },
+    "ios/Runner/src/Infrastructure/Persistence/KoConfigRepository.swift": {
+      "strategies_used": [
+        "A1-条件分支树替代线性守卫链",
+        "B1-reduce函数式聚合替代命令式循环",
+        "D1-门面引用封装批量写入",
+        "A3-优先级查找逻辑拆分独立方法"
+      ],
+      "summary": "用switch树形决策替代while补齐、reduce替代for循环、单例引用门面封装批量赋值，并将邀请值优先级查找抽取为独立方法实现逻辑解耦",
+      "refactored_at": "2026-04-07T19:53:42.156898"
+    },
+    "ios/Runner/src/Infrastructure/Persistence/KoOrderRepository.swift": {
+      "strategies_used": [
+        "A2-命令对象策略分发替代直接操作",
+        "C2-值类型结构体封装替代枚举命令",
+        "D1-KoLogContext上下文对象封装日志流水线",
+        "E2-策略对象KoQueryStrategy替代first/last直接调用",
+        "B3-reduce构建器模式替代逐字段赋值"
+      ],
+      "summary": "以命令对象统一订单增删分发、策略结构体封装查询选择器、KoLogContext上下文内聚日志推进逻辑，并用reduce建造者替代逐字段赋值，实现多维度结构性重构",
+      "refactored_at": "2026-04-07T19:57:13.330089"
+    },
+    "ios/Runner/src/Infrastructure/Persistence/KoUserRepository.swift": {
+      "strategies_used": [
+        "B2-KoSessionContext结构体封装会话上下文",
+        "C2-工厂方法模式构建上下文对象",
+        "D1-门面方法封装持久化与运行时双写操作",
+        "E1-声明式键数组forEach驱动清除操作",
+        "A1-候选者数组顺序求值替代if-else分支"
+      ],
+      "summary": "引入KoSessionContext结构体聚合会话数据并通过工厂方法构建，将持久化与运行时同步拆分为独立门面方法，清除操作改为声明式数组驱动，设备ID读取改为候选者列表顺序求值模式",
+      "refactored_at": "2026-04-07T20:02:01.019082"
+    },
+    "ios/Runner/src/Infrastructure/Security/KoEncryption.swift": {
+      "strategies_used": [
+        "A1-阶段化执行顺序重组",
+        "A3-层次化逻辑拆分",
+        "D1-门面封装子步骤",
+        "E2-声明式数组contains替代多条件或运算"
+      ],
+      "summary": "将线性guard链重组为具名阶段调用，核心AES实现拆解为密钥提取、cipher构建、运算执行三层，并以声明式contains替代多条件校验",
+      "refactored_at": "2026-04-07T20:05:01.771286"
+    },
+    "ios/Runner/src/Infrastructure/Security/KoKeychain.swift": {
+      "strategies_used": [
+        "B2-结构体配置对象封装操作参数",
+        "A2-switch分发替代直接调用",
+        "E1-声明式操作描述替代命令式内联"
+      ],
+      "summary": "将三个独立命令式方法统一为构造操作配置结构体后交由switch分发器路由执行，以声明式风格替代原有直接调用。",
+      "refactored_at": "2026-04-07T20:07:10.104616"
+    },
+    "ios/Runner/src/Infrastructure/Services/KoAnalyticsManager.swift": {
+      "strategies_used": [
+        "A1-guard早返回倒置条件分支替代if-else正向分支",
+        "B2-元组数组映射表驱动字段赋值替代字面量字典直接声明",
+        "C2-声明式闭包配置块替代命令式逐行属性赋值",
+        "D3-抽取私有方法分层解耦替代单方法内联逻辑"
+      ],
+      "summary": "通过条件分支倒置、元组映射表驱动、声明式闭包配置、私有方法职责分层四种手法，在保持业务语义完全一致的前提下重组了归因字段构建、Facebook初始化和Adjust启动编排的内部实现结构",
+      "refactored_at": "2026-04-07T20:11:48.726175"
+    },
+    "ios/Runner/src/Infrastructure/Services/KoIAPService.swift": {
+      "strategies_used": [
+        "A1-guard条件链改为预取变量后分支执行重组",
+        "B3-线性流程拆分为Pipeline阶段方法处理",
+        "C1-成功失败分支拆分为独立职责方法",
+        "D1-日志写入通过ko_traceStep门面封装统一派发",
+        "E1-switch状态分发改为处理器字典声明式映射"
+      ],
+      "summary": "将线性内购流程拆分为Pipeline阶段方法，用门面封装统一日志写入，用处理器字典替代switch分发，并将委托回调的成功/失败分支拆离为独立职责方法",
+      "refactored_at": "2026-04-07T20:20:43.492104"
+    },
+    "ios/Runner/src/Infrastructure/Services/KoLanguageManager.swift": {
+      "strategies_used": [
+        "B2-KoLangEntry结构体封装翻译条目",
+        "B3-两阶段Pipeline收集转置构建翻译表",
+        "C1-职责切片独立辅助方法ko_normalizeRawLanguageTag",
+        "E2-函数式过滤链替代命令式if-let分支",
+        "E3-flatMap链式可选值传播替代双层if-let"
+      ],
+      "summary": "引入KoLangEntry结构体重组数据层，将翻译表构建拆分为收集与转置两阶段Pipeline，同时以函数式链式操作和flatMap替代命令式条件分支，整体从命令式逐条赋值转向声明式条目驱动的处理模式",
+      "refactored_at": "2026-04-07T20:24:04.576478"
+    },
+    "ios/Runner/src/Infrastructure/Services/KoRemotePushService.swift": {
+      "strategies_used": [
+        "B2-结构体上下文对象聚合连接参数",
+        "B3-步骤闭包数组阶段化驱动授权流程",
+        "E1-字典映射表替代switch的声明式配置",
+        "B1-compactMap+reduce管道替代for循环"
+      ],
+      "summary": "用结构体聚合连接上下文、闭包数组阶段化授权步骤、字典映射表声明式配置地区码、函数式管道重组配置构建，实现多维度结构差异化重构",
+      "refactored_at": "2026-04-07T20:42:59.663947"
+    },
+    "ios/Runner/src/Infrastructure/Shared/KoDeviceInfoHelper.swift": {
+      "strategies_used": [
+        "B2-聚合结构体封装系统环境快照",
+        "B3-工厂方法阶段性构建Context对象",
+        "E2-闭包策略表驱动Locale字段提取",
+        "A3-层次分解将直接调用拆分为Context中间层"
+      ],
+      "summary": "引入KoDeviceInfoContext聚合结构体作为系统环境快照，通过工厂方法统一构建，并以闭包策略表驱动Locale字段提取，将原本分散的直接系统API调用重组为两层结构",
+      "refactored_at": "2026-04-07T20:54:26.792266"
+    },
+    "ios/Runner/src/Infrastructure/Shared/KoStringExtensions.swift": {
+      "strategies_used": [
+        "B1-闭包数组管道式compactMap链式求值",
+        "E1-命令式条件分支转声明式resolver数组",
+        "E3-reduce折叠替代直接单步调用"
+      ],
+      "summary": "用闭包数组+lazy管道替代if-let条件分支实现本地化解析，用reduce折叠替代直接trimmingCharacters调用实现空白裁剪判断",
+      "refactored_at": "2026-04-07T21:03:01.638501"
+    },
+    "ios/Runner/src/InterfaceAdapters/Common/Base/KoBaseViewController.swift": {
+      "strategies_used": [
+        "B2-上下文结构体封装",
+        "A3-层次分解为三级调用链",
+        "E1-配置驱动替代命令式流程"
+      ],
+      "summary": "引入KoSecureViewContext结构体聚合构建参数，将原线性过程分解为上下文构建、决策分发、配置应用三层调用链，以配置驱动方式替代原命令式if/for流程",
+      "refactored_at": "2026-04-07T21:06:01.167478"
+    },
+    "ios/Runner/src/InterfaceAdapters/Common/Views/KoProgressView.swift": {
+      "strategies_used": [
+        "A1-Bool查表字典替代if-else条件分支",
+        "B3-三阶段Pipeline分解事务流程",
+        "C1-工厂方法职责分离",
+        "D1-辅助门面方法封装路径计算与动画"
+      ],
+      "summary": "用Bool查表字典驱动动画分支、三阶段Pipeline组织事务流程，并将图层创建与布局计算拆分为独立工厂/门面方法实现职责分离",
+      "refactored_at": "2026-04-07T21:09:07.444216"
+    },
+    "ios/Runner/src/InterfaceAdapters/Login/KoLoginScreenFlowController.swift": {
+      "strategies_used": [
+        "A1-网络回调决策路径提前声明为闭包变量",
+        "B2-UI显隐状态聚合为KoUiVisibilityContext结构体",
+        "C2-登录结果分发为成功失败策略方法",
+        "E2-元组数组forEach替代逐行视图赋值"
+      ],
+      "summary": "用结构体聚合UI显隐配置、闭包变量预声明决策路径、策略方法路由登录结果，并以元组数组forEach替代逐行赋值，在保持功能一致的前提下显著改变了控制流组织与数据处理方式",
+      "refactored_at": "2026-04-07T21:14:07.953057"
+    },
+    "ios/Runner/src/InterfaceAdapters/Login/KoLoginViewController.swift": {
+      "strategies_used": [
+        "D2-闭包数组顺序驱动替代直接调用链",
+        "C2-元组策略表批量绑定替代逐行注册",
+        "B2-具名元组封装键盘通知解析参数",
+        "E1-声明式forEach批量操作替代命令式逐行赋值"
+      ],
+      "summary": "用闭包数组驱动初始化序列、元组策略表批量绑定事件、具名元组封装通知解析，整体从命令式逐行调用转向声明式数据驱动",
+      "refactored_at": "2026-04-07T21:21:09.611245"
+    },
+    "ios/Runner/src/InterfaceAdapters/Login/KoLoginViewModel.swift": {
+      "strategies_used": [
+        "D3-登录结果处理抽取为独立分发层解耦",
+        "A1-条件分支树决策表替代顺序if-else",
+        "B3-翻译流程拆分为请求构建与解析两个阶段",
+        "E2-函数式compactMap映射替代for循环遍历"
+      ],
+      "summary": "将登录成功/失败分支重组为决策表驱动的分发层，并将翻译逻辑按阶段拆分为请求构建与结果解析两个独立方法，同时以函数式映射替代循环解析",
+      "refactored_at": "2026-04-07T21:24:56.986616"
+    },
+    "ios/Runner/src/InterfaceAdapters/Web/KoSimpleWebViewController.swift": {
+      "strategies_used": [
+        "B2-进度状态聚合为KoProgressContext结构体",
+        "D1-KoWebViewBuilder门面封装WebView创建流程",
+        "A2-字典映射分派布局策略替代直接调用",
+        "B3-定时器回调阶段分解为独立tick方法"
+      ],
+      "summary": "将散落的进度状态属性聚合为上下文结构体，通过Builder门面封装WebView创建，布局策略改为字典分派，定时器回调按阶段拆分处理",
+      "refactored_at": "2026-04-07T21:30:34.039194"
+    },
+    "ios/Runner/src/InterfaceAdapters/Web/KoWebBridgeHostUIKitAdapter.swift": {
+      "strategies_used": [
+        "B2-上下文对象封装参数结构",
+        "A1-顺序流重组为职责分层调用",
+        "D2-事件驱动推送回调注册解耦",
+        "D3-私有Extension层次分解"
+      ],
+      "summary": "引入上下文结构体和回调结果包装体封装散装参数，将主流程拆分为私有Extension中的职责分层方法，推送服务注册改为集中绑定的事件驱动模式",
+      "refactored_at": "2026-04-07T21:34:23.825081"
+    },
+    "ios/Runner/src/InterfaceAdapters/Web/KoWebShellNavigationAdapter.swift": {
+      "strategies_used": [
+        "A2-闭包操作表策略分发",
+        "B3-多阶段任务分解",
+        "E2-策略表替代线性执行"
+      ],
+      "summary": "将加载完成的顺序调用重组为闭包操作表驱动分发，将进程终止处理拆分为清理与恢复两个独立阶段，以策略表替代命令式线性执行",
+      "refactored_at": "2026-04-07T21:38:01.030297"
+    },
+    "ios/Runner/src/InterfaceAdapters/Web/KoWebShellNotificationAdapter.swift": {
+      "strategies_used": [
+        "A2-命令队列统一分发替代多selector直接调用",
+        "B2-KoNotificationBinding结构体封装通知名与处理闭包",
+        "C2-分发表驱动的命令模式替代静态枚举注册",
+        "D2-闭包依赖注入替代直接持有owner调用"
+      ],
+      "summary": "将6个独立selector回调重构为结构体描述符+字典分发表驱动的命令模式，通过统一入口ko_dispatchNotification查表执行闭包，消除重复注册与分散回调",
+      "refactored_at": "2026-04-07T21:40:38.542393"
+    },
+    "ios/Runner/src/InterfaceAdapters/Web/KoWebViewController.swift": {
+      "strategies_used": [
+        "B2-键盘事件上下文结构体封装",
+        "B3-阶段建造者模式分解UI初始化",
+        "D1-ScrollView策略封装为门面方法",
+        "E1-声明式三元闭包替代命令式分支",
+        "E3-KVO路由表链式分发替代if-else链"
+      ],
+      "summary": "通过结构体封装键盘上下文、阶段建造者拆分UI初始化、ScrollView门面方法、声明式闭包选择路径、KVO路由表链式分发五种手法，从数据结构、处理阶段、封装层次、代码风格、表达抽象五个维度全面重构内部实现",
+      "refactored_at": "2026-04-07T21:50:01.752063"
+    },
+    "ios/Runner/src/InterfaceAdapters/Web/KoWebViewModel.swift": {
+      "strategies_used": [
+        "B2-Struct封装双重门控状态",
+        "A1-状态机风格重组条件判断",
+        "C1-职责切片提取私有方法",
+        "E2-字典映射表替代三元表达式"
+      ],
+      "summary": "将分散的双重门控Bool属性封装为KoAfDeliveryContext结构体，通过didSet同步状态，配合职责切片拆分投递流程，并用映射表替代三元表达式驱动JS值选择",
+      "refactored_at": "2026-04-07T21:53:39.149928"
+    }
+  }
+}

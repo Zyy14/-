@@ -1,0 +1,20 @@
+---
+description: Runner Swift 中 ko_ 前缀仅用于类型成员属性与方法，不用于局部变量与参数标签
+globs: "Runner/**/*.swift"
+alwaysApply: false
+---
+
+# `ko_` 前缀（Swift / Runner）
+
+- **保留 `ko_`**：类型（class、extension 等）上的**存储属性、计算属性、方法、下标**，例如 `ko_webView`、`ko_setProgress(...)`。
+- **不要使用 `ko_`**：**形参标签与参数名**、**函数体内局部 `let`/`var`**（含闭包内绑定）；用 `progress`、`path`、`response` 等普通名。
+- **闭包参数**：用 `response`、`success` 等，或 `$0` / `_`。
+- **模型字段**：如 `KoUser.ko_userId` 等为类型成员，保留 `ko_`。
+
+# 字符串拼接
+
+- **禁止**在 Swift 源码中使用字符串插值 **`\\(...)`**；改为 **`+` 拼接**、`String(format:)` 或分段 `+=`（与 `KoRemotePushService`、本仓库约定一致）。
+
+# 类型形式
+
+- **禁止**在 Runner 业务代码中自定义 **`enum`**、**`struct`**。无状态工具请用 **`final class` + `private init()` + `static` 方法**，配置常量请用 **`private static let`** 或 `final class` 上的静态成员。
