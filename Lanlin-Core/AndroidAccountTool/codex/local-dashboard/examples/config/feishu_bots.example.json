@@ -1,0 +1,10 @@
+{
+  "channels": [
+    {
+      "name": "示例群",
+      "webhook": "https://open.feishu.cn/open-apis/bot/v2/hook/replace-me",
+      "secret": "",
+      "is_active": true
+    }
+  ]
+}

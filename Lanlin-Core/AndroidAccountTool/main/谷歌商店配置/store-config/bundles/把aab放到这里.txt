@@ -1,0 +1,6 @@
+把要上传的 .aab 放到这个目录，或在页面里直接选择文件。
+
+包名必须和授权配置里的 Package Name、AAB 内 package 一致。
+versionCode 必须比 Play 上已有版本更大。
+
+推荐先发 internal 轨道、status=draft，确认后再改为 completed。

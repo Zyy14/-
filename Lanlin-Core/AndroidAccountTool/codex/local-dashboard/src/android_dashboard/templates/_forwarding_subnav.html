@@ -1,0 +1,49 @@
+{# 转发检查子导航 — 新增入口只需在 subnav_items 追加一行。 #}
+{% set subnav_label = '转发检查功能' %}
+{% set subnav_items = [
+  {'href': '/forwarding', 'label': '总览', 'exact': true},
+  {'href': '/forwarding/tasks', 'label': '任务中心', 'match': ['/forwarding/new', '/forwarding/runs']},
+  {'href': '/forwarding/schedules', 'label': '定时任务'},
+  {'href': '/forwarding/history', 'label': '账号历史'},
+  {'href': '/forwarding/regressions', 'label': '转发退化'},
+  {'href': '/forwarding/messages', 'label': '回收邮件'},
+  {'href': '/forwarding/senders', 'label': '发件邮箱池'},
+  {'href': '/forwarding/alerts', 'label': '异常告警'},
+  {'href': '/forwarding/scenarios', 'label': '场景管理'},
+  {'href': '/forwarding/monitors', 'label': '链路监控'},
+  {'href': '/forwarding/settings', 'label': '运行设置'},
+] %}
+{% include '_subnav.html' %}
+{% if targets_cached_at is defined %}
+<div class="targets-cache-bar">
+  <span class="muted" id="targets-cache-info">账号数据缓存于 {{ targets_cached_at }}</span>
+  <button id="refresh-targets" class="quiet-button" type="button">↻ 刷新账号数据</button>
+</div>
+<script>
+(function(){
+  var btn = document.getElementById('refresh-targets');
+  var info = document.getElementById('targets-cache-info');
+  if (!btn) return;
+  btn.addEventListener('click', function(){
+    btn.disabled = true;
+    btn.textContent = '刷新中…';
+    var csrf = (document.cookie.split('; ').find(function(c){ return c.startsWith('dashboard_csrf='); }) || '').split('=').slice(1).join('=');
+    fetch('/api/forwarding/refresh-targets', {
+      method: 'POST',
+      headers: {'X-CSRF-Token': decodeURIComponent(csrf)}
+    }).then(function(resp){ return resp.json(); }).then(function(data){
+      if (data.cached_at) {
+        info.textContent = '已刷新 ' + data.count + ' 个账号（' + data.cached_at + '）';
+        setTimeout(function(){ location.reload(); }, 500);
+      } else {
+        btn.textContent = '刷新失败，点击重试';
+        btn.disabled = false;
+      }
+    }).catch(function(){
+      btn.textContent = '网络错误，点击重试';
+      btn.disabled = false;
+    });
+  });
+})();
+</script>
+{% endif %}

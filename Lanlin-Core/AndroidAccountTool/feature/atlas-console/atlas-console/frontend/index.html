@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Atlas 运营数据台：同步飞书多维表格，查看开发者注册状态与研发原料审核状态。"
+    />
+    <meta name="theme-color" content="#121a16" />
+    <script>
+      (() => {
+        try {
+          const stored = window.localStorage.getItem("logogen-theme");
+          document.documentElement.dataset.theme = stored === "light" ? "light" : "dark";
+        } catch {
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Atlas · 运营数据台</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}数据来源与计算口径{% endblock %}
+{% block content %}
+<header class="page-header"><div><p class="eyebrow">可追溯性</p><h1>数据来源与计算口径</h1><p class="muted">当前指标来自最近一次成功快照：{{ snapshot.fetched_at_display if snapshot else '暂无快照' }}。本页只解释读取和计算，不执行远端写入。</p></div></header>
+{% for item in sources %}<section class="source-section"><h2>{{ item.name }}</h2><dl class="source-list"><div><dt>来源表</dt><dd>{{ item.tables }}</dd></div><div><dt>使用字段</dt><dd>{{ item.fields }}</dd></div><div><dt>关联方式</dt><dd>{{ item.join }}</dd></div><div><dt>计算方式</dt><dd>{{ item.calculation }}</dd></div><div><dt>限制与异常</dt><dd>{{ item.limit }}</dd></div></dl></section>{% endfor %}
+{% endblock %}

@@ -1,0 +1,21 @@
+分段,原表项目,按选择模版怎么填,收集,分享,临时处理,用户能否拒绝,收集用途,分享用途,在Play控制台里怎么找,备注
+总览,是否收集或分享用户数据,要 / Yes,是,——,——,——,——,——,Data collection and security → Does your app collect or share any of the required user data types?,选择模版图1
+总览,传输中是否加密,不要 / No,——,——,——,——,——,——,Is all of the user data collected by your app encrypted in transit?,原表写「是」，选择模版选了 No，按模版填否
+总览,是否允许创建账号,不允许,——,——,——,——,——,——,Which of the following methods of account creation does your app support?,勾 My app does not allow users to create an account
+总览,能否用站外账号登录,否 / No,——,——,——,——,——,——,Can users login to your app with accounts created outside of the app?,
+总览,用户能否申请删除数据,不要 / No,——,——,——,——,——,——,Do you provide a way for users to request that their data is deleted?,原表写「是」，选择模版选了 No，按模版填否
+数据类型,名称/昵称,要,是,否,否,不能拒,Account management,——,Personal info → Name,必填；不要勾 App functionality
+数据类型,邮箱,不要,否,否,——,——,——,——,Personal info → Email address,选择模版没勾，原表「要」改成不要
+数据类型,账号ID,不要,否,否,——,——,——,——,Personal info → User IDs,选择模版没勾，原表「要」改成不要
+数据类型,手机号,不要,否,否,——,——,——,——,Personal info → Phone number,选择模版没勾
+数据类型,生日/性别等,不要,否,否,——,——,——,——,Personal info → Other info,选择模版没勾
+数据类型,照片,要,是,否,否,不能拒,Account management,——,Photos and videos → Photos,必填；不要勾 App functionality
+数据类型,聊天内容,不要,否,否,——,——,——,——,Messages → Other in-app messages,不要填消息类；UGC 改填「其他用户生成的内容」
+数据类型,语音/录音,要,是,是,否,不能拒,App functionality,App functionality,Audio files → Voice or sound recordings,原表没有这一行，按选择模版补上
+数据类型,通讯录,不要,否,否,——,——,——,——,Contacts,选择模版没勾
+数据类型,大概位置,不要,否,否,——,——,——,——,Location → Approximate location,选择模版没勾
+数据类型,精确位置,不要,否,否,——,——,——,——,Location → Precise location,两边都是不要
+数据类型,App使用情况,要,是,否,否,不能拒,Analytics,——,App activity → App interactions,用途只勾 Analytics，不要勾 App functionality
+数据类型,其他用户生成的内容,要,是,否,否,不能拒,Analytics,——,App activity → Other user-generated content,原表没有这一行，按选择模版补上；In-app search / Installed apps / Other actions 都不要勾
+数据类型,崩溃日志,不要,否,否,——,——,——,——,App info and performance → Crash logs,选择模版没勾，原表「要」改成不要
+数据类型,设备ID,要,是,是,否,不能拒,Analytics; Advertising or marketing,Analytics; Advertising or marketing,Device or other IDs → Device or other IDs,收集和分享用途相同

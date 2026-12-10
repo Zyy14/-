@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}{{ account.account }}{% endblock %}
+{% block content %}
+<header class="page-header">
+  <div><p class="eyebrow"><a href="/accounts">账号看板</a> / 详情</p><h1>{{ account.account }}</h1><p class="muted">{{ account.month }} · {{ account.lifecycle }}{% if snapshot %} · 快照 {{ snapshot.fetched_at_display }}{% endif %}</p></div>
+  <span class="status-chip">{{ '可进入注册' if account.registration_ready else '准备未完成' }}</span>
+</header>
+
+<section class="detail-section" aria-labelledby="preparation-heading">
+  <div class="section-heading"><h2 id="preparation-heading">并行准备</h2><span>{{ account.preparation.values()|select('equalto', true)|list|length }} / 5 完成</span></div>
+  <div class="readiness-grid">
+    {% for key, label in preparation_labels %}
+    <div><span>{{ label }}</span><strong class="{{ 'ready-text' if account.preparation[key] else 'blocked-text' }}">{{ '已完成' if account.preparation[key] else '未完成' }}</strong></div>
+    {% endfor %}
+  </div>
+  {% if account.blockers %}<p class="blocker-line"><strong>当前阻塞：</strong>{{ account.blockers|join('、') }}</p>{% endif %}
+</section>
+
+<section class="detail-section" aria-labelledby="execution-heading">
+  <div class="section-heading"><h2 id="execution-heading">注册与白包</h2></div>
+  <dl class="detail-list">
+    <div><dt>注册</dt><dd>{{ account.registration }}</dd></div>
+    <div><dt>白包</dt><dd>{{ account.white_package }}</dd></div>
+    <div><dt>协议</dt><dd>{{ account.protocol }}{% if account.protocol_missing %}<small>缺少：{{ account.protocol_missing|join('、') }}</small>{% endif %}</dd></div>
+    <div><dt>白包提审</dt><dd>{{ '可以提审' if account.white_submission_ready else '尚未满足条件' }}</dd></div>
+  </dl>
+</section>
+
+<section class="detail-section" aria-labelledby="relations-heading">
+  <div class="section-heading"><h2 id="relations-heading">资源关系</h2></div>
+  <dl class="detail-list relation-list">
+    <div><dt>料子</dt><dd>{{ account.relations.material or '未关联' }}</dd></div>
+    <div><dt>邮箱/养号</dt><dd>{{ account.relations.email or '未关联' }}</dd></div>
+    <div><dt>IP</dt><dd>{{ account.relations.ip or '未关联' }}</dd></div>
+    <div><dt>Host/官网</dt><dd>{{ 'Host 已购买' if account.preparation.host else 'Host 未购买' }}</dd></div>
+    <div><dt>信用卡</dt><dd>{{ account.relations.card or '未关联' }}</dd></div>
+  </dl>
+</section>
+
+<section class="detail-section" aria-labelledby="next-heading">
+  <div class="section-heading"><h2 id="next-heading">下一步</h2></div>
+  <p class="next-action">{{ account.next_action }}</p>
+</section>
+{% endblock %}

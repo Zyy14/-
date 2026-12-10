@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}转发检查告警{% endblock %}
+{% block content %}
+<header class="page-header"><div><p class="eyebrow">邮箱转发检查</p><h1>转发检查告警</h1><p class="muted">发送、转发延迟、超时和发件邮箱异常记录。</p></div></header>
+{% include '_forwarding_subnav.html' %}
+{% if alerts %}<div class="table-wrap"><table><thead><tr><th>时间</th><th>等级</th><th>类型</th><th>状态</th><th>说明</th><th>操作</th></tr></thead><tbody>{% for alert in alerts %}<tr><td>{{ alert.created_at }}</td><td>{{ alert.level }}</td><td>{{ alert.kind }}</td><td>{{ alert.status }}</td><td class="wrap-cell">{{ alert.message }}</td><td><form method="post" action="/forwarding/alerts/{{ alert.id }}/status" class="inline-form"><input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}"><select name="status" aria-label="更新告警状态"><option value="acknowledged">已确认</option><option value="resolved">已解决</option><option value="open">重新打开</option></select><button class="quiet-button" type="submit">更新</button></form></td></tr>{% endfor %}</tbody></table></div>{% else %}<p class="empty">暂无发件异常。</p>{% endif %}
+{% endblock %}

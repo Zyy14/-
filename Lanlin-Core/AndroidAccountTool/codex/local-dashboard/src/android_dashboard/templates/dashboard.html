@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}生产总览{% endblock %}
+{% block content %}
+<header class="page-header">
+  <div>
+    <p class="eyebrow">运营总览</p>
+    <h1>Android 账号生产看板</h1>
+    <p class="muted">快照 {{ snapshot.fetched_at_display if snapshot else '尚未同步' }} · {{ summary.record_count }} 条源记录</p>
+  </div>
+  <button id="refresh" class="primary-button" type="button">同步数据</button>
+</header>
+<div id="sync-status" class="notice" role="status" aria-live="polite" hidden></div>
+
+<section aria-labelledby="metrics-heading">
+  <div class="section-heading">
+    <h2 id="metrics-heading">当前状态</h2>
+    <a href="/sources">数据来源与计算方式</a>
+  </div>
+  <div class="metric-grid">
+    {% for metric in metrics %}
+    <a class="metric" href="{{ metric.href }}">
+      <span>{{ metric.label }}</span>
+      <strong>{{ metric.value }}</strong>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<div class="two-column">
+  <section aria-labelledby="month-heading">
+    <div class="section-heading"><h2 id="month-heading">账号月份产出</h2><a href="/accounts">账号明细</a></div>
+    <div class="distribution-list">
+      {% for month, count in months.items() %}
+      <a href="/accounts?month={{ month }}">
+        <span>{{ month }}</span>
+        <i aria-hidden="true"><b style="width: {{ count * 100 / month_max }}%"></b></i>
+        <strong>{{ count }}</strong>
+      </a>
+      {% else %}<p class="empty">暂无账号记录</p>{% endfor %}
+    </div>
+  </section>
+  <section aria-labelledby="lifecycle-heading">
+    <div class="section-heading"><h2 id="lifecycle-heading">生命周期</h2><a href="/accounts">全部账号</a></div>
+    <div class="count-list">
+      {% for lifecycle, count in lifecycles.items() %}
+      <a href="/accounts?lifecycle={{ lifecycle }}"><span>{{ lifecycle }}</span><strong>{{ count }}</strong></a>
+      {% else %}<p class="empty">暂无生命周期数据</p>{% endfor %}
+    </div>
+  </section>
+</div>
+
+<section aria-labelledby="attention-heading">
+  <div class="section-heading"><h2 id="attention-heading">需要关注</h2><a href="/quality">数据质量</a></div>
+  <div class="attention-grid">
+    {% for label, count in attention.items() %}
+    <div><span>{{ label }}</span><strong>{{ count }}</strong></div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

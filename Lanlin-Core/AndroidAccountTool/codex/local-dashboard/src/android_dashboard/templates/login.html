@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}登录 · Android 账号生产看板{% endblock %}
+{% block content %}
+<section class="login">
+  <h1>Android 账号生产看板</h1>
+  <form method="post">
+    <label>账号<input name="username" autocomplete="username" required autofocus></label>
+    <label>密码<input name="password" type="password" autocomplete="current-password" required></label>
+    {% if error %}<p class="error">{{ error }}</p>{% endif %}
+    <button type="submit">登录</button>
+  </form>
+</section>
+{% endblock %}

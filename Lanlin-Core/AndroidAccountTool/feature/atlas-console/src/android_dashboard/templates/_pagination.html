@@ -1,0 +1,7 @@
+{% if result.pages > 1 %}
+<nav class="pagination" aria-label="分页">
+  {% if pagination.previous %}<a href="{{ pagination.previous }}">上一页</a>{% else %}<span>上一页</span>{% endif %}
+  <strong>第 {{ result.page }} / {{ result.pages }} 页</strong>
+  {% if pagination.next %}<a href="{{ pagination.next }}">下一页</a>{% else %}<span>下一页</span>{% endif %}
+</nav>
+{% endif %}

@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}数据质量{% endblock %}
+{% block content %}
+<header class="page-header"><div><p class="eyebrow">数据质量</p><h1>质量与迁移</h1><p class="muted">只读分析，不会修改飞书{% if snapshot %} · {{ snapshot.fetched_at_display }}{% endif %}</p></div><a class="primary-button" href="/quality/preview">查看迁移预览</a></header>
+<section aria-labelledby="quality-summary"><div class="section-heading"><h2 id="quality-summary">分类汇总</h2><span>{{ preview.items|length }} 条迁移判断</span></div><div class="metric-grid">{% for category, amount in preview.counts.items() %}<a class="metric" href="/quality/preview#items"><span>{{ category }}</span><strong>{{ amount }}</strong></a>{% endfor %}</div></section>
+<section class="detail-section"><div class="section-heading"><h2>快照质量</h2><span>{{ summary.table_count }} 张表 · {{ summary.record_count }} 条记录</span></div>{% for item in summary.quality %}<div class="issue"><strong>{{ item.table }}</strong> {{ item.issue }}（{{ item.count }} 条）</div>{% else %}<p class="muted">未发现重复主字段。</p>{% endfor %}</section>
+{% endblock %}

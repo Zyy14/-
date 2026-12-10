@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+{% block title %}链路监控{% endblock %}
+{% block content %}
+<header class="page-header">
+  <div>
+    <p class="eyebrow">邮箱转发检查</p>
+    <h1>链路监控</h1>
+    <p class="muted">通过心跳邮件和自然流量持续评估每个 Gmail 账号的转发链路健康状态。</p>
+  </div>
+  <form method="post" action="/forwarding/monitors/sync">
+    <input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}">
+    <button class="primary-button" type="submit">🔄 重新生成监控列表</button>
+  </form>
+</header>
+{% include '_forwarding_subnav.html' %}
+
+<p class="muted" style="margin-bottom:1rem;">
+  本地快照更新时间：<strong>{{ snapshot_fetched_at or '暂无快照' }}</strong>。
+  此按钮只会用<strong>本地已有快照</strong>重新生成监控列表，不会去飞书拉取最新数据；
+  如果账号信息（例如中转邮箱）在飞书里是最近才改的，请先去
+  <a href="/">总览页点「同步数据」</a>拉取最新飞书快照，再回来点这个按钮。
+</p>
+
+{% if synced == 'ok' %}
+<div class="flash success" role="alert">✅ 同步完成：新增 {{ sync_created }}，更新 {{ sync_updated }}</div>
+{% elif synced == 'fail' %}
+<div class="flash error" role="alert">❌ 同步失败：没有可用的飞书快照，或运行设置里未配置心跳密钥 / 未启用 LLM，请先检查「运行设置」和飞书同步状态。</div>
+{% endif %}
+
+<div class="monitor-summary" style="display:flex;gap:1.5rem;margin-bottom:1rem;flex-wrap:wrap;">
+  <span>监控中：<strong>{{ summary.active }}</strong></span>
+  <span style="color:var(--green,#22c55e)">健康：{{ summary.healthy }}</span>
+  <span style="color:var(--yellow,#eab308)">心跳缺失：{{ summary.heartbeat_missing }}</span>
+  <span style="color:var(--red,#ef4444)">沉默：{{ summary.silent }}</span>
+  <span class="muted">待部署：{{ summary.pending_setup }}</span>
+  <span class="muted">等待心跳：{{ summary.awaiting_heartbeat }}</span>
+  <span class="muted">排除：{{ summary.excluded }}</span>
+</div>
+
+<div class="filter-bar" style="margin-bottom:1rem;">
+  <a href="/forwarding/monitors" class="{% if not filter_status %}active{% endif %}">全部</a>
+  <a href="/forwarding/monitors?status=pending_setup" class="{% if filter_status=='pending_setup' %}active{% endif %}">待部署</a>
+  <a href="/forwarding/monitors?status=awaiting_heartbeat" class="{% if filter_status=='awaiting_heartbeat' %}active{% endif %}">等待心跳</a>
+  <a href="/forwarding/monitors?status=healthy" class="{% if filter_status=='healthy' %}active{% endif %}">健康</a>
+  <a href="/forwarding/monitors?status=heartbeat_missing" class="{% if filter_status=='heartbeat_missing' %}active{% endif %}">心跳缺失</a>
+  <a href="/forwarding/monitors?status=silent" class="{% if filter_status=='silent' %}active{% endif %}">沉默</a>
+  <a href="/forwarding/monitors?status=excluded" class="{% if filter_status=='excluded' %}active{% endif %}">已排除</a>
+</div>
+
+<section class="table-card">
+<div class="section-heading"><h2>监控列表</h2><span>{{ monitors|length }} 个</span></div>
+<table class="data-table">
+<thead><tr>
+  <th>邮箱</th><th>GG账号</th><th>中转邮箱</th><th>生命周期</th>
+  <th>配置状态</th><th>健康</th>
+  <th>最后心跳</th><th>最后自然流量</th><th>操作</th>
+</tr></thead>
+<tbody>
+{% for m in monitors %}
+<tr>
+  <td>{{ m.target_email }}</td>
+  <td class="muted">{{ m.google_account or '—' }}</td>
+  <td class="muted">{{ m.relay_email or '—' }}</td>
+  <td>{{ m.lifecycle or '—' }}</td>
+  <td>
+    {% if m.setup_status == 'active' %}✅ 监控中
+    {% elif m.setup_status == 'pending_setup' %}⏳ 待部署
+    {% elif m.setup_status == 'awaiting_heartbeat' %}⏱ 等待心跳
+    {% elif m.setup_status == 'paused' %}⏸ 已暂停
+    {% elif m.setup_status == 'excluded' %}⬚ 已排除
+    {% endif %}
+  </td>
+  <td>
+    {% if m.setup_status == 'active' %}
+      {% if m.health_status == 'healthy' %}🟢
+      {% elif m.health_status == 'heartbeat_missing' %}🟡
+      {% elif m.health_status == 'silent' %}🔴
+      {% else %}—{% endif %}
+    {% else %}—{% endif %}
+  </td>
+  <td class="muted">{{ (m.last_heartbeat_at or '—')[:16] }}</td>
+  <td class="muted">{{ (m.last_natural_at or '—')[:16] }}</td>
+  <td>
+    {% if m.setup_status == 'pending_setup' %}
+      <button class="quiet-button" type="button" onclick="showScript({{ m.id }})">生成脚本</button>
+      <form method="post" action="/forwarding/monitors/{{ m.id }}/mark-deployed" style="display:inline">
+        <input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}">
+        <button class="quiet-button" type="submit">标记已部署</button>
+      </form>
+    {% elif m.setup_status in ('active', 'paused') %}
+      <form method="post" action="/forwarding/monitors/{{ m.id }}/toggle" style="display:inline">
+        <input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}">
+        <button class="quiet-button" type="submit">{{ '恢复' if m.setup_status == 'paused' else '暂停' }}</button>
+      </form>
+    {% elif m.setup_status == 'awaiting_heartbeat' %}
+      <button class="quiet-button" type="button" onclick="showScript({{ m.id }})">查看脚本</button>
+    {% endif %}
+  </td>
+</tr>
+{% else %}
+<tr><td colspan="9" class="muted">暂无监控记录</td></tr>
+{% endfor %}
+</tbody>
+</table>
+</section>
+
+<dialog id="script-dialog" style="max-width:600px;padding:1.5rem;">
+  <h3>Apps Script 代码</h3>
+  <pre id="script-code" style="background:#f5f5f5;padding:1rem;overflow:auto;font-size:0.85rem;"></pre>
+  <p class="muted">复制上述代码到目标 Gmail 账号的 Apps Script 编辑器，设置每 2 天触发一次。</p>
+  <button onclick="this.closest('dialog').close()" class="quiet-button" type="button">关闭</button>
+</dialog>
+
+<script>
+function showScript(id) {
+  fetch('/api/forwarding/monitors/' + id + '/script')
+    .then(function(r){ return r.json(); })
+    .then(function(data){
+      document.getElementById('script-code').textContent = data.script;
+      document.getElementById('script-dialog').showModal();
+    });
+}
+</script>
+{% endblock %}

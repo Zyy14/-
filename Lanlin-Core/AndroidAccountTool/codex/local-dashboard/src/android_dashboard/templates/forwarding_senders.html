@@ -1,0 +1,386 @@
+{% extends "base.html" %}
+{% block title %}发件邮箱池{% endblock %}
+{% block content %}
+<header class="page-header"><div><p class="eyebrow">邮箱转发检查</p><h1>发件邮箱池</h1><p class="muted">管理用于发送测试邮件的邮箱，可为每个邮箱单独设置最大绑定目标数。连接异常的邮箱不会被分配任务。</p></div><div class="page-header-actions"><button class="secondary-button" type="button" id="test-all-btn">🔗 一键测试连接</button><button class="primary-button" type="button" id="open-sender"><span aria-hidden="true">＋</span> 新增邮箱</button></div></header>
+{% include '_forwarding_subnav.html' %}
+{% if test_ok %}<div class="flash success" role="alert">✅ {{ test_ok }} 连接测试成功</div>{% endif %}
+{% if test_fail %}<div class="flash error" role="alert">❌ {{ test_fail }} 连接测试失败{% if test_msg %}：{{ test_msg }}{% endif %}</div>{% endif %}
+{% if error %}<div class="flash error" role="alert">{{ error }}</div>{% endif %}
+
+<section class="table-card">
+<div class="section-heading"><h2>已配置发件邮箱</h2><span>{{ senders|length }} 个</span></div>
+<table><thead><tr><th>邮箱</th><th>类型</th><th>状态</th><th>目标账号</th><th>发送上限</th><th>今日发送</th><th>连续失败</th><th>操作</th></tr></thead><tbody>
+{% for row in senders %}
+<tr id="sender-{{ row.sender.id }}" data-sender-id="{{ row.sender.id }}">
+  <td>{{ row.sender.email }}</td>
+  <td>{{ row.sender.provider }}</td>
+  <td class="status-cell"><span class="status-badge {{ row.sender.status }}">{{ row.sender.status }}</span>{% if row.sender.connection_test_at %}<br><small class="muted" title="{{ row.sender.connection_test_error or '无错误' }}">{{ row.sender.connection_test_at[:16] }}</small>{% endif %}</td>
+  <td class="sender-targets-cell">{% for target in row.targets %}<div class="sender-target-line" data-target-email="{{ target.target_email }}">{{ target.target_email }}{% if target.google_account %}<span class="muted"> · {{ target.google_account }}</span>{% endif %}</div>{% else %}<span class="muted">未绑定</span>{% endfor %}</td>
+  <td class="limits-preview">{{ row.sender.max_per_minute }}/分钟 · {{ row.sender.max_per_hour }}/小时<br><small class="muted">最多绑定 {{ row.sender.max_targets }} 个</small></td>
+  <td>{{ row.sender.sent_count_today }}</td>
+  <td>{{ row.sender.consecutive_failures }}</td>
+  <td><div class="row-actions">{% if request.state.user.role.value == 'admin' %}<button class="text-button" type="button" data-edit-sender data-id="{{ row.sender.id }}" data-email="{{ row.sender.email }}" data-username="{{ row.sender.username or '' }}" data-provider="{{ row.sender.provider }}" data-host="{{ row.sender.host or '' }}" data-port="{{ row.sender.port or '' }}" data-use-tls="{{ '1' if row.sender.use_tls else '0' }}" data-failure-threshold="{{ row.sender.failure_threshold }}" data-max-per-minute="{{ row.sender.max_per_minute }}" data-max-per-hour="{{ row.sender.max_per_hour }}" data-max-targets="{{ row.sender.max_targets }}" data-targets='[{% for t in row.targets %}{"id":{{ t.id }},"email":"{{ t.target_email }}","google":"{{ t.google_account or '' }}"}{% if not loop.last %},{% endif %}{% endfor %}]'>编辑</button>{% if row.targets %}<form method="post" action="/forwarding/senders/{{ row.sender.id }}/targets/clear" class="inline-form" data-confirm-delete="确定清空 {{ row.sender.email }} 上的全部目标绑定？历史记录会保留，只是解除绑定。"><input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}"><button class="text-button" type="submit">清空绑定</button></form>{% endif %}{% endif %}<form method="post" action="/forwarding/senders/{{ row.sender.id }}/toggle" class="inline-form"><input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}"><button class="text-button" type="submit">{{ '暂停' if row.sender.enabled else '恢复' }}</button></form><form method="post" action="/forwarding/senders/{{ row.sender.id }}/test" class="inline-form" data-test-form><input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}"><button class="text-button" type="submit">测试连接</button></form><form method="post" action="/forwarding/senders/{{ row.sender.id }}/remove" class="inline-form" data-confirm-delete="确定移除发件邮箱 {{ row.sender.email }} 吗？已有的历史发送记录会保留，但发件邮箱和目标绑定将被删除。"><input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}"><button class="text-button danger" type="submit">移除</button></form></div></td>
+</tr>
+{% else %}<tr><td colspan="8">暂无发件邮箱</td></tr>{% endfor %}
+</tbody></table>
+</section>
+
+{# ── 连接测试结果弹窗 ── #}
+<dialog id="test-result-dialog" class="modal-dialog">
+<div class="modal-form test-result-body">
+  <div class="modal-title">
+    <div><span class="modal-kicker">连接测试</span><h2 id="test-result-title"></h2></div>
+    <button type="button" class="modal-close" aria-label="关闭" data-close>&times;</button>
+  </div>
+  <div class="modal-section">
+    <p id="test-result-email" class="muted"></p>
+    <p id="test-result-detail"></p>
+  </div>
+  <div class="modal-actions"><button class="primary-button" data-close>确定</button></div>
+</div>
+</dialog>
+
+{# ── 新增邮箱弹窗 ── #}
+<dialog id="sender-dialog" class="modal-dialog"><form method="post" class="modal-form" id="sender-form"><div class="modal-title"><div><span class="modal-kicker">发件邮箱池</span><h2>新增发件邮箱</h2><p class="muted">添加一个用于转发检测的真实邮箱，密码栏填写授权码或应用专用密码。</p></div><button type="button" class="modal-close" aria-label="关闭" data-close>&times;</button></div><input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}"><div class="modal-section"><div class="modal-section-title"><span class="step-badge">1</span><div><strong>选择邮箱类型</strong><small>系统会自动使用对应的 SMTP 配置</small></div></div><label class="sr-only" for="sender-provider">邮箱类型</label><select class="provider-select" name="provider" id="sender-provider"><option value="qq">QQ 邮箱</option><option value="163">163 邮箱</option><option value="gmail">Google / Gmail</option><option value="outlook">Outlook</option><option value="smtp">通用 SMTP</option></select></div><div class="modal-section"><div class="modal-section-title"><span class="step-badge">2</span><div><strong>填写登录信息</strong><small>仅保存在本地数据库，不会展示在列表中</small></div></div><div class="form-grid compact"><label><span>邮箱地址 <em>必填</em></span><input name="email" type="email" required autocomplete="username" placeholder="name@example.com"></label><label><span>登录用户名 <i>可选</i></span><input name="username" autocomplete="username" placeholder="默认使用邮箱地址"></label><label class="full"><span>密码或授权码 <em>必填</em></span><div class="password-input"><input name="password" id="sender-password" type="password" required autocomplete="current-password" placeholder="请输入授权码"><button type="button" id="toggle-password" aria-label="显示密码" title="显示密码">显示</button></div></label></div></div><div id="smtp-fields" class="modal-section smtp-advanced" hidden><div class="modal-section-title"><span class="step-badge">3</span><div><strong>SMTP 连接参数</strong><small>仅通用 SMTP 需要填写</small></div></div><div class="form-grid compact"><label><span>SMTP 主机 <em>必填</em></span><input name="host" placeholder="smtp.example.com"></label><label><span>SMTP 端口 <em>必填</em></span><input name="port" type="number" min="1" max="65535" placeholder="587"></label></div></div><div class="modal-actions"><button type="button" class="quiet-button" data-close>取消</button><button class="primary-button" type="submit" id="save-sender"><span aria-hidden="true">✓</span> 保存邮箱</button></div></form></dialog>
+
+{# ── 编辑邮箱弹窗（含运行配置 + 目标绑定） ── #}
+<dialog id="sender-edit-dialog" class="modal-dialog">
+<form method="post" class="modal-form" id="sender-edit-form">
+  <div class="modal-title"><div><span class="modal-kicker">发件邮箱池</span><h2>编辑发件邮箱</h2><p class="muted">留空密码栏表示不修改现有密码或授权码。</p></div><button type="button" class="modal-close" aria-label="关闭" data-close>&times;</button></div>
+  <input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}">
+
+  {# Step 1: 邮箱类型 #}
+  <div class="modal-section">
+    <div class="modal-section-title"><span class="step-badge">1</span><div><strong>邮箱类型</strong></div></div>
+    <label class="sr-only" for="sender-edit-provider">邮箱类型</label>
+    <select class="provider-select" name="provider" id="sender-edit-provider"><option value="qq">QQ 邮箱</option><option value="163">163 邮箱</option><option value="gmail">Google / Gmail</option><option value="outlook">Outlook</option><option value="smtp">通用 SMTP</option></select>
+  </div>
+
+  {# Step 2: 登录信息 #}
+  <div class="modal-section">
+    <div class="modal-section-title"><span class="step-badge">2</span><div><strong>登录信息</strong></div></div>
+    <div class="form-grid compact">
+      <label><span>邮箱地址 <em>必填</em></span><input name="email" id="sender-edit-email" type="email" required autocomplete="username"></label>
+      <label><span>登录用户名 <i>可选</i></span><input name="username" id="sender-edit-username" autocomplete="username" placeholder="默认使用邮箱地址"></label>
+      <label class="full"><span>密码或授权码 <i>留空则不修改</i></span><div class="password-input"><input name="password" id="sender-edit-password" type="password" autocomplete="new-password" placeholder="留空表示不修改"><button type="button" id="toggle-edit-password" aria-label="显示密码" title="显示密码">显示</button></div></label>
+    </div>
+  </div>
+
+  {# Step 3: SMTP (仅通用 SMTP) #}
+  <div id="edit-smtp-fields" class="modal-section smtp-advanced" hidden>
+    <div class="modal-section-title"><span class="step-badge">3</span><div><strong>SMTP 连接参数</strong><small>仅通用 SMTP 需要填写</small></div></div>
+    <div class="form-grid compact">
+      <label><span>SMTP 主机</span><input name="host" id="sender-edit-host" placeholder="smtp.example.com"></label>
+      <label><span>SMTP 端口</span><input name="port" id="sender-edit-port" type="number" min="1" max="65535" placeholder="587"></label>
+      <input type="hidden" name="use_tls" value="false">
+      <label class="checkbox-label"><input type="checkbox" name="use_tls" id="sender-edit-use-tls" value="true"><span>启用 STARTTLS</span></label>
+    </div>
+  </div>
+
+  {# 运行配置 #}
+  <div class="modal-section">
+    <div class="modal-section-title"><div><strong>运行配置</strong><small>发送频率限制与绑定上限</small></div></div>
+    <div class="form-grid compact">
+      <label><span>每分钟上限 <em>必填</em></span><input name="max_per_minute" id="sender-edit-max-per-minute" type="number" min="1" required></label>
+      <label><span>每小时上限 <em>必填</em></span><input name="max_per_hour" id="sender-edit-max-per-hour" type="number" min="1" required></label>
+      <label><span>最大绑定目标数 <em>必填</em></span><input name="max_targets" id="sender-edit-max-targets" type="number" min="1" required></label>
+      <label><span>连续失败阈值</span><input name="failure_threshold" id="sender-edit-failure-threshold" type="number" min="1" required></label>
+    </div>
+  </div>
+
+  {# 目标绑定（只读列表，移除走 JS fetch） #}
+  <div class="modal-section" id="edit-targets-section">
+    <div class="modal-section-title"><div><strong>目标绑定</strong><small>当前绑定的目标邮箱，移除后立即生效</small></div></div>
+    <div id="edit-targets-list" class="edit-targets-list">
+      <p class="muted" id="edit-targets-empty">未绑定目标邮箱</p>
+    </div>
+    <button type="button" class="text-button danger" id="clear-all-targets" hidden>一键移除全部绑定</button>
+  </div>
+
+  <div class="modal-actions"><button type="button" class="quiet-button" data-close>取消</button><button class="primary-button" type="submit" id="save-sender-edit"><span aria-hidden="true">✓</span> 保存修改</button></div>
+</form>
+</dialog>
+
+<script>
+/* ── 修改后回到当前行，而不是整页跳回顶部 ── */
+(function(){
+  const KEY='forwarding-senders-scroll';
+  const saved=sessionStorage.getItem(KEY);
+  if(saved!==null){
+    sessionStorage.removeItem(KEY);
+    const y=Number(saved);
+    if(!Number.isNaN(y)) window.scrollTo(0,y);
+  }
+  const hash=location.hash;
+  if(hash){
+    const el=document.querySelector(hash);
+    if(el) el.scrollIntoView({block:'nearest'});
+  }
+  document.querySelectorAll('form').forEach(form=>{
+    form.addEventListener('submit',()=>{sessionStorage.setItem(KEY,String(window.scrollY));});
+  });
+})();
+
+/* ── 破坏性操作确认 ── */
+document.querySelectorAll('[data-confirm-delete]').forEach(form=>form.addEventListener('submit',event=>{if(!confirm(form.dataset.confirmDelete))event.preventDefault();}));
+
+/* ── 新增邮箱弹窗 ── */
+const senderDialog=document.getElementById('sender-dialog');const provider=document.getElementById('sender-provider');const smtpFields=document.getElementById('smtp-fields');const form=document.getElementById('sender-form');const saveButton=document.getElementById('save-sender');const password=document.getElementById('sender-password');const togglePassword=document.getElementById('toggle-password');document.getElementById('open-sender').addEventListener('click',()=>{form.reset();smtpFields.hidden=true;senderDialog.showModal();form.querySelector('input[name=email]').focus();});senderDialog.querySelectorAll('[data-close]').forEach(button=>button.addEventListener('click',()=>senderDialog.close()));provider.addEventListener('change',()=>{smtpFields.hidden=provider.value!=='smtp';smtpFields.querySelectorAll('input').forEach(input=>input.required=provider.value==='smtp');});togglePassword.addEventListener('click',()=>{const visible=password.type==='text';password.type=visible?'password':'text';togglePassword.textContent=visible?'显示':'隐藏';togglePassword.setAttribute('aria-label',visible?'显示密码':'隐藏密码');});form.addEventListener('submit',()=>{saveButton.disabled=true;saveButton.innerHTML='<span class="button-spinner" aria-hidden="true"></span> 保存中…';});senderDialog.addEventListener('click',event=>{if(event.target===senderDialog)senderDialog.close();});
+
+/* ── 编辑邮箱弹窗 ── */
+(function(){
+  const editDialog=document.getElementById('sender-edit-dialog');
+  if(!editDialog)return;
+  const editForm=document.getElementById('sender-edit-form');
+  const editProvider=document.getElementById('sender-edit-provider');
+  const editSmtpFields=document.getElementById('edit-smtp-fields');
+  const editSaveButton=document.getElementById('save-sender-edit');
+  const editPassword=document.getElementById('sender-edit-password');
+  const editUseTls=document.getElementById('sender-edit-use-tls');
+  const toggleEditPassword=document.getElementById('toggle-edit-password');
+  const targetsList=document.getElementById('edit-targets-list');
+  const targetsEmpty=document.getElementById('edit-targets-empty');
+  const clearAllBtn=document.getElementById('clear-all-targets');
+  const csrf=document.querySelector('#sender-edit-form input[name=csrf_token]').value;
+  let currentSenderId='';
+
+  function syncEditSmtpFields(){editSmtpFields.hidden=editProvider.value!=='smtp';editSmtpFields.querySelectorAll('input[name=host], input[name=port]').forEach(input=>input.required=editProvider.value==='smtp');}
+
+  function targetLabel(t){return t.google?t.email+' · '+t.google:t.email}
+
+  function paintTargetsCell(senderId, targets){
+    const tableRow=document.querySelector('tr[data-sender-id="'+senderId+'"]');
+    if(!tableRow)return;
+    const cell=tableRow.querySelector('.sender-targets-cell')||tableRow.querySelectorAll('td')[3];
+    if(!targets.length){cell.innerHTML='<span class="muted">未绑定</span>';return;}
+    cell.innerHTML='';
+    targets.forEach(t=>{
+      const line=document.createElement('div');
+      line.className='sender-target-line';
+      line.dataset.targetEmail=t.email;
+      line.textContent=t.email;
+      if(t.google){
+        const gg=document.createElement('span');
+        gg.className='muted';
+        gg.textContent=' · '+t.google;
+        line.appendChild(gg);
+      }
+      cell.appendChild(line);
+    });
+  }
+
+  function remainingTargets(){
+    return Array.from(targetsList.querySelectorAll('.edit-target-row')).map(row=>({
+      id:Number(row.dataset.targetId),
+      email:row.dataset.targetEmail||'',
+      google:row.dataset.targetGoogle||'',
+    }));
+  }
+
+  function renderTargets(senderId, targets){
+    targetsList.querySelectorAll('.edit-target-row').forEach(el=>el.remove());
+    targetsEmpty.hidden=targets.length>0;
+    if(clearAllBtn)clearAllBtn.hidden=targets.length===0;
+    targets.forEach(t=>{
+      const row=document.createElement('div');
+      row.className='edit-target-row';
+      row.dataset.targetId=t.id;
+      row.dataset.targetEmail=t.email;
+      row.dataset.targetGoogle=t.google||'';
+      const info=document.createElement('span');
+      info.textContent=targetLabel(t);
+      const btn=document.createElement('button');
+      btn.type='button';
+      btn.className='text-button danger edit-target-remove';
+      btn.textContent='移除';
+      btn.addEventListener('click',async ()=>{
+        if(!confirm('确定移除该目标绑定吗？'))return;
+        btn.disabled=true;btn.textContent='移除中…';
+        try{
+          const fd=new FormData();fd.append('csrf_token',csrf);
+          await fetch('/forwarding/senders/'+senderId+'/targets/'+t.id+'/remove',{method:'POST',headers:{'Accept':'application/json'},body:fd});
+          row.remove();
+          const left=remainingTargets();
+          targetsEmpty.hidden=left.length>0;
+          if(clearAllBtn)clearAllBtn.hidden=left.length===0;
+          paintTargetsCell(senderId,left);
+        }catch(e){btn.disabled=false;btn.textContent='移除';alert('移除失败，请重试');}
+      });
+      row.append(info,btn);
+      targetsList.insertBefore(row,targetsEmpty);
+    });
+  }
+
+  document.querySelectorAll('[data-edit-sender]').forEach(button=>button.addEventListener('click',()=>{
+    const id=button.dataset.id;
+    currentSenderId=id;
+    editForm.action='/forwarding/senders/'+id+'/edit';
+    editProvider.value=button.dataset.provider||'smtp';
+    document.getElementById('sender-edit-email').value=button.dataset.email||'';
+    document.getElementById('sender-edit-username').value=button.dataset.username||'';
+    document.getElementById('sender-edit-host').value=button.dataset.host||'';
+    document.getElementById('sender-edit-port').value=button.dataset.port||'';
+    editUseTls.checked=button.dataset.useTls!=='0';
+    document.getElementById('sender-edit-failure-threshold').value=button.dataset.failureThreshold||3;
+    document.getElementById('sender-edit-max-per-minute').value=button.dataset.maxPerMinute||2;
+    document.getElementById('sender-edit-max-per-hour').value=button.dataset.maxPerHour||10;
+    document.getElementById('sender-edit-max-targets').value=button.dataset.maxTargets||3;
+    editPassword.value='';
+    syncEditSmtpFields();
+    let targets=[];try{targets=JSON.parse(button.dataset.targets||'[]');}catch(e){}
+    renderTargets(id,targets);
+    editDialog.showModal();
+  }));
+  editProvider.addEventListener('change',syncEditSmtpFields);
+  toggleEditPassword.addEventListener('click',()=>{const visible=editPassword.type==='text';editPassword.type=visible?'password':'text';toggleEditPassword.textContent=visible?'显示':'隐藏';toggleEditPassword.setAttribute('aria-label',visible?'显示密码':'隐藏密码');});
+  editDialog.querySelectorAll('[data-close]').forEach(button=>button.addEventListener('click',()=>editDialog.close()));
+  editDialog.addEventListener('click',event=>{if(event.target===editDialog)editDialog.close();});
+  if(clearAllBtn){
+    clearAllBtn.addEventListener('click',async ()=>{
+      if(!currentSenderId||!confirm('确定清空该发件邮箱的全部目标绑定？'))return;
+      clearAllBtn.disabled=true;
+      const original=clearAllBtn.textContent;
+      clearAllBtn.textContent='移除中…';
+      try{
+        const fd=new FormData();fd.append('csrf_token',csrf);
+        const resp=await fetch('/forwarding/senders/'+currentSenderId+'/targets/clear',{method:'POST',headers:{'Accept':'application/json'},body:fd});
+        const data=await resp.json();
+        if(!data.ok)throw new Error(data.error||'清空失败');
+        renderTargets(currentSenderId,[]);
+        paintTargetsCell(currentSenderId,[]);
+        const editBtn=document.querySelector('[data-edit-sender][data-id="'+currentSenderId+'"]');
+        if(editBtn)editBtn.dataset.targets='[]';
+        const clearForm=document.querySelector('tr[data-sender-id="'+currentSenderId+'"] form[action$="/targets/clear"]');
+        if(clearForm)clearForm.remove();
+      }catch(e){alert('清空绑定失败，请重试');}
+      finally{clearAllBtn.disabled=false;clearAllBtn.textContent=original;}
+    });
+  }
+  editForm.addEventListener('submit',async event=>{
+    event.preventDefault();
+    editSaveButton.disabled=true;
+    const original=editSaveButton.innerHTML;
+    editSaveButton.innerHTML='<span class="button-spinner" aria-hidden="true"></span> 保存中…';
+    try{
+      const resp=await fetch(editForm.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(editForm)});
+      const data=await resp.json();
+      if(!resp.ok||!data.ok)throw new Error(data.detail||data.error||'保存失败');
+      const row=document.querySelector('tr[data-sender-id="'+currentSenderId+'"]');
+      if(row){
+        row.querySelector('td').textContent=data.email||document.getElementById('sender-edit-email').value;
+        const typeCell=row.querySelectorAll('td')[1];
+        if(typeCell&&data.provider)typeCell.textContent=data.provider;
+      }
+      const editBtn=document.querySelector('[data-edit-sender][data-id="'+currentSenderId+'"]');
+      if(editBtn){
+        editBtn.dataset.email=data.email||document.getElementById('sender-edit-email').value;
+        editBtn.dataset.provider=data.provider||editProvider.value;
+        editBtn.dataset.username=document.getElementById('sender-edit-username').value;
+        editBtn.dataset.host=document.getElementById('sender-edit-host').value;
+        editBtn.dataset.port=document.getElementById('sender-edit-port').value;
+        editBtn.dataset.useTls=editUseTls.checked?'1':'0';
+        editBtn.dataset.failureThreshold=document.getElementById('sender-edit-failure-threshold').value;
+        editBtn.dataset.maxPerMinute=document.getElementById('sender-edit-max-per-minute').value;
+        editBtn.dataset.maxPerHour=document.getElementById('sender-edit-max-per-hour').value;
+        editBtn.dataset.maxTargets=document.getElementById('sender-edit-max-targets').value;
+      }
+      editDialog.close();
+    }catch(e){alert(e.message||'保存失败，请重试');}
+    finally{editSaveButton.disabled=false;editSaveButton.innerHTML=original;}
+  });
+})();
+
+/* ── 测试连接：异步 + loading + 弹窗 ── */
+(function(){
+  const resultDialog=document.getElementById('test-result-dialog');
+  const resultTitle=document.getElementById('test-result-title');
+  const resultEmail=document.getElementById('test-result-email');
+  const resultDetail=document.getElementById('test-result-detail');
+  resultDialog.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>resultDialog.close()));
+  resultDialog.addEventListener('click',e=>{if(e.target===resultDialog)resultDialog.close();});
+
+  function showResult(data){
+    if(data.ok){
+      resultTitle.textContent='✅ 连接成功';
+      resultTitle.style.color='#1a6d1a';
+      resultDetail.textContent='SMTP 登录验证通过，该邮箱可正常用于发件。';
+    }else{
+      resultTitle.textContent='❌ 连接失败';
+      resultTitle.style.color='#a23e31';
+      resultDetail.textContent=data.error||'未知错误';
+    }
+    resultEmail.textContent=data.email||'';
+    resultDialog.showModal();
+  }
+
+  function updateStatusCell(form,data){
+    const row=form.closest('tr[data-sender-id]');
+    if(!row)return;
+    const cell=row.querySelector('.status-cell');
+    if(!cell)return;
+    const badge='<span class="status-badge '+data.status+'">'+data.status+'</span>';
+    const time=data.tested_at?'<br><small class="muted">'+data.tested_at+'</small>':'';
+    cell.innerHTML=badge+time;
+  }
+
+  /* ── 一键测试全部连接 ── */
+  const testAllBtn=document.getElementById('test-all-btn');
+  if(testAllBtn){
+    testAllBtn.addEventListener('click',async ()=>{
+      testAllBtn.disabled=true;
+      testAllBtn.innerHTML='<span class="button-spinner" aria-hidden="true"></span> 测试中…';
+      try{
+        const fd=new FormData();
+        fd.append('csrf_token',document.querySelector('input[name=csrf_token]').value);
+        const resp=await fetch('/api/forwarding/senders/test-all',{method:'POST',headers:{'Accept':'application/json'},body:fd});
+        const data=await resp.json();
+        data.results.forEach(r=>{
+          const row=document.querySelector('tr[data-sender-id="'+r.id+'"]');
+          if(!row)return;
+          const cell=row.querySelector('.status-cell');
+          if(cell){
+            const badge='<span class="status-badge '+r.status+'">'+r.status+'</span>';
+            const time=r.tested_at?'<br><small class="muted">'+r.tested_at+'</small>':'';
+            cell.innerHTML=badge+time;
+          }
+        });
+        const msg=data.failed>0
+          ?'测试完成：'+data.ok+' 个成功，'+data.failed+' 个失败\n\n失败邮箱：\n'+data.results.filter(r=>!r.ok).map(r=>r.email+'：'+r.error).join('\n')
+          :'全部 '+data.total+' 个邮箱连接测试成功 ✅';
+        resultTitle.textContent=data.failed>0?'⚠️ 部分连接失败':'✅ 全部连接成功';
+        resultTitle.style.color=data.failed>0?'#8a6d2c':'#1a6d1a';
+        resultEmail.textContent=data.total+' 个邮箱已测试';
+        resultDetail.textContent=msg;
+        resultDialog.showModal();
+      }catch(err){
+        showResult({ok:false,error:'批量测试请求失败，请检查网络后重试'});
+      }finally{
+        testAllBtn.disabled=false;
+        testAllBtn.innerHTML='🔗 一键测试连接';
+      }
+    });
+  }
+
+  document.querySelectorAll('form[data-test-form]').forEach(f=>{
+    f.addEventListener('submit',async e=>{
+      e.preventDefault();
+      const btn=f.querySelector('button[type="submit"]');
+      const original=btn.textContent;
+      btn.disabled=true;
+      btn.innerHTML='<span class="button-spinner" aria-hidden="true"></span> 测试中…';
+      try{
+        const resp=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});
+        const data=await resp.json();
+        showResult(data);
+        updateStatusCell(f,data);
+      }catch(err){
+        showResult({ok:false,error:'网络请求失败，请检查网络后重试'});
+      }finally{
+        btn.disabled=false;
+        btn.textContent=original;
+      }
+    });
+  });
+})();
+</script>
+{% endblock %}

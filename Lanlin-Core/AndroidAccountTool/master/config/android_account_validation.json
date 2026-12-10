@@ -1,0 +1,501 @@
+{
+  "schema_version": 1,
+  "primary_field": {
+    "required": "error",
+    "unique": "warning"
+  },
+  "primary_required_exempt_tables": [
+    "白包开发进度",
+    "手机卡管理"
+  ],
+  "primary_unique_exempt_tables": [
+    "信用卡",
+    "付款资料地址",
+    "白包开发进度"
+  ],
+  "notification": {
+    "channel": "测试"
+  },
+  "exclude_records": [
+    {
+      "table": "谷歌开发者账号池子",
+      "when": {"field": "账号状态", "equals": "废弃使用"}
+    },
+    {
+      "table": "谷歌账号信息表",
+      "when": {"field": "账号状态", "equals": "废弃使用"}
+    }
+  ],
+  "unique_together": [
+    {
+      "table": "付款资料地址",
+      "fields": ["大厦名称", "门牌号/街道地址", "Area", "District"],
+      "severity": "warning"
+    },
+    {
+      "table": "手机卡管理",
+      "fields": ["盒子编号", "盒子位置"],
+      "severity": "warning"
+    }
+  ],
+  "fields": [
+    {
+      "table": "新安卓料子池",
+      "field": "公司名称",
+      "ignore_values": [
+        "购买老号",
+        "料子不全-缺少资质",
+        "料子缺失-营业执照",
+        "料子缺失-身份证和营业执照",
+        "料子缺失"
+      ],
+      "when": {
+        "field": "是否有效",
+        "equals": "是"
+      }
+    },
+    {
+      "table": "谷歌开发者账号池子",
+      "field": "开发者邮箱",
+      "required": "warning",
+      "unique": "warning",
+      "normalize": "email",
+      "when": {
+        "field": "账号状态",
+        "not_in": ["待处理", "废弃使用", "封号"]
+      }
+    },
+    {
+      "table": "新安卓料子池",
+      "field": "邓白氏编码",
+      "required": "warning",
+      "unique": "warning",
+      "normalize": "text",
+      "ignore_values": [
+        "无",
+        "搜不到",
+        "no",
+        "未找到组织",
+        "找不到对应公司"
+      ],
+      "when": {
+        "field": "是否有效",
+        "equals": "是"
+      }
+    },
+    {
+      "table": "新安卓料子池",
+      "field": "域名",
+      "unique": "warning",
+      "normalize": "domain",
+      "ignore_values": [
+        "购买老号"
+      ],
+      "when": {"field": "是否有效", "equals": "是"}
+    },
+    {
+      "table": "新安卓料子池",
+      "field": "企业邮箱",
+      "unique": "warning",
+      "normalize": "email",
+      "ignore_values": [
+        "购买老号"
+      ],
+      "when": {"field": "是否有效", "equals": "是"}
+    },
+    {
+      "table": "🚀Android上下架管理表",
+      "field": "包名",
+      "required": "error",
+      "unique": "error",
+      "normalize": "text",
+      "when": {
+        "field": "上下架状态",
+        "equals": "在架"
+      }
+    },
+    {
+      "table": "住宅IP管理池",
+      "field": "ip",
+      "required": "error",
+      "unique": "error",
+      "normalize": "text",
+      "when": {
+        "field": "是否可用",
+        "equals": "可用"
+      }
+    },
+    {
+      "table": "邮箱进度表",
+      "field": "邮箱账号",
+      "required": "error",
+      "required_any_of": ["邮箱账号", "提前登录邮箱"],
+      "unique": "error",
+      "normalize": "email",
+      "when": {
+        "field": "整体状态",
+        "in": [
+          "已登录账号",
+          "第一天完成",
+          "第二天完成",
+          "第三天完成",
+          "已完成可养号"
+        ]
+      }
+    },
+    {
+      "table": "白包开发进度",
+      "field": "包名",
+      "required": "warning",
+      "unique": "warning",
+      "normalize": "text",
+      "ignore_values": [
+        "之前已安卓化"
+      ],
+      "when": {"field": "当前进度", "in": ["已通过", "未提审"]}
+    },
+    {
+      "table": "注册进度",
+      "field": "Google邮箱",
+      "required": "error",
+      "unique": "warning",
+      "normalize": "email",
+      "when": {"field": "当前进度", "equals": "完成开发者验证"}
+    },
+    {
+      "table": "注册进度",
+      "field": "官网域名",
+      "required": "error",
+      "unique": "warning",
+      "normalize": "domain",
+      "when": {"field": "当前进度", "equals": "完成开发者验证"}
+    },
+    {
+      "table": "谷歌开发者账号池子",
+      "field": "账号国家",
+      "required": "error",
+      "when": {"field": "账号状态", "not_in": ["待处理", "废弃使用", "封号"]}
+    },
+    {
+      "table": "谷歌开发者账号池子",
+      "field": "账号类型",
+      "required": "error"
+    },
+    {
+      "table": "谷歌开发者账号池子",
+      "field": "账号来源",
+      "required": "error"
+    },
+    {
+      "table": "谷歌开发者账号池子",
+      "field": "账号状态",
+      "required": "error"
+    },
+    {
+      "table": "谷歌开发者账号池子",
+      "field": "创建月份",
+      "required": "error",
+      "when": {"field": "账号状态", "not_equals": "待处理"}
+    },
+    {
+      "table": "谷歌账号信息表",
+      "field": "密码",
+      "required": "error",
+      "unique": "error",
+      "normalize": "text",
+      "when": {"field": "账号状态", "not_in": ["待处理", "废弃使用", "封号"]}
+    },
+    {
+      "table": "谷歌账号信息表",
+      "field": "账号类型",
+      "required": "error",
+      "when": {"field": "账号状态", "not_in": ["待处理", "废弃使用", "封号"]}
+    },
+    {
+      "table": "谷歌账号信息表",
+      "field": "登录环境",
+      "required": "error",
+      "when": {"field": "账号状态", "not_in": ["待处理", "废弃使用", "封号"]}
+    },
+    {
+      "table": "谷歌账号信息表",
+      "field": "IP地址",
+      "required": "error",
+      "unique": "error",
+      "normalize": "text",
+      "when": {"field": "账号状态", "not_in": ["待处理", "废弃使用", "封号"]}
+    },
+    {
+      "table": "谷歌账号信息表",
+      "field": "2fa(双重验证)",
+      "required": "error",
+      "unique": "error",
+      "normalize": "text",
+      "when": {"field": "账号状态", "not_in": ["待处理", "废弃使用", "封号"]}
+    },
+    {
+      "table": "谷歌账号信息表",
+      "field": "谷歌备用码",
+      "required": "error",
+      "unique": "error",
+      "normalize": "text",
+      "when": {"field": "账号状态", "not_in": ["待处理", "废弃使用", "封号"]}
+    },
+    {
+      "table": "谷歌账号信息表",
+      "field": "账号状态",
+      "required": "error"
+    },
+    {
+      "table": "谷歌账号信息表",
+      "field": "账号序列号",
+      "required": "error",
+      "unique": "error",
+      "normalize": "text"
+    },
+    {
+      "table": "新安卓料子池",
+      "field": "是否有效",
+      "required": "warning"
+    },
+    {
+      "table": "新安卓料子池",
+      "field": "料子国家",
+      "required": "warning"
+    },
+    {
+      "table": "新安卓料子池",
+      "field": "人员信息",
+      "required": "warning",
+      "when": {"field": "是否有效", "equals": "是"}
+    },
+    {
+      "table": "新安卓料子池",
+      "field": "公司中文名称",
+      "required": "warning",
+      "when": {"field": "是否有效", "equals": "是"}
+    },
+    {
+      "table": "新安卓料子池",
+      "field": "公司英文名称",
+      "required": "warning",
+      "when": {"field": "是否有效", "equals": "是"}
+    },
+    {
+      "table": "新安卓料子池",
+      "field": "公司英文地址",
+      "required": "warning",
+      "when": {"field": "是否有效", "equals": "是"}
+    },
+    {
+      "table": "谷歌账号可用性检查",
+      "field": "税务检查截图留痕",
+      "required": "error",
+      "when": {"field": "可用性结果", "equals": "账号可用"}
+    },
+    {
+      "table": "谷歌账号可用性检查",
+      "field": "付款资料截图留痕",
+      "required": "error",
+      "when": {"field": "可用性结果", "equals": "账号可用"}
+    },
+    {
+      "table": "谷歌账号可用性检查",
+      "field": "15%小开发者截图留痕",
+      "required": "error",
+      "when": {"field": "可用性结果", "equals": "账号可用"}
+    },
+    {
+      "table": "谷歌账号可用性检查",
+      "field": "银行账号正确性检查",
+      "required": "error",
+      "when": {"field": "可用性结果", "equals": "账号可用"}
+    },
+    {
+      "table": "谷歌账号可用性检查",
+      "field": "邮箱转发是否处理",
+      "required": "error",
+      "when": {"field": "可用性结果", "equals": "账号可用"}
+    },
+    {
+      "table": "谷歌账号可用性检查",
+      "field": "双重验证是否开启",
+      "required": "error",
+      "when": {"field": "可用性结果", "equals": "账号可用"}
+    },
+    {
+      "table": "谷歌账号可用性检查",
+      "field": "Google Account信息是否配置完善",
+      "required": "error",
+      "when": {"field": "可用性结果", "equals": "账号可用"}
+    },
+    {
+      "table": "信用卡",
+      "field": "信用卡信息",
+      "unique": "warning",
+      "normalize": "text",
+      "ignore_values": ["历史号\\无需信用卡", "购买账号\\无需信用卡", "不需要"]
+    },
+    {
+      "table": "住宅IP管理池",
+      "field": "首次购买日期",
+      "required": "warning",
+      "when": {"field": "是否可用", "equals": "可用"}
+    },
+    {
+      "table": "住宅IP管理池",
+      "field": "续费提醒",
+      "required": "warning",
+      "when": {"field": "是否可用", "equals": "可用"}
+    },
+    {
+      "table": "住宅IP管理池",
+      "field": "来源",
+      "required": "warning",
+      "when": {"field": "是否可用", "equals": "可用"}
+    },
+    {
+      "table": "Gmail池子",
+      "field": "Gmail来源",
+      "required": "warning"
+    },
+    {
+      "table": "Gmail池子",
+      "field": "密码",
+      "required": "warning",
+      "unique": "warning",
+      "normalize": "text",
+      "when": {"field": "Gmail来源", "not_equals": "废纸篓"}
+    },
+    {
+      "table": "Gmail池子",
+      "field": "国家",
+      "required": "warning",
+      "when": {"field": "Gmail来源", "not_equals": "废纸篓"}
+    },
+    {
+      "table": "Gmail池子",
+      "field": "ip",
+      "required": "warning",
+      "when": {"field": "Gmail来源", "not_equals": "废纸篓"}
+    },
+    {
+      "table": "Gmail池子",
+      "field": "2fa",
+      "unique": "warning",
+      "normalize": "text",
+      "when": {"field": "Gmail来源", "not_equals": "废纸篓"}
+    },
+    {
+      "table": "手机卡管理",
+      "field": "电话号码",
+      "required": "warning",
+      "when": {"field": "渠道来源", "is_empty": false}
+    },
+    {
+      "table": "邮箱进度表",
+      "field": "提前登录邮箱",
+      "unique": "warning",
+      "normalize": "email"
+    },
+    {
+      "table": "邮箱进度表",
+      "field": "2fa",
+      "required": "warning",
+      "when": {"field": "整体状态", "in": ["第二天完成", "第三天完成", "已完成可养号"]}
+    },
+    {
+      "table": "邮箱进度表",
+      "field": "备用码",
+      "required": "warning",
+      "when": {"field": "整体状态", "in": ["第二天完成", "第三天完成", "已完成可养号"]}
+    },
+    {
+      "table": "邮箱进度表",
+      "field": "密码",
+      "required": "warning",
+      "when": {"field": "整体状态", "in": ["第三天完成", "已完成可养号"]}
+    },
+    {
+      "table": "注册进度",
+      "field": "2fa",
+      "required": "error",
+      "when": {"field": "当前进度", "equals": "完成开发者验证"}
+    },
+    {
+      "table": "白包开发进度",
+      "field": "包类型",
+      "required": "warning",
+      "when": {"field": "当前进度", "in": ["已通过", "未提审"]}
+    },
+    {
+      "table": "白包开发进度",
+      "field": "产品原始文档",
+      "required": "warning",
+      "when": {"field": "当前进度", "in": ["已通过", "未提审"]}
+    },
+    {
+      "table": "白包开发进度",
+      "field": "仓库地址",
+      "required": "warning",
+      "when": {"field": "当前进度", "in": ["已通过", "未提审"]}
+    },
+    {
+      "table": "注册进度",
+      "field": "企业邮箱",
+      "required": "error",
+      "when": {"field": "当前进度", "equals": "完成开发者验证"}
+    },
+    {
+      "table": "注册进度",
+      "field": "信用卡",
+      "required": "error",
+      "when": {"field": "当前进度", "equals": "完成开发者验证"}
+    },
+    {
+      "table": "注册进度",
+      "field": "手机号",
+      "required": "error",
+      "when": {"field": "当前进度", "equals": "完成开发者验证"}
+    },
+    {
+      "table": "安卓账号售卖记录",
+      "field": "账号邮箱",
+      "required": "error",
+      "when": {"field": "售卖状态", "in": ["已交付", "已结款"]}
+    },
+    {
+      "table": "安卓账号售卖记录",
+      "field": "账号密码",
+      "required": "error",
+      "when": {"field": "售卖状态", "in": ["已交付", "已结款"]}
+    },
+    {
+      "table": "安卓账号售卖记录",
+      "field": "2fa",
+      "required": "warning",
+      "when": {"field": "售卖状态", "in": ["已交付", "已结款"]}
+    },
+    {
+      "table": "安卓账号售卖记录",
+      "field": "附件留痕",
+      "required": "error",
+      "when": {"field": "售卖状态", "in": ["已交付", "已结款"]}
+    },
+    {
+      "table": "8月账号专项成本记录",
+      "field": "价格",
+      "required": "warning"
+    },
+    {
+      "table": "8月账号专项成本记录",
+      "field": "类型",
+      "required": "warning"
+    },
+    {
+      "table": "8月账号专项成本记录",
+      "field": "时间",
+      "required": "warning"
+    }
+  ]
+}

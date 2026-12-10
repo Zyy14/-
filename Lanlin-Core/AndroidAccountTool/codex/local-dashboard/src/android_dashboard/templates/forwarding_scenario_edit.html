@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}编辑场景 · {{ scenario.name }}{% endblock %}
+{% block content %}
+<header class="page-header"><div><p class="eyebrow">场景管理</p><h1>{{ scenario.name }}</h1><p class="muted"><code>{{ scenario.slug }}</code> · {{ scenario.category }}{% if not scenario.enabled %} · <span class="template-status is-off">已停用</span>{% endif %}</p></div><div class="header-actions"><button class="secondary-button" type="button" id="preview-scenario">预览生成</button><a class="quiet-button" href="/forwarding/scenarios">返回列表</a></div></header>
+{% include '_forwarding_subnav.html' %}
+{% if error %}<div class="flash error" role="alert">{{ error }}</div>{% endif %}
+<section class="form-card"><form method="post" action="/forwarding/scenarios/{{ scenario.slug }}/update"><input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}"><div class="section-heading"><h2>场景信息</h2></div><div class="form-grid"><label><span>名称</span><input name="name" required value="{{ scenario.name }}"></label><label><span>分类</span><input name="category" required value="{{ scenario.category }}"></label><label><span>排序</span><input name="sort_order" type="number" value="{{ scenario.sort_order }}"></label><label class="full"><span>描述</span><input name="description" value="{{ scenario.description }}"></label></div><div class="form-actions"><button class="primary-button" type="submit">保存场景</button></div></form><form method="post" action="/forwarding/scenarios/{{ scenario.slug }}/delete" class="inline-form" onsubmit="return confirm('确定删除此场景吗？')"><input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}"><button class="quiet-button danger" type="submit">删除场景</button></form></section>
+<section class="table-card"><div class="section-heading"><h2>阶段列表</h2><span>{{ scenario.stages|length }} 个</span></div>
+{% for stage in scenario.stages %}<article class="stage-edit-card"><header><strong>阶段 {{ stage.stage }} · {{ stage.stage_name }}</strong></header><form method="post" action="/forwarding/scenarios/{{ scenario.slug }}/stages/{{ stage.id }}/update"><input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}"><div class="form-grid"><label class="full"><span>阶段名称</span><input name="stage_name" required value="{{ stage.stage_name }}"></label><label class="full"><span>System Prompt</span><textarea name="system_prompt" required rows="4">{{ stage.system_prompt }}</textarea></label><label class="full"><span>User Prompt</span><textarea name="user_prompt" required rows="4">{{ stage.user_prompt }}</textarea></label></div><div class="form-actions"><button class="quiet-button" type="submit">保存阶段</button></div></form><form method="post" action="/forwarding/scenarios/{{ scenario.slug }}/stages/{{ stage.id }}/delete" class="inline-form" onsubmit="return confirm('确定删除阶段 {{ stage.stage_name }} 吗？')"><input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}"><button class="quiet-button danger" type="submit">删除阶段</button></form></article>
+{% else %}<p class="empty">暂无阶段，请下方添加。</p>{% endfor %}
+</section>
+<section class="form-card"><form method="post" action="/forwarding/scenarios/{{ scenario.slug }}/stages/create"><input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}"><div class="section-heading"><h2>新增阶段</h2></div><div class="form-grid"><label><span>阶段序号</span><input name="stage" type="number" min="1" required value="{{ (scenario.stages|length + 1) if scenario.stages else 1 }}"></label><label><span>阶段名称</span><input name="stage_name" required placeholder="例如：打招呼"></label><label class="full"><span>System Prompt</span><textarea name="system_prompt" required rows="4" placeholder="定义 LLM 角色与语气…"></textarea></label><label class="full"><span>User Prompt</span><textarea name="user_prompt" required rows="4" placeholder="本阶段邮件的具体写作要求…"></textarea></label></div><button class="primary-button" type="submit">添加阶段</button></form></section>
+<dialog id="preview-dialog" class="modal-dialog"><div class="modal-form"><div class="modal-title"><div><span class="modal-kicker">预览生成</span><h2 id="preview-title">LLM 样例邮件</h2></div><button type="button" class="modal-close" aria-label="关闭" data-close>&times;</button></div><div class="modal-section"><p id="preview-error" class="flash error" hidden role="alert"></p><div class="email-preview"><div class="email-meta"><span class="email-label">主题</span><strong id="preview-subject">—</strong></div><div class="email-divider"></div><div class="email-body" id="preview-body">—</div></div><p class="muted" style="margin-top:1rem">匹配句：<code id="preview-phrase">—</code></p></div><div class="modal-actions"><button class="primary-button" data-close>关闭</button></div></div></dialog>
+<script>
+(() => {
+  const previewDialog = document.getElementById('preview-dialog');
+  const previewError = document.getElementById('preview-error');
+  const previewSubject = document.getElementById('preview-subject');
+  const previewBody = document.getElementById('preview-body');
+  const previewPhrase = document.getElementById('preview-phrase');
+  const csrf = document.cookie.split('; ').find(c => c.startsWith('dashboard_csrf='))?.split('=').slice(1).join('=') || '';
+  previewDialog.querySelectorAll('[data-close]').forEach(btn => btn.addEventListener('click', () => previewDialog.close()));
+  previewDialog.addEventListener('click', e => { if (e.target === previewDialog) previewDialog.close(); });
+  document.getElementById('preview-scenario').addEventListener('click', async () => {
+    previewError.hidden = true;
+    previewSubject.textContent = '生成中…';
+    previewBody.textContent = '';
+    previewPhrase.textContent = '—';
+    previewDialog.showModal();
+    const body = new FormData();
+    body.append('csrf_token', decodeURIComponent(csrf));
+    try {
+      const resp = await fetch('/forwarding/scenarios/{{ scenario.slug }}/preview', {
+        method: 'POST',
+        headers: { 'X-CSRF-Token': decodeURIComponent(csrf) },
+        body,
+      });
+      const data = await resp.json();
+      if (!resp.ok || data.error) {
+        previewError.textContent = data.error || '预览生成失败';
+        previewError.hidden = false;
+        previewSubject.textContent = '—';
+        previewBody.textContent = '';
+        return;
+      }
+      previewSubject.textContent = data.subject || '—';
+      previewBody.textContent = data.body || '—';
+      previewPhrase.textContent = data.match_phrase || '—';
+    } catch (err) {
+      previewError.textContent = '网络请求失败';
+      previewError.hidden = false;
+      previewSubject.textContent = '—';
+    }
+  });
+})();
+</script>
+{% endblock %}

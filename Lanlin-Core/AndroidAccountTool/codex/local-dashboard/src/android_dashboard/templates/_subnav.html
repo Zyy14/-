@@ -1,0 +1,34 @@
+{# 公共子导航控件 — 任何模块都可复用。
+   使用方式：在 include 前设置变量。
+
+   必须：
+     subnav_items  — 列表，每项 {href: str, label: str, match?: list[str]}
+                     match 是可选的额外路径前缀，用于让子页高亮到父入口。
+
+   可选：
+     subnav_label  — nav 的 aria-label（默认 "子导航"）
+     subnav_active — 强制高亮路径（默认取 request.url.path）
+
+   示例：
+     {% set subnav_items = [
+       {'href': '/foo/bar', 'label': '栏目A', 'match': ['/foo/detail']},
+       {'href': '/foo/baz', 'label': '栏目B'},
+       {'href': '/foo', 'label': '总览', 'exact': true},
+     ] %}
+     {% include '_subnav.html' %}
+
+   exact — 可选，true 时只在路径完全等于 href 时高亮（用于总览类入口，
+           避免因是其他入口的路径前缀而被一直误判为高亮）。
+#}
+{% set _path = (subnav_active | default(request.url.path, true)).split('?')[0] %}
+<nav class="subnav" aria-label="{{ subnav_label | default('子导航', true) }}">
+{%- for item in subnav_items -%}
+  {%- set ns = namespace(active=(_path == item.href or (not item.exact and _path.startswith(item.href ~ '/')))) -%}
+  {%- if not ns.active and item.match is defined -%}
+    {%- for m in item.match -%}
+      {%- if _path == m or _path.startswith(m ~ '/') -%}{%- set ns.active = true -%}{%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+  <a href="{{ item.href }}"{% if ns.active %} aria-current="page"{% endif %}>{{ item.label }}</a>
+{%- endfor -%}
+</nav>

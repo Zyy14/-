@@ -1,0 +1,50 @@
+商店配置模板（与 Android Publisher API 能做的业务重合部分）
+
+这个文件夹给 index.html 的【配置商店】Tab 使用。
+请用本地 HTTP 打开整个项目目录，例如：
+
+  cd "/Users/yangyuxin/Desktop/谷歌商店配置"
+  python3 -m http.server 5173
+
+然后访问 http://127.0.0.1:5173/index.html
+并确认 Google Cloud OAuth Client 的 Authorized JavaScript origins 包含该地址。
+
+一、表格文件
+1. listings.csv        商店文案（标题 / 短简介 / 完整描述 / 可选 YouTube）
+2. details.csv         默认语言、官网、支持邮箱、电话
+3. images.csv          商店图清单，路径相对 store-config/
+4. tracks.csv          上传 AAB 后放到哪个轨道；默认关闭，避免误提审
+5. data-safety/社交应用-数据安全对照表.csv
+   人工核对用，不能直接提交给 API
+6. data-safety/提交用-从控制台导出.csv
+   用 Play 控制台导出的官方 CSV 覆盖后再提交
+
+二、占位符（文案里必须先替换）
+[APP_NAME]        应用名
+[WEBSITE]         官网
+[SUPPORT_EMAIL]   支持邮箱
+[PRIVACY_URL]     隐私政策链接（隐私政策本身要在 Play 控制台 App content 填，API 写不了）
+
+三、字数限制
+title              ≤ 50
+short_description  ≤ 80
+full_description   ≤ 4000
+phoneScreenshots   通常 2–8 张
+
+四、图片尺寸
+icon               512 x 512 PNG
+featureGraphic     1024 x 500 PNG 或 JPEG
+phoneScreenshots   建议 1080 x 1920，最小边 ≥ 320，最大边 ≤ 3840
+
+当前 images/ 里是纯色占位图，只用来打通上传流程。真正提包前请换成审核过的商店图。
+
+五、脚本会做 / 不会做
+会做：文案、联系方式、商店图、AAB 上传、轨道草稿、Data Safety CSV 提交
+不会做：创建应用、身份验证、官网验证文件、应用品类 Social、税务、内容分级问卷
+
+六、执行建议
+1. 先【查询当前商店资料】
+2. 【加载本地模板】或上传改好的表格
+3. Dry Run 只校验请求；Execute 才会 commit
+4. Data Safety 是立即写入，不走 edit，Execute 前务必确认 CSV 来自控制台导出
+5. tracks.csv 默认 enabled=FALSE；内部测试用 internal + draft

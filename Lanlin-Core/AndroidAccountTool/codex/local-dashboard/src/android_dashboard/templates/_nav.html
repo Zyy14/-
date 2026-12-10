@@ -1,0 +1,21 @@
+<nav class="topbar" aria-label="主导航">
+  <a class="brand" href="/">Android 账号看板</a>
+  <div class="nav-links">
+    <a href="/" {% if request.url.path == '/' %}aria-current="page"{% endif %}>总览</a>
+    <a href="/accounts" {% if request.url.path.startswith('/accounts') %}aria-current="page"{% endif %}>账号</a>
+    <a href="/emails" {% if request.url.path == '/emails' %}aria-current="page"{% endif %}>邮箱</a>
+    <a href="/forwarding/tasks" {% if request.url.path.startswith('/forwarding') %}aria-current="page"{% endif %}>转发检查</a>
+    <a href="/ips" {% if request.url.path == '/ips' %}aria-current="page"{% endif %}>IP</a>
+    <a href="/resources" {% if request.url.path == '/resources' %}aria-current="page"{% endif %}>卡资源</a>
+    <a href="/quality" {% if request.url.path == '/quality' %}aria-current="page"{% endif %}>质量</a>
+    <a href="/system" {% if request.url.path.startswith('/system') %}aria-current="page"{% endif %}>系统</a>
+  </div>
+  <div class="nav-user">
+    <span>{{ request.state.user.username }}</span>
+    {% if request.state.user.role.value == 'admin' %}<a href="/system/users">用户</a>{% endif %}
+    <form method="post" action="/logout">
+      <input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf', '') }}">
+      <button class="quiet-button" type="submit">退出</button>
+    </form>
+  </div>
+</nav>

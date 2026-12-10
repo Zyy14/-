@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}发送检查任务{% endblock %}
+{% block content %}
+<header class="page-header"><div><p class="eyebrow">邮箱转发检查</p><h1>发送检查任务</h1><p class="muted">目标来自飞书“谷歌开发者账号池子”的开发者邮箱。</p></div></header>
+{% include '_forwarding_subnav.html' %}
+<form method="get" class="filter-bar"><label>筛选<select name="stage"><option {% if selected_stage == '全部' %}selected{% endif %}>全部</option><option {% if selected_stage == '测试' %}selected{% endif %}>测试</option><option {% if selected_stage == '可用邮箱' %}selected{% endif %}>可用邮箱</option>{% for item in stages %}<option {% if selected_stage == item %}selected{% endif %}>{{ item }}</option>{% endfor %}</select></label><button type="submit">筛选邮箱</button></form>
+<form method="post" class="form-card"><input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf','') }}"><div class="section-heading"><h2>选择检测邮箱</h2><span>{{ targets|length }} 个账号</span></div><div class="table-wrap"><table><thead><tr><th>选择</th><th>开发者邮箱</th><th>账号</th><th>阶段</th><th>业务包</th><th>发件邮箱</th></tr></thead><tbody>{% for item in targets %}<tr><td>{% if item.available %}<input type="checkbox" name="target_ids" value="{{ item.account_id }}">{% else %}<span class="muted">不可发送</span>{% endif %}</td><td>{{ item.target_email }}</td><td>{{ item.google_account }}</td><td>{{ item.lifecycle }}</td><td>{{ item.package }}</td><td>{{ item.senders|join(', ') if item.senders else '未绑定' }}</td></tr>{% else %}<tr><td colspan="6">当前筛选没有可检测邮箱</td></tr>{% endfor %}</tbody></table></div><label>模板模式<select name="template_mode"><option value="rotate">顺序轮换</option></select></label><button class="primary-button" type="submit">创建任务</button></form>
+{% endblock %}

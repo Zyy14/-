@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}任务与系统{% endblock %}
+{% block content %}
+<header class="page-header"><div><p class="eyebrow">本地管理</p><h1>任务与系统</h1><p class="muted">账号权限、审计与后续任务入口</p></div></header>
+<section class="system-links" aria-label="系统功能"><a href="/tasks"><strong>Python 任务</strong><span>暂未开放</span></a>{% if is_admin %}<a href="/system/users"><strong>用户管理</strong><span>本地账号与角色</span></a><a href="/system/audit"><strong>审计日志</strong><span>查询与导出操作记录</span></a>{% endif %}<a href="/sources"><strong>数据来源</strong><span>查看字段与计算口径</span></a></section>
+{% endblock %}

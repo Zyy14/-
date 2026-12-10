@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f2933">
+  <title>{% block title %}Android 账号生产看板{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css?v=20260910-templates">
+</head>
+<body>
+  {% if request.state.user %}{% include '_nav.html' %}{% endif %}
+  <div id="page-loading" class="page-loading" role="status" aria-live="polite" hidden>
+    <span class="loading-spinner" aria-hidden="true"></span>
+    <span>正在加载数据…</span>
+  </div>
+  <main>{% block content %}{% endblock %}</main>
+  <script src="/static/dashboard.js" defer></script>
+</body>
+</html>

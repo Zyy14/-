@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+.env
+config/feishu_bots.local.json
+*.sqlite3
+output/
+local_data/
+.DS_Store

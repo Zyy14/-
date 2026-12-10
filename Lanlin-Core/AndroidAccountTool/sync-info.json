@@ -1,0 +1,37 @@
+{
+  "branches": {
+    "codex/local-dashboard": {
+      "active": true,
+      "commit": "1dc0785adb4bf0196cd3a76e9ff51b4818a2bdc4",
+      "files": 202,
+      "tree": "86527a302aef795f87c994fcde7027b468f44165"
+    },
+    "feature/atlas-console": {
+      "active": true,
+      "commit": "328d458f030444572079ed987109990559773cbe",
+      "files": 247,
+      "tree": "43fb2ab958ca602ec65232578cfa068c1dbc0e9e"
+    },
+    "main": {
+      "active": true,
+      "commit": "533f57ea82ea280b4fed983ebb51d7cfceafe853",
+      "files": 136,
+      "tree": "1e57b3f638e929df5756c7596548f45b2b1b3dd6"
+    },
+    "master": {
+      "active": true,
+      "commit": "6cf4a36beecd4d7fe781e5515b9591341b792c3a",
+      "files": 278,
+      "tree": "5d475b2ec6e8af4fd7b041f97aab2afc493b3e1e"
+    }
+  },
+  "bundle_sha256": "90eb43e13623a1661f68f38d83f2c2be754895c77f3d4851408c65fa376c6e40",
+  "source": "https://codeup.aliyun.com/6366640f0cd435624679b545/Lanlin-Core/AndroidAccountTool.git",
+  "source_commits": 94,
+  "source_refs": [
+    "refs/heads/codex/local-dashboard 1dc0785adb4bf0196cd3a76e9ff51b4818a2bdc4",
+    "refs/heads/feature/atlas-console 328d458f030444572079ed987109990559773cbe",
+    "refs/heads/main 533f57ea82ea280b4fed983ebb51d7cfceafe853",
+    "refs/heads/master 6cf4a36beecd4d7fe781e5515b9591341b792c3a"
+  ]
+}

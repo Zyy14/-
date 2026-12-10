@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/data/atlas.db
+backend/data/atlas.db-shm
+backend/data/atlas.db-wal
+backend/data/seed/*.json
+!backend/data/seed/README.md
+frontend/node_modules/
+frontend/dist/
+docs/*.docx
+docs/preview-*.png
+*.log
+.DS_Store

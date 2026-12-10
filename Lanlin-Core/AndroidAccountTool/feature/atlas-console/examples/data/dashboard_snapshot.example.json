@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "source": {
+    "title": "Android Account Dashboard Fictional Example",
+    "obj_type": "bitable"
+  },
+  "tables": [
+    {
+      "name": "谷歌开发者账号池子",
+      "records": [
+        {
+          "record_id": "pool-ready",
+          "fields": {
+            "谷歌账号系列": "示例账号-A01",
+            "账号状态": "准备状态",
+            "账号类型": "快进快出",
+            "账号来源": "料子自注册",
+            "创建月份": "2026-08"
+          }
+        },
+        {
+          "record_id": "pool-blocked",
+          "fields": {
+            "谷歌账号系列": "示例账号-B02",
+            "账号状态": "待处理",
+            "账号类型": "快进快出",
+            "账号来源": "料子自注册",
+            "创建月份": "2026-09"
+          }
+        }
+      ]
+    },
+    {
+      "name": "安卓账号囤积进度表",
+      "records": [
+        {
+          "record_id": "progress-ready",
+          "fields": {
+            "账号": "示例账号-A01",
+            "账号关联": [{"record_id": "pool-ready"}],
+            "账号阶段": "准备状态",
+            "囤积月份目标": "2026-09"
+          }
+        },
+        {
+          "record_id": "progress-blocked",
+          "fields": {
+            "账号": "示例账号-B02",
+            "账号关联": [{"record_id": "pool-blocked"}],
+            "账号阶段": "待处理",
+            "囤积月份目标": "2026-10"
+          }
+        }
+      ]
+    },
+    {
+      "name": "新安卓料子池",
+      "records": [
+        {
+          "record_id": "material-ready",
+          "fields": {
+            "映射谷歌账号": [{"record_id": "pool-ready"}],
+            "公司名称": "示例科技有限公司",
+            "公司英文名称": "Example Technology Limited",
+            "公司英文地址": "1 Example Road",
+            "城市": "London",
+            "省份": "London",
+            "邮政编码": "EC1A 1AA",
+            "邓白氏编码": "000000001",
+            "人员信息": "示例负责人",
+            "是否有效": "是",
+            "域名": "ready.example.invalid"
+          }
+        },
+        {
+          "record_id": "material-blocked",
+          "fields": {
+            "映射谷歌账号": [{"record_id": "pool-blocked"}],
+            "公司名称": "待补资料示例公司",
+            "是否有效": "否"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Gmail池子",
+      "records": [
+        {
+          "record_id": "gmail-formal",
+          "fields": {
+            "邮箱": "formal@example.invalid",
+            "关联Google账号": [{"record_id": "pool-ready"}],
+            "邮箱渠道": "示例渠道",
+            "国家": "英国"
+          }
+        },
+        {
+          "record_id": "gmail-historical",
+          "fields": {
+            "邮箱": "historical@example.invalid",
+            "是否可用": "可用",
+            "邮箱渠道": "历史导入",
+            "国家": "英国"
+          }
+        },
+        {"record_id": "gmail-check-first", "fields": {"邮箱": "check-first@example.invalid"}},
+        {"record_id": "gmail-first-failed", "fields": {"邮箱": "first-failed@example.invalid"}},
+        {"record_id": "gmail-second-first", "fields": {"邮箱": "second-first@example.invalid"}},
+        {"record_id": "gmail-second-check", "fields": {"邮箱": "second-check@example.invalid"}},
+        {"record_id": "gmail-occupied", "fields": {"邮箱": "occupied@example.invalid"}},
+        {"record_id": "gmail-dead-one", "fields": {"邮箱": "dead-one@example.invalid"}},
+        {"record_id": "gmail-dead-two", "fields": {"邮箱": "dead-two@example.invalid"}},
+        {"record_id": "gmail-over-one", "fields": {"邮箱": "over-one@example.invalid"}},
+        {"record_id": "gmail-over-two", "fields": {"邮箱": "over-two@example.invalid"}},
+        {"record_id": "gmail-over-three", "fields": {"邮箱": "over-three@example.invalid"}},
+        {"record_id": "gmail-confirm-one", "fields": {"邮箱": "confirm-one@example.invalid"}},
+        {"record_id": "gmail-confirm-two", "fields": {"邮箱": "confirm-two@example.invalid"}}
+      ]
+    },
+    {
+      "name": "邮箱检查表",
+      "records": [
+        {
+          "record_id": "check-formal",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-formal"}],
+            "住宅IP管理池": [{"record_id": "ip-bound"}],
+            "第一天结果": "通过",
+            "第二天结果": "通过",
+            "开始时间": 1788192000001
+          }
+        },
+        {
+          "record_id": "check-first",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-check-first"}],
+            "住宅IP管理池": [{"record_id": "ip-check-first"}],
+            "第一天结果": "通过",
+            "第二天结果": "待检查",
+            "开始时间": 1788192000010
+          }
+        },
+        {
+          "record_id": "check-first-failed",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-first-failed"}],
+            "住宅IP管理池": [{"record_id": "ip-available-second"}],
+            "第一天结果": "风控",
+            "开始时间": 1788192000020
+          }
+        },
+        {
+          "record_id": "check-second-first",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-second-first"}],
+            "住宅IP管理池": [{"record_id": "ip-check-second"}],
+            "第一天结果": "风控",
+            "开始时间": 1788192000030
+          }
+        },
+        {
+          "record_id": "check-second-current",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-second-check"}],
+            "住宅IP管理池": [{"record_id": "ip-check-second"}],
+            "第一天结果": "通过",
+            "第二天结果": "待检查",
+            "开始时间": 1788192000031
+          }
+        },
+        {
+          "record_id": "check-occupied",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-occupied"}],
+            "住宅IP管理池": [{"record_id": "ip-occupied"}],
+            "第一天结果": "通过",
+            "第二天结果": "通过",
+            "开始时间": 1788192000040
+          }
+        },
+        {
+          "record_id": "check-dead-one",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-dead-one"}],
+            "住宅IP管理池": [{"record_id": "ip-unavailable"}],
+            "第一天结果": "风控",
+            "开始时间": 1788192000050
+          }
+        },
+        {
+          "record_id": "check-dead-two",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-dead-two"}],
+            "住宅IP管理池": [{"record_id": "ip-unavailable"}],
+            "第一天结果": "风控",
+            "开始时间": 1788192000051
+          }
+        },
+        {
+          "record_id": "check-over-one",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-over-one"}],
+            "住宅IP管理池": [{"record_id": "ip-over-limit"}],
+            "第一天结果": "风控",
+            "开始时间": 1788192000060
+          }
+        },
+        {
+          "record_id": "check-over-two",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-over-two"}],
+            "住宅IP管理池": [{"record_id": "ip-over-limit"}],
+            "第一天结果": "风控",
+            "开始时间": 1788192000061
+          }
+        },
+        {
+          "record_id": "check-over-three",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-over-three"}],
+            "住宅IP管理池": [{"record_id": "ip-over-limit"}],
+            "第一天结果": "风控",
+            "开始时间": 1788192000062
+          }
+        },
+        {
+          "record_id": "check-confirm-one",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-confirm-one"}],
+            "住宅IP管理池": [{"record_id": "ip-confirm"}],
+            "第一天结果": "风控"
+          }
+        },
+        {
+          "record_id": "check-confirm-two",
+          "fields": {
+            "关联 Gmail": [{"record_id": "gmail-confirm-two"}],
+            "住宅IP管理池": [{"record_id": "ip-confirm"}],
+            "第一天结果": "风控"
+          }
+        }
+      ]
+    },
+    {
+      "name": "邮箱进度表",
+      "records": [
+        {
+          "record_id": "email-progress-ready",
+          "fields": {
+            "邮箱账号": [{"record_id": "gmail-formal"}],
+            "映射谷歌账号": [{"record_id": "pool-ready"}],
+            "整体状态": "彻底完成",
+            "养号状态": "完成养号"
+          }
+        }
+      ]
+    },
+    {
+      "name": "住宅IP管理池",
+      "records": [
+        {"record_id": "ip-available-first", "fields": {"ip": "192.0.2.10", "是否可用": "可用", "IP国家": "英国", "来源": "示例供应商"}},
+        {"record_id": "ip-check-first", "fields": {"ip": "192.0.2.11", "是否可用": "可用", "IP国家": "英国", "来源": "示例供应商"}},
+        {"record_id": "ip-available-second", "fields": {"ip": "192.0.2.12", "是否可用": "可用", "IP国家": "英国", "来源": "示例供应商"}},
+        {"record_id": "ip-check-second", "fields": {"ip": "192.0.2.13", "是否可用": "可用", "IP国家": "英国", "来源": "示例供应商"}},
+        {"record_id": "ip-occupied", "fields": {"ip": "192.0.2.14", "是否可用": "可用", "IP国家": "英国", "来源": "示例供应商"}},
+        {
+          "record_id": "ip-bound",
+          "fields": {
+            "ip": "192.0.2.15",
+            "是否可用": "可用",
+            "绑定的谷歌账号": [{"record_id": "pool-ready"}],
+            "IP国家": "英国",
+            "来源": "示例供应商"
+          }
+        },
+        {"record_id": "ip-unavailable", "fields": {"ip": "192.0.2.16", "是否可用": "可用", "IP国家": "英国", "来源": "示例供应商"}},
+        {"record_id": "ip-over-limit", "fields": {"ip": "192.0.2.17", "是否可用": "可用", "IP国家": "英国", "来源": "示例供应商"}},
+        {"record_id": "ip-confirm", "fields": {"ip": "192.0.2.18", "是否可用": "可用", "IP国家": "英国", "来源": "示例供应商"}}
+      ]
+    },
+    {
+      "name": "注册进度",
+      "records": [
+        {
+          "record_id": "registration-ready",
+          "fields": {
+            "账号": "示例账号-A01",
+            "关联": [{"record_id": "pool-ready"}],
+            "当前进度": "已完成"
+          }
+        },
+        {
+          "record_id": "registration-blocked",
+          "fields": {
+            "账号": "示例账号-B02",
+            "关联": [{"record_id": "pool-blocked"}],
+            "当前进度": "未开始"
+          }
+        }
+      ]
+    },
+    {
+      "name": "白包开发进度",
+      "records": [
+        {
+          "record_id": "white-ready",
+          "fields": {
+            "账号": "示例账号-A01",
+            "关联账号": [{"record_id": "pool-ready"}],
+            "当前进度": "已Android化",
+            "Logo和五图": "已完成",
+            "协议压缩包": "fictional-protocols.zip",
+            "儿童协议": "children.example.invalid",
+            "删除协议": "delete.example.invalid",
+            "安卓产品文档": "fictional-product.docx",
+            "隐私\\用户协议\\儿童": "privacy.example.invalid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "信用卡",
+      "records": [
+        {
+          "record_id": "card-free",
+          "fields": {
+            "信用卡状态": "正常",
+            "发卡地区": "英国",
+            "发卡渠道": "示例渠道"
+          }
+        },
+        {
+          "record_id": "card-reserved",
+          "fields": {
+            "绑定的谷歌账号": [{"record_id": "pool-blocked"}],
+            "信用卡状态": "正常",
+            "发卡地区": "英国",
+            "发卡渠道": "示例渠道"
+          }
+        },
+        {
+          "record_id": "card-used",
+          "fields": {
+            "绑定的谷歌账号": [{"record_id": "pool-ready"}],
+            "信用卡状态": "正常",
+            "发卡地区": "英国",
+            "发卡渠道": "示例渠道"
+          }
+        }
+      ]
+    },
+    {
+      "name": "手机卡管理",
+      "records": [
+        {
+          "record_id": "phone-free",
+          "fields": {
+            "盒子编号": "BOX-EXAMPLE-01",
+            "盒子位置": "示例盒一",
+            "渠道来源": "示例渠道"
+          }
+        },
+        {
+          "record_id": "phone-bound",
+          "fields": {
+            "账号关联": [{"record_id": "pool-ready"}],
+            "盒子编号": "BOX-EXAMPLE-02",
+            "盒子位置": "示例盒二",
+            "渠道来源": "示例渠道"
+          }
+        }
+      ]
+    }
+  ]
+}

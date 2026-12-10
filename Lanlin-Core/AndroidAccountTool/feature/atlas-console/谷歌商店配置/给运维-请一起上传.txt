@@ -1,0 +1,18 @@
+请把下面两个文件放到「现在这套 Google Play 配置工具」的同一目录，覆盖旧的 index.html：
+
+1. index.html
+2. gp-upload-proxy.php
+
+当前工具页是：
+https://www.pinpaecom.com/products
+
+部署后先用浏览器打开下面两个地址，哪个是空白页（不要下载、不要 404），哪个就对了：
+
+https://www.pinpaecom.com/products/gp-upload-proxy.php
+https://www.pinpaecom.com/gp-upload-proxy.php
+
+工具本身还是打开原来的链接，不用换：
+https://www.pinpaecom.com/products
+
+官网需要能执行 PHP，并且开启 curl。
+不要只传网页。商店图必须靠这个 PHP 在服务器上转给 Google。

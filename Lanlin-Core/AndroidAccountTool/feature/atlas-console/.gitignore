@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+.env
+config/feishu_bots.local.json
+*.sqlite3
+output/
+local_data/
+.DS_Store
+
+# 官网验证运行时产物（日志/异常截图/临时下载，不入库）
+官网验证文件/**/logs/
+官网验证文件/**/异常截图/
+官网验证文件/**/.tmp_downloads/

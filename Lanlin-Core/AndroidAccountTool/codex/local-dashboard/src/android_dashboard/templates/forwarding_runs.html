@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block title %}历史任务{% endblock %}{% block content %}<header class="page-header"><div><p class="eyebrow">邮箱转发检查</p><h1>历史任务</h1></div></header>
+{% include '_forwarding_subnav.html' %}
+{% if runs %}<div class="table-wrap"><table><thead><tr><th>任务</th><th>状态</th><th>目标</th><th>成功</th><th>超时</th></tr></thead><tbody>{% for run in runs %}<tr><td><a href="/forwarding/runs/{{ run.id }}">#{{ run.id }}</a></td><td>{{ run.status }}</td><td>{{ run.target_count }}</td><td>{{ run.success_count }}</td><td>{{ run.timeout_count }}</td></tr>{% endfor %}</tbody></table></div>{% else %}<p class="empty">暂无检测任务。</p>{% endif %}{% endblock %}

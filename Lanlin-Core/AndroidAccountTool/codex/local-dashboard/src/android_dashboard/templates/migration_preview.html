@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}迁移预览{% endblock %}
+{% block content %}
+<header class="page-header"><div><p class="eyebrow"><a href="/quality">数据质量</a> / 迁移预览</p><h1>历史数据迁移预览</h1><p class="muted">只读预览，不会修改飞书{% if snapshot %} · 快照 {{ snapshot.id }}{% endif %}</p></div>{% if can_export %}<a class="primary-button" href="/quality/preview.csv">下载确认 CSV</a>{% endif %}</header>
+<section><div class="metric-grid">{% for category, amount in preview.counts.items() %}<div class="metric"><span>{{ category }}</span><strong>{{ amount }}</strong></div>{% endfor %}</div></section>
+<section id="items" class="detail-section"><div class="section-heading"><h2>逐条判断</h2><span>{{ preview.items|length }} 条</span></div><div class="table-wrap"><table><thead><tr><th>分类</th><th>来源表</th><th>定位值</th><th>当前值</th><th>目标值</th><th>建议动作</th><th>原因</th></tr></thead><tbody>{% for item in preview.items %}<tr><td><span class="status-chip">{{ item.category }}</span></td><td>{{ item.table }}</td><td>{{ item.locator }}</td><td>{{ item.current_value }}</td><td>{{ item.target_value }}</td><td>{{ item.recommended_action }}</td><td class="wrap-cell">{{ item.reason }}</td></tr>{% else %}<tr><td colspan="7" class="empty">当前快照没有迁移项</td></tr>{% endfor %}</tbody></table></div></section>
+{% endblock %}

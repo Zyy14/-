@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}邮箱转发检查{% endblock %}
+{% block content %}
+<header class="page-header"><div><p class="eyebrow">检测任务</p><h1>邮箱转发检查</h1><p class="muted">使用发件邮箱池向目标 Google 邮箱发送业务通知，并统一等待转发结果。</p></div></header>
+<section class="system-links" aria-label="转发检查功能">
+  <a href="/forwarding/tasks"><strong>任务中心</strong><span>新增即时任务并查看历史任务</span></a>
+  <a href="/forwarding/history"><strong>账号历史</strong><span>按邮箱或 GG 账号查询历次检测</span></a>
+  <a href="/forwarding/messages"><strong>回收邮件</strong><span>查看未匹配邮件并提交人工复核</span></a>
+  <a href="/forwarding/senders"><strong>发件邮箱池</strong><span>查看绑定目标和异常状态</span></a>
+  <a href="/forwarding/alerts"><strong>发件异常</strong><span>查看认证、发送和暂停告警</span></a>
+  <a href="/forwarding/templates"><strong>邮件模板</strong><span>预览当前内置通知模板</span></a>
+  <a href="/forwarding/scenarios"><strong>场景管理</strong><span>场景化 LLM 邮件生成与阶段管理</span></a>
+  <a href="/forwarding/schedules"><strong>定时任务</strong><span>配置每天自动检查的账号范围</span></a>
+  <a href="/forwarding/settings"><strong>运行设置</strong><span>配置公共邮箱轮询窗口和间隔</span></a>
+  <a href="/forwarding/metabase"><strong>Metabase 流水</strong><span>入口已预留，尚未接入数据</span></a>
+</section>
+{% endblock %}

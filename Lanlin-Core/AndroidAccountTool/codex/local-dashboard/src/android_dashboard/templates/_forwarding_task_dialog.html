@@ -1,0 +1,376 @@
+<dialog id="task-dialog" class="task-dialog" aria-labelledby="task-dialog-title">
+  <form method="post" action="{{ form_action }}" class="task-dialog-form" autocomplete="off">
+    <input type="hidden" name="csrf_token" value="{{ request.cookies.get('dashboard_csrf', '') }}">
+    <header class="task-dialog-header">
+      <div><span class="modal-kicker">{{ '定时任务' if task_kind == 'schedule' else '即时任务' }}</span><h2 id="task-dialog-title">{{ '新增定时任务' if task_kind == 'schedule' else '新增检查任务' }}</h2><p>从飞书同步的开发者邮箱中选择检测目标。</p></div>
+      <button type="button" class="modal-close" data-dialog-close aria-label="关闭弹窗" title="关闭">×</button>
+    </header>
+    {% if task_kind == 'schedule' %}<section class="task-config-grid" aria-label="定时配置"><label><span>任务名称</span><input name="name" required maxlength="80" placeholder="例如：每日投放账号检查…"></label><label><span>每天执行时间</span><input name="run_time" type="time" required value="10:00"></label><label><span>业务包范围</span><select name="package_name" data-package-select><option value="">全部业务包</option></select></label><fieldset class="stage-scope-fieldset"><legend>按阶段动态匹配</legend><p class="muted">勾选阶段后，执行时将自动匹配当前快照中处于该阶段的账号（可与手选账号同时使用）。</p>{% for stage in stages %}<label class="checkbox-label"><input type="checkbox" name="scope_stages" value="{{ stage }}"><span>{{ stage }}</span></label>{% endfor %}</fieldset></section>{% endif %}
+    <section class="task-target-section">
+      <div class="task-target-toolbar">
+        <label><span>筛选邮箱</span><select data-target-filter><option value="全部">全部</option><option value="测试">测试</option><option value="可用邮箱">可用邮箱</option>{% for stage in stages %}<option value="{{ stage }}">{{ stage }}</option>{% endfor %}{% for group in placement_groups|default([]) %}<option value="{{ group }}">{{ group }}</option>{% endfor %}</select></label>
+        <fieldset class="scenario-mode-fieldset"><legend>发送模式</legend>
+          {% if llm_configured is defined and llm_configured %}
+          <label class="checkbox-label"><input type="radio" name="template_mode" value="auto" data-scenario-mode checked><span>自动进阶</span></label>
+          <label class="checkbox-label"><input type="radio" name="template_mode" value="scenario_fixed" data-scenario-mode><span>指定场景</span></label>
+          <label class="checkbox-label"><input type="radio" name="template_mode" value="scenario_stage_fixed" data-scenario-mode><span>指定场景+阶段</span></label>
+          {% else %}
+          <div class="notice" style="margin:0">⚠️ 未配置 LLM API Key，无法发送邮件。请先到 <a href="/forwarding/settings">运行设置</a> 配置后再创建任务。</div>
+          <input type="hidden" name="template_mode" value="auto">
+          {% endif %}
+        </fieldset>
+        <label><span>搜索邮箱</span><input type="search" class="target-search-input" data-target-search placeholder="输入邮箱或账号搜索…" autocomplete="off"></label>
+        <div class="selection-count" aria-live="polite"><strong data-selected-count>0</strong><span>已选择</span><small data-hidden-selected-hint hidden></small></div>
+        <div class="template-choice-wrap" data-scenario-choice-wrap hidden>
+          <label><span>选择场景</span><select name="scenario_slug" data-scenario-select><option value="">请选择场景</option></select></label>
+          <label data-stage-choice-wrap hidden><span>选择阶段</span><select name="scenario_stage" data-stage-select><option value="">请选择阶段</option></select></label>
+        </div>
+      </div>
+      <div class="task-target-table" tabindex="0"><table><thead><tr><th class="check-column"><label class="checkbox-label"><input type="checkbox" data-select-visible><span class="sr-only">选择当前筛选的全部邮箱</span></label></th><th>开发者邮箱</th><th>GG 账号</th><th>阶段</th><th>业务包</th><th>发件状态</th><th>指定发件邮箱</th></tr></thead><tbody data-target-tbody>
+      </tbody></table></div>
+      <p class="task-filter-empty" data-filter-empty hidden>当前筛选条件下没有邮箱。</p>
+      <p class="muted task-sender-hint">{% if task_kind == 'schedule' %}未指定的邮箱会在每次执行时按发件邮箱池空闲情况自动均衡分配；指定后会固定走该发件邮箱。{% else %}未指定的邮箱会按发件邮箱池的空闲情况自动均衡分配；仅在需要固定某个账号走特定发件邮箱时才手动指定。{% endif %}</p>
+    </section>
+    <input type="hidden" name="sender_overrides" value="{}" data-sender-overrides>
+    <footer class="task-dialog-actions"><p data-form-error role="alert" hidden>请至少选择一个可发送的邮箱。</p><div><button type="button" class="secondary-button" data-dialog-close>取消</button><button type="submit" class="primary-button" {% if not (llm_configured is defined and llm_configured) %}disabled title="请先配置 LLM API Key"{% endif %}>{{ '保存定时任务' if task_kind == 'schedule' else '创建并发送' }}</button></div></footer>
+  </form>
+</dialog>
+<script>
+(() => {
+  const dialog = document.getElementById('task-dialog');
+  const form = dialog.querySelector('form');
+  const filter = dialog.querySelector('[data-target-filter]');
+  const search = dialog.querySelector('[data-target-search]');
+  const scenarioModes = Array.from(dialog.querySelectorAll('[data-scenario-mode]'));
+  const scenarioChoiceWrap = dialog.querySelector('[data-scenario-choice-wrap]');
+  const scenarioSelect = dialog.querySelector('[data-scenario-select]');
+  const stageChoiceWrap = dialog.querySelector('[data-stage-choice-wrap]');
+  const stageSelect = dialog.querySelector('[data-stage-select]');
+  const packageSelect = dialog.querySelector('[data-package-select]');
+  const tbody = dialog.querySelector('[data-target-tbody]');
+
+  const scenarioOptionsData = {{ scenario_options|tojson }};
+  const lazyTargets = {{ (lazy_targets|default(false))|tojson }};
+  const pageFilters = {{ ({'package': filter_package|default(''), 'owner': filter_owner|default(''), 'lifecycle': filter_lifecycle|default(''), 'result': filter_result|default('')})|tojson }};
+  const allowSenderOverride = true;
+  const senderOverridesInput = dialog.querySelector('[data-sender-overrides]');
+  const columnCount = 7;
+
+  let targetsData = {{ targets|tojson }};
+  let sendersData = [];
+  let targetsLoaded = !lazyTargets && targetsData.length > 0;
+  let targetsLoading = false;
+  let rows = [];
+
+  function showLoading() {
+    tbody.innerHTML = '';
+    const loadRow = document.createElement('tr');
+    const loadCell = document.createElement('td');
+    loadCell.colSpan = columnCount;
+    loadCell.className = 'empty';
+    loadCell.innerHTML = '<span class="button-spinner" aria-hidden="true"></span> 正在加载邮箱列表…';
+    loadRow.appendChild(loadCell);
+    tbody.appendChild(loadRow);
+  }
+
+  function showError(message) {
+    tbody.innerHTML = '';
+    const errRow = document.createElement('tr');
+    const errCell = document.createElement('td');
+    errCell.colSpan = columnCount;
+    errCell.className = 'empty';
+    errCell.textContent = message || '加载邮箱列表失败，请关闭弹窗重试。';
+    errRow.appendChild(errCell);
+    tbody.appendChild(errRow);
+  }
+
+  async function fetchTargets() {
+    if (targetsLoaded || targetsLoading) return;
+    targetsLoading = true;
+    showLoading();
+    const params = new URLSearchParams();
+    if (pageFilters.package) params.set('package', pageFilters.package);
+    if (pageFilters.owner) params.set('owner', pageFilters.owner);
+    if (pageFilters.lifecycle) params.set('lifecycle', pageFilters.lifecycle);
+    if (pageFilters.result) params.set('result', pageFilters.result);
+    const url = '/api/forwarding/targets' + (params.toString() ? '?' + params : '');
+    try {
+      const resp = await fetch(url);
+      if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      const data = await resp.json();
+      targetsData = data.targets || [];
+      sendersData = data.senders || [];
+      targetsLoaded = true;
+      tbody.innerHTML = '';
+      buildTargetRows();
+      buildPackageOptions();
+      rows = Array.from(dialog.querySelectorAll('.task-target-row'));
+      applyFilter();
+    } catch (err) {
+      showError();
+    } finally {
+      targetsLoading = false;
+    }
+  }
+
+  function buildTargetRows() {
+    targetsData.forEach((item) => {
+      const row = document.createElement('tr');
+      row.className = 'task-target-row';
+      row.dataset.account = item.google_account || '';
+      row.dataset.lifecycle = item.lifecycle || '';
+      row.dataset.placementModule = item.placement_module ? String(item.placement_module) : '';
+
+      const checkCell = document.createElement('td');
+      const checkLabel = document.createElement('label');
+      checkLabel.className = 'checkbox-label';
+      if (item.available) {
+        const input = document.createElement('input');
+        input.type = 'checkbox';
+        input.name = 'target_ids';
+        input.value = item.account_id;
+        checkLabel.appendChild(input);
+        const sr = document.createElement('span');
+        sr.className = 'sr-only';
+        sr.textContent = '选择 ' + (item.google_account || item.target_email);
+        checkLabel.appendChild(sr);
+      } else {
+        const mark = document.createElement('span');
+        mark.className = 'unavailable-mark';
+        mark.title = '当前没有可用发件邮箱';
+        mark.textContent = '—';
+        checkLabel.appendChild(mark);
+      }
+      checkCell.appendChild(checkLabel);
+      row.appendChild(checkCell);
+
+      [item.target_email, item.google_account || '—', item.lifecycle || '—', item.package || '—'].forEach((text) => {
+        const cell = document.createElement('td');
+        cell.textContent = text;
+        row.appendChild(cell);
+      });
+
+      const statusCell = document.createElement('td');
+      const chip = document.createElement('span');
+      chip.className = 'status-chip ' + (item.available ? 'ready' : 'blocked');
+      chip.textContent = item.available ? '可发送' : '待分配';
+      statusCell.appendChild(chip);
+      row.appendChild(statusCell);
+
+      if (allowSenderOverride) {
+        const senderCell = document.createElement('td');
+        const select = document.createElement('select');
+        select.className = 'target-sender-select';
+        select.dataset.accountId = String(item.account_id);
+        select.setAttribute('aria-label', '为 ' + (item.google_account || item.target_email) + ' 指定发件邮箱');
+        const autoOption = document.createElement('option');
+        autoOption.value = '';
+        autoOption.textContent = '自动分配';
+        select.appendChild(autoOption);
+        sendersData.forEach((sender) => {
+          const option = document.createElement('option');
+          option.value = String(sender.id);
+          option.textContent = sender.email;
+          select.appendChild(option);
+        });
+        senderCell.appendChild(select);
+        row.appendChild(senderCell);
+      }
+
+      tbody.appendChild(row);
+    });
+    if (!targetsData.length) {
+      const emptyRow = document.createElement('tr');
+      const emptyCell = document.createElement('td');
+      emptyCell.colSpan = columnCount;
+      emptyCell.className = 'empty';
+      emptyCell.textContent = '当前没有可检测邮箱';
+      emptyRow.appendChild(emptyCell);
+      tbody.appendChild(emptyRow);
+    }
+  }
+
+  function buildScenarioOptions() {
+    scenarioOptionsData.forEach((item) => {
+      const option = document.createElement('option');
+      option.value = item.value;
+      option.textContent = item.name + ' · ' + item.category;
+      option.dataset.stages = JSON.stringify(item.stages || []);
+      scenarioSelect.appendChild(option);
+    });
+  }
+
+  function buildPackageOptions() {
+    if (!packageSelect) return;
+    packageSelect.querySelectorAll('option:not(:first-child)').forEach((el) => el.remove());
+    const packages = Array.from(new Set(targetsData.map((item) => item.package).filter(Boolean))).sort();
+    packages.forEach((pkg) => {
+      const option = document.createElement('option');
+      option.value = pkg;
+      option.textContent = pkg;
+      packageSelect.appendChild(option);
+    });
+  }
+
+  if (!lazyTargets) {
+    buildTargetRows();
+    buildPackageOptions();
+    rows = Array.from(dialog.querySelectorAll('.task-target-row'));
+  }
+  buildScenarioOptions();
+
+  const selectVisible = dialog.querySelector('[data-select-visible]');
+  const count = dialog.querySelector('[data-selected-count]');
+  const empty = dialog.querySelector('[data-filter-empty]');
+  const error = dialog.querySelector('[data-form-error]');
+  const submitButton = form.querySelector('button[type="submit"]');
+  const submitText = submitButton.textContent;
+  const defaultErrorText = '请至少选择一个可发送的邮箱。';
+  const hiddenHint = dialog.querySelector('[data-hidden-selected-hint]');
+  const availableStages = new Set({{ stages|tojson }});
+
+  const visibleRows = () => rows.filter((row) => !row.hidden);
+
+  function currentMode() {
+    const checked = scenarioModes.find((input) => input.checked);
+    return checked ? checked.value : 'auto';
+  }
+
+  function populateStages() {
+    const option = scenarioSelect.selectedOptions[0];
+    stageSelect.innerHTML = '<option value="">请选择阶段</option>';
+    if (!option || !option.dataset.stages) return;
+    try {
+      JSON.parse(option.dataset.stages).forEach((stage) => {
+        const el = document.createElement('option');
+        el.value = String(stage.value);
+        el.textContent = `阶段 ${stage.value} · ${stage.name}`;
+        stageSelect.appendChild(el);
+      });
+    } catch (_) {}
+  }
+
+  function updateScenarioMode() {
+    const mode = currentMode();
+    scenarioChoiceWrap.hidden = mode === 'auto';
+    stageChoiceWrap.hidden = mode !== 'scenario_stage_fixed';
+    if (mode !== 'auto') populateStages();
+  }
+
+  function updateSelection() {
+    const visibleChecks = visibleRows().map((row) => row.querySelector('input[name="target_ids"]')).filter(Boolean);
+    const allChecked = dialog.querySelectorAll('input[name="target_ids"]:checked');
+    const checked = allChecked.length;
+    const hiddenChecked = Array.from(allChecked).filter((box) => box.closest('.task-target-row').hidden).length;
+    count.textContent = String(checked);
+    if (hiddenHint) {
+      hiddenHint.hidden = hiddenChecked === 0;
+      hiddenHint.textContent = hiddenChecked ? '（含其他筛选 ' + hiddenChecked + ' 个）' : '';
+    }
+    selectVisible.checked = visibleChecks.length > 0 && visibleChecks.every((box) => box.checked);
+    selectVisible.indeterminate = visibleChecks.some((box) => box.checked) && !selectVisible.checked;
+    if (checked) error.hidden = true;
+  }
+
+  function applyFilter() {
+    const stageValue = filter.value;
+    const keyword = (search ? search.value : '').trim().toLowerCase();
+    const placementMatch = /^投放阶段 · ([1-4])组$/.exec(stageValue);
+    let matchesCount = 0;
+    rows.forEach((row) => {
+      const stageMatch = stageValue === '全部'
+        || (stageValue === '测试' && ['GG-T5', 'GG-T6', 'GG-T7'].includes(row.dataset.account))
+        || (stageValue === '可用邮箱' && availableStages.has(row.dataset.lifecycle))
+        || (availableStages.has(stageValue) && row.dataset.lifecycle === stageValue)
+        || (placementMatch !== null && row.dataset.placementModule === placementMatch[1]);
+      const searchMatch = !keyword || row.textContent.toLowerCase().includes(keyword);
+      const matches = stageMatch && searchMatch;
+      row.hidden = !matches;
+      if (matches) matchesCount += 1;
+    });
+    empty.hidden = matchesCount !== 0;
+    updateSelection();
+  }
+
+  function resetDialog() {
+    form.reset();
+    filter.value = '全部';
+    if (search) search.value = '';
+    scenarioChoiceWrap.hidden = true;
+    stageChoiceWrap.hidden = true;
+    stageSelect.innerHTML = '<option value="">请选择阶段</option>';
+    error.hidden = true;
+    error.textContent = defaultErrorText;
+    submitButton.disabled = false;
+    submitButton.textContent = submitText;
+    rows.forEach((row) => {
+      row.hidden = false;
+      const box = row.querySelector('input[name="target_ids"]');
+      if (box) box.checked = false;
+      const senderSelect = row.querySelector('.target-sender-select');
+      if (senderSelect) senderSelect.value = '';
+    });
+    selectVisible.checked = false;
+    selectVisible.indeterminate = false;
+    count.textContent = '0';
+    empty.hidden = true;
+    if (senderOverridesInput) senderOverridesInput.value = '{}';
+    updateScenarioMode();
+  }
+
+  document.querySelectorAll('[data-task-dialog-open]').forEach((button) => button.addEventListener('click', () => {
+    resetDialog();
+    dialog.showModal();
+    if (!targetsLoaded) fetchTargets();
+  }));
+
+  if (lazyTargets) setTimeout(fetchTargets, 200);
+  dialog.querySelectorAll('[data-dialog-close]').forEach((button) => button.addEventListener('click', () => dialog.close()));
+  dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+
+  filter.addEventListener('change', applyFilter);
+  if (search) search.addEventListener('input', applyFilter);
+  scenarioModes.forEach((input) => input.addEventListener('change', updateScenarioMode));
+  scenarioSelect.addEventListener('change', populateStages);
+  dialog.addEventListener('change', (event) => { if (event.target.matches('input[name="target_ids"]')) updateSelection(); });
+  selectVisible.addEventListener('change', () => {
+    visibleRows().forEach((row) => {
+      const box = row.querySelector('input[name="target_ids"]');
+      if (box) box.checked = selectVisible.checked;
+    });
+    updateSelection();
+  });
+
+  form.addEventListener('submit', (event) => {
+    const checkedCount = dialog.querySelectorAll('input[name="target_ids"]:checked').length;
+    if (!checkedCount) {
+      event.preventDefault();
+      error.textContent = defaultErrorText;
+      error.hidden = false;
+      return;
+    }
+    const mode = currentMode();
+    if (mode !== 'auto' && !scenarioSelect.value) {
+      event.preventDefault();
+      error.textContent = '请选择要使用的场景。';
+      error.hidden = false;
+      return;
+    }
+    if (mode === 'scenario_stage_fixed' && !stageSelect.value) {
+      event.preventDefault();
+      error.textContent = '指定场景+阶段模式下请选择阶段。';
+      error.hidden = false;
+      return;
+    }
+    if (senderOverridesInput) {
+      const overrides = {};
+      dialog.querySelectorAll('.target-sender-select').forEach((select) => {
+        if (select.value) overrides[select.dataset.accountId] = Number(select.value);
+      });
+      senderOverridesInput.value = JSON.stringify(overrides);
+    }
+    submitButton.disabled = true;
+    submitButton.innerHTML = '<span class="button-spinner" aria-hidden="true"></span> 提交中…';
+  });
+})();
+</script>

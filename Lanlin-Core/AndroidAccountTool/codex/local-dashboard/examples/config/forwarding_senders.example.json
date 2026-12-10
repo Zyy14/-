@@ -1,0 +1,14 @@
+{
+  "senders": [
+    {
+      "id": "outlook-01",
+      "provider": "outlook",
+      "host": "smtp.office365.com",
+      "port": 587,
+      "username": "sender@example.invalid",
+      "email": "sender@example.invalid",
+      "password": "replace-locally",
+      "targets": ["google-01@example.invalid", "google-02@example.invalid"]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+gmailbuy-menubar
+logs/
+*.log
+state.json
+monitor.pid
+config.json
+.DS_Store
+*.zip
+__pycache__/
+*.pyc
