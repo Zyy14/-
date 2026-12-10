@@ -1,0 +1,119 @@
+:root {
+  --bg: #070811;
+  --bg-mid: #0c0e1a;
+  --bg-surface: #0f1120;
+  --bg-card: rgba(255, 255, 255, 0.035);
+  --bg-hover: rgba(255, 255, 255, 0.055);
+  --bg-active: rgba(139, 92, 246, 0.1);
+
+  --border: rgba(255, 255, 255, 0.08);
+  --border-subtle: rgba(255, 255, 255, 0.04);
+  --border-focus: rgba(139, 92, 246, 0.7);
+
+  --primary: #8b5cf6;
+  --primary-h: #7c3aed;
+  --primary-light: #c084fc;
+
+  --text: #f1f5f9;
+  --text-muted: #94a3b8;
+  --text-dim: #475569;
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.4);
+  --sidebar-w: 240px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Element Plus 深色覆盖（对齐自动化运维系统） */
+.el-button--primary {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed) !important;
+  border: none !important;
+  box-shadow: 0 4px 18px rgba(139, 92, 246, 0.35) !important;
+  font-weight: 600 !important;
+}
+
+.el-button--primary:hover {
+  background: linear-gradient(135deg, #9d6ef8, #8b5cf6) !important;
+}
+
+.el-button {
+  --el-button-bg-color: rgba(255, 255, 255, 0.04);
+  --el-button-border-color: rgba(255, 255, 255, 0.08);
+  --el-button-text-color: var(--text-muted);
+  border-radius: var(--radius-sm) !important;
+}
+
+.el-input__wrapper {
+  background: rgba(255, 255, 255, 0.03) !important;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06) inset !important;
+}
+
+.el-input__inner {
+  color: var(--text) !important;
+}
+
+.el-collapse {
+  --el-collapse-header-bg-color: rgba(255, 255, 255, 0.03);
+  --el-collapse-content-bg-color: rgba(255, 255, 255, 0.02);
+  --el-collapse-border-color: var(--border);
+  --el-collapse-header-text-color: var(--text);
+  --el-collapse-content-text-color: var(--text-muted);
+  border-radius: var(--radius) !important;
+  overflow: hidden;
+}
+
+.el-table {
+  --el-table-bg-color: transparent;
+  --el-table-tr-bg-color: transparent;
+  --el-table-header-bg-color: rgba(255, 255, 255, 0.02);
+  --el-table-border-color: rgba(255, 255, 255, 0.04);
+  --el-table-text-color: var(--text);
+  --el-table-header-text-color: var(--text-dim);
+  --el-table-row-hover-bg-color: rgba(139, 92, 246, 0.05);
+  --el-table-striped-bg-color: transparent;
+}
+
+.el-empty__description p {
+  color: var(--text-dim);
+}
+
+.el-drawer {
+  --el-drawer-bg-color: var(--bg-surface);
+}
+
+.el-dialog {
+  --el-dialog-bg-color: var(--bg-surface);
+  --el-dialog-title-font-size: 16px;
+}
+
+.el-form-item__label {
+  color: var(--text-muted) !important;
+}
+
+.el-select .el-input__wrapper {
+  background: rgba(255, 255, 255, 0.03) !important;
+}

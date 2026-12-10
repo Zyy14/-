@@ -1,0 +1,56 @@
+# Secrets & local env
+.env
+.mcp.json
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# macOS / IDE / agent
+.DS_Store
+.cursor/
+.superpowers/
+.idea/
+*.swp
+*~
+
+# Runtime data (keep placeholders via .gitkeep)
+data/batches.db
+data/logs/
+data/sos_messages.json
+data/feishu_sos_webhook.txt
+data/duns_remote_queue/
+
+# Outputs & material pools (keep dir via .gitkeep)
+output/*
+!output/.gitkeep
+料子资源/*
+!料子资源/.gitkeep
+企业查询结果/*
+!企业查询结果/.gitkeep
+压缩zip/
+
+# Frontend build / deps / editor
+web/node_modules/
+web/dist/
+web/.vscode/
+
+# Backups & local history
+backup/
+blacklist_history.json
+blacklist_history.bak_*
+
+# Spreadsheets & code pack zips
+*.xlsx
+料子处理_代码包_*.zip

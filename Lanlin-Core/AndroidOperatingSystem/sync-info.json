@@ -1,0 +1,16 @@
+{
+  "branches": {
+    "master": {
+      "active": true,
+      "commit": "63ca2b784db35526e33a6dadb28233d7828416d0",
+      "files": 115,
+      "tree": "95959d5f54fe5ca64c4c4a45b74c549d761451f4"
+    }
+  },
+  "bundle_sha256": "772b04ecac2f5d1c9e8cb7e84f3c9a94610f4fa3fe0766b186f89048f6442470",
+  "source": "https://codeup.aliyun.com/6366640f0cd435624679b545/Lanlin-Core/AndroidOperatingSystem.git",
+  "source_commits": 1,
+  "source_refs": [
+    "refs/heads/master 63ca2b784db35526e33a6dadb28233d7828416d0"
+  ]
+}
