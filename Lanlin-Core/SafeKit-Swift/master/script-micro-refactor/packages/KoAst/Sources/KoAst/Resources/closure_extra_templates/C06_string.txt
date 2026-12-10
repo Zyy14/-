@@ -1,0 +1,5 @@
+# title: UserDefaults String UTF8 可编码时写入
+let _udKey = "{closure}" + ".c06"
+if {name}.data(using: .utf8) != nil {
+    UserDefaults.standard.set({name}, forKey: _udKey)
+}

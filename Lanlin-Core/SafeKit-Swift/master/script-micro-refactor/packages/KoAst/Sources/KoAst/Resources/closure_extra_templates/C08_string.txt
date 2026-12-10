@@ -1,0 +1,5 @@
+# title: UserDefaults 字典字段条件写入
+let _udKey = "{closure}" + ".c08"
+if !{name}.isEmpty {
+    UserDefaults.standard.set(["v": {name}], forKey: _udKey)
+}

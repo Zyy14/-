@@ -1,0 +1,5 @@
+# title: UserDefaults String 非空时写入
+let _udKey = "{closure}" + ".c01"
+if !{name}.isEmpty {
+    UserDefaults.standard.set({name}, forKey: _udKey)
+}

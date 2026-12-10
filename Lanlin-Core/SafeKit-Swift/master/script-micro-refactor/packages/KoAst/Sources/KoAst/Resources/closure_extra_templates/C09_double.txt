@@ -1,0 +1,5 @@
+# title: UserDefaults Double 非负时写入
+let _udKey = "{closure}" + ".c09"
+if {name} >= 0 {
+    UserDefaults.standard.set({name}, forKey: _udKey)
+}

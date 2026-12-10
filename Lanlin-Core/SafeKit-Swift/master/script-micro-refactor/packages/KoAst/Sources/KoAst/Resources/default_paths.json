@@ -1,0 +1,6 @@
+{
+  "source_roots": [
+    "../../Runner/src"
+  ],
+  "note": "External shell files are discovered by ko_loginRootViewController( outside Core; see KoProjectPaths.discoverExternalLoginRootCallerURLs()."
+}

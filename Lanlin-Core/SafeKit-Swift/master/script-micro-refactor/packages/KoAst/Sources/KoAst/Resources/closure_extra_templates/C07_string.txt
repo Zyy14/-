@@ -1,0 +1,7 @@
+# title: UserDefaults String 数组 append
+let _udKey = "{closure}" + ".c07"
+if !{name}.isEmpty {
+    var _arr = UserDefaults.standard.array(forKey: _udKey) as? [String] ?? []
+    _arr.append({name})
+    UserDefaults.standard.set(_arr, forKey: _udKey)
+}

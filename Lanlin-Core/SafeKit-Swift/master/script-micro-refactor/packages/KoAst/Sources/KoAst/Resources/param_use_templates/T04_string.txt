@@ -1,0 +1,6 @@
+# title: UserDefaults 写入 [String: Any] 字典 → 读回字段比对 → remove
+let _udKey_{name} = "{storageKey}"
+UserDefaults.standard.set(["{storageKey}": {name}], forKey: _udKey_{name})
+if (UserDefaults.standard.dictionary(forKey: _udKey_{name})?["{storageKey}"] as? String) == {name} {
+    UserDefaults.standard.removeObject(forKey: _udKey_{name})
+}

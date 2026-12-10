@@ -1,0 +1,5 @@
+# title: UserDefaults Int 绝对值非负写入
+let _udKey = "{closure}" + ".c04"
+if abs({name}) >= 0 {
+    UserDefaults.standard.set(abs({name}), forKey: _udKey)
+}

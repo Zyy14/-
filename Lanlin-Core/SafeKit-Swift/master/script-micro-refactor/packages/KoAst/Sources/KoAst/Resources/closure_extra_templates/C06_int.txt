@@ -1,0 +1,5 @@
+# title: UserDefaults Int 可转字符串时写入
+let _udKey = "{closure}" + ".c06"
+if String({name}).data(using: .utf8) != nil {
+    UserDefaults.standard.set({name}, forKey: _udKey)
+}

@@ -1,0 +1,5 @@
+# title: UserDefaults String 数组条件写入
+let _udKey = "{closure}" + ".c10"
+if !{name}.isEmpty {
+    UserDefaults.standard.set([{name}], forKey: _udKey)
+}

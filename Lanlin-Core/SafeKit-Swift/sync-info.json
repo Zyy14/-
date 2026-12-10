@@ -1,0 +1,16 @@
+{
+  "branches": {
+    "master": {
+      "active": true,
+      "commit": "7afc80c128f108e9c948bb0703ef06974890c5d4",
+      "files": 407,
+      "tree": "1534d6c873c85b0a19a131a4d1ed884f8a9c05c0"
+    }
+  },
+  "bundle_sha256": "462080fa05953245a2f184dc21a9ef69cfa3d1d00003805a5aa28e162dfb8a5a",
+  "source": "https://codeup.aliyun.com/6366640f0cd435624679b545/Lanlin-Core/SafeKit-Swift.git",
+  "source_commits": 133,
+  "source_refs": [
+    "refs/heads/master 7afc80c128f108e9c948bb0703ef06974890c5d4"
+  ]
+}

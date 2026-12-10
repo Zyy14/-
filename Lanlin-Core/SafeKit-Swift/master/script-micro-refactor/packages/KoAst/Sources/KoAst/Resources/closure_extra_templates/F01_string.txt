@@ -1,0 +1,4 @@
+# title: FileManager 临时 mark 文件写入后删除
+let _markPath = FileManager.default.temporaryDirectory.appendingPathComponent("{closure}" + ".mark")
+try? {name}.write(to: _markPath, atomically: true, encoding: .utf8)
+try? FileManager.default.removeItem(at: _markPath)

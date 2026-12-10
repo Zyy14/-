@@ -1,0 +1,5 @@
+# title: UserDefaults UInt 条件写入
+let _udKey = "{closure}" + ".c01"
+if Int({name}) >= 0 {
+    UserDefaults.standard.set(Int({name}), forKey: _udKey)
+}

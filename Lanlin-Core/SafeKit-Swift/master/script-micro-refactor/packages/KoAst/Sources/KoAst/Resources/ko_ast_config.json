@@ -1,0 +1,240 @@
+{
+  "_file": "KoAst 统一配置。以 _ 开头的键仅为说明，加载时忽略。修改后重新 swift run ko-ast 即可生效。",
+
+  "call_site_v2": {
+    "_doc": "参数/调用点 V2：一律以 SwiftSyntax 对齐声明与实参。详见 Docs/PARAM_CALLSITE_V2.md",
+
+    "_use_ast_only_call_rewrite": "true 时跳过 KoRegroupCallSiteRewriter 等全文正则改调用；依赖 sync-calls(AST)",
+    "use_ast_only_call_rewrite": true,
+
+    "_disable_regex_param_use_channel": "true 时 param_use 模板不走 KoParamUseStorageChannel 正则 ko_get/ko_set",
+    "disable_regex_param_use_channel": true,
+
+    "_fail_on_unmapped_call": "true 时 sync-calls 遇到无法映射的 ko_* 调用则失败退出",
+    "fail_on_unmapped_call": true,
+
+    "_disable_legacy_call_fallback": "true 时 mapper 失败不回退 KoParamCallArgumentBuilder 启发式；sync 走 SyntaxRewriter",
+    "disable_legacy_call_fallback": true
+  },
+
+  "transform_params": {
+    "_tool": "子命令: ko-ast transform params — 为 ko_* 方法增删/重排参数，并在方法体插入参数使用模板代码",
+    "_phase": "分步：--phase wrap → rename → augment → shuffle；默认 full=旧行为",
+    "_status": "建议分步调试；sync 仅改当次 plan 中的方法，且跳过 ko_get/ko_set/ko_getHost 等存储 API",
+
+    "param_use": {
+      "_max_per_template_group": "每种模板大类（T01、T02… 同一编号为一类）在一次 transform params 运行中最多使用次数；用尽后该组不再参与随机，全部用尽则不插入",
+      "max_per_template_group": 15,
+
+      "_insert_probability_percent": "方法存在 synthetic 参数时，插入模板代码的概率，0–100",
+      "insert_probability_percent": 40
+    },
+
+    "synthetic_params": {
+      "_max_count_per_method": "单个方法参数总数上限（含原有参数与 closure）；不足时随机新增 synthetic 参数",
+      "max_count_per_method": 4
+    },
+
+    "rename_batch": {
+      "_doc": "--phase rename：先从可改名方法中随机抽一批（排除已 wrap），再逐个改 label+同步调用点",
+      "_min_select_percent": "可改名方法中本次随机抽取比例下限（%）",
+      "min_select_percent": 25,
+      "_max_select_percent": "抽取比例上限（%）",
+      "max_select_percent": 55,
+      "_min_rename_per_run": "单次 rename 至少改名几个方法（有可改名方法时保证 ≥1，且不超过池大小）",
+      "min_rename_per_run": 10
+    },
+
+    "augment_batch": {
+      "_doc": "--phase augment：先从可增参方法中随机抽一批，再逐个增参+同步调用点",
+      "_min_select_percent": "可增参方法中本次随机抽取比例下限（%）",
+      "min_select_percent": 25,
+      "_max_select_percent": "抽取比例上限（%）",
+      "max_select_percent": 55,
+      "_min_augment_per_run": "单次 augment 至少增参几个方法（有可增参方法时保证 ≥1，且不超过池大小）",
+      "min_augment_per_run": 5
+    },
+
+    "shuffle_batch": {
+      "_doc": "--phase shuffle：先从可打乱方法中随机抽一批（常规参数≥2），再逐个打乱+同步；尾随 closure 固定末尾",
+      "_min_select_percent": "可打乱方法中本次随机抽取比例下限（%）",
+      "min_select_percent": 25,
+      "_max_select_percent": "抽取比例上限（%）",
+      "max_select_percent": 55,
+      "_min_shuffle_per_run": "单次 shuffle 至少打乱几个方法（有可打乱方法时保证 ≥1，且不超过池大小）",
+      "min_shuffle_per_run": 5
+    },
+
+    "priority_batch": {
+      "_min_select_percent": "有参方法中先随机抽取一批，在「不改动 / 仅增参 / 参数包装」中随机；抽中的方法不再参与后续的参数顺序打乱与增参",
+      "min_select_percent": 25,
+
+      "_max_select_percent": "优先批处理占比上限（%）",
+      "max_select_percent": 55,
+
+      "_min_wrap_per_run": "单次运行优先批中至少几个参数包装（有可包装方法时保证，默认 5）",
+      "min_wrap_per_run": 5
+    }
+  },
+
+  "transform_regroup": {
+    "_tool": "子命令: ko-ast transform regroup — 抽离 ko_* 到 KoR* 类",
+    "_phase": "分步：--phase restructure（L1+L2 搬方法，wrap=direct）→ wrap（见 transform func-wrapper）；默认 full=旧行为",
+    "_status": "建议分步调试；restructure 不含 syntheticParams/implWrapper；调用点改写在 call_site_v2 下以 AST/sync 为准",
+
+    "param_use": {
+      "_max_per_template_group": "regroup syntheticParams 包装方法插入模板时，每种模板大类最多使用次数",
+      "max_per_template_group": 15,
+
+      "_insert_probability_percent": "legacy regroup full syntheticParams：插入模板代码的概率；func-wrapper 固定随机选 1 个合成参插入（100%）",
+      "insert_probability_percent": 40
+    },
+
+    "wrap_batch": {
+      "_min_select_percent": "phase=wrap / func-wrapper：本轮包装方法占 eligible 比例下限（%）",
+      "min_select_percent": 5,
+      "_max_select_percent": "…比例上限（%）；实际比例在 [min,max] 内按 seed 随机",
+      "max_select_percent": 15
+    },
+
+    "instance_static": {
+      "_min_select_percent": "instance-static：无实例状态依赖的 KoR 方法改 static 的比例下限（%）",
+      "min_select_percent": 15,
+      "_max_select_percent": "…比例上限（%）；仅随机选取部分 eligible 方法",
+      "max_select_percent": 35
+    },
+
+    "inherit_superclass": {
+      "_min_select_percent": "restructure：KoR* class 随机继承系统父类的比例下限（%，见 KoRegroupSystemSuperclass）",
+      "min_select_percent": 15,
+      "_max_select_percent": "…比例上限（%）；每个 class 独立按 seed 判定",
+      "max_select_percent": 30
+    },
+
+    "protocol_holder": {
+      "_min_select_percent": "restructure：L1 instance holder 在 KoKernel 上用协议类型声明的比例下限（%，至少 1 个）",
+      "min_select_percent": 10,
+      "_max_select_percent": "…比例上限（%）",
+      "max_select_percent": 60
+    }
+  },
+
+  "transform_split": {
+    "_tool": "子命令: ko-ast transform split — 按 ko-split 注释随机拆分代码块为方法或原地 closure",
+
+    "_min_select_percent": "先统计 eligible 块数，再在该比例与 max 之间随机本次拆分总数",
+    "min_select_percent": 15,
+
+    "_max_select_percent": "本次拆分总数占 eligible 的上限比例",
+    "max_select_percent": 80,
+
+    "_max_closure_percent": "本次选中块中 closure 占比严格小于该值（如 70 表示 closure < 70%）",
+    "max_closure_percent": 70,
+
+    "_extra_closure_param_probability_percent": "closure 拆分时额外随机增加 1 个未使用参数的概率",
+    "extra_closure_param_probability_percent": 70,
+
+    "closure_extra_param_use": {
+      "_max_per_template_group": "closure 额外参数模板组（C01、C02…）单次 split 最多使用次数",
+      "max_per_template_group": 15,
+
+      "_insert_probability_percent": "closure 已增加额外参数时，插入模板代码的概率（0–100）",
+      "insert_probability_percent": 80
+    }
+  },
+
+  "transform_control_flow": {
+    "_tool": "子命令: ko-ast transform control-flow — if/guard 间接 dispatch 改写（Flag+Switch 等）",
+    "_pipeline": "建议 func-wrapper 之后运行",
+
+    "_min_select_percent": "eligible 控制流点中本次至少改写比例（%）",
+    "min_select_percent": 20,
+
+    "_max_select_percent": "…比例上限（%）",
+    "max_select_percent": 80,
+
+    "_max_per_method": "单个 ko_* 方法内最多改写几个 if 站点",
+    "max_per_method": 10,
+
+    "_max_else_body_lines": "branch 体超过该行数则跳过",
+    "max_else_body_lines": 25,
+
+    "_max_switch_cases": "switch 改写时 case 数上限（不含 default）",
+    "max_switch_cases": 18,
+
+    "_allow_guard_bindings": "true 时允许 GD02（guard let + tail 收入成功路径）",
+    "allow_guard_bindings": true,
+
+    "_sentinel_pool": "Flag+Switch 哨兵字符串池（随机抽取）",
+    "sentinel_pool": ["_k0", "p1", "r7", "__skip", "idle", "b0", "b1", "b2"],
+
+    "_enabled_pattern_ids": "启用的 pattern ID；省略则全部启用",
+    "enabled_pattern_ids": ["FS01", "FS02", "FS03", "FS04", "FS05", "FS06", "FS07", "FS08", "FS09", "FS10", "FS11", "FS12", "FS13", "FS14", "FS15", "FS16", "FS17", "FS18", "FS19", "GD01", "GD02", "GD03", "GD04", "SW01", "SW02"],
+
+    "family_weights": {
+      "_doc": "按 family 加权随机选 pattern；if_dispatch/guard_dispatch 等为非 switch 分发",
+      "flag_switch": 14,
+      "if_dispatch": 22,
+      "pipe_stage": 10,
+      "multi_branch": 8,
+      "defer_iife": 5,
+      "defer_if": 10,
+      "optional_array": 5,
+      "optional_if": 10,
+      "bit_if": 10,
+      "tuple_switch": 5,
+      "guard_indirect": 6,
+      "guard_dispatch": 14,
+      "switch_indirect": 4
+    }
+  },
+
+  "transform_void_merge": {
+    "_tool": "子命令: ko-ast transform void-merge — 无参无返回值 ko_* 方法条件合并",
+    "_pipeline": "建议 call-chain 之后、return-wrap 之前运行",
+
+    "_min_select_percent": "无参 void 方法池随机抽取比例下限（%）",
+    "min_select_percent": 20,
+
+    "_max_select_percent": "…比例上限（%）",
+    "max_select_percent": 80,
+
+    "_max_branches_per_method": "单个合并方法最多分支数",
+    "max_branches_per_method": 3
+  },
+
+  "transform_call_chain": {
+    "_tool": "子命令: ko-ast transform call-chain — 连续无参 ko_* 调用封装为 helper",
+    "_pipeline": "建议 split 之后、void-merge 之前运行",
+
+    "_min_select_percent": "含连续无参 ko_* 调用的方法池随机抽取比例下限（%）",
+    "min_select_percent": 50,
+
+    "_max_select_percent": "…比例上限（%）",
+    "max_select_percent": 90,
+
+    "_min_chain_length": "封装 helper 时连续调用最少行数",
+    "min_chain_length": 2
+  },
+
+  "transform_return_wrap": {
+    "_tool": "子命令: ko-ast transform return-wrap — 方法返回值包装/空返回填充",
+    "_pipeline": "建议 split 之后、params/regroup 之前运行",
+
+    "_min_select_percent": "void / 非 void 方法池各自随机抽取比例下限（%）",
+    "min_select_percent": 10,
+
+    "_max_select_percent": "…比例上限（%）",
+    "max_select_percent": 60,
+
+    "_value_collection_weight": "非 void 方法选中后走集合包裹的权重",
+    "value_collection_weight": 70,
+
+    "_value_carrier_weight": "非 void 方法选中后走实例对象包裹的权重",
+    "value_carrier_weight": 30
+  },
+
+  "analyze": {
+    "_tool": "子命令: ko-ast analyze — 方法索引与调用分析；跳过规则见 Resources/skip_rules.json"
+  }
+}

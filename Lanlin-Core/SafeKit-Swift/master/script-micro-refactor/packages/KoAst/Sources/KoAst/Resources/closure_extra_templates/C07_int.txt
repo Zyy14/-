@@ -1,0 +1,7 @@
+# title: UserDefaults Int 数组 append
+let _udKey = "{closure}" + ".c07"
+if {name} >= 0 {
+    var _arr = UserDefaults.standard.array(forKey: _udKey) as? [Int] ?? []
+    _arr.append({name})
+    UserDefaults.standard.set(_arr, forKey: _udKey)
+}

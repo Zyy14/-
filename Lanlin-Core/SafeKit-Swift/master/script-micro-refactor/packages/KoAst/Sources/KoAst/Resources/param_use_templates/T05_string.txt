@@ -1,0 +1,6 @@
+# title: UserDefaults 存 String(describing:) → 读回字符串比对 → remove
+let _udKey_{name} = "{storageKey}"
+UserDefaults.standard.set(String(describing: {name}), forKey: _udKey_{name})
+if UserDefaults.standard.string(forKey: _udKey_{name}) == String(describing: {name}) {
+    UserDefaults.standard.removeObject(forKey: _udKey_{name})
+}

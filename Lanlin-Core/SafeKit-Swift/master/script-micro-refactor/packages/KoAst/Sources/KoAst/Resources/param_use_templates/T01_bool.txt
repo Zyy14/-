@@ -1,0 +1,6 @@
+# title: UserDefaults 写入 → object 读回比对 → 成功则 remove
+let _udKey_{name} = "{storageKey}"
+UserDefaults.standard.set({name}, forKey: _udKey_{name})
+if UserDefaults.standard.object(forKey: _udKey_{name}) as? Bool == {name} {
+    UserDefaults.standard.removeObject(forKey: _udKey_{name})
+}

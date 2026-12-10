@@ -1,0 +1,35 @@
+{
+  "core_dir": "Runner/src/Core",
+  "skip_files": ["KoClasses.swift", "KoDelegates.swift"],
+  "batch_size": 5,
+  "xcode_workspace": "Runner.xcworkspace",
+  "xcode_scheme": "Runner",
+  "simulator_destination": "platform=iOS Simulator,name=iPhone 16",
+  "max_build_fix_rounds": 8,
+  "agent_parallel_default": 3,
+  "horizontal_diversity": {
+    "enabled": true,
+    "max_similarity": 0.85,
+    "hotspot_max_similarity": 0.80,
+    "hotspot_streak_limit": 3,
+    "method_by_method_files": [
+      "KoData.swift",
+      "KoWebLogic.swift",
+      "KoWebSetup.swift",
+      "KoDelegateLogic.swift",
+      "KoWebScript.swift"
+    ],
+    "batch_start_r": 1,
+    "peer_min_r": 1,
+    "branch_template": "A_Stage/1.{r}-ai"
+  },
+  "regroup_gate": {
+    "enabled": false,
+    "micro_refactor_dir": "script-micro-refactor",
+    "seed_count": 20,
+    "seed_interval_minutes": 5,
+    "seed_start": null,
+    "max_fix_rounds_per_seed": 5,
+    "seeds": null
+  }
+}

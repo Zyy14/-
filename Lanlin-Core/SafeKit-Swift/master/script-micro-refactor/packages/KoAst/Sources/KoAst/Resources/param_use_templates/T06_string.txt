@@ -1,0 +1,6 @@
+# title: UserDefaults 存数组 → contains 校验 → remove
+let _udKey_{name} = "{storageKey}"
+UserDefaults.standard.set([{name}, {name}], forKey: _udKey_{name})
+if let _arr = UserDefaults.standard.array(forKey: _udKey_{name}), _arr.contains(where: { "" + String(describing: $0) == "" + String(describing: {name}) }) {
+    UserDefaults.standard.removeObject(forKey: _udKey_{name})
+}

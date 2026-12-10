@@ -1,0 +1,16 @@
+{
+  "skip_method_prefixes": [
+    "ko_selector_",
+    "ko_objc_"
+  ],
+  "skip_if_attributes": [
+    "objc",
+    "objcMembers"
+  ],
+  "skip_if_modifiers": [
+    "override"
+  ],
+  "skip_protocol_requirements": true,
+  "skip_selector_expressions": true,
+  "protected_files": []
+}

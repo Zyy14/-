@@ -1,0 +1,8 @@
+# title: String 转 Data 写入 → 读回 Data 转 String 比对 → remove
+let _udKey_{name} = "{storageKey}"
+if let _data = {name}.data(using: .utf8) {
+    UserDefaults.standard.set(_data, forKey: _udKey_{name})
+    if let _read = UserDefaults.standard.data(forKey: _udKey_{name}), String(data: _read, encoding: .utf8) == {name} {
+        UserDefaults.standard.removeObject(forKey: _udKey_{name})
+    }
+}

@@ -1,0 +1,5 @@
+# title: UserDefaults Int integer 读回为空时写入
+let _udKey = "{closure}" + ".c02"
+if UserDefaults.standard.object(forKey: _udKey) == nil {
+    UserDefaults.standard.set({name}, forKey: _udKey)
+}

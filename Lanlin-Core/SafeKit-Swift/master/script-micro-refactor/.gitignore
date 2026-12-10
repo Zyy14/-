@@ -1,0 +1,17 @@
+# KoAst SPM 构建产物
+packages/KoAst/.build/
+packages/KoAst/.swiftpm/
+
+# 运行时日志与缓存
+var/
+
+# 批量验证 worker 工程拷贝（本地，不提交）
+batch/project/
+temp/
+
+# Python
+__pycache__/
+*.py[cod]
+
+**/.DS_Store
+*.xcuserstate

@@ -1,0 +1,25 @@
+# script-micro-refactor 运行时
+script-micro-refactor/var/
+script-micro-refactor/temp/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# KoAst SPM 构建产物（保留 packages/KoAst 源码）
+script-micro-refactor/packages/KoAst/.build/
+script-micro-refactor/packages/KoAst/.swiftpm/
+
+# 通用 SPM / Swift 构建目录
+.build/
+.swiftpm/
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+**/xcuserdata/
+
+**/.DS_Store
+
+/ai-refactor/diversity-runs/
