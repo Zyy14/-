@@ -1,0 +1,210 @@
+{
+  "_meta": {
+    "theme": "fruit",
+    "total": 25,
+    "note": "两条调性分支。【暗示分支】rear_lobes/glossy_cleft/juicy_splash/paired_glossy/curved_form/dewy_closeup：靠造型/光泽/湿润隐喻（🍑=翘臀、💦=湿润）传递成熟挑逗感，绝不拟人化（无脸/眼/嘴/四肢/墨镜）。【潮酷分支】cool_mascot：带态度的水果吉祥物（墨镜/酷表情），潮玩贴纸感，刻意避开低龄萌系；sparkle_pop：干净水果 + ✨闪点 + 粗黑描边卡通，无拟人。类别键与 _FRUIT_CATEGORY_ROTATION 对齐，供 base_prompt 轮换。",
+    "categories": {
+      "rear_lobes": 3,
+      "glossy_cleft": 3,
+      "juicy_splash": 3,
+      "paired_glossy": 3,
+      "curved_form": 3,
+      "dewy_closeup": 3,
+      "cool_mascot": 3,
+      "sparkle_pop": 4
+    }
+  },
+  "categories": {
+    "rear_lobes": [
+      {
+        "source": "seed",
+        "brand_name": "Peachy",
+        "prompt": "A modern app logo featuring a single plump, ripe peach shown from a rear three-quarter angle, emphasizing two full rounded lobes split by a deep central cleft. The curves are swollen and glossy, catching soft rim light along the contour for a sensual, suggestive silhouette. A short stem with one small green leaf sits at the top. The surface has a smooth blush gradient from warm peach to rosy pink with a subtle wet sheen and a few tiny highlights. The background is a smooth magenta-to-purple gradient. Mature, alluring, playfully suggestive mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "soft_3d",
+        "color_scheme": "Blush peach (#FFB7A3) to rosy pink (#FF7E9D) on the fruit, warm rim highlight, magenta (#E0218A) to deep purple (#5B2A86) gradient background. Mood: warm, sensual, inviting."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Plummy",
+        "prompt": "A modern app logo featuring a single ripe plum from a rear angle, its two full rounded lobes divided by a soft deep groove, swollen and taut. The skin is a deep glossy crimson-purple with a slick reflective sheen and a soft highlight tracing each curve. The background is a moody dark plum gradient with a warm glow behind the fruit. Sensual, mature, suggestive silhouette, never cartoonish. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "glossy_realistic",
+        "color_scheme": "Deep crimson-purple (#7B1E3B to #B0204E) fruit with glossy highlights, dark plum background (#2A0E1E) with warm rim glow. Mood: moody, sensual, ripe."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Ripe",
+        "prompt": "A modern app logo featuring a single glossy ripe apple from a rear-view perspective, emphasizing two prominent rounded lobes and a deep central cleft, giving a playful, suggestive curved form. Several shiny highlights and small water droplets are scattered across its taut red surface. A short brown stem and single green leaf at top. The background is a vibrant crimson-to-pink gradient. Mature, alluring, glossy and inviting. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "glossy_realistic",
+        "color_scheme": "Vibrant red (#E2243B) apple with bright highlights and droplets, crimson (#C8102E) to pink (#FF5E8A) gradient background. Mood: bold, juicy, suggestive."
+      }
+    ],
+    "glossy_cleft": [
+      {
+        "source": "seed",
+        "brand_name": "Cleft",
+        "prompt": "A modern app logo featuring a single ripe peach viewed from the front with a prominent deep cleft running down the center. The fruit is swollen and glossy, the groove glistening with a wet sheen and a few beads of moisture catching the light. Smooth blush gradient skin from yellow-orange to deep rose. A small green leaf at the top. The background is a warm coral-to-magenta gradient with a soft glow. Alluring, mature, suggestive, never childish. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "soft_3d",
+        "color_scheme": "Yellow-orange (#FFC04D) to deep rose (#FF5E7E) peach with wet highlights, coral (#FF6B6B) to magenta (#D6336C) gradient background. Mood: warm, glossy, inviting."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Figue",
+        "prompt": "A modern app logo featuring a single ripe fig split open down the center to reveal its glistening soft pink-red flesh, the parted skin framing a deep glossy cleft. Tiny seeds and a dewy wet sheen catch the light. Deep purple skin outside, blush flesh inside. The background is a moody plum gradient with a subtle warm halo. Sensual, ripe, suggestive and tasteful. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "glossy_realistic",
+        "color_scheme": "Deep purple (#5C2A5E) fig skin, blush pink-red (#E8567B) inner flesh, plum (#2E1430) gradient background with warm halo. Mood: sensual, ripe, intimate."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Nectar",
+        "prompt": "A modern app logo featuring a single glossy peach from the front, a soft deep cleft dividing its plump rounded form, rendered in a clean bold flat-vector style with a thick outline. A subtle highlight curve and two small droplets suggest a wet, juicy surface. Warm peach-pink body, small green leaf. The background is a bold fuchsia gradient with halftone dots. Modern, alluring, playfully suggestive. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "flat_vector",
+        "color_scheme": "Warm peach-pink (#FF9E8A) fruit with black outline, fuchsia (#FF007F) to pink (#FF5EAE) gradient background. Mood: bold, modern, suggestive."
+      }
+    ],
+    "juicy_splash": [
+      {
+        "source": "seed",
+        "brand_name": "Splash",
+        "prompt": "A modern app logo featuring a plump ripe peach caught mid-motion with juice and water beading and dripping down its swollen curves, droplets sliding off the surface and a soft splash arcing around it. The skin is glossy blush-pink with bright wet highlights. The background is a vibrant magenta gradient. Ripe, wet, sensual freshness, conveying suggestive energy without any face or limbs. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "glossy_realistic",
+        "color_scheme": "Blush-pink (#FF9AAE) peach with glossy droplets, vibrant magenta (#E0218A) to purple (#6A1B9A) gradient background. Mood: energetic, wet, sensual."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Drip",
+        "prompt": "A modern app logo featuring a pair of glossy cherries with juice droplets and water beading down their swollen curves, a few drips sliding to the tip. Saturated crimson bodies with bright wet highlights, a slick green stem. The background is a dark gradient with a warm glowing halo behind the fruit. Ripe, dripping, suggestive and tasteful. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "glossy_realistic",
+        "color_scheme": "Saturated crimson (#C2143B) cherries with wet highlights, dark background (#1A0810) with warm orange-red halo (#FF6B6B). Mood: moody, dripping, sensual."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Juicy",
+        "prompt": "A modern app logo featuring a swollen ripe mango with glossy juice running down its curved form and droplets scattered around it. The skin gradients from golden yellow to warm orange-red with a slick reflective sheen and bright highlights. The background is a sunny warm gradient with a soft glow. Plump, juicy, sensually inviting, never anthropomorphized. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "soft_3d",
+        "color_scheme": "Golden yellow (#FFC107) to orange-red (#FF6B35) mango with glossy highlights, warm yellow-orange gradient background. Mood: warm, juicy, inviting."
+      }
+    ],
+    "paired_glossy": [
+      {
+        "source": "seed",
+        "brand_name": "Pair",
+        "prompt": "A modern app logo featuring a pair of full rounded cherries resting together, touching and overlapping, both swollen and glossy with soft bright highlights, the doubled curves reading as playfully suggestive. A slick bright green stem joins them. The background is a radial gradient from deep purple at the edges to bright magenta in the center. Mature, alluring, glossy. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "soft_3d",
+        "color_scheme": "Vibrant pink-red (#F0356B) cherries with glossy highlights, green (#6BBE4A) stem, radial purple (#5B2A86) to magenta (#E0218A) background. Mood: playful, glossy, suggestive."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Twins",
+        "prompt": "A modern app logo featuring a pair of plump ripe plums nestled side by side, their full rounded forms touching to form a soft central groove. Deep glossy purple-crimson skin with a slick sheen and soft highlights tracing each curve. The background is a moody dark gradient with a warm rim glow. Sensual, ripe, suggestive silhouette. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "glossy_realistic",
+        "color_scheme": "Glossy purple-crimson (#7B1E3B) plums, dark gradient (#241020) background with warm rim glow. Mood: moody, ripe, sensual."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Duo",
+        "prompt": "A modern app logo featuring two glossy peaches resting together, swollen and overlapping, each with a soft cleft, rendered in a clean bold flat-vector style with thick outlines and subtle wet highlights. Warm blush-pink bodies, small green leaves. The background is a bold gradient from coral to magenta with halftone dots. Modern, playful, suggestive. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "flat_vector",
+        "color_scheme": "Blush-pink (#FF9E8A) peaches with black outline, coral (#FF6B6B) to magenta (#D6336C) gradient background. Mood: bold, playful, suggestive."
+      }
+    ],
+    "curved_form": [
+      {
+        "source": "seed",
+        "brand_name": "Curve",
+        "prompt": "A modern app logo featuring a single glossy banana with a smooth, sensual tapering curve, angled to emphasize its suggestive silhouette and ripe volume. Bright yellow skin with a slick reflective sheen, soft highlights running along the curve, and a subtle gradient toward the tips. The background is a smooth blue-to-pink gradient with a soft glow. Mature, glossy, playfully suggestive, never anthropomorphized. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "soft_3d",
+        "color_scheme": "Bright yellow (#FFD60A) banana with glossy highlights, blue-purple (#7B4DFF) to pink (#FF5EAE) gradient background. Mood: glossy, smooth, suggestive."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Aubergine",
+        "prompt": "A modern app logo featuring a single glossy eggplant with a smooth curved elongated form and a sensual tapering silhouette. Deep saturated purple skin with a strong slick reflective sheen and bright highlights tracing its curve, a small green calyx and stem at the top. The background is a rich purple gradient with a subtle warm glow. Mature, glossy, playfully suggestive. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "glossy_realistic",
+        "color_scheme": "Deep purple (#5D1A8B) eggplant with bright highlights, green (#6BBE4A) calyx, rich purple (#3A0F5C) gradient background with warm glow. Mood: glossy, sensual, bold."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Banane",
+        "prompt": "A modern app logo featuring a single curved banana rendered in a clean bold flat-vector style with a thick outline, its smooth tapering form angled for a suggestive silhouette. Bright yellow body with a subtle highlight curve. The background is a bold gradient from turquoise to magenta with halftone dots. Modern, playful, suggestive. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "flat_vector",
+        "color_scheme": "Bright yellow (#FFD60A) banana with black outline, turquoise (#1DD3B0) to magenta (#E0218A) gradient background. Mood: bold, modern, playful."
+      }
+    ],
+    "dewy_closeup": [
+      {
+        "source": "seed",
+        "brand_name": "Dewy",
+        "prompt": "A modern app logo featuring an extreme close-up of a ripe peach's swollen curved surface, the deep cleft filling much of the frame, skin dewy and beaded with countless tiny moisture droplets. Soft highlights trace the contour and the groove glistens with a wet sheen. Warm blush-pink gradient skin. The background is a soft magenta glow. Intimate, tactile, sensual and suggestive. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "glossy_realistic",
+        "color_scheme": "Warm blush-pink (#FF9AAE) peach skin with dewy droplets, soft magenta (#E0218A) glow background. Mood: intimate, dewy, sensual."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Halved",
+        "prompt": "A modern app logo featuring an extreme close-up of a halved papaya, its glossy curved inner cavity glistening with a wet sheen, the soft coral-orange flesh swollen and ripe with a cluster of glossy seeds nestled in the center groove. Soft highlights trace the curves. The background is a warm coral gradient with a soft glow. Intimate, ripe, suggestive and tasteful. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "glossy_realistic",
+        "color_scheme": "Coral-orange (#FF8C5A) papaya flesh with glossy seeds, warm coral (#FF6B6B) gradient background. Mood: ripe, intimate, sensual."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Bloom",
+        "prompt": "A modern app logo featuring an extreme close-up of a single ripe peach's plump curved surface, soft cleft visible, the skin rendered in a soft 3D style with a smooth blush gradient and a gentle dewy sheen with a few delicate droplets. Soft rim light sculpts the volume. The background is a deep rose gradient with a subtle glow. Intimate, soft, sensually suggestive. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "soft_3d",
+        "color_scheme": "Blush gradient peach (#FFB7A3 to #FF7E9D) with soft droplets and rim light, deep rose (#C9184A) gradient background. Mood: soft, intimate, sensual."
+      }
+    ],
+    "cool_mascot": [
+      {
+        "source": "seed",
+        "brand_name": "ShadeBerry",
+        "prompt": "A modern app logo featuring a single bold strawberry character with attitude, wearing slim black sunglasses and a confident smirk, rendered as a glossy designer-toy sticker with a thick black outline. The body is a saturated red with a single sharp highlight, tiny seed dots, and a small green leaf cap tilted like a cap. The pose reads cool and self-assured, streetwear vinyl-toy energy, not cute or babyish. The background is a bold magenta-to-purple gradient with a few scattered sparkles. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "designer_toy_sticker",
+        "color_scheme": "Saturated strawberry red (#E8243B) with black outline and white highlight, green (#4FA94D) leaf, magenta (#E0218A) to purple (#5B2A86) gradient background. Mood: cool, confident, street."
+      },
+      {
+        "source": "seed",
+        "brand_name": "DJ Nana",
+        "prompt": "A modern app logo featuring a single banana character with attitude, wearing chunky sunglasses and leaning back mid-groove, rendered as a glossy designer-toy sticker with a thick black outline and bold cel-shading. Bright yellow body with crisp highlights and subtle brown tips, a relaxed confident posture, nightclub vinyl-toy energy, deliberately not childish or kawaii. The background is a vibrant blue-to-magenta gradient with a few sparkle accents. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "designer_toy_sticker",
+        "color_scheme": "Bright yellow (#FFD60A) banana with black outline and cel-shading, blue-purple (#5B6BFF) to magenta (#E0218A) gradient background. Mood: cool, playful, confident."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Citro",
+        "prompt": "A modern app logo featuring a single lemon character with attitude, wearing aviator sunglasses and a cocky grin, rendered as a glossy designer-toy sticker with a thick black outline and clean cel-shading. Zesty yellow body with a crisp highlight and a small leaf, struck in a confident hands-on-hips style silhouette using only its rind contour, bold and edgy rather than cute. The background is a punchy coral-to-yellow gradient with scattered sparkles. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "designer_toy_sticker",
+        "color_scheme": "Zesty yellow (#FFE03A) lemon with black outline, green (#7AC74F) leaf, coral (#FF6B6B) to yellow (#FFD60A) gradient background. Mood: cocky, zesty, bold."
+      }
+    ],
+    "sparkle_pop": [
+      {
+        "source": "seed",
+        "brand_name": "Sparkleberry",
+        "prompt": "A modern app logo featuring a single clean glossy strawberry rendered in a bold cartoon style with a thick black outline and smooth cel-shading. Bright red body with crisp white highlights, tiny seed dots, and a fresh green leaf cap. A scatter of bright four-point sparkle stars surrounds the fruit for a pop, lively feel. No face, no limbs, no anthropomorphism. The background is a vivid magenta-to-pink gradient. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "sparkle_cartoon",
+        "color_scheme": "Bright red (#F0243B) strawberry with black outline and white highlights, green (#4FA94D) leaf, white sparkles, magenta (#E0218A) to pink (#FF5EAE) gradient background. Mood: fresh, poppy, clean."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Zesta",
+        "prompt": "A modern app logo featuring a single clean lemon with a small cut slice beside it, rendered in a bold cartoon style with a thick black outline and smooth cel-shading. Zesty yellow rind with a crisp highlight, the slice showing pale segmented flesh. Bright four-point sparkle stars pop around the fruit. No face, no limbs, no anthropomorphism. The background is a sunny coral-to-yellow gradient. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "sparkle_cartoon",
+        "color_scheme": "Zesty yellow (#FFE03A) lemon with black outline, pale yellow (#FFF4B0) slice, white sparkles, coral (#FF8C6B) to yellow (#FFD60A) gradient background. Mood: zesty, sunny, fresh."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Cherrize",
+        "prompt": "A modern app logo featuring a pair of clean glossy cherries joined by a slick stem, rendered in a bold cartoon style with a thick black outline and smooth cel-shading. Saturated red bodies with crisp white highlights and a bright green leaf. A scatter of four-point sparkle stars pops around them for a holographic, lively feel. No face, no limbs, no anthropomorphism. The background is a violet-to-magenta gradient. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "sparkle_cartoon",
+        "color_scheme": "Saturated red (#E8243B) cherries with black outline and white highlights, green (#4FA94D) leaf, white sparkles, violet (#7B4DFF) to magenta (#E0218A) gradient background. Mood: poppy, holographic, lively."
+      },
+      {
+        "source": "seed",
+        "brand_name": "Glossy3D",
+        "prompt": "A modern app logo featuring a fruit rendered in a clean, stylized 3D style. The form is rounded, full, and geometricized — smooth and simplified rather than realistic — with a glossy gradient material and no surface texture. Soft highlights and gentle shading sculpt a strong sense of three-dimensional volume. A small simplified geometric leaf sits at the top. A faint warm glow emanates from the center for a soft, inviting atmosphere, with a few tiny sparkle accents scattered around the fruit. Bright, clean, glossy and modern. Strictly no photographic realism, no fuzzy or furry surface, no fine skin texture or pores, no water droplets or dew, no noise or grain. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "soft_3d",
+        "color_scheme": "Smooth gradient 3D fruit with soft highlights and a warm central glow, tiny sparkle accents; specific fruit hue and background palette are matrix-driven. Mood: clean, glossy, modern."
+      }
+    ]
+  }
+}

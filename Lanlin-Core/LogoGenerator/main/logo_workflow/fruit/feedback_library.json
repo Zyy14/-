@@ -1,0 +1,44 @@
+{
+  "categories": {
+    "dual_character": [
+      {
+        "source": "gp_20260610_164921_logo_001",
+        "style_id": "soft_3d",
+        "style_name": "软3D水果",
+        "character": "",
+        "prompt": "A modern app logo for Peach Sparkle, featuring a stylized peach rendered in a neon glow style. The peach should have a glossy, liquid-like texture, transitioning smoothly from a light orange-pink to a vibrant fuchsia pink. A distinct, soft cleft should be visible. The outline of the peach should emit a bright, glowing light pink. Two small, four-pointed white stars should be positioned above and to the left of the peach, adding a sparkling effect. The background should be a deep, rich purple with a subtle, soft grid pattern. Square canvas, no rounded corners, no circular crop. No text. No app name."
+      },
+      {
+        "source": "gp_20260613_095555_logo_003",
+        "style_id": "watercolor_fruit",
+        "style_name": "水彩手绘",
+        "character": "",
+        "prompt": "A modern app logo for CherryPop, featuring two stylized, plump cherries. The cherries should be a vibrant, pastel pink with subtle white highlights to give them a glossy, fresh appearance. They are connected by a bright green stem with a single, stylized green leaf. The background is a radial gradient, transitioning from a deep, rich purple at the edges to a brighter magenta in the center, creating a soft glow. Two small, sparkling four-pointed white stars are positioned in the upper left corner, adding a touch of whimsy. The overall design should be in a clean, flat vector style with bold outlines, conveying a playful, sweet, and energetic feel. Square canvas, no rounded corners, no circular crop. No text. No app name."
+      }
+    ],
+    "gradient_energy": [
+      {
+        "source": "gp_20260610_164921_logo_002",
+        "style_id": "flat_vector",
+        "style_name": "扁平矢量",
+        "character": "",
+        "prompt": "A modern app logo for Mango Smile, featuring a stylized, anthropomorphic mango. The mango is bright yellow with a subtle orange-yellow gradient on its underside, outlined in a bold black line. It has a simple, friendly black curved smile. A small, vibrant green leaf and a black stem extend from the top. Three glossy white teardrop shapes, resembling juice or sweat drops, are playfully placed around the mango. The background is a vibrant pink gradient, transitioning to a lighter pink, with soft, white cloud-like shapes forming the bottom edge. The design should have a soft 3D render style with subtle shadows and highlights, conveying a cheerful and refreshing mood. Square canvas, no rounded corners, no circular crop. No text. No app name."
+      },
+      {
+        "source": "gp_20260613_095555_logo_001",
+        "style_id": "flat_vector",
+        "style_name": "扁平矢量",
+        "character": "",
+        "prompt": "A modern app logo for Peach, featuring a stylized peach. The peach is simplified to its core shape with a distinct cleft and a small, vibrant green leaf at the top. It has a soft 3D appearance with a thick white outline, giving it a sticker-like quality. The peach itself transitions from a bright yellow-orange to a deeper orange. The background is a lively gradient, shifting from magenta in the top left to a sunny yellow-orange in the bottom right. The overall aesthetic is cheerful, energetic, and clean, emphasizing freshness and playfulness. Square canvas, no rounded corners, no circular crop. No text. No app name."
+      }
+    ]
+  },
+  "_meta": {
+    "description": "approved prompt 动态反馈词库，随 approve 操作自动增长",
+    "total": 4,
+    "categories": {
+      "dual_character": 2,
+      "gradient_energy": 2
+    }
+  }
+}

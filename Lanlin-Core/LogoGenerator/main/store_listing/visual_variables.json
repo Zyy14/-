@@ -1,0 +1,210 @@
+{
+  "backgrounds": [
+    {
+      "id": "gradient_aurora",
+      "desc": "A smooth multi-stop gradient inspired by the reference screenshot's primary colors, blending vertically from a darker tone at top to a lighter one at bottom, like a soft aurora."
+    },
+    {
+      "id": "gradient_sunset",
+      "desc": "A diagonal gradient using two warm complementary tones drawn from the screenshot's palette (e.g., coral to peach, magenta to orange), evoking a sunset feeling."
+    },
+    {
+      "id": "glassmorphism",
+      "desc": "A frosted-glass background: a vibrant gradient base with multiple soft blurred color blobs floating on it, conveying modern depth and translucency."
+    },
+    {
+      "id": "solid_brand",
+      "desc": "A single saturated solid color extracted from the reference screenshot's dominant tone, slightly darker than mid-tone for high text contrast."
+    },
+    {
+      "id": "mesh_gradient",
+      "desc": "A modern mesh gradient using 4-5 color points pulled from the reference screenshot, smoothly blended into a soft organic background."
+    },
+    {
+      "id": "soft_bokeh",
+      "desc": "A softly out-of-focus background of warm bokeh circles in tones from the screenshot's palette, low contrast and dreamy."
+    },
+    {
+      "id": "dark_matte",
+      "desc": "A deep matte black or near-black background with a subtle noise grain texture. The screenshot's accent color appears only as a faint radial vignette at the edges, creating a premium, cinematic feel."
+    },
+    {
+      "id": "geometric_abstract",
+      "desc": "An abstract composition of overlapping geometric shapes (triangles, hexagons, thin lines) in semi-transparent layers, using colors derived from the reference screenshot. Shapes are large and cropped at canvas edges, creating visual tension."
+    },
+    {
+      "id": "liquid_marble",
+      "desc": "A fluid, marble-like swirl pattern mixing 2-3 colors from the reference screenshot's palette with white or cream veins, giving an organic luxury texture reminiscent of polished stone."
+    },
+    {
+      "id": "particle_scatter",
+      "desc": "A dark or deep-toned base color from the screenshot's palette, scattered with dozens of tiny luminous particles and thin connecting lines (like a constellation map), conveying tech and connectivity."
+    },
+    {
+      "id": "paper_texture",
+      "desc": "A warm off-white or light cream textured paper background with subtle fiber grain. The reference screenshot's accent color appears as a single bold geometric block or stripe behind the device, creating a clean editorial layout."
+    },
+    {
+      "id": "architectural_lines",
+      "desc": "A minimalist background featuring thin precise parallel lines or a perspective grid in a muted tone from the screenshot's palette, against a contrasting solid base. Evokes structure, order, and modernity."
+    },
+    {
+      "id": "duotone_split",
+      "desc": "The canvas is split diagonally into two flat color zones — the screenshot's primary and secondary colors — creating a bold graphic poster feel with sharp contrast."
+    },
+    {
+      "id": "topographic_contour",
+      "desc": "Subtle topographic contour lines in a muted tone from the screenshot's palette flow across the canvas, on a slightly darker base, giving a modern cartographic/tech-map aesthetic."
+    },
+    {
+      "id": "watercolor_wash",
+      "desc": "A soft, diffused watercolor wash using 2-3 tones from the reference screenshot. Colors bleed naturally into each other with visible paper texture, creating an artistic, handcrafted feel."
+    },
+    {
+      "id": "neon_glow_dark",
+      "desc": "A very dark (near-black) background with 1-2 bold neon-colored glowing shapes or strokes (colors from the screenshot's accent palette) creating dramatic contrast and a nightclub/gaming energy."
+    },
+    {
+      "id": "radial_burst",
+      "desc": "A centered radial burst of thin rays emanating outward, using a lighter tint of the screenshot's primary color against a slightly darker base. Conveys energy and focus toward the device."
+    },
+    {
+      "id": "cloud_soft",
+      "desc": "Soft, billowy cloud-like shapes rendered in pastel tints of the screenshot's palette, floating on a light or white base. Dreamy, airy, and calming."
+    },
+    {
+      "id": "metallic_brushed",
+      "desc": "A brushed metallic texture (like aluminum or titanium) with directional grain, tinted to match the screenshot's dominant cool or warm tone. Premium and industrial."
+    },
+    {
+      "id": "pixel_mosaic",
+      "desc": "A large-scale pixelated or mosaic grid in colors sampled from the screenshot, with soft focus so individual squares blur into each other. A digital/retro-modern aesthetic."
+    },
+    {
+      "id": "layered_waves",
+      "desc": "Smooth overlapping wave shapes stacked vertically, each a slightly different shade from the screenshot's palette, creating a layered mountainscape or soundwave feel with depth."
+    },
+    {
+      "id": "concrete_minimal",
+      "desc": "A raw concrete or plaster wall texture in a warm neutral gray, with the screenshot's accent color appearing only as a thin horizontal or vertical stripe accent. Industrial minimalist."
+    },
+    {
+      "id": "gradient_noise",
+      "desc": "A smooth gradient using the screenshot's top two colors, overlaid with a visible film grain or noise texture. Adds analog warmth to a digital gradient."
+    },
+    {
+      "id": "isometric_grid",
+      "desc": "A subtle isometric 3D grid pattern in a faint tone from the screenshot's palette, drawn on a clean solid background. Tech-forward and structured."
+    },
+    {
+      "id": "aurora_borealis",
+      "desc": "Flowing, ribbon-like bands of color (drawn from the screenshot's palette) dancing across a deep dark background, mimicking the northern lights. Ethereal and vibrant."
+    },
+    {
+      "id": "halftone_dots",
+      "desc": "A retro halftone dot pattern that graduates from dense to sparse, using a single color from the screenshot's palette on a contrasting base. Pop-art inspired, bold and graphic."
+    },
+    {
+      "id": "frosted_blur",
+      "desc": "A heavily gaussian-blurred and zoomed-in crop of the reference screenshot itself used as the background, creating a frosted glass effect that harmonizes perfectly with the device content."
+    },
+    {
+      "id": "origami_folds",
+      "desc": "A background of folded geometric planes (like origami paper) with subtle shadows at fold edges, each plane a different shade from the screenshot's palette. Adds tactile dimension."
+    },
+    {
+      "id": "ink_splash",
+      "desc": "One or two large, bold ink splash or paint stroke shapes in colors from the screenshot's palette, on a clean white or off-white background. Artistic, energetic, and editorial."
+    },
+    {
+      "id": "velvet_dark",
+      "desc": "A rich, deep-toned velvet-like texture in the screenshot's darkest color, with a subtle sheen highlight in the center. Luxurious, intimate, and premium."
+    }
+  ],
+  "lights": [
+    {
+      "id": "soft_glow",
+      "desc": "Soft ambient lighting with a gentle halo around the device; no hard shadows."
+    },
+    {
+      "id": "hard_directional",
+      "desc": "A clear directional key light from the upper left, casting a sharp but short shadow under the device."
+    },
+    {
+      "id": "neon_accent",
+      "desc": "A subtle neon accent rim light along one edge of the device, color matching the brand palette."
+    },
+    {
+      "id": "ambient_natural",
+      "desc": "Even, natural ambient lighting, photo-realistic, faithful colors."
+    }
+  ],
+  "decorations": [
+    {
+      "id": "none",
+      "desc": "No decorative elements; pure focus on the device and the slogan."
+    },
+    {
+      "id": "floating_bubbles",
+      "desc": "A few small floating circles or bubbles drifting in the background, low opacity, in tones from the screenshot palette."
+    },
+    {
+      "id": "geometric_shapes",
+      "desc": "1-2 simple geometric shapes (a soft rounded square, a thin ring) placed off-center as accent, never overlapping the device."
+    },
+    {
+      "id": "social_icons",
+      "desc": "1-2 stylized social cues (a small heart, a tiny message icon) placed at edges of the canvas, hinting at the social nature of the app, never overlapping the device or text."
+    }
+  ],
+  "slogan_styles": [
+    {
+      "id": "bold_sans",
+      "desc": "Bold clean modern sans-serif (SF Pro Display / Inter Black style), high contrast against background, all uppercase or title case."
+    },
+    {
+      "id": "thin_elegant",
+      "desc": "Thin-weight elegant sans-serif (Helvetica Neue Ultralight / Futura Light style), letterspaced generously, refined and premium feel."
+    },
+    {
+      "id": "handwritten_casual",
+      "desc": "A casual handwritten or brush script font, slightly irregular, conveying warmth and personal touch. Still clearly readable."
+    },
+    {
+      "id": "serif_editorial",
+      "desc": "A classic serif typeface (Playfair Display / Times-style), conveying editorial authority. Large size, high contrast, headline treatment."
+    },
+    {
+      "id": "neon_outlined",
+      "desc": "Text rendered as neon-tube-style outlined letters with a subtle glow, matching the brand's accent color. Trendy and eye-catching."
+    },
+    {
+      "id": "stacked_compact",
+      "desc": "Each word on its own line, stacked vertically in a compact block, bold condensed sans-serif. Creates a punchy, poster-like text block."
+    },
+    {
+      "id": "gradient_fill",
+      "desc": "Bold sans-serif text filled with a gradient pulled from the screenshot's palette (e.g., left-to-right color shift). Modern and vibrant."
+    },
+    {
+      "id": "outlined_ghost",
+      "desc": "Text rendered as outlined (stroke only, no fill) in a bold weight, letting the background show through the letters. Subtle and modern."
+    },
+    {
+      "id": "shadow_depth",
+      "desc": "Bold sans-serif text with a strong colored drop shadow offset (2-3px), creating a retro/3D pop effect. Playful and energetic."
+    },
+    {
+      "id": "minimal_lowercase",
+      "desc": "All-lowercase text in a medium-weight geometric sans-serif, small relative to the canvas, placed with generous whitespace. Calm and understated."
+    },
+    {
+      "id": "italic_dynamic",
+      "desc": "Bold italic sans-serif, slightly slanted for a sense of speed and forward motion. Dynamic and energetic."
+    },
+    {
+      "id": "monospace_tech",
+      "desc": "A monospace or code-style typeface (JetBrains Mono / SF Mono style), medium weight. Tech-forward and distinctive."
+    }
+  ]
+}

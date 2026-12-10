@@ -1,0 +1,26 @@
+[
+  {
+    "id": "soft_3d",
+    "name": "软3D水果",
+    "keywords": "soft 3D render style, smooth gradient shading, glossy wet highlights, juicy plump fruit texture, beads of moisture and dripping droplets, volumetric sensual lighting, vibrant saturated colors",
+    "enabled": true
+  },
+  {
+    "id": "glossy_realistic",
+    "name": "高光写实",
+    "keywords": "hyper-glossy realistic render, wet reflective surface, dewy water droplets sliding down, deep specular highlights tracing the curves, ripe taut skin, intimate studio lighting, rich saturated tones",
+    "enabled": true
+  },
+  {
+    "id": "flat_vector",
+    "name": "扁平矢量",
+    "keywords": "flat vector illustration, bold clean outlines, solid color fills, smooth curved forms emphasizing plump rounded volume, glossy highlight accents, sleek modern graphic design",
+    "enabled": true
+  },
+  {
+    "id": "minimal_line",
+    "name": "极简线条",
+    "keywords": "minimal line art, clean single-weight outlines, sensual curved silhouette, negative space composition, tasteful suggestive form, monochrome or duotone, elegant simplicity",
+    "enabled": true
+  }
+]

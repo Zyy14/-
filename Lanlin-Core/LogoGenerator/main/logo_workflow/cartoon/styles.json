@@ -1,0 +1,68 @@
+[
+  {
+    "id": "soft_3d",
+    "name": "软3D泡泡",
+    "keywords": "soft 3D render style, smooth gradient shading, glossy highlights, rounded confident forms, volumetric lighting, premium social-app mascot finish, refined commercial-grade proportions",
+    "enabled": true
+  },
+  {
+    "id": "soft_matte",
+    "name": "柔和软陶",
+    "keywords": "soft matte illustration, no outlines at all, no stroke, soft airbrushed gradient shading with gentle inner shadows, puffy plush soft-body volume with a subtly inflated rounded form, matte non-glossy surface like soft clay or felt, smooth rounded shapes with soft edges, cozy warm finish, characters separated from background by soft shadow rather than any outline, premium social-app mascot look",
+    "enabled": false
+  },
+  {
+    "id": "flat_vector",
+    "name": "扁平矢量",
+    "keywords": "flat vector illustration, bold clean outlines, solid vibrant colors, clean geometric shapes, crisp edges, professional scalable social-app icon style",
+    "enabled": true
+  },
+  {
+    "id": "clay_render",
+    "name": "黏土质感",
+    "keywords": "clay render style, plasticine texture, matte surface, soft shadows, handcrafted look, tactile warmth",
+    "enabled": false
+  },
+  {
+    "id": "watercolor",
+    "name": "水彩手绘",
+    "keywords": "watercolor illustration, hand-drawn painterly style, soft ink outlines, translucent washes, organic texture, artistic warmth",
+    "enabled": false
+  },
+  {
+    "id": "neon_glow",
+    "name": "霓虹发光",
+    "keywords": "neon glow effects, luminous outlines, dark background with vibrant neon accents, electric color palette, glowing aura",
+    "enabled": false
+  },
+  {
+    "id": "minimal_line",
+    "name": "极简线条",
+    "keywords": "minimal line art, clean single-weight outlines, monochrome or duotone, negative space, elegant simplicity",
+    "enabled": false
+  },
+  {
+    "id": "sticker",
+    "name": "贴纸风格",
+    "keywords": "clean modern branded sticker style, crisp white border outline, vibrant saturated colors, bold and punchy, contemporary social-app sticker aesthetic",
+    "enabled": true
+  },
+  {
+    "id": "pixel_art",
+    "name": "像素艺术",
+    "keywords": "pixel art style, 8-bit retro game aesthetic, chunky pixels, limited color palette, nostalgic charm",
+    "enabled": false
+  },
+  {
+    "id": "cyberpunk",
+    "name": "赛博朋克",
+    "keywords": "cyberpunk style, neon pink and cyan color scheme, holographic sheen, futuristic tech accessories, glowing circuit details",
+    "enabled": false
+  },
+  {
+    "id": "cream_gradient",
+    "name": "奶油渐变",
+    "keywords": "dreamy pastel gradient, cream and soft peach tones, smooth color transitions, ethereal glow, soft vignette, sophisticated modern social-app icon look, elegant restraint",
+    "enabled": true
+  }
+]

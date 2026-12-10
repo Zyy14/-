@@ -1,0 +1,110 @@
+[
+  {
+    "id": "centered_full",
+    "name": "居中满屏",
+    "rules": "1. A single Samsung Galaxy S24 Ultra device frame placed at the visual center of the canvas, occupying about 70% of the canvas height in portrait orientation.\n2. The reference screenshot fills 100% of the device screen with no cropping.\n3. The slogan text is rendered at the top of the canvas, large and bold, high contrast against the background.\n4. The device casts a soft realistic shadow underneath.\n5. No additional UI elements except the slogan and device.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "tilted_dynamic",
+    "name": "倾斜动感",
+    "rules": "1. A single Samsung Galaxy S24 Ultra device frame, tilted 12-15 degrees clockwise, occupying about 65% of canvas height.\n2. The reference screenshot fills 100% of the device screen.\n3. The slogan text sits in the upper-left corner, left-aligned, mixing a large headline (1 line) with a smaller subline (1 line).\n4. The device has a subtle motion-glow on its leading edge to suggest energy.\n5. Dramatic but clean composition, plenty of whitespace around.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "left_text_right_phone",
+    "name": "左文右机",
+    "rules": "1. The canvas is split visually 45:55. Left half holds the slogan; right half holds the Samsung Galaxy S24 Ultra device frame in upright portrait.\n2. The slogan on the left is large-bold-headline + a 1-line subhead in muted weight, both left-aligned, vertically centered in the left half.\n3. The reference screenshot fills 100% of the device screen on the right.\n4. The device sits cleanly upright, no tilt, with a soft drop shadow.\n5. Background is unified across both halves; no hard divider line.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "bottom_phone_top_text",
+    "name": "上文下机",
+    "rules": "1. The canvas's upper 40% holds a large centered headline slogan (1-2 lines), the lower 60% holds a single Samsung Galaxy S24 Ultra device frame upright in portrait.\n2. Only the upper 70-80% of the device is visible (device extends below the canvas bottom edge), creating a 'rising' feeling.\n3. The reference screenshot fills 100% of the visible device screen.\n4. The slogan text is bold and very readable.\n5. A faint glow behind the device softly illuminates the lower half of the canvas.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "floating_3d",
+    "name": "悬浮立体",
+    "rules": "1. A single Samsung Galaxy S24 Ultra device frame floating at vertical center, with a strong 3D drop shadow beneath it suggesting elevation.\n2. The reference screenshot fills 100% of the device screen.\n3. The slogan sits at the top, supported by 1-2 small accent shapes (e.g., a tiny circle or arrow) close to the slogan.\n4. The device has a slight forward tilt (5 degrees) to enhance depth.\n5. Background uses depth cues (subtle radial gradient from center).",
+    "distilled_hint": ""
+  },
+  {
+    "id": "full_bleed_hero",
+    "name": "满幅英雄",
+    "rules": "1. A single Samsung Galaxy S24 Ultra device occupies about 85% of canvas height, dominant and assertive.\n2. The reference screenshot fills 100% of the device screen.\n3. The slogan is rendered as a vertical or diagonal accent at the side or corner, smaller, treated more as a graphic element than typical text block.\n4. Strong, saturated background color extracted from the reference screenshot.\n5. Bold, confident, eye-catching composition.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "phone_with_chat_bubble",
+    "name": "机模配气泡",
+    "rules": "1. A single Samsung Galaxy S24 Ultra device frame upright in portrait at center-right, occupying about 65% of canvas height.\n2. The reference screenshot fills 100% of the device screen.\n3. On the left, 1-2 stylized chat bubbles or social cue shapes (heart, like, message icon) float near the device, conveying a social interaction feeling.\n4. The slogan sits at the top-left, modest size.\n5. Decorations should feel intentional, not cluttered.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "circle_spotlight",
+    "name": "圆形聚光",
+    "rules": "1. A large circular spotlight (or radial glow) sits behind the device, framing it like a spotlight on stage.\n2. A single Samsung Galaxy S24 Ultra device frame at vertical center, upright, occupying about 70% of canvas height.\n3. The reference screenshot fills 100% of the device screen.\n4. The slogan sits below the device, centered.\n5. The spotlight color picks up an accent from the reference screenshot's palette.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "half_screen_bottom",
+    "name": "底部半屏",
+    "rules": "1. A single Samsung Galaxy S24 Ultra device anchored at the bottom-center, with only the TOP HALF of the device visible (the lower half is cropped off the canvas bottom edge), so the device appears very large and immersive.\n2. The reference screenshot fills 100% of the visible device screen.\n3. The slogan occupies the upper third of the canvas, large and centered.\n4. A soft glow rises from where the device meets the canvas edge.\n5. Immersive, close, intimate feeling.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "peek_from_side",
+    "name": "侧边偷看",
+    "rules": "1. A single Samsung Galaxy S24 Ultra device enters from the RIGHT edge of the canvas, with only about 55-60% of its width visible (the right portion is cropped off-canvas), tilted slightly.\n2. The reference screenshot fills 100% of the device screen.\n3. The left 45% of the canvas is open space holding the slogan, left-aligned and vertically centered.\n4. The device has a soft shadow suggesting it floats above the background.\n5. Asymmetric, modern editorial composition.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "screen_closeup",
+    "name": "屏幕特写",
+    "rules": "1. An EXTREME close-up of the upper portion of a single Samsung Galaxy S24 Ultra device — only the top ~50% of the device is shown, enlarged so the screen content is highly legible, positioned in the lower 60% of the canvas.\n2. The reference screenshot fills 100% of the visible device screen.\n3. The slogan sits in the top 35% of the canvas, bold and large.\n4. Shallow depth-of-field: the device edges softly blur.\n5. Focus is on showcasing a specific screen feature up close.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "angled_perspective",
+    "name": "透视角度",
+    "rules": "1. A single Samsung Galaxy S24 Ultra device shown in a strong 3D perspective — rotated about 25-30 degrees on its vertical axis so one side recedes into depth, occupying ~70% of canvas height.\n2. The reference screenshot fills 100% of the device screen, foreshortened by the perspective.\n3. The slogan sits in the open space on the side the device tilts away from.\n4. A realistic floor reflection or shadow grounds the device.\n5. Premium product-shot aesthetic.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "corner_anchor",
+    "name": "一角锚定",
+    "rules": "1. A single Samsung Galaxy S24 Ultra device anchored in the BOTTOM-RIGHT corner, tilted ~10 degrees, with about 70% of the device visible (bottom-right portion cropped off-canvas).\n2. The reference screenshot fills 100% of the visible device screen.\n3. The slogan dominates the upper-left two-thirds of the canvas with generous negative space.\n4. Minimal, confident, lots of breathing room.\n5. The composition feels like a modern magazine cover.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "top_descend",
+    "name": "顶部垂降",
+    "rules": "1. A single Samsung Galaxy S24 Ultra device descends from the TOP edge of the canvas, with only the lower 65-70% of the device visible (top portion cropped off-canvas).\n2. The reference screenshot fills 100% of the visible device screen.\n3. The slogan sits in the lower third of the canvas, centered.\n4. A soft glow at the top edge frames the descending device.\n5. Creates a sense of the app 'arriving' into view.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "diagonal_band",
+    "name": "对角色带",
+    "rules": "1. A bold diagonal color band (drawn from the screenshot's palette) crosses the canvas from lower-left to upper-right.\n2. A single Samsung Galaxy S24 Ultra device sits on the band, tilted to align with the diagonal (~20 degrees), occupying ~65% of canvas height.\n3. The reference screenshot fills 100% of the device screen.\n4. The slogan runs parallel to the band, placed in the open triangular area.\n5. Energetic, graphic, poster-like.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "minimal_small_device",
+    "name": "极简小机",
+    "rules": "1. A single Samsung Galaxy S24 Ultra device rendered SMALL, occupying only about 45% of canvas height, centered or slightly below center, surrounded by abundant negative space.\n2. The reference screenshot fills 100% of the device screen.\n3. A short, large slogan sits above the device; the overall feel is calm, premium, and minimalist.\n4. A delicate soft shadow grounds the small device.\n5. Restraint and elegance over density.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "floating_ui_cards",
+    "name": "悬浮卡片",
+    "rules": "1. A single Samsung Galaxy S24 Ultra device at center, upright, occupying ~65% of canvas height.\n2. The reference screenshot fills 100% of the device screen.\n3. 2-3 UI element cards (e.g., a profile card, a notification, a button) appear to lift off the screen and float beside the device with soft shadows, echoing colors and shapes from the screenshot.\n4. The slogan sits at the top.\n5. Conveys interactivity and feature richness; keep it balanced, not cluttered.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "bottom_text_top_phone",
+    "name": "上机下文",
+    "rules": "1. The canvas's upper 60% holds a single Samsung Galaxy S24 Ultra device descending slightly from the top, the lower 40% holds the slogan.\n2. Only the lower portion of the device may be cropped by the slogan zone; the screen content stays fully visible.\n3. The reference screenshot fills 100% of the visible device screen.\n4. The slogan is large and bold in the lower zone, centered.\n5. Clear top-down reading flow: see the app, then read the message.",
+    "distilled_hint": ""
+  }
+]

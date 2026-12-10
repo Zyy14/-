@@ -1,0 +1,949 @@
+{
+  "logos": [
+    {
+      "filename": "Avero.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Avero",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The typography is a rounded, bubbly sans-serif style. The letters have a soft, inflated appearance with subtle highlights suggesting a glossy or candy-like texture. There's a small, yellow, four-petal flower-like graphic element integrated into the dot of the 'i' (or as an accent above the 'v' if it's not an 'i'). The wordmark has a thick, dark pink outline, followed by a thinner white outline, creating a sticker-like effect. The background features various small, scattered stars and dots in different colors (pink, blue, yellow, purple), adding to the playful aesthetic.",
+        "color_scheme": "The primary color for the text is a light pink (#FFC0CB) with a gradient to a slightly darker pink, giving it depth. The thick outline is a vibrant magenta/dark pink (#C7008C). The background is a soft gradient from light peach/pink to a brighter pink. The accent flower is yellow (#FFD700). The overall color mood is cheerful, sweet, and feminine.",
+        "typography": "The font weight is heavy, with a bold, rounded style. The letters are all lowercase except for the initial 'A', creating a mixed-case wordmark. The letter spacing is tight, with some letters slightly overlapping, enhancing the cohesive and playful feel.",
+        "social_feel": "The logo conveys a very playful, sweet, friendly, and youthful brand personality. The bubbly letters, bright colors, and star/dot accents suggest something fun, perhaps related to candy, children's products, or a lighthearted service.",
+        "composition": "The wordmark is centrally placed and slightly angled upwards from left to right, giving it a dynamic feel. It occupies a significant portion of the canvas, making it the clear focal point. The scattered background elements provide visual interest without distracting from the main text. The overall composition is balanced and inviting."
+      },
+      "prompt": "A modern wordmark logo for 'Avero', featuring stylized, bubbly, rounded sans-serif typography. The letters are light pink with a subtle gradient, giving them a glossy, candy-like finish. Each letter has a thick magenta outline followed by a thin white outline, creating a sticker effect. A small, bright yellow, four-petal flower accent is placed above the 'v'. The background is a soft gradient from light peach to vibrant pink, adorned with scattered small stars and dots in pink, blue, yellow, and purple. The overall aesthetic is playful, sweet, and cheerful. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Charo.png",
+      "source_dir": "word_logo1",
+      "brand_name": "CHARO",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The wordmark 'CHARO' uses bold, rounded sans-serif letterforms with a distinct 3D extruded effect. Each letter has a light blue-green fill with a subtle halftone dot pattern, outlined by a thin yellow stroke, and then a thicker vibrant pink stroke. The 3D extrusion is a deep purple, creating a strong shadow effect. Small, scattered geometric shapes (circles, triangles, stars) in pink, yellow, and light blue are present in the background, adding to the playful aesthetic.",
+        "color_scheme": "The primary color for the letter fill is a light blue-green (e.g., #80E0E0). Secondary colors include a bright yellow (#FFFF00) for the inner outline, a vibrant pink (#FF00FF) for the outer outline, and a deep purple (#6A0DAD) for the 3D extrusion. The background features a gradient from light blue to purple, creating a dynamic and energetic mood.",
+        "typography": "The typography is uppercase, bold, and has a slightly rounded, sans-serif style. The letter spacing is tight but legible, contributing to a cohesive wordmark. The halftone pattern within the letters adds a retro, playful texture.",
+        "social_feel": "The logo conveys a playful, energetic, and modern brand personality. The vibrant colors, 3D effect, and scattered geometric shapes suggest a fun, youthful, and possibly entertainment-oriented brand.",
+        "composition": "The wordmark 'CHARO' is centrally placed and horizontally aligned, dominating the composition. The 3D extrusion adds depth and visual weight. The background elements are sparsely distributed, providing visual interest without distracting from the main text. The overall balance is dynamic and engaging."
+      },
+      "prompt": "A modern wordmark logo for 'CHARO', featuring bold, rounded sans-serif uppercase typography with a vibrant and playful aesthetic. The letters should have a light blue-green fill with a subtle halftone dot pattern, outlined by a thin bright yellow stroke, and then a thicker vibrant pink stroke. A deep purple 3D extrusion should create a strong shadow effect. The background should be a gradient from light blue to purple, with scattered small geometric shapes like pink circles, yellow stars, and light blue triangles. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Chronmark- logo.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Coro",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Coro' uses rounded, bubbly letterforms with a thick white outline and a subtle shadow effect, giving it a 3D pop. The letters are slightly condensed and have a friendly, approachable feel. There's a small, rounded square icon in the top right corner, also with a gradient fill and white outline, containing a simplified, abstract image icon (possibly a person or a landscape).",
+        "color_scheme": "The primary color scheme is a vibrant gradient from purple (#8A2BE2) to pink (#FF69B4) for the text, set against a darker purple background (#4B0082) with lighter purple accents and white speckles resembling stars. The gradient on the text transitions horizontally from left (purple) to right (pink). The background also features soft white cloud-like shapes at the bottom. The overall mood is whimsical and dreamy.",
+        "typography": "The font is a custom, rounded sans-serif with a medium-heavy weight. All letters are lowercase except for the initial 'C', which is uppercase. The letter spacing is comfortable, allowing each letter to stand out while maintaining readability. The thick white outline adds to the playful and cartoonish aesthetic.",
+        "social_feel": "The logo conveys a playful, creative, and perhaps dreamy or magical brand personality. The rounded shapes, vibrant gradients, and star-filled background suggest a fun, imaginative, and user-friendly experience, possibly related to social media, photo editing, or entertainment.",
+        "composition": "The wordmark 'Coro' is centrally placed and slightly angled upwards, creating a dynamic feel. The small icon is positioned above and to the right of the wordmark, balancing the composition. The background features a gradient from dark to light purple, with scattered white 'stars' and soft white clouds at the bottom, adding depth and a whimsical atmosphere. The overall composition is balanced and visually engaging."
+      },
+      "prompt": "A modern wordmark logo for 'Coro', featuring stylized, rounded, and bubbly sans-serif typography. The letters have a thick white outline and a subtle drop shadow, creating a playful 3D effect. The text 'Coro' uses a vibrant horizontal gradient from a rich purple to a bright pink. The background is a deep purple with scattered white speckles resembling stars and soft, white cloud-like shapes at the bottom. A small, rounded square icon with a similar purple-to-pink gradient and white outline, containing a simplified abstract image icon, is positioned above and to the right of the wordmark. The overall design should evoke a dreamy, whimsical, and creative atmosphere. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Climo.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Climo",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Climo' features highly stylized, rounded, bubble-like letterforms. Each letter has a thick, soft pink outline and a white-to-light-pink gradient fill, giving it a plump, three-dimensional appearance. The 'i' has a circular dot. Surrounding the wordmark are small, scattered decorative elements like stars, dots, squiggles, and flower-like shapes in various pastel colors (yellow, light blue, light pink, orange), enhancing the playful and celebratory mood.",
+        "color_scheme": "The primary color is a vibrant pink (#FF69B4, though the specific hex varies slightly across the gradient and outline). Secondary colors include white, light pink, and various pastel shades for the surrounding elements (yellow, light blue, orange). The background is a soft, radial gradient transitioning from light peach/pink in the center to a deeper magenta/purple at the edges. The overall color mood is cheerful, sweet, and energetic.",
+        "typography": "The typography is custom-designed, featuring a very bold and rounded sans-serif style. The letterforms are soft and inflated, with generous letter spacing that contributes to their legibility and friendly appearance. All letters are in mixed case, with the 'C' capitalized and the rest lowercase, which is common for brand names.",
+        "social_feel": "The logo conveys a playful, friendly, sweet, and approachable brand personality. The bubble-like letters and pastel color scheme evoke a sense of fun, youthfulness, and lightheartedness, possibly targeting a younger audience or a product/service associated with joy and simplicity.",
+        "composition": "The wordmark 'Climo' is centrally placed and horizontally aligned, dominating the composition. The surrounding small, scattered graphic elements are distributed around the text, creating a sense of movement and festivity without overwhelming the main wordmark. The overall balance is good, with the vibrant text standing out against the soft gradient background. The negative space around the text allows it to breathe and pop."
+      },
+      "prompt": "A modern wordmark logo for 'Climo', featuring highly stylized, playful, and rounded bubble-like letterforms. Each letter should have a thick, soft pink outline and a smooth white-to-light-pink gradient fill, creating a plump, three-dimensional effect. The 'i' should have a perfectly circular dot. The background is a soft, radial gradient transitioning from a light peach/pink in the center to a deeper magenta/purple at the edges. Scattered around the wordmark are small, cheerful decorative elements like stars, dots, squiggles, and simple flower shapes in pastel colors (yellow, light blue, light pink, orange). The overall aesthetic is sweet, energetic, and friendly. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Daya- logo.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Daya",
+      "category": "playful_rounded",
+      "design_style": "neon_glow",
+      "analysis": {
+        "graphic_elements": "The typography is a custom script/handwritten style with rounded, bubbly letterforms. Each letter is thick and has a prominent white core with a vibrant purple neon glow outline. The 'a' at the end has a small, stylized smiley face integrated into its tittle (the dot above the 'i' or 'j', here above the 'a'), which adds a playful and unique touch. There are no explicit ligatures, but the letters flow smoothly into each other. The background features a cosmic/galaxy theme with stars and a shooting star, enhancing the ethereal and glowing effect of the wordmark.",
+        "color_scheme": "The primary color is a vibrant purple (#8A2BE2, though the neon glow is lighter, almost white-purple). The secondary colors include white for the core of the letters and various shades of purple and black for the cosmic background, with bright white/light purple stars. The background features a subtle gradient from darker purple/black at the edges to a brighter, more saturated purple in the center, creating depth. The color mood is energetic, dreamy, and playful.",
+        "typography": "The font weight is heavy and bold, contributing to its prominent and impactful appearance. The style is a custom script/handwritten, leaning towards a bubbly and rounded aesthetic. The letter spacing is tight, creating a cohesive wordmark. It uses mixed case, with the first letter 'D' capitalized and the rest lowercase.",
+        "social_feel": "The logo conveys a playful, friendly, and modern personality. The neon glow suggests energy and vibrancy, while the rounded letters and integrated smiley face evoke approachability and fun. The cosmic background adds a touch of wonder and uniqueness.",
+        "composition": "The text is centrally placed and horizontally aligned, occupying a significant portion of the canvas. The wordmark itself is the dominant visual element. The background elements (stars, shooting star, galaxy) are strategically placed to complement the wordmark without overpowering it, creating a balanced and harmonious composition. The negative space around the wordmark allows it to stand out effectively."
+      },
+      "prompt": "A modern wordmark logo for 'Daya', featuring stylized, bubbly, and rounded script typography. The letters should have a thick white core with a vibrant purple neon glow outline, creating a luminous effect. The tittle of the final 'a' should be replaced with a small, stylized smiley face, also in a neon glow style. The background should be a dark, cosmic galaxy scene with scattered stars and a subtle shooting star, in shades of deep purple and black, with a soft gradient. The overall mood should be energetic, playful, and dreamy. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Doria.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Doria",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The typography for 'Doria' is a bold, rounded script with a retro, bubbly feel. The letters are connected, forming a continuous flow. There's a subtle highlight on the top-left of each letter, giving it a glossy, almost 3D appearance. Below the text, there's a graphic of two red cherries with green leaves, adding a sweet and playful touch. Small white and pink star-like sparkles are scattered around the text and cherries, enhancing the whimsical aesthetic.",
+        "color_scheme": "The primary color for the text is a light pink (#FFC0CB) with a darker red (#C00000) outline and shadow. The background is a vibrant gradient from fuchsia pink (#FF00FF) at the top to a deeper magenta (#800080) at the bottom. The cherries are bright red (#FF0000) with green leaves (#008000). The overall color mood is cheerful, sweet, and feminine.",
+        "typography": "The font is a custom script or highly stylized typeface, characterized by its thick, rounded strokes and connected letters. It's all lowercase except for the initial 'D', which is capitalized. The letter spacing is tight, contributing to the connected, flowing look.",
+        "social_feel": "The logo conveys a playful, sweet, and slightly retro personality. The bubbly font, bright colors, and cherry graphic suggest a brand that is fun, youthful, and perhaps indulgent, like a dessert or fashion brand. It evokes a sense of nostalgia and charm.",
+        "composition": "The text 'Doria' is centrally placed, slightly above the middle of the canvas, with the cherries positioned below and to the left, creating a balanced yet dynamic composition. The scattered sparkles add visual interest without cluttering the main elements. The overall layout is clean and focused on the wordmark and its accompanying graphic."
+      },
+      "prompt": "A playful wordmark logo for 'Doria', featuring a bold, rounded script typeface with a retro, bubbly aesthetic. The letters are connected, creating a continuous flow, with a subtle glossy highlight on each character. The text is a light pink with a prominent dark red outline and shadow. Below the wordmark, include a graphic of two vibrant red cherries with bright green leaves. The background is a smooth gradient from fuchsia pink to a deeper magenta, adorned with scattered small white and pink star-like sparkles. The composition is centered and balanced, emphasizing the sweet and youthful brand personality. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Dorla.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Dorla",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Dorla' is rendered in a bubbly, rounded sans-serif typeface. Each letter has a thick, soft outline in a lighter pink, creating a dimensional effect. There's a subtle white drop shadow beneath the letters, enhancing the 3D feel. The background features a soft, swirling gradient from purple at the top to light blue at the bottom, reminiscent of a pastel sky. Small white stars and dots are scattered across the background, and fluffy white clouds are positioned below and to the right of the wordmark, adding to the whimsical atmosphere.",
+        "color_scheme": "The primary color for the text is a vibrant pink (#FF69B4, though slightly lighter in the logo), with a subtle gradient fill within each letter from a lighter pink at the top to a slightly darker pink at the bottom. The outline is a lighter, softer pink (#FFC0CB). The background transitions from purple (#A020F0, but softer and more pastel) to light blue (#ADD8E6, but softer). White is used for the stars, dots, clouds, and the drop shadow, providing contrast and brightness. The overall color mood is cheerful, sweet, and dreamy.",
+        "typography": "The typography is a custom-designed, very bold, rounded sans-serif. The letters are all uppercase, with generous letter spacing that maintains readability while emphasizing the individual bubbly forms. The weight is extremely heavy, contributing to the playful and soft aesthetic.",
+        "social_feel": "The logo conveys a very playful, sweet, and whimsical brand personality. The rounded, bubbly letters, pastel colors, and celestial/cloud elements suggest a brand that is fun, friendly, and perhaps aimed at children or products with a lighthearted, dreamy aesthetic, such as toys, candy, or children's apparel.",
+        "composition": "The wordmark 'Dorla' is centrally placed, slightly elevated from the horizontal center, giving it prominence. The background gradient provides a sense of depth and atmosphere. The scattered stars and clouds are strategically placed to frame the text without cluttering it, creating a balanced and harmonious composition. The overall layout is clean and focused on the typography, with supporting elements enhancing the theme."
+      },
+      "prompt": "A modern wordmark logo for 'Dorla', featuring stylized typography in a playful, bubbly, and rounded sans-serif font. Each letter should have a soft, thick pink outline and a subtle gradient fill from light pink to a slightly darker pink, creating a dimensional effect. Include a soft white drop shadow beneath the letters. The background should be a smooth, swirling pastel gradient transitioning from soft purple at the top to light blue at the bottom, resembling a dreamy sky. Scatter small white stars and dots across the background. Add a few fluffy white clouds positioned below and to the right of the wordmark. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Dskdr-文字.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Dsia",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Dsia' features highly stylized, rounded, and somewhat bubbly letterforms. The 'D' is a prominent capital letter, while 'sia' are lowercase. There's a subtle 3D extrusion effect with a gradient fill that gives the letters depth and a soft, pillowy appearance. The letters are connected or very closely spaced, creating a cohesive unit. There's a distinct outline or shadow layer beneath the main white letters, also with a gradient, enhancing the 3D effect.",
+        "color_scheme": "The primary color for the letters is white. The background and the 3D extrusion/shadow layers feature a vibrant gradient. The gradient transitions from a bright blue (#00BFFF approx.) on the top left to a vivid pink/magenta (#FF00FF approx.) on the bottom right, with purple hues in between. This creates a dynamic and energetic color mood.",
+        "typography": "The typography is custom-designed, featuring a heavy, rounded, sans-serif style. The letterforms are soft and organic, with no sharp edges. The 'D' is uppercase, while 's', 'i', and 'a' are lowercase, creating a mixed-case wordmark. The letter spacing is tight, almost touching, contributing to the unified look.",
+        "social_feel": "The logo conveys a playful, modern, energetic, and friendly brand personality. The vibrant colors and rounded, soft letterforms suggest approachability and a youthful, dynamic vibe. It feels contemporary and engaging, suitable for a tech, entertainment, or lifestyle brand.",
+        "composition": "The text is centrally aligned and slightly angled upwards from left to right, adding to its dynamic feel. The overall composition is well-balanced, with the white letters standing out against the colorful background and 3D elements. The negative space around the letters is effectively used to highlight the wordmark."
+      },
+      "prompt": "A modern wordmark logo for 'Dsia', featuring stylized, rounded, and slightly bubbly sans-serif typography. The letters are white with a soft, pillowy 3D extrusion effect. Beneath the main letters, there's a vibrant gradient outline/shadow layer that transitions from bright blue to vivid pink/magenta. The background also features a smooth gradient from bright blue on the top left to vivid pink on the bottom right. The 'D' is uppercase, and 'sia' are lowercase, with tight letter spacing. The overall composition is dynamic and playful, with the wordmark slightly angled upwards. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Eira- logo.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Eira",
+      "category": "geometric_modern",
+      "design_style": "neon_glow",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Eira' is rendered in a bold, sans-serif typeface with a strong geometric influence. Each letter is a 3D extrusion with a prominent neon glow outline. The 'i' features a circular dot, also with a neon glow. There are subtle sparkling particle effects around the letters, particularly on the left side, and thin, glowing lines extending from the 'i' and 'r' towards a small, stylized browser window icon in the upper right, which displays a colorful data visualization. This icon suggests a tech or data-related service.",
+        "color_scheme": "The primary color is a vibrant purple/magenta (#A020F0 - approximate) for the neon glow, set against a dark, almost black background. The metallic surfaces of the 3D letters show reflections of pink and purple light. The browser window icon contains shades of blue, pink, orange, and purple, maintaining the overall cool and vibrant palette. The color mood is futuristic, energetic, and sophisticated.",
+        "typography": "The typography uses a heavy, sans-serif font with a consistent stroke width for the glowing outlines. The letters are all lowercase except for the initial 'E', creating a mixed-case presentation. The letter spacing is tight but legible, contributing to a cohesive wordmark. The 3D extrusion adds significant depth and presence.",
+        "social_feel": "The logo conveys a modern, innovative, and tech-savvy brand personality. The neon glow and sparkling effects suggest energy, dynamism, and a forward-thinking approach. The geometric forms and clean lines contribute to a professional yet approachable feel, suitable for a digital product or service.",
+        "composition": "The wordmark is centrally placed, slightly angled to the right, creating a dynamic feel. The 3D rendering gives it depth and makes it pop against the dark background. The glowing lines and the browser window icon in the upper right create a sense of movement and connection, guiding the eye across the composition. The overall balance is good, with the visual weight distributed effectively, and the dark background provides ample negative space to make the glowing elements stand out."
+      },
+      "prompt": "A modern wordmark logo for 'Eira', featuring stylized 3D extruded typography with a vibrant neon glow outline in shades of purple and magenta. The letters are bold, sans-serif, and have a clean, geometric form. The initial 'E' is uppercase, followed by lowercase 'ira'. Subtle sparkling particle effects emanate from the letters, especially on the left. Thin, glowing lines extend from the 'i' and 'r' towards a small, stylized browser window icon in the upper right, which displays a colorful, abstract data visualization. The background is a deep, dark purple, creating a strong contrast. The overall aesthetic is futuristic, energetic, and sophisticated, suitable for a tech or data-focused brand. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "ElegantFullView-文字.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Elen",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Elen' is rendered in a custom, bubbly, and rounded script typeface. The letters are thick and have a soft, organic feel. There's a subtle 3D effect created by multiple layers of shadow/outline in varying shades of orange and pink, giving depth to the white foreground text. Small, scattered circular and teardrop-shaped elements, along with subtle splashes, surround the wordmark, enhancing the playful and energetic vibe.",
+        "color_scheme": "The primary color for the text is white (#FFFFFF), providing strong contrast. The background and layered shadows feature a vibrant gradient from orange (#FF8C00) on the left to fuchsia/pink (#FF007F) on the right. The gradient direction is horizontal. The color mood is energetic, warm, playful, and inviting.",
+        "typography": "The font weight is heavy/bold, with a very soft and rounded style. The letter spacing is tight, almost touching, which is characteristic of a script or handwritten feel. The case is mixed, with an uppercase 'E' and lowercase 'l', 'e', 'n'.",
+        "social_feel": "The logo conveys a playful, friendly, energetic, and approachable brand personality. The rounded forms, vibrant colors, and subtle celebratory elements suggest a brand that is fun, youthful, and perhaps related to entertainment, children's products, or a cheerful service.",
+        "composition": "The text 'Elen' is centrally placed and slightly angled upwards from left to right, giving it a dynamic feel. The overall composition is balanced, with the surrounding graphic elements distributed to enhance the main wordmark without overwhelming it. The background gradient provides a smooth transition and visual interest, while the layered shadows add depth and make the text pop."
+      },
+      "prompt": "A modern wordmark logo for 'Elen', featuring stylized, bubbly, and rounded script typography. The letters are thick and soft, with a subtle 3D effect created by multiple layers of shadow in vibrant orange and fuchsia. The main text is clean white. The background is a smooth horizontal gradient transitioning from bright orange on the left to energetic fuchsia on the right. Small, scattered circular and teardrop-shaped elements, along with subtle splashes, surround the wordmark, enhancing a playful and energetic vibe. The composition is dynamic and balanced. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Elvaria-文字.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Elven",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The typography is a custom, rounded sans-serif style with a playful and whimsical feel. The letters have soft, pillowy forms with a subtle 3D extrusion effect. Decorative elements include small, pointed 'elf ears' extending from the top of the 'E' and 'n', a curved underline beneath 'Elven', and various scattered stars, dots, and a crescent moon shape, adding to the magical and fantastical theme. There are no explicit ligatures, but the letters are well-spaced to maintain readability while feeling connected.",
+        "color_scheme": "The primary color for the text is a light, soft pink (#F7C8C8) with a darker pink shadow/extrusion (#E08B9B). The background is a vibrant, rich green (#2E8B57). Secondary colors for the decorative elements include yellow (#FFD700), light blue (#ADD8E6), orange (#FFA500), and various shades of pink and green, creating a cheerful and magical mood. The gradient on the letters is subtle, suggesting light from above, enhancing the 3D effect.",
+        "typography": "The font weight is medium to bold, with a very rounded and soft style. All letters are lowercase, which contributes to the friendly and approachable feel. The letter spacing is comfortable, allowing each letter to be distinct while forming a cohesive word.",
+        "social_feel": "The logo conveys a playful, magical, and enchanting brand personality. The rounded forms, soft colors, and whimsical decorative elements evoke a sense of fantasy, youthfulness, and charm, suggesting a brand that is fun, imaginative, and perhaps aimed at a younger audience or those who appreciate fantasy themes.",
+        "composition": "The text is centrally aligned, with the word 'Elven' forming the dominant element. The decorative elements are scattered around the word, creating a dynamic yet balanced composition. The 'elf ears' and the curved underline add to the overall flow and visual interest, guiding the eye across the word. The negative space is well-utilized, allowing the vibrant green background to make the pink text pop."
+      },
+      "prompt": "A modern wordmark logo for 'Elven', featuring stylized, rounded sans-serif typography with a playful and whimsical feel. The letters should have a soft, pillowy 3D extrusion effect in a light, soft pink with a darker pink shadow. Incorporate subtle 'elf ears' extending from the 'E' and 'n', and a curved underline beneath the word. Scatter small, colorful stars, dots, and a crescent moon around the text. The background should be a vibrant, rich green. The overall composition should be cheerful, magical, and enchanting. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "FitPin-文字.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Firo",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The typography is highly stylized, featuring rounded, bold letterforms with flame-like extensions and accents. The 'F' has a prominent upward-sweeping flame, and the dot of the 'i' is a small flame. The 'r' and 'o' also incorporate subtle flame or wave-like elements. There are two small, four-pointed starbursts above the 'F', adding a touch of sparkle or energy. The letters are outlined with a thick, contrasting border, giving them a sticker-like or emblem quality.",
+        "color_scheme": "The primary color scheme is a vibrant gradient from warm oranges and yellows (like #FFD700 and #FFA500) on the left to cool purples and magentas (like #8A2BE2 and #FF00FF) on the right. The letters themselves have a gradient fill from light pink/white to purple, with yellow/orange highlights suggesting light reflection. The background also features a smooth gradient from yellow/orange to pink/purple, with a subtle halftone dot pattern, creating a dynamic and energetic mood.",
+        "typography": "The font weight is very bold and heavy, with a custom, illustrative style. The letters are all lowercase, but the 'F' is significantly larger and more prominent, acting as an initial cap. The letter spacing is tight, creating a cohesive unit, and the letters are slightly overlapping or nestled together. The overall style is custom-drawn rather than a standard typeface.",
+        "social_feel": "The logo conveys a playful, energetic, and dynamic brand personality. The flame motifs suggest passion, speed, or excitement, while the vibrant colors and rounded forms evoke a friendly and approachable feel. It could be suitable for gaming, entertainment, or a product/service aiming for a youthful and engaging audience.",
+        "composition": "The text is centrally aligned and slightly angled upwards from left to right, giving it a sense of motion and dynamism. The overall composition is well-balanced, with the flame elements and starbursts adding visual interest without overwhelming the wordmark. The thick outlines and drop shadow give the logo a 3D, layered effect, making it pop against the gradient background. The halftone pattern in the background adds texture and depth."
+      },
+      "prompt": "A modern wordmark logo for 'Firo', featuring stylized, bold, and rounded lowercase typography. The letters should have flame-like extensions and accents, with the 'F' having a prominent upward-sweeping flame and the dot of the 'i' being a small flame. The wordmark should have a vibrant gradient fill from light pink/white to purple, with yellow/orange highlights, and be outlined with a thick, contrasting border. Include two small, four-pointed starbursts above the 'F'. The background should be a smooth gradient from warm yellow/orange on the top-left to cool pink/purple on the bottom-right, with a subtle halftone dot pattern. The composition should be dynamic, with the wordmark slightly angled upwards. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "FitStyle-Logo.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Faya",
+      "category": "playful_rounded",
+      "design_style": "outline_stroke",
+      "analysis": {
+        "graphic_elements": "The logo features a custom, rounded, and somewhat 'melted' or 'dripping' typography. The 'F' incorporates a chef's hat as its ascender, cleverly integrating a thematic element. The letters 'a' and 'y' have small, yellow, rounded accents at their bases, resembling drips or small candies. The overall letterforms are thick and bubbly, with a distinct white fill and a dark maroon outline that also has a 'dripping' effect on the top edge of the letters.",
+        "color_scheme": "The primary color is white (#FFFFFF) for the letter fill, outlined by a dark maroon (#6B1B2B). Secondary colors include a bright yellow (#FFD700) for the small accents and a gradient background transitioning from orange (#FFA07A) at the top to a reddish-pink (#FF6347) at the bottom. The background also features subtle white speckles, suggesting snow or glitter. The color mood is warm, inviting, and playful.",
+        "typography": "The font weight is very heavy/bold, with a rounded, almost cartoonish style. The letter spacing is tight, creating a cohesive wordmark. It uses mixed case, with an initial capital 'F' and lowercase 'aya'.",
+        "social_feel": "The logo conveys a playful, sweet, and perhaps culinary-related brand personality, given the chef's hat on the 'F' and the 'dripping' or 'melted' aesthetic. It feels friendly, approachable, and fun, suitable for a dessert shop, bakery, or a children's product.",
+        "composition": "The text is centrally aligned and horizontally balanced within the frame. The wordmark itself is the dominant element, with the background gradient and subtle 'snow' effect adding depth without distracting. The white 'snowy' ground at the bottom provides a base for the wordmark, enhancing the overall wintery or festive feel."
+      },
+      "prompt": "A playful and sweet wordmark logo for 'Faya', featuring custom, thick, rounded typography with a 'melted' or 'dripping' effect. The letter 'F' creatively integrates a white chef's hat as its ascender. The letters are filled with clean white and outlined with a dark maroon, with the top edges of the letters showing a subtle 'drip' pattern. Small, bright yellow rounded accents are at the base of the 'a' and 'y' letters. The background is a warm gradient transitioning from soft orange to reddish-pink, with subtle white speckles resembling snow or glitter. A gentle, wavy white 'snow' layer forms the bottom edge of the composition. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "FloralNote-文字.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Fior",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Fior' uses a custom, rounded, and slightly whimsical sans-serif typeface. The letters are thick and have soft, curved edges. There's a subtle 3D extrusion effect with a shadow, giving the letters depth. The 'i' has a rounded dot, and the 'o' is a perfect circle. The letters are slightly overlapping, creating a cohesive unit.",
+        "color_scheme": "The primary color of the letters is white (#FFFFFF). The 3D extrusion/shadow uses a vibrant purple (#8A2BE2) and a lighter pinkish-purple (#FF69B4) gradient. The background is a dynamic gradient from bright pink (#FF1493) on the left to electric blue (#00BFFF) on the right, with soft, out-of-focus circular bokeh elements in varying sizes, adding to the playful and energetic mood. The overall mood is vibrant, energetic, and fun.",
+        "typography": "The font is a custom, heavy-weight, rounded sans-serif. It's all lowercase, which contributes to its friendly and approachable feel. The letter spacing is tight, with some letters slightly overlapping, enhancing the connected and fluid appearance.",
+        "social_feel": "The logo conveys a playful, modern, and energetic brand personality. The rounded forms, vibrant colors, and subtle 3D effect suggest something fun, approachable, and perhaps youthful or creative. It feels inviting and dynamic.",
+        "composition": "The wordmark 'Fior' is centrally placed and slightly angled upwards from left to right, adding a dynamic feel. The letters are well-balanced, and the 3D effect creates a sense of depth against the gradient background with bokeh. The composition is clean and focused on the typography, with the background elements supporting the overall mood without distracting from the wordmark."
+      },
+      "prompt": "A modern wordmark logo for 'Fior', featuring stylized, thick, rounded sans-serif typography in all lowercase. The letters are white with a vibrant purple and pinkish-purple gradient 3D extrusion effect, creating depth and a playful shadow. The background is a smooth gradient transitioning from bright pink on the left to electric blue on the right, with soft, out-of-focus circular bokeh elements. The wordmark is slightly angled upwards from left to right, conveying energy and dynamism. The overall aesthetic is vibrant, energetic, and fun, with a clean, typography-focused design. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Glamori-logo.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Glam",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Glam' is rendered in a bold, rounded, sans-serif typeface. The letters are thick and have soft, curved edges, giving a friendly and approachable feel. There's a subtle white outline around each letter, creating a slight separation from the background and adding a cartoonish, sticker-like quality. A small, stylized lipstick icon is placed above and slightly to the right of the 'm', acting as a playful accent and hinting at the brand's likely association with beauty or cosmetics. The background is a soft, warm yellow-orange gradient with subtle white speckles, suggesting sparkle or glitter.",
+        "color_scheme": "The primary color of the text is an orange gradient, transitioning from a lighter orange (#FFC107, though not exact, it's a bright orange) at the top to a deeper, richer orange (#FF8C00, again, an approximation) at the bottom of each letter. The outline is white (#FFFFFF). The background is a soft yellow-orange gradient, with the top being lighter yellow (#FFD700) and fading to a slightly deeper orange-yellow (#FFA500) towards the bottom. The lipstick is black, white, and pink.",
+        "typography": "The typography is bold, sans-serif, and uses a mixed case (capital 'G', lowercase 'lam'). The letter spacing is comfortable and slightly open, enhancing readability and the playful aesthetic. The rounded forms contribute to a soft, inviting look.",
+        "social_feel": "The logo conveys a playful, vibrant, and glamorous personality. The rounded, bold letters and bright gradient colors suggest fun, youthfulness, and a touch of sparkle, aligning well with a beauty or fashion brand. The lipstick icon reinforces this association, making the brand's purpose clear in a lighthearted way.",
+        "composition": "The wordmark 'Glam' is centrally placed, slightly angled upwards from left to right, giving it a dynamic feel. The lipstick icon is positioned as an accent, balancing the composition and adding visual interest without overwhelming the text. The overall layout is clean and well-balanced, with ample negative space around the wordmark, allowing it to stand out. The background gradient and speckles add depth without distracting from the main elements."
+      },
+      "prompt": "A modern, playful wordmark logo for 'Glam'. The typography should be a bold, rounded sans-serif with a vibrant orange gradient fill, transitioning from light orange at the top to a deeper orange at the bottom of each letter. Each letter should have a clean white outline. A small, stylized lipstick icon, black with a pink tip, should be placed playfully above and to the right of the 'm'. The background is a soft, warm yellow-orange gradient with subtle white speckles. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Glova -logo.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Glova",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The typography is a rounded, sans-serif style with a soft, cartoonish feel. The letters are thick and have a significant 3D extrusion effect, giving them depth. The 'a' at the end is replaced by a stylized candle with a burning flame, cleverly integrating a graphic element into the wordmark. There are no ligatures, but the candle acts as a unique character replacement.",
+        "color_scheme": "The primary color for the text is a bright, warm yellow-orange (#FFD700 to #FFA500 gradient) with a strong glow effect. The 3D extrusion is a darker purple-pink (#8A2BE2 to #BA55D3). The background is a vibrant purple (#800080 to #4B0082) with radiating light rays in yellow and orange, and scattered bokeh-like particles in various bright colors (pink, blue, orange). The overall mood is energetic, celebratory, and magical.",
+        "typography": "The font weight is heavy/bold. The style is rounded and friendly. Letter spacing is comfortable and slightly loose, enhancing readability and playfulness. The case is mixed, with the initial 'G' capitalized and the rest lowercase, except for the candle replacing the final 'a'.",
+        "social_feel": "The logo conveys a playful, celebratory, and warm brand personality. The bright colors, rounded shapes, and glowing effects suggest fun, excitement, and perhaps a touch of magic or special occasion. It feels approachable and inviting.",
+        "composition": "The text is centrally placed, slightly angled upwards to the right, creating a dynamic feel. The candle element is seamlessly integrated, maintaining visual balance. The radiating light rays from behind the text create a strong focal point and add to the celebratory atmosphere. The composition is well-balanced, with the glowing background enhancing the prominence of the wordmark."
+      },
+      "prompt": "A playful wordmark logo for 'Glova', featuring thick, rounded sans-serif typography with a prominent 3D extruded effect. The letters should have a bright, warm yellow-orange gradient fill with a soft glow. The 3D extrusion should be a rich purple-pink. The final 'a' in 'Glova' is replaced by a stylized, glowing candle with a vibrant yellow-orange flame. The background is a deep, vibrant purple with radiating light rays in yellow and orange, and scattered bokeh-like particles in various bright colors (pink, blue, orange). The overall design should be energetic, celebratory, and magical. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Gratia-文字.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Grátia",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Grátia' is rendered in a custom, rounded, and slightly bouncy script typeface. The letters are thick and have a soft, almost liquid-like quality. There are two black, teardrop-shaped splatters above the 'G' and 'r', suggesting a liquid or juicy element. The 't' has a subtle, almost connected crossbar. The overall impression is one of fluidity and fun.",
+        "color_scheme": "The primary color is a vibrant yellow (#FFD700) transitioning to a warm orange (#FFA500) within the letters, creating a juicy, gradient effect. The letters are outlined with a thick black stroke (#000000), which provides strong contrast and definition. There's also a subtle lighter yellow/white highlight on the top edges of the letters, suggesting a light source from above. The background is a soft, peachy orange gradient.",
+        "typography": "The typography is a custom script, leaning towards a bold weight with rounded terminals. The letter spacing is tight, creating a cohesive wordmark. It uses mixed case, with an initial capital 'G' and lowercase for the rest, including an accented 'a'.",
+        "social_feel": "The logo conveys a playful, friendly, and energetic brand personality. The rounded forms, vibrant colors, and liquid-like splatters suggest something fresh, sweet, or enjoyable, possibly related to beverages, food, or a fun experience.",
+        "composition": "The text is centrally aligned and slightly angled upwards from left to right, giving it a dynamic feel. The thick black outline creates a strong visual anchor, and the gradient within the letters adds depth. The splatters are strategically placed to enhance the playful mood without cluttering the design. The negative space around the letters is well-balanced, allowing the wordmark to stand out."
+      },
+      "prompt": "A modern wordmark logo for 'Grátia', featuring stylized, thick, and rounded script typography with a playful, bouncy feel. The letters should have a vibrant gradient fill transitioning from bright yellow to warm orange, creating a juicy, liquid-like effect. A prominent, thick black outline should define the letters, providing strong contrast and a bold presence. Include subtle white highlights on the upper edges of the letters to suggest a light source. Above the 'G' and 'r', incorporate two small, black, teardrop-shaped splatters to enhance the playful and fresh aesthetic. The background should be a soft, peachy orange gradient. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Grvft-文字.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Grúa",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Grúa' features thick, rounded, bubble-like letterforms with a glossy, almost liquid appearance. The letters are interconnected with flowing, wave-like elements that extend beyond the baseline and ascender lines, creating a dynamic and cohesive look. There are small white stars and hearts scattered around the text, along with a speech bubble icon and a thumbs-up icon, suggesting social interaction or positive feedback. The 'ú' has an accent mark that is integrated into the overall rounded style.",
+        "color_scheme": "The primary color is a vibrant blue (#007bff, though it's a gradient), transitioning from a deeper purple-blue at the top to a lighter, brighter blue at the bottom. The letters themselves are white with a strong blue outline and inner blue gradients, giving them a 3D, glossy effect. The secondary colors are various shades of blue for the wave elements and white for the icons and stars. The gradient direction is vertical, from dark to light blue.",
+        "typography": "The typography is custom-designed, featuring a heavy, rounded, sans-serif style. The letters are all lowercase except for the initial 'G', which is capitalized. The letter spacing is tight, with elements of the letters and surrounding waves overlapping to create a fluid feel.",
+        "social_feel": "The logo conveys a playful, friendly, and engaging brand personality. The rounded, bubble-like letters and the inclusion of social media-like icons (speech bubble, thumbs-up, hearts) suggest a brand that is interactive, positive, and perhaps related to communication, social platforms, or fun activities. The vibrant colors add to the energetic and approachable feel.",
+        "composition": "The text is centrally aligned and slightly curved, giving it a dynamic flow. The wave-like elements and scattered icons create a sense of movement and depth around the wordmark. The overall composition is well-balanced, with the main text as the focal point and the surrounding elements enhancing its visual appeal without cluttering it. The negative space is used effectively to highlight the bright, glossy letters against the gradient background."
+      },
+      "prompt": "A modern wordmark logo for 'Grúa', featuring stylized, thick, rounded, bubble-like letterforms with a glossy, liquid appearance. The letters are white with strong blue outlines and subtle inner blue gradients, creating a 3D effect. The wordmark is integrated with flowing, wave-like blue elements that extend around the text. The background is a vibrant blue gradient, transitioning from a deeper purple-blue at the top to a lighter, brighter blue at the bottom. Include small white stars, hearts, a speech bubble icon, and a thumbs-up icon scattered around the text. The overall style should be playful, friendly, and dynamic. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Huma-logo.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Huma",
+      "category": "script_handwritten",
+      "design_style": "neon_glow",
+      "analysis": {
+        "graphic_elements": "The logo features a stylized script wordmark 'Huma' with a neon glow effect. The letters are connected, flowing smoothly into one another, characteristic of a handwritten script. There's a subtle 3D extrusion or depth to the letters, giving them a volumetric feel. Small, multi-colored star-like sparkles are scattered around the wordmark, adding a playful and magical touch. In the top right corner, there's a small, simple icon of a spiral-bound notepad, rendered in a similar 3D, slightly glossy style.",
+        "color_scheme": "The primary background color is a vibrant red (#E63946, estimated). The wordmark itself is a bright, glowing white (#FFFFFF) with a soft pinkish-red (#FFC0CB, estimated) inner glow or shadow, suggesting a neon light effect. The sparkles are in various pastel shades like white, pink, yellow, and light blue. The notepad icon is white with red accents for the spiral and lines. The overall mood is energetic, warm, and inviting.",
+        "typography": "The typography is a custom script font, characterized by its fluid, connected strokes and varying line thickness, mimicking natural handwriting. The letters are all lowercase, except for the initial 'H' which is capitalized, giving it a friendly and approachable feel. The letter spacing is naturally integrated due to the script style, with ligatures connecting all letters seamlessly.",
+        "social_feel": "The logo conveys a playful, friendly, and modern personality. The script font suggests creativity and a personal touch, while the neon glow adds a contemporary and vibrant feel. The sparkles enhance the sense of magic, excitement, or specialness. The notepad icon subtly hints at organization, ideas, or note-taking, without being overly corporate.",
+        "composition": "The wordmark 'Huma' is centrally placed and slightly angled, creating a dynamic and engaging composition. It occupies the majority of the visual space, making it the clear focal point. The small notepad icon is positioned in the upper right, balancing the composition without distracting from the main wordmark. The scattered sparkles add visual interest and fill negative space without cluttering the design. The background is a solid red with subtle light rays emanating from the top left, adding depth and warmth."
+      },
+      "prompt": "A modern wordmark logo for 'Huma', featuring a stylized script typography with a vibrant neon glow effect. The letters are fluid and connected, rendered in bright white with a soft pinkish-red inner glow, creating a volumetric 3D appearance. The background is a rich, energetic red with subtle light rays. Small, multi-colored star-like sparkles are scattered around the wordmark, adding a playful and magical touch. A small, simple 3D spiral-bound notepad icon is placed in the top right corner. The composition is dynamic and balanced, with the wordmark as the central focus. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Jioi -蹭名牌logo(新).png",
+      "source_dir": "word_logo1",
+      "brand_name": "JioHi",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The logo features a stylized wordmark 'JioHi'. The letters are rounded and chunky, giving a friendly and approachable feel. The 'J' is a large, rounded block. The 'i' in 'Jio' is a small circle. The 'o' in 'Jio' is transformed into a character with two small eyes and an open mouth, resembling a frog or a friendly creature, adding a playful element. The 'i' in 'Hi' is a small circle. The 'H' and 'i' of 'Hi' are contained within a speech bubble shape, with 'Hi' written in a bold, sans-serif font. The overall letterforms are soft and organic, with no sharp edges.",
+        "color_scheme": "The background features a vibrant gradient from a deep purple (#6A0DAD) on the left to a bright cyan/teal (#00FFFF) on the right, creating a lively and energetic mood. The wordmark 'Jio' is in solid white, providing strong contrast against the gradient. The 'Hi' within the speech bubble is also white, while the speech bubble itself is a bright magenta/pink (#FF00FF), which pops against the background and the white text.",
+        "typography": "The typography for 'Jio' is custom-designed with a heavy, rounded weight, giving it a soft and friendly appearance. The 'i' dots are distinct circles. The 'o' is highly stylized into a character. The 'Hi' inside the speech bubble uses a bold, sans-serif font, also with rounded characteristics, maintaining consistency with the overall playful theme. The case is mixed, with 'J' being a large initial and 'i' and 'o' being lowercase in form, and 'Hi' being capitalized within the bubble.",
+        "social_feel": "The logo conveys a very playful, friendly, and approachable brand personality. The rounded shapes, the character-like 'o', and the 'Hi' in a speech bubble all suggest communication, fun, and a welcoming attitude. It feels modern and youthful, likely targeting a broad, digitally-savvy audience.",
+        "composition": "The wordmark is centrally placed, with 'Jio' forming the main body and 'Hi' as an attached, interactive element. The composition is balanced, with the weight of 'Jio' on the left and the lighter, more dynamic 'Hi' speech bubble on the right. The negative space around the letters is well-utilized, allowing each element to stand out. The overall layout is horizontal, creating a clear and easy-to-read flow."
+      },
+      "prompt": "A modern and playful wordmark logo for 'JioHi'. The 'Jio' part features chunky, rounded, white sans-serif letterforms. The 'o' in 'Jio' is stylized as a friendly, white, frog-like character with small blue eyes and an open mouth. The 'i' in 'Jio' is a simple white dot. The 'Hi' part is enclosed in a vibrant magenta speech bubble, with 'Hi' written in bold, rounded white sans-serif text. The background is a smooth gradient transitioning from deep purple on the left to bright cyan on the right. The design should be clean, friendly, and energetic. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Koret.png",
+      "source_dir": "word_logo1",
+      "brand_name": "Koret",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Koret' features bold, rounded, bubble-like letterforms with a soft, cartoonish aesthetic. Each letter has a thick, light pink outline and a subtle inner shadow, giving it a 3D, puffed-up appearance. The letters are slightly overlapping, creating a cohesive and friendly feel. Surrounding the wordmark are various small, colorful, abstract shapes like stars, circles, and squiggles, adding to the playful and celebratory mood.",
+        "color_scheme": "The primary color of the letters is a light, creamy white (#FFFFFF) with a subtle pink gradient. The thick outline is a vibrant hot pink (#FF69B4). The background is a dynamic gradient transitioning from a bright fuchsia pink (#FF00FF) at the top to a deep purple-blue (#8A2BE2) at the bottom, with hints of orange/yellow in the top right. The overall color mood is energetic, cheerful, and sweet.",
+        "typography": "The font weight is very heavy and bold, with extremely rounded edges and a soft, inflated appearance. The letters are all lowercase, which contributes to the approachable and informal feel. The letter spacing is tight, with slight overlaps, enhancing the unity of the wordmark.",
+        "social_feel": "The logo conveys a very playful, friendly, and youthful brand personality. The rounded, bubble-like letters and vibrant color scheme suggest something fun, sweet, and perhaps aimed at a younger audience or a product/service with a lighthearted nature. It feels approachable and inviting.",
+        "composition": "The wordmark 'Koret' is centrally placed and horizontally aligned, dominating the composition. The surrounding small graphic elements are scattered around the text, creating a sense of movement and festivity without cluttering the main focus. The visual balance is good, with the vibrant background gradient providing a lively backdrop for the prominent wordmark."
+      },
+      "prompt": "A modern wordmark logo for Koret, featuring stylized typography. The letters are bold, rounded, and bubble-like, with a soft, inflated 3D appearance. Each letter has a creamy white gradient fill, subtly transitioning to light pink, and is outlined with a thick, vibrant hot pink stroke. The letters are lowercase and slightly overlapping, creating a cohesive and playful look. The background is a dynamic gradient, transitioning from a bright fuchsia pink at the top to a deep purple-blue at the bottom, with subtle hints of orange/yellow in the top right. Small, colorful, abstract shapes like stars, circles, and squiggles are scattered around the wordmark, adding to the festive and cheerful mood. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Levin.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Levin",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Levin' is presented in a custom script/handwritten style with rounded, bubbly letterforms. There's a prominent light blue inner stroke/shadow effect and a dark blue outer stroke, giving it a layered, almost 3D appearance. Small white sparkle accents are strategically placed around the letters, enhancing the playful and vibrant feel. The background features a radial swirl pattern in varying shades of yellow, with scattered yellow stars of different sizes, reinforcing a cheerful and energetic mood.",
+        "color_scheme": "The primary color is a bright yellow (#FFD700) with a gradient fill that goes from lighter yellow at the top to a deeper yellow at the bottom of each letter. Secondary colors include a light blue (#ADD8E6) for the inner highlight/shadow and a dark blue (#191970) for the outer stroke. The background is a vibrant yellow-orange gradient with a radial swirl. The overall color mood is energetic, cheerful, and inviting.",
+        "typography": "The typography is a custom script/handwritten style, characterized by its rounded, soft edges and a slightly bouncy baseline. The letters are connected, creating a fluid flow. The weight is bold, and the style is informal and friendly. The letter spacing is tight, typical of script fonts, and it uses mixed case (initial capital 'L', followed by lowercase).",
+        "social_feel": "The logo conveys a playful, energetic, and friendly brand personality. The bubbly letterforms, bright colors, and sparkle accents suggest a brand that is fun, approachable, and perhaps targets a younger audience or products associated with joy and entertainment.",
+        "composition": "The text 'Levin' is centrally placed and slightly angled, creating a dynamic feel. The wordmark itself is the dominant element, with the background swirl and stars providing context and enhancing the overall vibrancy without distracting from the name. The visual balance is good, with the bold text anchoring the composition against the busy but complementary background. Negative space is well-managed, allowing the letters to stand out clearly."
+      },
+      "prompt": "A modern wordmark logo for 'Levin', featuring stylized, playful, and rounded script typography. The letters have a vibrant yellow gradient fill, transitioning from lighter yellow at the top to a deeper yellow at the bottom. Each letter is outlined with a prominent light blue inner stroke/shadow effect, followed by a bold dark blue outer stroke, creating a layered, almost 3D appearance. Small white sparkle accents are strategically placed around the letterforms to enhance a cheerful and energetic mood. The background features a radial swirl pattern in bright yellow and orange tones, with scattered yellow stars of various sizes. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Liri.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Liri",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The logo features a wordmark with thick, rounded, bubble-like letterforms. Each letter has a prominent outline and a subtle inner highlight. Small, colorful confetti-like dots are scattered around the letters, adding to the playful aesthetic. The 'i's have circular dots, consistent with the rounded theme.",
+        "color_scheme": "The primary color for the letters' fill is a light cream/off-white (#FFF8E1), giving a soft, candy-like appearance. The outlines transition from a warm orange (#FF9933) at the top to a vibrant fuchsia/magenta (#E60073) at the bottom, creating a strong gradient effect. The background is a soft, flowing gradient of pinks, blues, and yellows, reminiscent of cotton candy or a dreamscape. The confetti dots are in various bright colors like pink, orange, blue, and purple. The overall color mood is cheerful, sweet, and whimsical.",
+        "typography": "The typography is custom-designed with a very heavy weight, giving the letters a substantial, almost inflated look. The style is distinctly rounded and friendly, with no sharp edges. The letter spacing is tight, creating a cohesive unit, but each letter remains clearly distinguishable. The wordmark is in mixed case, with an uppercase 'L' and lowercase 'iri'.",
+        "social_feel": "The logo conveys a highly playful, sweet, and approachable brand personality. The rounded, bubble-gum like letters and vibrant gradient colors suggest a brand that is fun, youthful, and perhaps related to candy, games, or children's products. It feels inviting and joyful.",
+        "composition": "The wordmark 'Liri' is centrally placed and slightly tilted upwards to the right, giving it a dynamic and energetic feel. The letters are large and dominant against the soft, flowing background. The scattered confetti dots add visual interest and reinforce the playful theme without cluttering the main typography. The overall composition is balanced and engaging, with good use of negative space around the prominent wordmark."
+      },
+      "prompt": "A modern wordmark logo for 'Liri', featuring stylized, thick, rounded, bubble-like letterforms. Each letter should have a prominent outline that transitions from a warm orange at the top to a vibrant fuchsia at the bottom, with a light cream fill and subtle inner highlights. The wordmark should be slightly tilted upwards to the right. The background should be a soft, flowing gradient of pastel pinks, blues, and yellows, reminiscent of cotton candy. Scatter small, colorful confetti-like dots in pink, orange, blue, and purple around the letters. The overall design should be playful, sweet, and whimsical. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Livia.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Livia",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Livia' features stylized, rounded, and slightly bubbly letterforms. Each letter has a prominent 3D extrusion effect, giving it depth. The 'i's are dotted with circular elements that also share the 3D style. There's a subtle halftone dot pattern on the lighter front surfaces of the letters, adding a retro-comic book feel. Thin yellow lines outline the inner contours of the letters, creating a layered look.",
+        "color_scheme": "The primary color is a vibrant purple (#6A0DAD, inferred from the extrusion), complemented by a bright cyan/light blue (#87CEEB, inferred from the front surface) and a striking neon pink (#FF69B4, inferred from the outer stroke). Yellow (#FFFF00, inferred from inner outlines) acts as an accent. The background is a soft, blurred gradient of light blue and white, creating a dreamy, ethereal mood. The overall color mood is energetic, playful, and youthful.",
+        "typography": "The typography is custom-designed, with a bold, rounded, and slightly italicized appearance. The letters are all uppercase but have varying heights, with 'L' and 'v' being slightly taller, adding to the playful dynamic. Letter spacing is tight but legible, contributing to a cohesive wordmark.",
+        "social_feel": "The logo conveys a highly playful, energetic, and modern brand personality. The vibrant colors, 3D effect, and rounded letterforms suggest a brand that is fun, approachable, and perhaps targets a younger audience or a product related to entertainment, fashion, or lifestyle.",
+        "composition": "The text 'Livia' is centrally placed and slightly angled upwards from left to right, creating a dynamic and inviting composition. The 3D extrusion adds significant visual weight and depth. The blurred, abstract background provides a soft contrast, making the bold wordmark pop without distraction. The overall balance is excellent, with the wordmark being the clear focal point."
+      },
+      "prompt": "A modern wordmark logo for 'Livia', featuring stylized, bold, and rounded letterforms with a playful, slightly bubbly aesthetic. Each letter should have a prominent 3D extrusion effect, creating depth. The front surfaces of the letters should be a vibrant light blue with a subtle halftone dot pattern, outlined by thin yellow lines. The 3D extrusion should be a rich purple, with a neon pink outer stroke. The 'i' dots should be circular and share the same 3D and color treatment. The wordmark should be slightly angled upwards from left to right, centered on a square canvas. The background should be a soft, blurred gradient of light blue and white, creating an ethereal and dreamy mood. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Loori-logo.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Loori",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Loori' features highly stylized, rounded, bubble-like letterforms. Each letter has a soft, inflated appearance with a prominent white outline/highlight that gives it a glossy, almost translucent effect. There are subtle sparkle elements: a large, bright starburst on the top of the 'L' and at the bottom of the 'i', and smaller, scattered white dots resembling tiny sparkles throughout the design. The dot of the 'i' is replaced by a small, perfectly round pink bubble, reinforcing the playful, bubbly theme.",
+        "color_scheme": "The primary color for the text is a vibrant pink (#FF69B4, though it appears slightly lighter and more saturated in the logo). The background is a smooth gradient transitioning from a deep indigo/blue-purple at the top (#4B0082, or similar) to a rich magenta/purple at the bottom (#8A2BE2, or similar). The white highlights on the letters and the sparkles provide contrast and a sense of light. The overall color mood is energetic, playful, and somewhat magical or dreamy.",
+        "typography": "The font weight is heavy, almost cartoonish, with extremely rounded edges and a soft, inflated appearance. The style is custom-designed, resembling a bubble or balloon font. Letter spacing is comfortable, allowing each letter to stand out while maintaining readability. The case is mixed, with an uppercase 'L' and lowercase 'oori'.",
+        "social_feel": "The logo conveys a highly playful, friendly, and approachable brand personality. The bubbly letters, vibrant pink, and sparkling elements suggest something fun, lighthearted, and perhaps aimed at a younger audience or a product related to entertainment, beauty, or children. It feels modern and whimsical.",
+        "composition": "The text 'Loori' is centrally aligned horizontally and slightly below the vertical center, occupying a significant portion of the canvas. The visual balance is good, with the larger 'L' and the bubble 'i' dot creating interesting points of focus. The gradient background provides depth without distracting from the wordmark. The negative space around the letters is ample, allowing the vibrant pink to pop against the purple backdrop."
+      },
+      "prompt": "A modern wordmark logo for 'Loori', featuring highly stylized, playful, and rounded bubble-like letterforms. Each letter should have a vibrant pink gradient fill, a prominent glossy white outline, and a soft, inflated appearance. Incorporate subtle sparkle elements: a bright starburst on the 'L' and 'i', and scattered small white dots. The dot of the 'i' should be a perfectly round pink bubble. The background is a smooth vertical gradient transitioning from a deep indigo at the top to a rich magenta-purple at the bottom. The overall design should be energetic, whimsical, and convey a friendly, lighthearted brand personality. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Lustre-文字.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Luxen",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Luxen' features highly stylized, rounded, bubble-like letterforms. The 'L' has a drip-like extension at the bottom, adding to the playful, fluid aesthetic. The 'x' is a stylized cross shape, and the 'e' and 'n' maintain the soft, rounded, inflated appearance. Small, scattered bubbles and two sparkling stars above the 'e' enhance the whimsical and magical feel.",
+        "color_scheme": "The primary colors are a vibrant gradient mix. The 'L' is pink (#FF99CC to #FF66B2), the 'u' is light blue (#99CCFF to #66B2FF), the 'x' is yellow (#FFFF99 to #FFCC00), the 'e' is purple (#CC99FF to #9966FF), and the 'n' is a green gradient (#99FFCC to #66FFB2). The background is a soft purple to white gradient, creating a dreamy mood. The black outline provides strong contrast.",
+        "typography": "The typography is custom-designed with a very heavy weight, giving the letters a plump, inflated look. The style is distinctly rounded and soft, with no sharp edges. Letter spacing is slightly condensed to maintain a cohesive bubble effect. The case is mixed, with an initial capital 'L' and lowercase 'uxen'.",
+        "social_feel": "The logo conveys a highly playful, whimsical, and friendly brand personality. The bubble letters, vibrant gradients, and sparkling elements suggest a brand that is fun, imaginative, and perhaps targets a younger audience or products related to sweetness, magic, or creativity.",
+        "composition": "The text is centrally aligned and horizontally balanced. The letters are slightly overlapping, enhancing the fluid, connected feel. The small bubbles and stars are strategically placed to add visual interest without cluttering the main wordmark. The overall composition is dynamic and engaging, with good use of negative space around the colorful letters."
+      },
+      "prompt": "A modern wordmark logo for 'Luxen', featuring highly stylized, rounded, bubble-like letterforms with a playful, fluid aesthetic. The 'L' has a drip-like extension, the 'x' is a stylized cross, and all letters maintain a soft, inflated appearance. Each letter is filled with a vibrant, smooth gradient: pink for 'L', light blue for 'u', yellow for 'x', purple for 'e', and green for 'n'. The wordmark has a thick, clean black outline. Small, scattered pastel-colored bubbles and two sparkling yellow stars are placed around the letters to enhance the whimsical feel. The background is a soft, dreamy gradient from light purple to white. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Maro.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Maro",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Maro' features bold, rounded sans-serif letterforms with a soft, bubbly appearance. Each letter has a thick, consistent stroke and a prominent 3D extrusion effect. Small, four-pointed star-like sparkles are strategically placed around the wordmark, adding a touch of whimsy and magic. The 'o' in 'Maro' has a distinct circular counter, reinforcing the rounded aesthetic.",
+        "color_scheme": "The primary color for the letter faces is a soft yellow (#FFF7B0) with a subtle gradient towards a lighter yellow/white at the top. The main extrusion is a vibrant pink (#FF69B4), and the deeper shadow/bottom extrusion is a rich purple (#8A2BE2). The background is a dynamic gradient of pink, purple, and blue with diagonal light streaks, creating a lively and energetic mood. The overall color scheme is bright, cheerful, and inviting.",
+        "typography": "The typography is a custom, heavy-weight, rounded sans-serif. All letters are uppercase, contributing to a strong yet friendly presence. The letter spacing is tight but legible, ensuring the wordmark reads as a cohesive unit. The rounded edges and soft curves of the letters enhance the playful and approachable feel.",
+        "social_feel": "The logo conveys a playful, energetic, and friendly brand personality. The vibrant colors, rounded forms, and sparkling accents suggest a brand that is fun, youthful, and perhaps magical or enchanting. It feels approachable and optimistic, suitable for products or services aimed at a younger demographic or those seeking a lighthearted experience.",
+        "composition": "The wordmark 'Maro' is centrally placed and slightly angled, giving it a dynamic and engaging presence. The 3D extrusion adds depth and dimension, making the logo pop against the striped gradient background. The sparkles are carefully positioned to enhance the visual appeal without cluttering the design, creating a balanced and harmonious composition. The overall layout is clean and focused on the typography."
+      },
+      "prompt": "A modern wordmark logo for 'Maro', featuring bold, rounded sans-serif letterforms with a playful and energetic aesthetic. The letters should have a soft yellow face with a subtle gradient, a vibrant pink 3D extrusion, and a deeper purple shadow. Small, four-pointed star-like sparkles should be strategically placed around the wordmark to add a touch of whimsy. The background should be a dynamic gradient of pink, purple, and blue with diagonal light streaks, creating a lively and cheerful mood. The composition should be clean, typography-focused, and centrally aligned, emphasizing the 3D depth and vibrant colors. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Marri- logo.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Marri",
+      "category": "playful_rounded",
+      "design_style": "neon_glow",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Marri' is rendered in a playful, rounded, sans-serif script-like font. Each letter has a thick, soft pink 3D extrusion with a bright white-pink neon glow outline. The 'i' in 'Marri' is dotted with a stylized, slightly tilted camera icon, reminiscent of Instagram's logo, featuring a gradient of orange, purple, and blue. Small, four-pointed starbursts with varying colors (yellow, pink, white) are scattered around the text, adding a whimsical and celebratory feel.",
+        "color_scheme": "The primary background is a vibrant red (#D8202F) with a subtle gradient to a slightly darker red/orange at the bottom. The text features a soft pink extrusion (#F7B0B8) with a bright white-pink neon glow (#FFFFFF / #FFD9E0). The camera icon uses a gradient of orange, purple, and blue. The starbursts incorporate yellow, pink, and white. The overall mood is energetic, playful, and modern.",
+        "typography": "The typography is a custom, rounded, script-like sans-serif font with a medium-heavy weight. It uses mixed case, with the first letter 'M' capitalized. The letter spacing is comfortable, allowing for good readability while maintaining a connected, flowing feel. The 3D extrusion adds significant depth.",
+        "social_feel": "The logo conveys a playful, modern, and social brand personality, likely related to photography, events, or social media. The neon glow and starbursts suggest excitement and celebration, while the rounded forms and camera icon hint at a friendly, approachable, and visually-oriented service or product.",
+        "composition": "The text 'Marri' is centrally placed on a solid red background, slightly angled upwards from left to right, creating a dynamic feel. The 3D extrusion gives it a grounded presence, while the neon glow and starbursts add lightness and sparkle. The camera icon replacing the dot of the 'i' is a clever and integrated design element, balancing the composition with its distinct color and shape. The overall balance is good, with ample negative space around the wordmark."
+      },
+      "prompt": "A modern wordmark logo for 'Marri', featuring stylized, rounded, script-like sans-serif typography with a playful and energetic feel. Each letter should have a soft pink 3D extrusion with a bright white-pink neon glow outline. The dot of the 'i' should be replaced by a small, slightly tilted camera icon, similar to Instagram's, with a vibrant orange, purple, and blue gradient. Scatter small, four-pointed starbursts in yellow, pink, and white around the text. The background should be a vibrant red with a subtle gradient. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Meloa- logo.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Meloa",
+      "category": "script_handwritten",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The logo features the word 'Meloa' in a flowing, handwritten script style. The letters are connected, giving a sense of fluidity and elegance. There's a subtle green outline on the 'M' and 'a' which adds a touch of freshness. The background consists of overlapping, abstract circular or ring-like shapes in a gradient of blues and greens, creating a dynamic and vibrant backdrop. Small sparkles and bokeh-like dots are scattered around, enhancing a magical or whimsical feel.",
+        "color_scheme": "The primary color for the text is white (#FFFFFF) with a dark blue shadow/outline (#21507D). The background features a gradient from a vibrant blue (#33A0D9) on the left to a fresh green (#81D47B) on the right, with various shades in between. The overall color mood is fresh, lively, and inviting.",
+        "typography": "The typography is a medium-weight script font, mimicking elegant handwriting. The letters are all lowercase except for the initial 'M', which is capitalized. The letter spacing is natural for a script font, with characters flowing into one another. The slight tilt of the letters adds to the dynamic and friendly feel.",
+        "social_feel": "The logo conveys a playful, friendly, and approachable brand personality. The script font suggests creativity and a personal touch, while the vibrant colors and sparkling elements evoke feelings of joy, freshness, and perhaps a touch of magic or sweetness. It feels modern and inviting.",
+        "composition": "The text 'Meloa' is centrally placed and slightly angled, creating a dynamic focal point. It sits atop the abstract, swirling background elements, which are arranged to frame the wordmark without overpowering it. The overall composition is balanced, with the background elements providing depth and movement, and the white text standing out clearly against the colorful backdrop. The negative space around the central design allows the logo to breathe."
+      },
+      "prompt": "A modern wordmark logo for 'Meloa', featuring stylized, elegant script typography. The letters are white with a subtle dark blue shadow/outline, giving them a soft, dimensional quality. The wordmark is slightly angled and centrally placed. The background consists of abstract, overlapping, swirling ring-like shapes in a vibrant gradient transitioning from a bright blue on the left to a fresh green on the right. Small, subtle sparkles and bokeh-like light dots are scattered around the background, adding a whimsical and magical touch. The overall design is fresh, playful, and inviting. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Mera-对抗logo.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Mera",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The typography features rounded, bubbly letterforms with a soft, slightly inflated appearance. There's a white outline around the entire wordmark, which is then placed on a larger, rounded-rectangle shape with a subtle white border. Small, four-pointed star-like sparkles are scattered around the wordmark, adding a whimsical touch.",
+        "color_scheme": "The primary color for the text is a vibrant fuchsia pink (#FF0080 approx) with a gradient that lightens towards the top-left of each letter. The background is a smooth gradient transitioning from a bright pink at the top to a rich purple at the bottom. The overall mood is energetic, playful, and feminine.",
+        "typography": "The font is a bold, rounded sans-serif with a slightly cartoonish feel. All letters are in lowercase except for the initial 'M', giving it a mixed-case appearance. The letter spacing is comfortable, allowing each letter to stand out without feeling cramped.",
+        "social_feel": "The logo conveys a playful, friendly, and approachable brand personality. The bright colors, rounded shapes, and sparkles suggest something fun, perhaps related to beauty, fashion, or a lighthearted app/service.",
+        "composition": "The wordmark 'Mera' is centrally placed within a horizontal, rounded-rectangle shape that acts as a background element. This shape is slightly angled, creating a dynamic feel. The overall composition is balanced, with the sparkles adding visual interest without overwhelming the main text. The negative space around the wordmark and its background shape is well-utilized, allowing the elements to breathe."
+      },
+      "prompt": "A playful and vibrant wordmark logo for 'Mera'. The typography should feature bold, rounded, bubbly sans-serif letterforms with a soft, slightly inflated appearance. The text should have a fuchsia pink gradient fill, lightening towards the top-left, and be outlined in white. The wordmark is placed on a slightly angled, horizontal rounded-rectangle shape with a subtle white border. The background is a smooth gradient transitioning from bright pink at the top to rich purple at the bottom. Scatter small, four-pointed star-like sparkles around the wordmark to enhance the whimsical and energetic feel. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Mirok-logo.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Mirok",
+      "category": "geometric_modern",
+      "design_style": "neon_glow",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Mirok' is rendered in a stylized, geometric sans-serif typeface with a neon glow effect. Each letter is formed by multiple parallel lines, giving it a layered, almost 3D tube-like appearance. The 'M' and 'R' have distinct angular forms, while the 'i' and 'o' are perfectly circular. The 'k' maintains the multi-line structure. Small star and dot elements are scattered around the letters, enhancing the cosmic/night sky theme.",
+        "color_scheme": "The primary color is a vibrant neon pink/magenta (#FF00FF, approximately) with a bright glow. The background is a dark, textured purple-black (#2C003C, approximately) resembling a night sky with subtle purple hues and scattered lighter pink/purple 'stars'. The overall mood is energetic, futuristic, and playful.",
+        "typography": "The font weight is medium to bold, characterized by its multi-line outline style. It's a custom or highly stylized sans-serif. The letters are mixed case, with an uppercase 'M' and lowercase 'i', 'r', 'o', 'k'. Letter spacing is consistent and slightly open, ensuring readability despite the intricate line work.",
+        "social_feel": "The logo conveys a modern, energetic, and playful brand personality. The neon glow and cosmic background suggest themes of entertainment, technology, nightlife, or creative ventures. It feels youthful and vibrant, aiming for a trendy and memorable impression.",
+        "composition": "The text 'Mirok' is centrally aligned horizontally. The letters are well-balanced, with the multi-line structure creating visual weight. The scattered stars and dots add dynamic elements without cluttering the main wordmark. The dark background provides strong contrast, making the neon pink pop. A subtle, light pink curved element at the bottom adds a grounding effect, possibly representing a horizon or abstract landscape."
+      },
+      "prompt": "A modern wordmark logo for 'Mirok', featuring stylized geometric sans-serif typography with a vibrant neon pink glow effect. Each letter is constructed from multiple parallel lines, creating a distinctive layered, tube-like appearance. The 'M' is uppercase and angular, while 'i', 'r', 'o', 'k' are lowercase, maintaining the multi-line structure. The 'i' dot and 'o' are perfectly circular. The wordmark is set against a dark, textured cosmic background with subtle purple hues and scattered small, glowing pink and blue stars and dots. A soft, light pink curved element grounds the bottom of the composition. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Modi.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Modi",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Modi' features rounded, bubbly letterforms with a thick white outline. Each letter has a strong 3D extruded effect, creating depth. There are two small white star-like sparkles, one near the bottom left of the 'M' and one near the top right of the 'i', adding a playful touch.",
+        "color_scheme": "The primary fill color is a vibrant gradient from yellow (#FFD700) at the top to a bright pink/orange (#FF69B4) at the bottom, with diagonal stripes. The 3D extrusion is a solid purple (#8A2BE2), and the shadow beneath is a bright cyan/blue (#00FFFF). The background is a soft, ethereal gradient from light blue to pink/purple, creating a dreamy and inviting mood.",
+        "typography": "The font weight is heavy/bold, with a very rounded and soft style. The letter spacing is tight but legible, contributing to the cohesive, bubbly look. The word is in mixed case, with the 'M' capitalized and the rest lowercase.",
+        "social_feel": "The logo conveys a very playful, friendly, and energetic brand personality. The bright colors, rounded shapes, and subtle sparkles suggest a fun, youthful, and approachable feel, possibly for a children's brand, entertainment, or a creative service.",
+        "composition": "The text is centrally aligned and slightly angled upwards from left to right, giving it a dynamic feel. The 3D extrusion and shadow create a sense of depth and pop against the soft background. The overall composition is balanced and visually appealing, with ample negative space around the wordmark."
+      },
+      "prompt": "A modern wordmark logo for 'Modi', featuring stylized, playful, and rounded typography. The letters are bold and bubbly, with a thick white outline. Each letter has a prominent 3D extruded effect in a vibrant purple. The main fill of the letters is a striking gradient from bright yellow to hot pink, with diagonal stripes. A bright cyan shadow is cast beneath the wordmark. Two small white star-like sparkles are placed near the 'M' and 'i'. The background is a soft, ethereal gradient blending light blue, pink, and purple. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Motif-文字.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Moya",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Moya' features highly stylized, rounded, and somewhat bubbly letterforms. The 'M' has a slight curve at its base, and the 'o' is a perfect circle. The 'y' and 'a' also maintain a soft, rounded aesthetic. There are no explicit ligatures, but the letters flow together smoothly. Decorative elements include several liquid-like splatters or droplets around the 'M' and above the 'a', reinforcing a playful, possibly liquid or energetic theme. The letters have a thick, dark outline.",
+        "color_scheme": "The primary color is a vibrant yellow-green (#DFFF00 transitioning to #00FFFF). The gradient within the letters shifts from a bright yellow on the left to a turquoise/cyan on the right. The background is a smooth gradient from magenta/pink (#FF00FF) in the top left to a bright cyan/blue (#00FFFF) in the bottom right. The overall color mood is energetic, vibrant, and youthful.",
+        "typography": "The font weight is heavy/bold, giving the letters a substantial and friendly appearance. The style is custom, rounded, and somewhat cartoonish. Letter spacing is tight but legible, creating a cohesive unit. The case is mixed, with an uppercase 'M' and lowercase 'oya'.",
+        "social_feel": "The logo conveys a playful, energetic, and youthful brand personality. The vibrant colors, rounded forms, and liquid splatters suggest fun, freshness, and perhaps a connection to beverages, games, or creative content. It feels approachable and modern.",
+        "composition": "The text is centrally aligned and horizontally balanced. The wordmark itself forms a slightly upward-curving line, adding to its dynamic feel. The liquid splatters are strategically placed to enhance the playful aesthetic without cluttering the main text. The thick black outline provides strong contrast against both the internal gradient and the background, making the wordmark pop. The negative space around the letters is well-managed, allowing the logo to stand out clearly."
+      },
+      "prompt": "A modern wordmark logo for Moya, featuring stylized, bold, and rounded letterforms with a playful, bubbly aesthetic. The letters 'Moya' should have a vibrant gradient fill, transitioning smoothly from bright yellow on the left to a lively turquoise on the right. Each letter should be outlined with a thick, dark stroke for strong contrast. Incorporate small, liquid-like splatters or droplets around the 'M' and above the 'a' to enhance the energetic and fresh feel. The background should be a smooth, diagonal gradient from a vivid magenta in the top left to a bright cyan in the bottom right. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Moxi- logo.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Moxi",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Moxi' features bold, rounded, sans-serif letterforms with a distinct retro-futuristic vibe. Each letter has a thick, light blue outline that creates a sense of depth and pop. The 'i' has a rounded dot. The overall typography is clean and legible, yet highly stylized.",
+        "color_scheme": "The primary color for the text is white (#FFFFFF), providing high contrast against the background. The secondary color is a vibrant light blue (#00FFFF, or similar bright cyan) used for the outline, giving it a neon or glowing effect. The background is a deep purple to blue gradient, reminiscent of a cosmic or starry night sky, with subtle grid lines and scattered white stars. The gradient direction is radial, emanating from the center. The color mood is energetic, playful, and futuristic.",
+        "typography": "The font weight is heavy/bold. The style is rounded sans-serif with a slight italic slant, giving it dynamism. Letter spacing is tight but readable, contributing to a cohesive wordmark. The case is mixed, with an uppercase 'M' and lowercase 'oxi'.",
+        "social_feel": "The logo conveys a playful, energetic, and modern brand personality. The bold, rounded letters and vibrant outline suggest a fun, approachable, and perhaps tech-savvy or entertainment-oriented brand. The cosmic background reinforces a sense of wonder and innovation.",
+        "composition": "The text 'Moxi' is centrally placed within a circular frame, which itself is set against a starry, grid-patterned background. The wordmark is slightly angled, adding to its dynamic feel. The circular frame is composed of two concentric rings, one light blue and one purple, echoing the color scheme. The composition is balanced and draws the eye directly to the brand name."
+      },
+      "prompt": "A modern wordmark logo for 'Moxi', featuring bold, rounded, sans-serif letterforms with a playful, slightly italicized style. The letters are white with a thick, vibrant light blue outline, creating a 3D extruded effect. The wordmark is centrally placed within a circular frame composed of two concentric rings, one light blue and one purple. The background is a deep purple to blue radial gradient, resembling a cosmic sky with subtle grid lines and scattered white stars. The overall design should be energetic, futuristic, and clean. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Nknrt-文字.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Nkoa",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Nkoa' is presented in a highly stylized, rounded, and somewhat bubbly script or custom lettering. The letters are thick and have a soft, organic flow, with some subtle ligatures or connections between them, particularly between 'N' and 'k', and 'k' and 'o'. The 'o' and 'a' are also connected. There's a prominent white outline around each letter, followed by a thicker, darker blue/purple outline that gives the impression of depth and a sticker-like quality. The letters themselves have a subtle gradient fill, transitioning from a lighter blue/purple to a darker shade.",
+        "color_scheme": "The primary color of the letters is a vibrant blue/purple (#6A5ACD is a close approximation for the darker shade, with lighter blues/purples for highlights). The prominent outline is white (#FFFFFF). The background is a lively gradient from bright pink (#FF69B4) at the top to a warm orange-pink (#FF8C00) at the bottom, with a subtle halftone dot pattern overlay. The overall color mood is energetic, playful, and sweet.",
+        "typography": "The typography is custom-designed lettering, not a standard font. It features a heavy, bold weight with extremely rounded terminals and soft curves. The letters are all lowercase except for the initial 'N', which is capitalized but still maintains the rounded, playful aesthetic. Letter spacing is tight, with some letters overlapping or connecting, enhancing the cohesive and flowing feel. The overall style is informal and friendly.",
+        "social_feel": "The logo conveys a very playful, friendly, and approachable brand personality. The rounded, bubbly letters, vibrant colors, and soft gradients suggest a brand that is fun, youthful, and perhaps sweet or whimsical. It evokes a sense of joy and lightheartedness, suitable for products or services aimed at a younger audience or those seeking a cheerful brand identity.",
+        "composition": "The wordmark 'Nkoa' is centrally placed and horizontally aligned within the square canvas. The letters are large and fill a significant portion of the frame, creating a strong visual presence. The thick outlines and subtle shadows give the letters a dimensional quality, making them pop against the gradient background. The halftone dot pattern on the background adds a subtle texture without distracting from the main wordmark. The composition is balanced and dynamic, with the flowing letterforms creating a sense of movement."
+      },
+      "prompt": "A modern wordmark logo for 'Nkoa', featuring stylized, bubbly, and rounded custom typography. The letters are thick, with a soft, organic flow and subtle connections between them. Each letter has a prominent white outline, followed by a thicker, darker blue-purple outline, creating a sticker-like, dimensional effect. The letters themselves have a subtle blue-purple gradient fill. The background is a vibrant gradient transitioning from bright pink to warm orange-pink, with a subtle halftone dot pattern overlay. The overall aesthetic is playful, energetic, and friendly. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Obra-logo.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Obra",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The typography is a bold, rounded sans-serif with a playful, almost cartoonish feel. The letters have a thick, white fill with a black outline, and a colorful, layered 3D extrusion effect. The 'O' has a small, light purple dot in its counter, and the 'b' has a similar light orange dot. The 'a' has a small yellow dot. A bright green, four-pointed star with radiating lines is placed above and slightly to the right of the 'a', adding a whimsical, sparkling element.",
+        "color_scheme": "The primary text color is white (#FFFFFF) with a black outline (#000000). The 3D extrusion layers use a light green (#A7F0BA), light orange (#FFD9A7), and light yellow (#FFF0A7) for different letters, creating a vibrant and varied look. The background is a gradient from purple (#8A2BE2) to blue (#4169E1) with a subtle grid pattern. The bottom features white, cloud-like shapes, adding to the playful atmosphere. The star is a bright green (#32CD32) with white radiating lines.",
+        "typography": "The font is a heavy, rounded sans-serif. The letters are all lowercase, contributing to the approachable and friendly aesthetic. The letter spacing is comfortable and even, ensuring readability while maintaining a cohesive look.",
+        "social_feel": "The logo conveys a playful, energetic, and modern brand personality. The rounded forms, bright colors, and star graphic suggest creativity, fun, and perhaps a youthful or innovative spirit.",
+        "composition": "The text 'Obra' is centrally placed, slightly above the mid-line, against a vibrant gradient background. The cloud shapes at the bottom anchor the composition. The star element adds a dynamic touch and breaks the horizontal line of the wordmark, creating visual interest. The overall balance is good, with the bold text being the focal point."
+      },
+      "prompt": "A modern wordmark logo for 'Obra', featuring bold, rounded, lowercase sans-serif typography. The letters are white with a black outline and a layered 3D extrusion effect in light green, light orange, and light yellow. A bright green four-pointed star with radiating lines is positioned above the 'a'. The background is a vibrant gradient from purple to blue with a subtle grid pattern, and white cloud-like shapes at the bottom. The design should be playful, energetic, and clean. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Paale-logo.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Paale",
+      "category": "script_handwritten",
+      "design_style": "neon_glow",
+      "analysis": {
+        "graphic_elements": "The logo features a stylized script wordmark with a strong retro-futuristic vibe. The letters are connected, flowing smoothly from one to the next, characteristic of a handwritten script. There's a subtle decorative element on the 'e' at the end, resembling a small, stylized flower or starburst, adding a touch of playfulness. The letters have a thick, rounded appearance, giving them a soft yet prominent presence. A diagonal pink neon light streak runs behind the wordmark, enhancing the dynamic feel.",
+        "color_scheme": "The primary color is a vibrant neon pink (#FF00FF, though it appears slightly lighter and more saturated in the glow) for the main text, outlined by a darker purple-pink (#8A2BE2, or similar deep magenta). The background is a dark, starry night sky with shades of deep blue and purple, providing a strong contrast that makes the neon elements pop. The gradient in the background is subtle, from darker blue at the top to slightly purpler at the bottom. The overall mood is energetic, playful, and futuristic.",
+        "typography": "The typography is a custom script font, appearing to be medium to bold weight due to its thick strokes. It's entirely in mixed case, with the 'P' capitalized and the rest lowercase. The letter spacing is tight, with natural ligatures connecting all letters, creating a cohesive and fluid word. The style is distinctly retro-script, reminiscent of 80s or 90s aesthetics.",
+        "social_feel": "The logo conveys a playful, energetic, and slightly nostalgic brand personality. The neon glow and starry background suggest entertainment, nightlife, or a digital product with a fun, engaging user experience. It feels modern yet with a classic touch, appealing to a younger, trend-conscious audience.",
+        "composition": "The wordmark 'Paale' is centrally placed, slightly angled upwards from left to right, adding dynamism. The diagonal neon streak behind it reinforces this upward motion and creates a sense of speed or energy. The starry background provides depth and context without distracting from the main text. The overall composition is well-balanced, with the bright wordmark standing out against the dark, detailed background. Negative space is effectively used to highlight the glowing elements."
+      },
+      "prompt": "A modern wordmark logo for 'Paale', featuring a vibrant neon glow script typography. The letters are thick, rounded, and interconnected, flowing smoothly in a retro-futuristic style. The 'P' is capitalized, with the rest of the letters in lowercase. A small, stylized starburst or flower-like decorative element adorns the final 'e'. The main text is a bright neon pink, outlined with a subtle darker magenta or purple glow. The background is a dark, starry night sky with deep blue and purple hues, featuring a dynamic, diagonal neon pink light streak running behind the wordmark. The composition is energetic and playful, with the wordmark slightly angled upwards. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Pavo.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Pavo",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Pavo' features thick, rounded, bubble-like letterforms with a glossy, almost liquid-like highlight on the top left of each letter. The letters are slightly condensed and have a consistent, generous spacing. There are no ligatures. The background is a vibrant pink and fuchsia radial swirl pattern, reminiscent of a lollipop or candy, with small white four-pointed star and plus-sign sparkles scattered around, enhancing the playful and sweet aesthetic.",
+        "color_scheme": "The primary color of the wordmark is a warm, inviting orange-yellow (#FFD700) that transitions to a deeper orange-red (#FF6347) at the bottom of each letter, creating a soft vertical gradient. This is outlined by a thick, solid fuchsia-purple border (#8B008B). The background uses various shades of pink and fuchsia, creating a high-contrast, energetic backdrop. The overall color mood is cheerful, sweet, and energetic.",
+        "typography": "The typography is bold and rounded, with a soft, cartoonish feel. The letters are all lowercase, contributing to the approachable and friendly vibe. The letter spacing is open, ensuring readability despite the thick forms. The 'P' is capitalized, but its rounded form blends seamlessly with the lowercase 'avo'.",
+        "social_feel": "The logo conveys a highly playful, sweet, and energetic brand personality. The bubble-gum colors, rounded letters, and sparkling background suggest a brand that is fun, youthful, and perhaps related to candy, games, or children's products. It feels approachable and lighthearted.",
+        "composition": "The wordmark 'Pavo' is centrally placed and slightly angled upwards from left to right, giving it a dynamic feel. It is large and prominent, dominating the square canvas. The radial swirl background creates a sense of movement and draws the eye towards the center. The sparkles are strategically placed to add visual interest without cluttering the main wordmark. The overall composition is balanced and visually engaging."
+      },
+      "prompt": "A modern wordmark logo for 'Pavo', featuring thick, rounded, bubble-like lowercase letterforms with a glossy highlight on the top left of each letter. The letters should have a soft vertical gradient from warm orange-yellow to a deeper orange-red, outlined by a thick, solid fuchsia-purple border. The background should be a vibrant radial swirl pattern in shades of pink and fuchsia, with small white four-pointed star and plus-sign sparkles scattered around. The wordmark should be slightly angled upwards from left to right and centrally placed. Square canvas, no rounded corners, no circular crop. Clean typography-focused design, conveying a playful, sweet, and energetic brand personality."
+    },
+    {
+      "filename": "PlantLadyView-文字.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Ploa",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The typography is highly stylized with rounded, bubbly letterforms. There are no explicit ligatures, but the letters flow together smoothly. A prominent lightning bolt graphic is integrated above the 'o', and small starbursts and dots are scattered around the text, adding to the playful and energetic feel. The letters have a thick, dark outline.",
+        "color_scheme": "The primary color is a vibrant yellow (#FFD700) with orange highlights, creating a glossy, almost liquid effect. The background features a gradient from bright yellow-orange at the top to a rich purple at the bottom. The color mood is energetic, fun, and eye-catching.",
+        "typography": "The font weight is heavy and bold, with a very rounded, almost cartoonish style. All letters appear to be lowercase, contributing to the approachable and playful aesthetic. The letter spacing is tight, making the word feel cohesive.",
+        "social_feel": "The logo conveys a very playful, energetic, and modern brand personality. The bubbly letters, bright colors, and lightning bolt suggest something fun, fast, or exciting, possibly related to gaming, entertainment, or a youth-oriented product.",
+        "composition": "The text is centrally aligned and slightly angled upwards from left to right, giving it a dynamic feel. The thick outline and glossy fill create a strong visual presence. The lightning bolt and starbursts are strategically placed to enhance the overall composition without cluttering it. The background gradient provides a vibrant stage for the wordmark."
+      },
+      "prompt": "A modern wordmark logo for 'Ploa', featuring highly stylized, bubbly, and rounded lowercase letterforms. The typography should have a glossy, liquid-like gradient fill transitioning from bright yellow to orange, with a thick, dark purple outline. Integrate a small, sharp yellow lightning bolt graphic above the 'o' and scatter subtle white starbursts and tiny dots around the text for an energetic and playful feel. The background should be a vibrant gradient from bright yellow-orange at the top to a rich purple at the bottom. The overall composition should be dynamic and eye-catching, conveying a fun and energetic brand personality. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Quenzy-文字.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Quis",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The logo features a custom, highly stylized typography with rounded, bubble-like letterforms. The letters 'Q', 'u', 'i', and 's' are interconnected, creating a sense of flow and unity. There are subtle decorative elements like small bubbles and a starburst shape near the 's', adding to the playful and energetic feel. The 'i' has a distinct rounded dot. The overall impression is soft and inviting.",
+        "color_scheme": "The primary color is a vibrant orange (#FF8C00) transitioning to a warm pink/magenta (#FF69B4) at the bottom. The letters themselves have a gradient fill from a lighter, almost white-pink at the top to a more saturated orange-pink at the bottom, giving them a glossy, almost jelly-like appearance. The background also features a gradient from bright orange at the top to a deeper magenta at the bottom, creating a harmonious and energetic mood.",
+        "typography": "The typography is custom-designed with a very heavy weight, appearing almost inflated or puffed up. The style is distinctly rounded and soft, with no sharp edges. The letter spacing is tight, with some letters slightly overlapping or touching, enhancing the connected feel. It uses a mixed case, with the 'Q' being a larger capital letter and the rest lowercase, but all letters share the same rounded, voluminous aesthetic.",
+        "social_feel": "The logo conveys a playful, friendly, and energetic brand personality. The soft, rounded forms and vibrant gradient colors suggest approachability, fun, and perhaps a youthful or sweet product/service. It feels modern and engaging, suitable for an app or brand aiming for a lighthearted and memorable impression.",
+        "composition": "The text is centrally aligned and horizontally oriented, filling a significant portion of the canvas. The letters are arranged in a slightly undulating line, adding to the dynamic feel. The visual balance is excellent, with the weight of the letters evenly distributed. The negative space around the wordmark is ample, allowing the logo to stand out clearly against the gradient background. The small decorative elements are strategically placed to enhance the overall composition without cluttering it."
+      },
+      "prompt": "A modern wordmark logo for 'Quis', featuring highly stylized, playful, and rounded bubble-like typography. The letters 'Q', 'u', 'i', 's' are interconnected with a soft, voluminous appearance, as if inflated. Each letter has a glossy gradient fill, transitioning from a light, almost white-pink at the top to a vibrant orange-pink at the bottom. The background features a smooth gradient from bright orange at the top to a deep magenta at the bottom. Include subtle decorative elements like small, glossy bubbles and a delicate starburst near the 's' to enhance the playful and energetic mood. The overall design should be clean, friendly, and inviting. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Raet- logo.png",
+      "source_dir": "word_logo2",
+      "brand_name": "Raet",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Raet' features rounded, slightly inflated letterforms with a prominent 3D extrusion effect. The 't' is adorned with two golden, sparkling stars, adding a whimsical and celebratory touch. Small, abstract geometric shapes (triangles, circles, spirals) are scattered in the background, enhancing the playful vibe. The bottom of the logo is framed by soft, cloud-like shapes.",
+        "color_scheme": "The primary color is a vibrant pink (#FF69B4, though slightly darker in the background), creating a cheerful and energetic mood. The letters are white with a deep purple (#4B0082) extrusion, providing strong contrast and depth. The stars are a bright gold, adding a touch of sparkle. The background gradient is subtle, transitioning from a slightly lighter pink at the top to a darker pink towards the middle.",
+        "typography": "The typography is bold and rounded, with a soft, friendly aesthetic. The letters are all lowercase except for the initial 'R', which is capitalized. The letter spacing is comfortable, allowing each character to stand out while maintaining readability. The 3D effect gives the letters a substantial, almost bouncy feel.",
+        "social_feel": "The logo conveys a playful, energetic, and friendly brand personality. The rounded shapes, vibrant colors, and sparkling stars suggest a brand that is fun, approachable, and perhaps aimed at a younger audience or a product/service related to entertainment, creativity, or social interaction.",
+        "composition": "The text 'Raet' is centrally placed and slightly angled upwards from left to right, giving it a dynamic and uplifting feel. The 3D extrusion adds depth and makes the wordmark pop. The background elements are sparsely distributed, preventing clutter, and the cloud-like shapes at the bottom provide a soft base, balancing the composition."
+      },
+      "prompt": "A modern and playful wordmark logo for 'Raet', featuring bold, rounded, and slightly inflated white letters with a deep purple 3D extrusion effect. The 't' character is adorned with two sparkling golden stars. The background is a vibrant pink, subtly transitioning to a slightly darker shade, with scattered small, abstract geometric shapes (triangles, circles, spirals) in lighter pink. The bottom of the logo is framed by soft, white, cloud-like shapes. The overall composition is dynamic, with the wordmark angled slightly upwards. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "picoo-logo.png",
+      "source_dir": "word_logo2",
+      "brand_name": "picoo",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The wordmark 'picoo' features highly stylized, rounded, and puffed-up letterforms, giving them a soft, almost marshmallow-like appearance. The dot over the 'i' is a simple white sphere. The most distinctive decorative element is a yellow lightning bolt icon integrated into the top right of the second 'o', suggesting energy or speed. The letters are set on a slightly darker purple, cloud-like base, enhancing the 3D effect and making them appear to float. There are also scattered glitter and star elements in the background.",
+        "color_scheme": "The primary color for the letters is a gradient from light pink (#FFC0CB, approximate) to light blue (#ADD8E6, approximate) with white highlights, giving them a pearlescent or iridescent quality. The base layer for the letters is a medium purple (#8A2BE2, approximate). The background is a gradient from deep blue at the top to light purple at the bottom, with scattered white and multi-colored glitter. The lightning bolt is bright yellow (#FFFF00, approximate). The overall mood is whimsical, magical, and energetic.",
+        "typography": "The font weight is heavy, with very thick, rounded strokes. The style is distinctly playful and soft. Letter spacing is tight but clear, with the letters slightly overlapping their purple base. The wordmark is in lowercase, which contributes to its friendly and approachable feel.",
+        "social_feel": "The logo conveys a playful, magical, energetic, and friendly brand personality. The soft, rounded forms and vibrant colors suggest something fun, imaginative, and perhaps aimed at a younger audience or for an app related to creativity, games, or social interaction with a whimsical twist.",
+        "composition": "The text is centrally aligned and horizontally balanced. The 3D extrusion and the cloud-like base give it depth and prominence against the starry, gradient background. The scattered glitter and stars add to the magical atmosphere without distracting from the wordmark, creating a visually rich but balanced composition. The bottom of the image features a white, wavy element, suggesting a soft, cloud-like ground."
+      },
+      "prompt": "A modern wordmark logo for 'picoo', featuring stylized, plump, and rounded 3D letterforms with a soft, marshmallow-like appearance. The letters should have a gradient fill transitioning from light pink to light blue, with subtle white highlights for a pearlescent effect. The wordmark is set on a slightly darker purple, cloud-like base, enhancing the 3D extrusion. The dot over the 'i' is a simple white sphere. A bright yellow lightning bolt icon is integrated into the top right of the second 'o'. The background is a magical gradient from deep blue to light purple, adorned with scattered white and multi-colored glitter and sparkling stars. The overall mood is whimsical, energetic, and playful. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Raina.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Raina",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Raina' is presented in a bubbly, rounded script typeface. Each letter has a thick white outline, followed by a thinner light blue outline, creating a layered, dimensional effect. The 'i' has a circular dot. Small starbursts and droplet-like shapes are scattered around the text, enhancing the playful and whimsical feel.",
+        "color_scheme": "The primary color is a vibrant gradient within the letters, transitioning from a bright pink (#FF69B4, though slightly more purple-pink here) on the left to a light blue (#00FFFF, though slightly more turquoise here) on the right. The background is a smooth gradient from purple (#8A2BE2) to pink (#FF69B4). The outlines are white and light blue. The overall mood is cheerful, energetic, and youthful.",
+        "typography": "The typography is a custom script or highly stylized rounded sans-serif, with a medium to bold weight. The letters are all lowercase except for the initial 'R', giving it a friendly and approachable feel. Letter spacing is tight, with some letters slightly overlapping, contributing to the cohesive script look.",
+        "social_feel": "The logo conveys a playful, sweet, and vibrant personality. The bright colors, rounded forms, and subtle sparkle elements suggest a brand that is fun, youthful, and perhaps targets a younger audience or products related to beauty, candy, or entertainment.",
+        "composition": "The text is centrally aligned and slightly angled upwards from left to right, adding to its dynamic and energetic feel. The layered outlines create depth, making the wordmark pop against the gradient background. The small decorative elements are strategically placed to enhance the overall visual appeal without cluttering the design."
+      },
+      "prompt": "A modern wordmark logo for 'Raina', featuring stylized, bubbly, and rounded script typography. The letters have a vibrant gradient fill transitioning from bright pink on the left to light turquoise blue on the right. Each letter is outlined with a thick white stroke, followed by a thinner light blue stroke, creating a layered, dimensional effect. The background is a smooth gradient from purple to pink. Small, subtle starbursts and droplet-like shapes are scattered around the text. The overall design is playful, energetic, and youthful, with a clean, polished finish. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Riva-logo.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Riva",
+      "category": "playful_rounded",
+      "design_style": "neon_glow",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Riva' is presented in a rounded, slightly cursive-like sans-serif typeface. The letters are thick and have a soft, glowing outline. The dot over the 'i' is a perfect circle, and the 'a' features two small, stylized 'spark' or 'shine' elements above it, adding a playful and energetic touch. There are no explicit ligatures, but the letters flow smoothly into each other, especially 'R' to 'i' and 'v' to 'a'.",
+        "color_scheme": "The primary color of the text glow is a bright, almost white pink/purple (#FFC0CB to #E0BBE4, suggesting a neon pink). The background features a gradient of deep purples and blues, with swirling, ethereal light trails in vibrant pinks and purples. There's also a significant amount of sparkling glitter effect in pink and purple on the surface below the text, reflecting the neon glow. The overall mood is vibrant, energetic, and futuristic.",
+        "typography": "The font is a custom, rounded sans-serif with a medium to bold weight. The style is informal and friendly, leaning towards a handwritten or script aesthetic due to its smooth curves and flow, but maintaining legibility. Letter spacing is tight, contributing to the cohesive wordmark feel. It uses mixed case, with an initial capital 'R' and lowercase 'iva'.",
+        "social_feel": "The logo conveys a modern, energetic, and playful brand personality. The neon glow and sparkling elements suggest excitement, entertainment, and perhaps a digital or nightlife-related service. The rounded, friendly letterforms make it approachable and inviting.",
+        "composition": "The text 'Riva' is centrally placed, slightly angled upwards from left to right, giving it dynamic energy. It appears to be resting on a sparkling, reflective surface, with the neon glow casting light onto the glitter. The background features abstract, flowing light patterns that frame the wordmark, adding depth and movement without distracting from the main text. The overall composition is balanced and visually engaging."
+      },
+      "prompt": "A modern wordmark logo for 'Riva', featuring thick, rounded, and slightly cursive-like sans-serif typography. The letters are rendered with a vibrant neon pink and purple glow, creating a luminous outline effect. The dot over the 'i' is a perfect circle, and the 'a' has two small, stylized spark elements above it. The wordmark rests on a dark, sparkling surface with pink and purple glitter, reflecting the neon light. The background is a gradient of deep purples and blues, with ethereal, swirling light trails in matching neon pink and purple, framing the text. The overall aesthetic is energetic, playful, and futuristic. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Saro- logo.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Saro",
+      "category": "playful_rounded",
+      "design_style": "neon_glow",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Saro' is rendered in a bubbly, rounded, 3D-like typography. The letters have a soft, inflated appearance, suggesting a playful and friendly vibe. There are small, sparkling starbursts and tiny dots scattered around the letters, adding a magical or clean aesthetic. The bottom of the logo features soft, cloud-like shapes, reinforcing a light and airy feel.",
+        "color_scheme": "The primary color is a vibrant, bright green (#4CAF50, though it's a gradient). The background is a gradient from a slightly darker green at the bottom to a brighter, more luminous green at the top. The letters themselves are a very light, almost white, luminous green with a subtle gradient, giving them a glowing effect. The starbursts are white/light yellow. The overall color mood is fresh, energetic, and positive.",
+        "typography": "The font weight is heavy due to the inflated, rounded style. It's a custom, sans-serif typeface with extremely soft, rounded edges and a volumetric appearance. All letters are lowercase, which contributes to the approachable and informal feel. The letter spacing is comfortable, allowing each letter to stand out while maintaining readability.",
+        "social_feel": "The logo conveys a playful, friendly, fresh, and perhaps magical or clean brand personality. The rounded, glowing letters and sparkling elements suggest something lighthearted, engaging, and possibly related to nature, freshness, or a pleasant experience. The cloud-like elements further enhance this soft, dreamy, and inviting feel.",
+        "composition": "The text 'Saro' is centrally aligned and occupies the main visual space. The glowing letters stand out prominently against the vibrant green background. The cloud-like shapes at the bottom provide a grounding element and add depth to the composition. The sparkling elements are strategically placed to enhance the glow and add visual interest without cluttering the design. The overall balance is good, with the text being the clear focal point."
+      },
+      "prompt": "A modern wordmark logo for 'Saro', featuring playful, rounded, and volumetric sans-serif typography. The letters should have a soft, inflated, and glowing appearance in a luminous light green, almost white, with subtle internal gradients. The background is a vibrant green gradient, transitioning from a slightly darker shade at the bottom to a brighter, more luminous shade at the top. Incorporate small, sparkling starbursts and tiny dots around the letters to enhance the magical and clean aesthetic. Soft, cloud-like shapes should be present at the bottom of the composition. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Sckpr-文字.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Scevi",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Scevi' features highly stylized, rounded, and bubbly letterforms that resemble inflated balloons or jelly. Each letter is distinct but flows smoothly into the next, creating a cohesive and playful look. There are no explicit ligatures, but the close spacing gives a sense of connection. The dot above the 'i' is also rendered in the same bubbly, rounded style.",
+        "color_scheme": "The primary color for the text is a vibrant yellow (#FFD700), giving a bright and energetic feel. This yellow has a glossy, reflective quality with lighter highlights, suggesting a liquid or gel-like texture. The background is a gradient from a bright pink (#FF69B4) at the top to a softer purple-pink (#DDA0DD) at the bottom, creating a cheerful and inviting mood. The text has a thick, dark outline (#2F2F2F) that provides strong contrast and definition.",
+        "typography": "The font weight is heavy and bold, emphasizing the rounded, voluminous nature of the letters. The style is custom-designed, resembling a very soft, rounded sans-serif. Letter spacing is tight, contributing to the cohesive 'blob' effect. The case is mixed, with an initial capital 'S' followed by lowercase 'cevi'.",
+        "social_feel": "The logo conveys a highly playful, friendly, and approachable brand personality. The bubbly, glossy texture suggests something sweet, fun, and perhaps even edible, making it suitable for brands targeting a younger audience or those in entertainment, confectionery, or casual lifestyle sectors. It feels modern and lighthearted.",
+        "composition": "The text is centrally aligned and slightly angled upwards from left to right, adding to its dynamic and energetic feel. The wordmark occupies a significant portion of the square canvas, ensuring high visibility. The thick black outline creates a strong visual boundary, making the yellow letters pop against the gradient background. The overall composition is balanced and engaging."
+      },
+      "prompt": "A modern wordmark logo for 'Scevi', featuring highly stylized, rounded, and bubbly letterforms that resemble glossy, inflated yellow balloons or jelly. Each letter should have a smooth, reflective surface with subtle highlights, giving a liquid or gel-like texture. The wordmark should have a thick, dark black outline for strong definition. The background should be a vibrant gradient transitioning from bright pink at the top to a softer purple-pink at the bottom. The composition should be dynamic, with the wordmark slightly angled upwards, centrally placed, and occupying a significant portion of the square canvas. The overall design should be playful, friendly, and energetic. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "SelfieFrame-文字.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Senza",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Senza' is rendered in a custom, bubbly, and slightly italicized script-like typography. The letters are thick and rounded, giving a soft yet impactful presence. There are subtle ligatures and connections between some letters, particularly 'e' and 'n', and 'n' and 'z'. Decorative elements include a stylized camera icon above the 'za' and a burst of yellow/orange 'explosion' shapes behind and around the text, along with small lightning bolt icons on the left and scattered dots, adding to a dynamic and energetic feel.",
+        "color_scheme": "The primary color for the background is a deep blue (#1A237E) transitioning to a teal/turquoise (#00838F) at the top. The wordmark 'Senza' uses a vibrant gradient fill, starting with white at the top of the letters, transitioning to yellow-orange (#FFC107) and then to a purple-blue (#673AB7) at the bottom, creating a sense of depth and playfulness. The explosion shapes are bright yellow-orange (#FFC107) with darker orange shadows. The camera icon is a mix of purple, blue, and yellow. The overall mood is energetic, creative, and fun.",
+        "typography": "The typography is custom-designed, appearing bold and fluid. It has a handwritten, script-like quality but with very rounded, almost bubble-like forms. The letters are all lowercase, except for the initial 'S' which is capitalized, creating a mixed-case presentation. Letter spacing is tight, contributing to the cohesive, flowing look.",
+        "social_feel": "The logo conveys a playful, energetic, and creative brand personality. The vibrant colors, dynamic background elements, and rounded, flowing typography suggest a brand that is modern, approachable, and perhaps related to photography, media, or a fun, engaging service. It feels youthful and expressive.",
+        "composition": "The text 'Senza' is centrally placed, slightly angled upwards from left to right, giving it a dynamic feel. The explosion shapes and lightning bolts are strategically placed to frame the wordmark and add visual excitement without overwhelming the text. The camera icon is positioned above the 'za' as a clear thematic element. The overall composition is balanced, with good use of negative space around the central elements, allowing them to stand out against the gradient background."
+      },
+      "prompt": "A modern wordmark logo for 'Senza', featuring stylized, bubbly, and slightly italicized script-like typography. The letters are thick, rounded, and flow together with subtle connections. The wordmark has a vibrant gradient fill, transitioning from white at the top to yellow-orange and then to a purple-blue at the bottom, creating a sense of depth. The background is a gradient from deep blue to teal. Behind and around the text are dynamic, sharp-edged 'explosion' shapes in bright yellow-orange, with smaller lightning bolt icons on the left. A small, stylized camera icon in purple, blue, and yellow is positioned above the 'za'. The overall design is energetic, playful, and creative. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Seluna-文字.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Serun",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The typography is a custom, bubbly, rounded sans-serif style. The letterforms are thick and soft, giving a friendly and approachable feel. There are no explicit ligatures, but the letters are tightly spaced. A prominent decorative element is a crescent moon and stars graphic integrated behind and slightly above the 'e' and 'r', with a larger star extending to the right. This graphic has a celestial, dreamy quality.",
+        "color_scheme": "The primary color for the wordmark is a bright, glossy yellow (#FFD700) with orange-yellow highlights and a dark purple outline (#5C007A). The background features a soft gradient from light purple (#E0BBE4) to light blue (#95DADA). The moon graphic has a gradient from light yellow to blue-purple, with white stars. The overall color mood is cheerful, whimsical, and magical.",
+        "typography": "The font weight is heavy and bold, with a very rounded, almost cartoonish style. The letter spacing is tight, creating a cohesive unit. The wordmark is in mixed case, starting with an uppercase 'S' and followed by lowercase letters.",
+        "social_feel": "The logo conveys a playful, whimsical, and friendly brand personality. The rounded, bubbly letters and the celestial graphic suggest something magical, dreamy, or perhaps related to children's products, entertainment, or a creative service. It feels approachable and lighthearted.",
+        "composition": "The text is laid out horizontally, slightly angled upwards from left to right, giving it a dynamic feel. The celestial graphic is positioned behind and slightly above the center of the wordmark, creating a sense of depth and acting as a visual anchor. The composition is well-balanced, with the graphic complementing the text without overpowering it. The negative space around the logo is ample, allowing it to stand out clearly."
+      },
+      "prompt": "A modern wordmark logo for 'Serun', featuring stylized, bubbly, and rounded sans-serif typography. The letters are thick, glossy yellow with orange-yellow highlights, outlined in a dark purple. Behind and slightly above the 'e' and 'r', a whimsical crescent moon graphic with a blue-purple gradient and white stars is integrated, with a larger, glowing star extending to the right. The background is a soft gradient from light purple to light blue. The overall design should evoke a playful, magical, and dreamy feel, with a clean and vibrant aesthetic. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Sena- logo.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Sena",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Sena' is rendered in a bubbly, rounded, and slightly italicized script-like font. Each letter has a thick, soft 3D extrusion effect, giving it depth. Surrounding the wordmark are various playful decorative elements: pink and purple hearts, small pink and yellow stars, and two emoji-style speech bubbles (one with a happy face, one with a heart). These elements are scattered around the text, enhancing the playful and friendly vibe.",
+        "color_scheme": "The primary color of the text is a bright, warm yellow (#FFD700) with a subtle gradient to a lighter yellow/orange at the top of each letter, suggesting light reflection. The 3D extrusion is a rich purple (#8A2BE2). The background is a vibrant gradient from magenta/pink on the left to a bright blue on the right. Secondary colors include various shades of pink, purple, and yellow for the decorative elements. The overall color mood is cheerful, energetic, and inviting.",
+        "typography": "The typography features a medium-heavy weight, with very rounded, soft edges. It's a mixed-case design, with the 'S' capitalized and the rest lowercase. The letter spacing is comfortable, allowing each letter to stand out while maintaining readability. There are no explicit ligatures, but the letters flow smoothly into one another, characteristic of a script or handwritten style.",
+        "social_feel": "The logo conveys a very playful, friendly, and approachable brand personality. The rounded forms, bright colors, 3D effect, and accompanying emoji/heart/star graphics suggest a brand that is fun, youthful, and perhaps related to social media, entertainment, or children's products. It feels modern and engaging.",
+        "composition": "The wordmark 'Sena' is centrally placed and horizontally aligned, serving as the main focal point. The decorative elements are strategically scattered around the text, creating a balanced yet dynamic composition. They fill the negative space without overwhelming the primary wordmark. The overall balance is good, with elements distributed to prevent any single area from feeling too heavy or empty."
+      },
+      "prompt": "A modern wordmark logo for 'Sena', featuring playful, rounded, and slightly italicized script-like typography. The letters are bright yellow with a subtle gradient, giving them a soft, glossy finish, and have a thick, rich purple 3D extrusion effect. The background is a vibrant gradient from magenta on the left to bright blue on the right. Surrounding the wordmark are scattered decorative elements including small pink and yellow stars, pink and purple hearts, and two emoji-style speech bubbles (one with a happy face, one with a heart). The overall design is cheerful, energetic, and inviting, with a clean, typography-focused composition. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Senlo.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Senlo",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Senlo' features highly stylized, bubble-like letterforms with a soft, rounded aesthetic. Each letter has a thick, dark purple outline, giving it a cartoonish, sticker-like appearance. The interior of the letters has a subtle halftone dot pattern, adding a retro comic book feel. Surrounding the wordmark are small, simple graphic elements: two purple outlined hearts and two purple outlined stars, reinforcing the playful and whimsical theme. There are also subtle shooting star trails and sparkling dots in the background.",
+        "color_scheme": "The primary color for the text fill is a light, bubblegum pink (#FFC0CB) with a subtle gradient. The outline is a deep, rich purple (#6A0DAD). The background transitions from a vibrant pink at the top to a warm, soft yellow/orange at the bottom, creating a dreamy, ethereal mood. The overall color palette is bright, cheerful, and inviting.",
+        "typography": "The font weight is very heavy, creating a bold and prominent presence. The style is distinctly rounded and bubbly, with a soft, almost squishy appearance. Letter spacing is generous, ensuring each letter is clearly defined despite their thick forms. The text is in mixed case, with the 'S' capitalized and the rest lowercase, which is common for brand names.",
+        "social_feel": "The logo conveys a highly playful, whimsical, and friendly brand personality. The bubble letters, bright colors, and star/heart motifs suggest a brand that is fun, approachable, and possibly targeted towards a younger audience or products related to sweets, toys, or creative endeavors. It feels lighthearted and joyful.",
+        "composition": "The wordmark 'Senlo' is centrally placed and horizontally aligned, dominating the composition. The surrounding hearts and stars are strategically placed to balance the visual weight and enhance the playful theme without cluttering the main text. The background gradient provides depth and a sense of a magical sky, with shooting stars adding dynamic movement. The overall composition is balanced and harmonious, with good use of negative space around the prominent wordmark."
+      },
+      "prompt": "A modern wordmark logo for 'Senlo', featuring highly stylized, playful, and rounded bubble letterforms. The letters have a soft, bubblegum pink fill with a subtle halftone dot pattern, outlined by a thick, deep purple stroke. The background is a dreamy gradient transitioning from vibrant pink at the top to a warm, soft yellow-orange at the bottom, adorned with subtle sparkling dots and shooting star trails. Small, simple purple outlined hearts and stars are scattered around the wordmark to enhance the whimsical and cheerful aesthetic. The composition is clean, centered, and balanced, conveying a fun, friendly, and approachable brand personality. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Shivo.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Shivo",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Shivo' features rounded, bubble-like letterforms with a soft, friendly aesthetic. Each letter has a prominent light pink inner fill, a slightly darker pink outline, and a thin, bright yellow-orange outer stroke, creating a layered, dimensional effect. Above the wordmark are three large, glossy, golden-yellow stars with subtle white highlights, suggesting sparkle or shine. Below the wordmark is a curved, multi-colored rainbow element with stripes of purple, blue, light yellow, and pink, adding to the whimsical feel. Small white dots and starbursts are scattered across the background, enhancing the magical and playful atmosphere.",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#FF00FF) for the background, transitioning into a deep purple (#800080) at the top right and bottom left. The wordmark itself uses light pink (#FFC0CB) with a darker pink outline (#FF69B4) and a yellow-orange stroke (#FFA500). The stars are golden yellow (#FFD700). The rainbow features pastel shades of purple, blue, yellow, and pink. The overall color mood is energetic, playful, and sweet.",
+        "typography": "The typography is custom-designed with a bold, rounded, and slightly inflated appearance. The letters are all lowercase, contributing to a soft and approachable feel. The letter spacing is comfortable, ensuring readability while maintaining the bubbly aesthetic. The 'i' features a rounded dot, consistent with the overall style.",
+        "social_feel": "The logo conveys a very playful, friendly, and whimsical brand personality. The bright colors, rounded shapes, stars, and rainbow elements suggest a brand that is fun, imaginative, and perhaps targeted towards a younger audience or products related to entertainment, games, or children's items. It feels approachable and joyful.",
+        "composition": "The wordmark 'Shivo' is centrally placed, slightly arched upwards, resting on the rainbow element. The three stars are positioned above the wordmark, creating a crown-like effect. The overall composition is balanced and symmetrical, with the elements arranged to draw attention to the brand name. The gradient background provides depth and visual interest, while the scattered white dots add a touch of sparkle without cluttering the design. The negative space is well-utilized, allowing the vibrant elements to stand out."
+      },
+      "prompt": "A modern wordmark logo for 'Shivo', featuring stylized, playful, and rounded bubble-like typography. The letters should have a soft light pink inner fill, a darker pink outline, and a thin, bright yellow-orange outer stroke, creating a layered, dimensional effect. Above the wordmark, include three glossy, golden-yellow stars with subtle white highlights. Below the wordmark, incorporate a curved, multi-colored rainbow element with pastel stripes of purple, blue, light yellow, and pink. The background should be a vibrant fuchsia pink gradient transitioning into a deep purple, with small scattered white dots and starbursts for a magical, sparkling effect. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "SongDraft-文字.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Sonra",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The typography is a custom, rounded, sans-serif style with a soft, bubbly appearance. The letters are thick and have a significant 3D extrusion effect, giving them depth. There are small, shiny, spherical elements and water-drop like shapes scattered around the letters, adding to the playful and dynamic feel. The 'S' and 'o' have a slight upward curve, and the 'n', 'r', 'a' maintain a consistent baseline. The letters are distinct but flow together harmoniously.",
+        "color_scheme": "The primary colors are a vibrant pink (#FF99CC) for 'S', a bright blue (#66CCFF) for 'on', and a warm orange/yellow (#FFCC66) for 'ra'. The 3D extrusion uses darker shades of these colors, creating a strong sense of depth and shadow. The background is a soft, warm orange (#FFDDAA) with a subtle texture. The overall color mood is cheerful, energetic, and inviting. The gradient within each letter transitions from lighter at the top to slightly darker at the bottom, enhancing the 3D effect.",
+        "typography": "The font weight is heavy/bold, with a very rounded and soft style. The letter spacing is tight but legible, contributing to the cohesive wordmark. The case is mixed, with an initial capital 'S' followed by lowercase letters.",
+        "social_feel": "The logo conveys a playful, friendly, and energetic brand personality. The vibrant colors, rounded shapes, and 3D effect suggest something fun, sweet, or perhaps related to candy, games, or children's products. It feels approachable and modern.",
+        "composition": "The text is centrally aligned and horizontally balanced. The wordmark itself forms the primary visual element, with the small decorative spheres and water drops strategically placed to enhance the playful aesthetic without cluttering the design. The negative space around the wordmark is ample, allowing the colorful letters to stand out against the warm background."
+      },
+      "prompt": "A modern wordmark logo for 'Sonra', featuring stylized typography with a playful, rounded, sans-serif font. The letters should have a prominent 3D extruded effect, giving them a bubbly and soft appearance. Use a vibrant color palette: the 'S' in a bright pink, 'on' in a cheerful blue, and 'ra' in a warm orange-yellow, with subtle gradients within each letter for depth. Incorporate small, shiny, spherical elements and water-drop shapes around the letters to enhance the playful and energetic feel. The background should be a soft, warm orange with a subtle texture. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Sovo.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Sovo",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Sovo' features rounded, bubble-like letterforms with a soft, pillowy appearance. Each letter has a thick, dark purple outline, followed by a thinner light pink outline, and then a gradient fill. There are small white sparkle graphics and subtle curved lines around the text, adding to the playful and energetic feel. The letters are slightly overlapping, creating a cohesive unit.",
+        "color_scheme": "The primary color of the text fill is a gradient from light pink (#FFC0CB) to a lighter, almost white pink, giving it a soft, luminous quality. The outlines are dark purple (#4B0082) and light pink (#FFD1DC). The background is a vibrant, holographic-like gradient shifting from bright orange (#FFA500) to yellow, pink, purple, and teal (#008080), creating a very energetic and youthful mood.",
+        "typography": "The typography is custom-designed with a very heavy weight and a rounded, almost cartoonish style. The letter spacing is tight, with some letters slightly overlapping, enhancing the 'bubble' effect. The case is mixed, with the 'S' capitalized and the rest lowercase, which is common in playful branding.",
+        "social_feel": "The logo conveys a very playful, energetic, youthful, and friendly brand personality. The bright colors, rounded shapes, and sparkle elements suggest fun, creativity, and perhaps a digital or entertainment-oriented product aimed at a younger demographic.",
+        "composition": "The text 'Sovo' is centrally placed and slightly angled, giving it a dynamic feel. The overall composition is balanced, with the wordmark being the clear focal point against the vibrant background. The sparkle elements are strategically placed to add visual interest without cluttering the design."
+      },
+      "prompt": "A modern wordmark logo for 'Sovo', featuring stylized, rounded, bubble-like typography with a soft, pillowy appearance. The letters should have a thick dark purple outline, followed by a thinner light pink outline, and a gradient fill transitioning from light pink to a lighter, almost white pink. The letters should slightly overlap. The background should be a vibrant, holographic-like gradient shifting from bright orange to yellow, pink, purple, and teal. Include small white sparkle graphics and subtle curved lines around the text to enhance the playful and energetic feel. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Specto-文字.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Spira",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Spira' features highly stylized, rounded, and somewhat bubbly letterforms. The 'S' has a prominent spiral element, and the 'i' dot is a small, rounded shape. There are no explicit ligatures, but the letters flow together smoothly. Decorative elements include numerous small, glossy, liquid-like splatters and drips in various sizes, primarily around and behind the text, creating a sense of motion and vibrancy. The letters themselves have a thick, glossy, almost jelly-like appearance with strong highlights.",
+        "color_scheme": "The primary color for the text is a bright, sunny yellow (#FFD700) with a gradient to a slightly darker, warmer yellow/orange. The background transitions from a vibrant yellow at the top to a rich magenta/pink at the bottom. The 3D extrusion of the letters is a deep, glossy black, providing strong contrast. Secondary colors in the splatters include various shades of orange, pink, and yellow, maintaining a warm and energetic mood. The gradient direction for the background is vertical, from yellow to magenta.",
+        "typography": "The font weight is heavy and bold, with a very rounded and soft style. The letter spacing is tight, contributing to the cohesive, flowing look. The case is mixed, with an initial capital 'S' and lowercase 'pira'. The overall typography is highly customized and illustrative rather than a standard typeface.",
+        "social_feel": "The logo conveys a playful, energetic, vibrant, and perhaps sweet or fruity brand personality. The bright colors, rounded forms, and liquid-like splatters suggest something fun, refreshing, and appealing, possibly for a beverage, candy, or entertainment product. It feels modern and youthful.",
+        "composition": "The text is centrally aligned and slightly angled upwards from left to right, giving it a dynamic feel. The wordmark itself is the dominant element, with the surrounding splatters adding to its visual weight and extending its presence. The composition is well-balanced, with the bright yellow text popping against the darker black outline and the vibrant gradient background. Negative space is used effectively to make the wordmark stand out, particularly the bright yellow against the black and the background gradient."
+      },
+      "prompt": "A modern wordmark logo for 'Spira', featuring highly stylized, playful, and rounded typography. The letters are bold and have a glossy, almost jelly-like 3D extrusion in deep black, with the main letter surfaces in a vibrant, sunny yellow gradient. The 'S' incorporates a subtle spiral element, and the 'i' dot is a rounded shape. The wordmark is surrounded by numerous small, glossy, liquid-like splatters and drips in shades of orange, pink, and yellow, creating a sense of dynamic motion. The background is a smooth vertical gradient transitioning from bright yellow at the top to a rich magenta at the bottom. The overall design is energetic, vibrant, and fun. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Styra-Logo.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Sia",
+      "category": "playful_rounded",
+      "design_style": "flat_solid",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Sia' uses a custom, highly stylized, rounded sans-serif typeface. The letters are thick and have very soft, organic curves, giving them a friendly and approachable feel. There are no sharp edges or intricate details. The 'S' is particularly distinctive with its exaggerated curves. The 'i' has a perfectly circular dot, and the 'a' is a simple, rounded single-story form. There are no ligatures, but the letters are spaced comfortably, allowing each character to breathe while maintaining cohesion.",
+        "color_scheme": "The primary color for the wordmark is white (#FFFFFF), which stands out against the vibrant pink background (#FF69B4, a hot pink). The overall background is a gradient from a lighter orange-pink at the bottom to a brighter pink at the top, creating a warm and energetic mood. The white text provides excellent contrast and a clean, fresh feel. The surrounding elements (clothing, sparkles) add visual interest but the logo itself is stark white.",
+        "typography": "The typography is custom, featuring a heavy, bold weight with extremely rounded terminals and curves. It's entirely in title case (first letter capitalized). The letter spacing is generous, contributing to the playful and open aesthetic. The overall style is distinctly modern and informal.",
+        "social_feel": "The logo conveys a playful, friendly, and approachable brand personality. The rounded, soft forms suggest warmth and a lighthearted attitude, making it feel inviting and youthful. It doesn't aim for corporate professionalism but rather a more personal and engaging connection, possibly for a fashion, lifestyle, or entertainment brand.",
+        "composition": "The wordmark 'Sia' is centrally placed within a bright pink circular frame, which itself is set against a gradient background featuring a partial view of a clothing rack and a person. The text is horizontally centered within the circle, creating a strong focal point. The white text against the pink circle provides excellent visual balance and ensures high readability. The circular frame acts as a strong container, drawing attention to the brand name."
+      },
+      "prompt": "A modern wordmark logo for 'Sia', featuring a custom, playful, and extremely rounded sans-serif typeface. The letters should be thick and have soft, organic curves, with no sharp edges. The 'S' should have exaggerated, flowing curves, and the 'i' should have a perfectly circular dot. The wordmark should be rendered in clean, flat white (#FFFFFF). The background should be a vibrant hot pink (#FF69B4) circle, creating a strong contrast. The overall design should be clean, typography-focused, and convey a friendly, approachable, and youthful brand personality. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Suni.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Suni",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Suni' is rendered in a bold, rounded, and slightly retro-inspired script typography. Each letter has a soft, bubbly quality. There's a prominent light blue outline around the yellow letters, which then casts a deep purple shadow/extrusion, giving it a 3D effect. Small white and yellow starbursts and dots are scattered around the wordmark, adding to the playful and sparkling feel. The background features a wavy, striped pattern in varying shades of yellow, enhancing the dynamic and cheerful vibe.",
+        "color_scheme": "The primary color is a vibrant yellow (#FDD835) for the main letter fill. Secondary colors include a light blue (#81D4FA) for the outline and a deep purple (#673AB7) for the 3D extrusion/shadow. The background uses various shades of yellow, creating a warm and energetic mood. The overall scheme is bright, cheerful, and inviting.",
+        "typography": "The typography is a custom, bold, and rounded script. It features a mixed case, with an uppercase 'S' and lowercase 'u', 'n', and 'i'. The letter spacing is tight, creating a cohesive and compact wordmark. The rounded edges and soft curves contribute to a friendly and approachable aesthetic.",
+        "social_feel": "The logo conveys a playful, energetic, and cheerful brand personality. The bright colors, rounded forms, and sparkling elements suggest a fun, youthful, and optimistic feel. It could be suitable for brands targeting children, entertainment, or products with a lighthearted appeal.",
+        "composition": "The wordmark 'Suni' is centrally placed and slightly angled upwards from left to right, giving it a dynamic and uplifting feel. The 3D extrusion adds depth and prominence. The scattered starbursts and dots are strategically placed to enhance visual interest without cluttering the main wordmark. The wavy background pattern provides a sense of movement and complements the overall playful composition. The design is well-balanced and visually engaging."
+      },
+      "prompt": "A modern wordmark logo for 'Suni', featuring stylized, bold, and rounded script typography with a playful, retro-inspired aesthetic. The letters are filled with a vibrant yellow (#FDD835), outlined in a light blue (#81D4FA), and have a prominent deep purple (#673AB7) 3D extrusion/shadow. The wordmark is slightly angled upwards from left to right. Scattered white and yellow starbursts and dots surround the text, adding a sparkling effect. The background features a dynamic, wavy striped pattern in varying shades of yellow. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Tivor.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Tivor",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Tivor' features thick, rounded, bubble-like letterforms with a prominent 3D effect. The letters are slightly condensed, giving them a compact and friendly appearance. There are no explicit ligatures, but the letters are tightly spaced. Decorative elements include a musical note above the 'v', various small stars (some with trailing lines), dots, and small dashes scattered around the wordmark, enhancing the playful and energetic feel. The 'i' has a circular dot, and the 'o' is a perfect circle.",
+        "color_scheme": "The primary color for the letters is a vibrant yellow-orange gradient (#FFD700 to #FFA500, approximately), giving them a shiny, almost candy-like appearance. The letters are outlined with a thick, bright pink border (#FF69B4, approximately). The background is a gradient from purple (#8A2BE2, approximately) to pink (#FFC0CB, approximately) with a subtle grid pattern. The overall color mood is energetic, cheerful, and youthful.",
+        "typography": "The font weight is very heavy and bold, contributing to the bubble-like aesthetic. The style is distinctly rounded and cartoonish. Letter spacing is tight, creating a cohesive unit. The wordmark uses mixed case, with the 'T' capitalized and the rest lowercase, which is common for playful branding.",
+        "social_feel": "The logo conveys a highly playful, energetic, and youthful brand personality. The bright colors, rounded forms, and scattered decorative elements suggest fun, music, and perhaps a creative or entertainment-focused product or service. It feels approachable and friendly.",
+        "composition": "The text is centrally placed and horizontally aligned, creating a strong focal point. The surrounding stars, dots, and musical note are strategically placed to add dynamism without cluttering the main wordmark. The overall composition is balanced and visually engaging, with the elements radiating outwards from the central text. The grid background adds a subtle retro or digital touch."
+      },
+      "prompt": "A modern wordmark logo for 'Tivor', featuring stylized, thick, rounded, bubble-like letterforms with a vibrant yellow-orange gradient fill and a prominent bright pink outline. The 'T' is capitalized, and the rest are lowercase. Include a small, stylized pink musical note above the 'v'. The background is a gradient from purple to pink with a subtle grid pattern. Scatter small, sparkling stars, dots, and dashes around the wordmark to enhance a playful and energetic mood. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Vltbx-文字.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Vloa",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The logo features a stylized wordmark 'Vloa' with thick, rounded letterforms. The letters have a prominent black outline, giving them a cartoonish, almost bubble-like appearance. Decorative elements include vibrant splashes and swirls in green, blue, and orange, along with small, glossy spheres and stars scattered around the text, enhancing the playful and dynamic feel. The 'V' has a distinctive curl at its base, and the 'a' has a unique, almost hand-drawn quality.",
+        "color_scheme": "The primary color for the letters is a gradient from light yellow (#FFFFCC) to a vibrant yellow-orange (#FFD700). Secondary colors include a deep black for the outline (#000000), and bright accents of green (#00FF00), blue (#00BFFF), and orange (#FFA500) in the surrounding elements. The background is a smooth gradient from bright yellow at the top to a vibrant lime green at the bottom. The overall color mood is energetic, cheerful, and lively.",
+        "typography": "The font weight is very heavy and bold, with a rounded, almost inflated style. The letter spacing is tight, creating a cohesive unit. The case is mixed, with an uppercase 'V' and lowercase 'loa'. The letters have a glossy, almost reflective finish, suggesting a 3D effect.",
+        "social_feel": "The logo conveys a highly playful, energetic, and friendly brand personality. The rounded, bold letters, vibrant colors, and scattered decorative elements suggest a brand that is fun, approachable, and possibly targets a younger audience or offers entertainment/creative services.",
+        "composition": "The text is centrally aligned and slightly angled, giving it a dynamic feel. The wordmark is the dominant element, with the surrounding splashes, spheres, and stars creating a sense of movement and excitement around it. The black outline helps the letters pop against the colorful background, ensuring good visual balance. Negative space is used effectively to highlight the central wordmark."
+      },
+      "prompt": "A modern wordmark logo for 'Vloa', featuring stylized, thick, rounded, and playful typography. The letters are a gradient from light yellow to vibrant yellow-orange, with a prominent glossy black outline, creating a 3D, bubble-like effect. Surrounding the wordmark are dynamic splashes and swirls in bright green, blue, and orange, along with small, glossy spheres and sparkling stars. The background is a smooth gradient from bright yellow at the top to a vibrant lime green at the bottom. The overall design should be energetic, cheerful, and lively, with a cartoonish yet polished aesthetic. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Vori.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Vori",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The typography features rounded, bubble-like letter forms with a distinct 3D extruded effect. Each letter has a thick, bright pink outline that creates the extrusion, casting a subtle shadow below and to the right. The letters are solid white on their front face, giving them a clean, prominent appearance. There are no ligatures or complex decorative elements, keeping the focus on the playful letter shapes.",
+        "color_scheme": "The primary color for the letters' front face is white (#FFFFFF). The secondary color for the outline and extrusion is a vibrant pink (#FF69B4, though it appears slightly more magenta in the image). The background is a gradient from light purple to pink, with scattered white and pink bokeh lights and diagonal light streaks, creating a dreamy and energetic mood.",
+        "typography": "The font weight is heavy and bold, contributing to the playful and substantial feel. The letters are all lowercase, which enhances the friendly and approachable character. The letter spacing is comfortable and even, ensuring readability while maintaining a cohesive look.",
+        "social_feel": "The logo conveys a playful, friendly, and energetic brand personality. The rounded, bubble-like letters and vibrant pink accents suggest a youthful, fun, and possibly creative or entertainment-oriented brand. The 3D effect adds a dynamic and engaging quality.",
+        "composition": "The text 'Vori' is centrally placed and slightly angled upwards from left to right, adding a dynamic feel. The letters are well-balanced, with ample negative space around them, allowing the wordmark to stand out against the vibrant background. The overall composition is visually appealing and harmonious, with the background elements complementing the wordmark without overpowering it."
+      },
+      "prompt": "A modern wordmark logo for 'Vori', featuring stylized, playful, and rounded bubble-like typography. The letters are in a bold, lowercase style, with a clean white front face and a prominent 3D extruded effect in a vibrant magenta-pink color. The extrusion casts a subtle shadow, adding depth. The background is a soft gradient transitioning from light purple to pink, adorned with scattered white and pink bokeh lights and subtle diagonal light streaks, creating a dreamy and energetic atmosphere. The wordmark is slightly angled upwards from left to right, centered on the canvas. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Vorin- logo.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Vorin",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The typography is composed of rounded, inflated, balloon-like letters, giving a soft and playful feel. The 'i' has a circular dot above it, which is also inflated. There are small, glowing circular elements scattered around the text, adding to the whimsical atmosphere. A speech bubble with a play button icon is positioned above the 'r', and a pink alarm clock sits above the 'n', suggesting themes of communication, media, and time/reminders.",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#FF00FF, though it varies slightly across the gradient), transitioning to a deep purple (#800080) at the bottom right. The letters are a lighter, pastel pink (#FFC0CB). The gradient is diagonal, from top-left to bottom-right, creating a lively and energetic mood.",
+        "typography": "The font weight is heavy due to the inflated style. The letters are all lowercase, contributing to the friendly and approachable aesthetic. Letter spacing is comfortable, allowing each letter to stand out while maintaining readability.",
+        "social_feel": "The logo conveys a playful, modern, and friendly brand personality. The rounded, soft forms and bright colors suggest an approachable and engaging service or product, possibly related to social media, entertainment, or a youthful audience.",
+        "composition": "The text 'Vorin' is centrally aligned horizontally. The additional graphic elements (speech bubble, play button, alarm clock) are strategically placed above the text, adding visual interest without overwhelming the wordmark. The glowing dots are spread around the letters, creating a sense of depth and sparkle. The overall composition is balanced and dynamic."
+      },
+      "prompt": "A modern wordmark logo for 'Vorin', featuring stylized, inflated, balloon-like lowercase letters in a soft pastel pink. The typography should have a playful and rounded aesthetic, with comfortable letter spacing. Above the 'r', include a white speech bubble containing a vibrant pink play button icon. Above the 'n', place a cute, 3D rendered pink alarm clock. The background should be a vibrant diagonal gradient transitioning from fuchsia pink to deep purple. Scatter small, glowing circular elements around the text to add a whimsical touch. Square canvas, no rounded corners, no circular crop. Clean typography-focused design with a 3D extruded style."
+    },
+    {
+      "filename": "Weoo-logo.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Weoo",
+      "category": "playful_rounded",
+      "design_style": "3d_extrude",
+      "analysis": {
+        "graphic_elements": "The logo features the word 'Weoo' in a bold, rounded, and slightly inflated 3D style. The 'W' and 'e' are standard rounded sans-serif forms. The two 'o's are distinct; the first 'o' is a perfect circle, while the second 'o' is stylized as an infinity symbol (∞) with a small heart shape attached to its upper right curve, adding a playful and affectionate touch. There are subtle sparkling starbursts and tiny dots scattered around the letters, enhancing the magical or celebratory feel. The letters have a glossy, almost jelly-like texture due to the highlights and shadows.",
+        "color_scheme": "The primary color is a vibrant, warm red (#FF4040, estimated). The background is a darker, muted red/maroon, creating a strong contrast that makes the letters pop. There are subtle gradients within the letters, transitioning from lighter red on the top/front surfaces to darker red in the shadowed areas, giving them depth. The sparkling elements are white/light yellow, providing bright accents. The overall color mood is energetic, passionate, and inviting.",
+        "typography": "The typography is bold and rounded sans-serif. The letters are all lowercase, contributing to a friendly and approachable feel. The letter spacing is tight but legible, creating a cohesive unit. The 3D extrusion adds significant weight and presence.",
+        "social_feel": "The logo conveys a playful, friendly, and perhaps romantic or affectionate brand personality, largely due to the rounded forms, the heart detail on the 'o', and the sparkling elements. The vibrant red color further emphasizes energy and passion. It feels modern and engaging, suitable for a social app or a brand focused on connection and fun.",
+        "composition": "The text is centrally aligned horizontally, occupying the lower-middle portion of the square canvas. The letters are slightly angled upwards from left to right, giving a dynamic feel. The 3D effect creates a sense of depth, with the letters appearing to rest on a reflective surface. The negative space above the word is ample, allowing the logo to breathe and the sparkling elements to stand out without clutter."
+      },
+      "prompt": "A modern wordmark logo for 'Weoo', featuring stylized, bold, and rounded 3D extruded typography. The letters are a vibrant, glossy red with subtle gradients, appearing to be made of a jelly-like material. The two 'o's are distinct; the first is a perfect circle, and the second is an infinity symbol with a small, playful heart attached to its upper right curve. The background is a deep, dark maroon, providing strong contrast. Scattered around the letters are sparkling starbursts and tiny dots, adding a magical and energetic touch. The overall composition is dynamic, with the word slightly angled, conveying a friendly, passionate, and engaging brand personality. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "YogaSoftPic-文字.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Yoli",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The logo features a stylized, bubbly, and rounded script typography. The letters 'Y', 'o', 'l', and 'i' are interconnected with smooth, flowing lines, creating a sense of unity. There are two small, dark, teardrop-like shapes above the 'Y', possibly representing splashes or a playful accent. The dot of the 'i' is a horizontal oval with a small cut-out, adding to the unique character. A smaller, circular icon with an eye-like shape and a speech bubble tail is positioned below and to the right of the main wordmark, serving as a secondary brand element.",
+        "color_scheme": "The primary color of the wordmark is a vibrant lime green to yellow gradient (e.g., #C0FF00 to #FFFF00), giving it a fresh and energetic feel. This is set against a background that transitions from a warm orange (e.g., #FF8C00) at the top left to a bright yellow-green (e.g., #ADFF2F) at the bottom right. The wordmark has a dark, soft shadow (e.g., #333333) that provides depth and contrast. The small icon also uses a yellow-orange gradient.",
+        "typography": "The typography is custom-designed, appearing as a bold, script-like font with extremely rounded and inflated letterforms. The weight is heavy, contributing to its playful and substantial presence. The letter spacing is tight, with letters often overlapping or merging, enhancing the script feel. It is in mixed case, with an initial capital 'Y' and lowercase 'oli'.",
+        "social_feel": "The logo conveys a very playful, energetic, and friendly brand personality. The bubbly shapes, bright gradient colors, and soft shadows suggest something fun, approachable, and possibly related to food, drinks, or a youthful audience. The overall impression is cheerful and inviting.",
+        "composition": "The wordmark is centrally placed, slightly angled upwards from left to right, creating dynamic movement. The overall composition is well-balanced, with the main text dominating the space. The smaller icon acts as a subtle secondary element, not detracting from the main wordmark but complementing it. The use of a soft, dark shadow around the letters gives them a 3D, sticker-like quality, making them pop against the gradient background. The background gradient itself adds depth and visual interest without being distracting."
+      },
+      "prompt": "A modern wordmark logo for 'Yoli', featuring stylized, bubbly, and rounded script typography. The letters are interconnected with smooth, flowing lines, creating a sense of unity. The wordmark has a vibrant lime green to bright yellow gradient fill, giving it a fresh and energetic feel. It is outlined with a soft, dark shadow that provides depth and contrast, making it appear three-dimensional and sticker-like. The background transitions from a warm orange at the top left to a bright yellow-green at the bottom right. Include two small, dark, teardrop-like shapes above the 'Y' and a smaller, circular icon with an eye-like shape and a speech bubble tail below and to the right of the main wordmark. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    },
+    {
+      "filename": "Zelo.png",
+      "source_dir": "word_logo3",
+      "brand_name": "Zelo",
+      "category": "playful_rounded",
+      "design_style": "gradient_fill",
+      "analysis": {
+        "graphic_elements": "The wordmark 'Zelo' features thick, rounded, bubble-like letterforms with a soft, friendly appearance. Each letter has a prominent white core, a light pink inner shadow/gradient, and a vibrant hot pink outline. There are subtle white highlights on the top-left of each letter, suggesting a light source. Scattered around the wordmark are small, simple decorative elements like four-pointed stars, tiny 'x' shapes, small circles, and squiggly lines, all in white, light pink, or light yellow, enhancing the playful and whimsical feel. The letters are well-spaced, maintaining readability while contributing to the overall chunky aesthetic.",
+        "color_scheme": "The primary color for the wordmark's outline is a vibrant hot pink (#FF007F, inferred). The letters themselves feature a gradient from white to a soft light pink (#FFC0CB, inferred). The background is a dynamic gradient of pinks and yellows, creating a warm and energetic mood. The overall color scheme is bright, cheerful, and inviting, evoking feelings of fun and sweetness.",
+        "typography": "The typography is custom-designed with a heavy, bold weight and an extremely rounded, almost cartoonish style. All letters are lowercase, which contributes to the approachable and informal feel. The letter spacing is generous, preventing the thick letters from feeling cramped and maintaining clarity.",
+        "social_feel": "The logo conveys a highly playful, friendly, and energetic brand personality. The rounded, bubble-gum-like letters and bright color palette suggest a brand that is fun, youthful, and perhaps sweet or lighthearted. It feels approachable and modern, suitable for apps targeting a younger demographic or those focused on entertainment, social interaction, or casual experiences.",
+        "composition": "The wordmark 'Zelo' is centrally placed and horizontally aligned, dominating the composition. The background features a soft, swirling gradient of pink and yellow, adding depth and movement without distracting from the main text. The small decorative elements are strategically placed around the wordmark, adding sparkle and whimsy without cluttering the design. The overall composition is balanced and visually appealing, with good use of negative space around the central element."
+      },
+      "prompt": "A modern wordmark logo for 'Zelo', featuring stylized typography with a playful and rounded aesthetic. The letters are thick, bubble-like, and lowercase, with a white core transitioning to a soft light pink gradient, outlined by a vibrant hot pink stroke. Subtle white highlights on the top-left of each letter suggest a light source. The background is a dynamic, swirling gradient of bright pink and yellow. Small, simple decorative elements like four-pointed stars, 'x' shapes, circles, and squiggly lines in white, light pink, and light yellow are scattered around the wordmark, enhancing the whimsical feel. The overall design is cheerful, energetic, and inviting. Square canvas, no rounded corners, no circular crop. Clean typography-focused design."
+    }
+  ]
+}

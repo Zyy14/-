@@ -1,0 +1,38 @@
+[
+  {
+    "id": "candy_gloss",
+    "name": "糖果光泽",
+    "keywords": "candy glossy finish, vibrant gradient fill, sweet pastel colors, sticker sheen, playful highlights",
+    "enabled": true
+  },
+  {
+    "id": "jelly_soft",
+    "name": "果冻软塑",
+    "keywords": "soft jelly texture, semi-transparent letterforms, gentle inner shadow, squishy plastic feel, cute rounded",
+    "enabled": true
+  },
+  {
+    "id": "sticker_pop",
+    "name": "贴纸鼓包",
+    "keywords": "thick layered outline, subtle drop shadow, peel-off sticker effect, bold colorful, playful pop aesthetic",
+    "enabled": true
+  },
+  {
+    "id": "pastel_dream",
+    "name": "马卡龙粉彩",
+    "keywords": "soft pastel candy colors, low saturation dreamy hues, gentle glow, sweet macaroon aesthetic, friendly",
+    "enabled": true
+  },
+  {
+    "id": "frosting_sweet",
+    "name": "糖霜甜点",
+    "keywords": "frosting texture, creamy dessert colors, subtle highlights like icing, sweet soft finish, bakery aesthetic",
+    "enabled": true
+  },
+  {
+    "id": "neon_candy",
+    "name": "霓虹糖色",
+    "keywords": "vibrant neon candy colors, high saturation playful hues, energetic bright aesthetic, cheerful bold, kawaii pop",
+    "enabled": true
+  }
+]

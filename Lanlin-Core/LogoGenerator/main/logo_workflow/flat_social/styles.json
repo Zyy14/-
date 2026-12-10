@@ -1,0 +1,26 @@
+[
+  {
+    "id": "flat_vector",
+    "name": "扁平矢量",
+    "keywords": "flat 2D vector illustration, bold clean single-weight outlines, solid flat vibrant color fills, crisp geometric shapes, minimal simplified features, no glossy 3D volume, no shading gradients on the subject, professional scalable social-app icon style",
+    "enabled": true
+  },
+  {
+    "id": "flat_no_outline",
+    "name": "无描边扁平",
+    "keywords": "flat 2D vector illustration with no outline and no stroke at all, solid flat color fills or a single simple directional gradient background, minimal simplified features, subject separated from the background by a soft flat drop shadow rather than any outline, no glossy 3D volume, no rim lighting, clean modern social-app icon look",
+    "enabled": true
+  },
+  {
+    "id": "sticker",
+    "name": "白边贴纸",
+    "keywords": "flat 2D vector sticker style, crisp clean white border outline, solid flat saturated colors, bold and punchy, minimal simplified features, no glossy 3D volume, no gradient shading on the subject, contemporary social-app sticker aesthetic",
+    "enabled": true
+  },
+  {
+    "id": "duotone_flat",
+    "name": "双色扁平",
+    "keywords": "flat 2D vector illustration in a restrained duotone palette, two solid flat colors with minimal accents, clean geometric shapes, minimal simplified features, no glossy 3D volume, no complex gradients, elegant restrained modern social-app icon style",
+    "enabled": false
+  }
+]

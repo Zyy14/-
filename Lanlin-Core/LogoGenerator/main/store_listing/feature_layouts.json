@@ -1,0 +1,20 @@
+[
+  {
+    "id": "hybrid_split",
+    "name": "混合分屏",
+    "rules": "1. Canvas is a horizontal banner 1024x500. The left 38-45% holds the brand block: at top a circular app icon (use the reference app icon image faithfully, do not redesign), below it the app name in a clean modern sans-serif, below that a 1-line headline slogan in a smaller weight.\n2. The right 55-62% holds 1 or 2 Samsung Galaxy S24 Ultra device frames in portrait orientation, each containing a reference app screenshot. If 2 devices, slightly overlap them with one slightly tilted to suggest depth.\n3. The two halves share a unified background, no hard divider line.\n4. Plenty of vertical breathing room around all elements; nothing touches the canvas edges.\n5. Brand block text is left-aligned and vertically centered in the left half.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "hybrid_centered_brand",
+    "name": "中央品牌混合",
+    "rules": "1. Canvas is a horizontal banner 1024x500. Center-left: the brand block — a circular app icon (use the reference app icon faithfully) above the app name in clean sans-serif, with a short headline slogan beneath.\n2. Center-right: a single Samsung Galaxy S24 Ultra device frame in portrait, slightly tilted 8-10 degrees, containing a reference app screenshot, with a soft glow behind.\n3. Background is unified; subtle radial light behind the device.\n4. The brand block sits in the visual horizontal center-left third, perfectly vertically centered.\n5. Composition feels balanced and confident, premium feel.",
+    "distilled_hint": ""
+  },
+  {
+    "id": "hybrid_layered",
+    "name": "层叠重叠",
+    "rules": "1. Canvas is a horizontal banner 1024x500. The brand block sits on the left 35%: circular app icon (use the reference app icon faithfully), app name in modern sans-serif below it, slogan in smaller text below the name.\n2. On the right 65%, two Samsung Galaxy S24 Ultra device frames are layered: one mostly front-and-center upright with the primary reference screenshot, the other behind-and-slightly-right tilted 15 degrees with a secondary reference screenshot, partially occluded by the front device.\n3. Layered devices create depth; soft drop shadows under both.\n4. Background is unified, no hard divider, with a subtle gradient extracted from screenshot palette.\n5. Strong, modern, premium look.",
+    "distilled_hint": ""
+  }
+]

@@ -1,0 +1,414 @@
+{
+  "_meta": {
+    "theme": "beauty",
+    "total": 57,
+    "categories": {
+      "illustrated_character": 39,
+      "silhouette_minimal": 18
+    }
+  },
+  "categories": {
+    "illustrated_character": [
+      {
+        "source": "Brivelle-美女.png",
+        "brand_name": "Brenis",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette with long, flowing, wavy hair, outlined in a bright, glowing yellow-orange neon effect. The character's pose is confident and alluring, with one arm raised behind her head. The background is a vibrant gradient from fuchsia pink at the bottom to bright yellow-orange at the top, with numerous small, glowing four-pointed stars scattered throughout. The overall style is energetic, glamorous, and playful, with a gradient glow design. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#FF00FF) transitioning to a bright yellow-orange (#FFA500) at the top. The gradient moves from bottom to top. The overall color mood is energetic, playful, and glamorous."
+      },
+      {
+        "source": "Cargo-美女.png",
+        "brand_name": "Caro",
+        "prompt": "A modern beauty app logo featuring a stylized female character. The character is a confident, glowing silhouette with long, flowing hair, posed with one hand on her hip, exuding dynamic energy. Her form-fitting sleeveless dress is defined by a vibrant, neon yellow-orange glow. The background features a smooth diagonal gradient transitioning from a rich fuchsia pink to a warm orange-yellow, with subtle sparkling effects scattered throughout. The overall aesthetic is energetic, glamorous, and inviting, emphasizing modern femininity and allure. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#FF00FF) transitioning into a warm orange-yellow (#FFA500) in a diagonal gradient from bottom right to top left. The character itself is outlined in a bright, almost neon yellow-orange glow, contrasting with the deeper pinks and oranges of the background. The overall color mood is energetic, warm, and inviting, with a touch of glamour."
+      },
+      {
+        "source": "Frthf-美女.png",
+        "brand_name": "Fomi",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette, similar to a fashion illustration, with a chic bun hairstyle. The character is seated in a relaxed, elegant pose, looking over her shoulder. The design should utilize a vibrant gradient glow style, with the character outlined in bright neon yellow-orange against a background that transitions from fuchsia to warm orange. The overall aesthetic should be energetic, sophisticated, and alluring. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia (#FF00FF) transitioning to a warm orange (#FFA500) in the background. The character itself is a darker shade of purple/magenta, outlined in bright yellow-orange neon. The text 'Fomi' is yellow-orange with pink accents and a strong neon glow, creating a high-contrast, energetic, and playful mood."
+      },
+      {
+        "source": "Gora -美女.png",
+        "brand_name": "Gora",
+        "prompt": "A modern beauty app logo for a brand, featuring a stylized female character with long, flowing dark hair, wearing a form-fitting fuchsia pink dress. Her face is featureless, emphasizing a generic feminine ideal. She extends one hand forward in an inviting gesture, while the other rests on her hip. The character is framed within a glowing circular outline, surrounded by dynamic glowing lines and small star-like sparkles, creating an energetic and alluring feel. The color scheme is vibrant fuchsia pink, deep purple, and black, with a strong neon-like gradient glow effect. The overall mood is trendy, confident, and playful. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#FF00FF, though the image uses a slightly darker, richer tone), with secondary colors of deep purple and black for contrast and depth. There's a strong gradient glow effect, particularly around the character and the text, creating a neon-like appearance. The overall color mood is energetic, playful, and alluring."
+      },
+      {
+        "source": "Growra-美女.png",
+        "brand_name": "Groa",
+        "prompt": "A modern beauty app logo featuring a stylized female character. The character is a glowing silhouette with vibrant neon pink outlines, depicting a woman with long, wavy hair, reclining and looking upwards with her head tilted back. She wears a simple, form-fitting dress. The background is a warm gradient from bright orange at the top to lush green at the bottom, with soft bokeh light effects. The overall style is a gradient glow illustration, conveying a sense of relaxation, self-care, and modern femininity. The composition is balanced, with the character as the central focus. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color for the character's glow is a vibrant neon pink (#FF69B4, inferred from the glow), contrasting with her purple dress (a deep violet, #800080, inferred). The background features a warm gradient from bright orange (#FFA500, inferred) at the top to a lush green (#008000, inferred) at the bottom, creating a sunny and natural mood. The text 'Groa' is white with an orange outline, complementing the background. The overall color mood is energetic, warm, and inviting."
+      },
+      {
+        "source": "Joinpic- logo.png",
+        "brand_name": "Jopic",
+        "prompt": "A modern beauty app logo featuring a stylized female character with a confident pose, one hand raised to her head, the other on her hip. She has long, flowing white hair with a center part. Her body is a dark silhouette outlined by a vibrant neon pink glow. She wears a one-piece swimsuit or bodysuit with a luminous gradient from purple to pink to light blue. The background is a smooth gradient from vibrant purple to bright blue, with small, sparkling starbursts scattered throughout. The overall aesthetic is futuristic, glamorous, and energetic, emphasizing glowing outlines and vibrant colors. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant purple (#8A2BE2) transitioning to a bright blue (#00BFFF) in the background, creating a gradient sky effect. The character's outline is a striking neon pink (#FF00FF). Her attire features a gradient from purple to pink to light blue. The overall color mood is energetic, futuristic, and glamorous."
+      },
+      {
+        "source": "Kairo.png",
+        "brand_name": "Kairo",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette. The character is depicted from the back, with long, flowing wavy hair and wearing an elegant, backless dress. She has one hand on her hip and the other extended gracefully. The silhouette is outlined with a bright, luminous glow. The background consists of swirling, abstract, glowing liquid-like shapes in vibrant fuchsia pink and warm orange-yellow, creating a dynamic and energetic atmosphere. The overall style is a gradient glow, emphasizing luminosity and sophistication. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#FF007F), transitioning to a warm orange-yellow (#FFA500) in the background. The gradient creates a luminous and energetic mood. The text 'Kairo' is in a bright orange-yellow with a pink outline, matching the overall color palette."
+      },
+      {
+        "source": "iReverie- logo.png",
+        "brand_name": "Reie",
+        "prompt": "A modern beauty app logo for a brand focused on elegance and dreams, featuring a stylized female character. The character has long, dark, flowing hair and is depicted in a serene, tranquil pose, lying on soft, ethereal clouds. She wears a form-fitting, strapless dress that seamlessly blends into a vibrant purple and lavender gradient. Her eyes are gently closed, conveying peace. The background is a dreamy celestial scape with subtle stars and glowing nebulae in shades of deep purple, blue, and soft pink. The overall design should have a gradient glow effect, creating an otherworldly and luxurious aesthetic. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a deep purple (#4B0082, inferred from the dress and background), transitioning into lighter lavender and pink hues. There's a strong gradient effect, especially on the character's dress and the background clouds, creating a dreamy and ethereal mood. The text 'Reie' uses a blue-to-purple gradient with a white outline, adding a pop of contrast."
+      },
+      {
+        "source": "美女logo.png",
+        "brand_name": "Kado Yau",
+        "prompt": "A modern beauty app logo featuring a stylized female character. She has long, flowing blonde hair, bright blue eyes, and a warm, inviting smile. She is wearing a chic black spaghetti strap top and delicately holding a vintage-style camera. The character is depicted in a dynamic, engaging pose with a slight head tilt. The background is a vibrant gradient of fuchsia and soft pink, adorned with sparkling light effects and small, scattered heart shapes, creating a dreamy and energetic atmosphere. The overall style is a clean, polished illustration with subtle gradient glows, emphasizing beauty, youthfulness, and a friendly femininity. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "Primary color is a vibrant pink (#FF69B4) with a gradient transitioning to lighter pinks and white at the top. Secondary colors include the character's blonde hair (various shades of yellow/gold), blue eyes, and the black of her top and the camera. The color mood is cheerful, feminine, and energetic."
+      },
+      {
+        "source": "Mrbmt-美女.png",
+        "brand_name": "Marb",
+        "prompt": "A modern beauty app logo for a brand, featuring a stylized female character. The character is a dark silhouette with a vibrant, multi-colored neon glow outlining her form, transitioning from warm oranges and reds on the right to cooler blues and purples on the left. She has long, flowing hair and is depicted in a three-quarter profile, looking downwards with an elegant and confident pose. The background is a smooth gradient from deep blue to purple and magenta, creating a dynamic and energetic mood. The overall design should evoke a sense of modern elegance, allure, and vibrant femininity, suitable for a fashion or beauty app. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant neon glow, with a gradient from #FF6B6B (red-orange) to #6B6BFF (blue-purple) for the character's outline and background. The text 'Marb' uses a similar gradient, predominantly light blue to pink, with a strong orange-red outer glow. The background itself is a smooth gradient from deep blue on the left to purple and then magenta on the right, creating a dynamic and energetic mood."
+      },
+      {
+        "source": "Noctua-美女.png",
+        "brand_name": "Noci",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette. The character should have a confident, elegant pose with flowing hair, rendered in a vibrant neon gradient glow. The color scheme should transition from a bright fuchsia pink on the left to an electric blue on the right, with a strong glowing outline effect. Incorporate small, scattered four-pointed stars around the character to enhance a magical and energetic feel. The overall design should be sleek, trendy, and convey a sense of modern femininity and allure. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#FF00FF) transitioning into a deep electric blue (#0000FF). The gradient flows horizontally from left (pink) to right (blue), creating a dynamic and energetic mood. The glow effect around the character and text is a bright, almost neon pink and purple."
+      },
+      {
+        "source": "Phoflix-美女.png",
+        "brand_name": "Pholy",
+        "prompt": "A modern beauty app logo featuring a stylized female character with long, flowing hair, glowing with vibrant pink and purple light. The character is depicted from the chest up, with her head tilted slightly upwards and eyes closed, conveying serenity and elegance. She wears a simple top. The background is a deep violet with sparkling stars and subtle glowing concentric rings, creating an ethereal and enchanting atmosphere. The overall design should have a gradient glow style, with vibrant pink and lighter purple highlights against the deep violet. The composition should be balanced, with the character as the focal point. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "Primary color: #8A2BE2 (deep violet). Secondary colors: vibrant pink (#FF69B4) and lighter purple (#DA70D6) for the glow and highlights. The gradient is radial, emanating from the character and spreading outwards. The color mood is mystical, feminine, and enchanting."
+      },
+      {
+        "source": "Rina -美女.png",
+        "brand_name": "Rina",
+        "prompt": "A modern beauty app logo featuring a stylized female character in a relaxed, elegant pose. The character should be rendered as a vibrant neon outline, glowing with a fuchsia pink hue that subtly transitions to a deep purple. She has long, flowing hair and wears a simple, chic dress. The background includes a large, glowing circular frame with ethereal wisps of light and subtle star-like sparkles, creating a magical and energetic atmosphere. The overall design should be clean, sophisticated, and visually striking, emphasizing a sense of modern femininity and allure. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#FF00FF), transitioning into a deep purple (#800080) in the background. The gradient is radial, emanating from the character and the inner circle outwards. The color mood is energetic, mysterious, and feminine."
+      },
+      {
+        "source": "Seli.png",
+        "brand_name": "Seli",
+        "prompt": "A modern beauty app logo featuring a stylized female character in a dynamic, confident pose, with her left arm raised and right hand on her hip. The character should be rendered in a vibrant silhouette style with internal gradients, suggesting light and energy. Her long, flowing hair should be a prominent feature, adding to the sense of movement. The color scheme should transition from bright orange and yellow at the top to a rich magenta and deep pink at the bottom. The background should consist of swirling, glowing abstract shapes emanating from behind the character, enhancing the radiant effect. The overall design should evoke a sense of energy, allure, and modern elegance. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant orange (#FF8C00) transitioning to a deep pink/magenta (#FF007F) at the bottom. Secondary colors include bright yellow for highlights and inner glows, and darker purples/pinks within the character's silhouette. The gradient direction is from bright orange/yellow at the top to a rich pink at the bottom, creating a warm, energetic, and feminine mood."
+      },
+      {
+        "source": "Stanza-美女.png",
+        "brand_name": "Stia",
+        "prompt": "A modern beauty app logo featuring a stylized female character in a seated pose, with long, flowing hair and an elegant profile. The character should be rendered with a vibrant neon-like glow outlining her form, wearing a chic, form-fitting dress and high heels. She is seated on a textured, glowing cloud-like formation. The background features a dynamic gradient from vibrant fuchsia on the right to warm orange on the left, with subtle sparkling star elements. The overall design should emphasize a gradient glow style, creating an energetic, glamorous, and captivating mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia (#FF00FF) transitioning to a warm orange (#FFA500) in a horizontal gradient from right to left. Secondary colors include deep purples and reds in the shadows, and bright yellows and oranges for the glow effects. The overall color mood is energetic, glamorous, and captivating."
+      },
+      {
+        "source": "Stel- logo.png",
+        "brand_name": "Stel",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette. The character has long, wavy hair and is depicted in a confident, elegant pose, with one hand gently touching her hair. She wears a strapless garment. The silhouette is outlined with a bright, neon-like glow in yellow and orange, and her body is filled with a smooth gradient from warm orange to vibrant purple. The background is a dreamy, gradient sky transitioning from deep purple at the top to soft pink and orange at the bottom, adorned with scattered, sparkling stars. The overall aesthetic is energetic, feminine, and sophisticated, with a strong emphasis on glowing effects and vibrant colors. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant purple (#8A2BE2, approximate) transitioning to a warm pink/orange (#FF69B4, approximate) in the background and on the character's body. The glow around the silhouette is a bright yellow/orange. The overall mood is energetic, dreamy, and feminine. The gradient in the background goes from darker purple at the top to lighter pink/orange at the bottom."
+      },
+      {
+        "source": "Trua.png",
+        "brand_name": "Trua",
+        "prompt": "A modern beauty app logo featuring a stylized female character in a relaxed, seated pose. She has a high ponytail and is wearing athletic wear, rendered as a dark silhouette with a vibrant neon pink outline. The character is surrounded by abstract, glowing pink shapes and sparkling starbursts on a dark fuchsia background. The overall design should have a retro-futuristic, gradient glow aesthetic, emphasizing energetic and playful femininity. The color palette should be dominated by vibrant fuchsia and darker pinks, with bright white accents for the glow and stars. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#FF00FF, though the image uses a slightly darker, richer tone) with strong neon glow effects. Secondary colors include darker shades of pink/purple for the background and character's silhouette, and bright white for the starbursts and inner glow of the outlines. The gradient is subtle, moving from a slightly darker pink at the edges to a brighter, more intense pink around the character and text. The color mood is energetic, playful, and feminine."
+      },
+      {
+        "source": "Velune-美女logo.png",
+        "brand_name": "Vena",
+        "prompt": "A modern beauty app logo featuring a stylized female character. She has long, wavy dark hair and wears a white cropped t-shirt and a pleated purple skirt. Her silhouette is outlined with a vibrant neon pink-purple glow. The character is depicted from the waist up, with a faceless, elegant appearance. Surrounding the lower part of the character are swirling neon lines, small hearts, and sparkling star-like elements, all in matching pink-purple hues. The background is a deep, textured dark purple wall. The overall style is a gradient glow, creating a mysterious, modern, and feminine aesthetic. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a deep purple (#4B0082, inferred from the background), creating a moody and sophisticated base. Secondary colors include vibrant neon pinks and purples for the character's outline, text, and swirling elements, providing a striking contrast and energetic feel. The white of the t-shirt offers a clean, bright accent. The overall color mood is mysterious, modern, and feminine."
+      },
+      {
+        "source": "Welo.png",
+        "brand_name": "Welo",
+        "prompt": "A modern beauty app logo, featuring a stylized female character in a seated pose, with long, flowing hair. The character should be rendered with a vibrant neon glow outline, transitioning from fuchsia to fiery orange. The background should consist of swirling, luminous lines and subtle sparkling particles, creating an ethereal and energetic atmosphere with deep purples, pinks, oranges, and yellows. The overall design should exude confidence, allure, and modern femininity. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia/magenta (#FF00FF approx.) and a fiery orange/red (#FF4500 approx.), creating a warm and energetic gradient. The background transitions from deep purples and pinks to bright oranges and yellows, with the glow effect emphasizing these transitions. The overall mood is energetic, alluring, and modern."
+      },
+      {
+        "source": "Yori - 美女.png",
+        "brand_name": "Yori",
+        "prompt": "A modern beauty app logo featuring a stylized female character. The character is a glowing silhouette with long, wavy hair and a strapless mini-dress, striking a confident pose with one hand near her chin and the other on her hip. She is set within a large, luminous circular frame, radiating vibrant fuchsia pink and deep purple gradients. Small, sparkling star elements are scattered around the character and within the background. The overall design should have a glossy, neon-glow aesthetic, conveying glamour and modern femininity. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#FF00FF), transitioning into deeper purples and magentas. The gradients are radial within the circular frame and linear on the character and text, creating a luminous effect. The overall color mood is energetic, glamorous, and feminine, with a strong sense of nightlife or luxury."
+      },
+      {
+        "source": "Zenor - 美女.png",
+        "brand_name": "Zenor",
+        "prompt": "A modern beauty app logo featuring a stylized female character. The character should have a slender, elegant silhouette with long, flowing dark hair, wearing a chic, form-fitting strappy dress with a high slit. Her face should be intentionally featureless to maintain a mysterious and universal appeal. The character is outlined with a vibrant, glowing neon effect, transitioning from fuchsia to orange. The background is a dynamic, swirling vortex of deep purples, magentas, and oranges, creating an energetic and cosmic atmosphere. The overall design should exude glamour, confidence, and modern elegance. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color of the character's glow is a vibrant fuchsia (#FF00FF) and orange (#FFA500) gradient. The background is a dynamic swirl of deep purples, magentas, and oranges, creating a cosmic or energetic mood. The dress is a dark, almost black, purple. The overall mood is energetic, glamorous, and mysterious."
+      },
+      {
+        "source": "Lomi.png",
+        "brand_name": "Lomi",
+        "prompt": "A modern beauty app logo featuring a stylized female character. She has long, wavy dark brown hair, a confident and friendly expression with a slight smile, and expressive eyes. She is posed dynamically, sitting with one knee bent, wearing a white cropped t-shirt and high-waisted pink pants. The character is set against a vibrant, swirling background of gradient pinks, oranges, and yellows, with subtle glowing starbursts and light streaks. The overall aesthetic is bright, energetic, and feminine, with a clean, illustrative style. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant pink (#FF69B4, though a range of pinks are used), transitioning into a warm orange (#FFA500) and yellow in the background. The gradient flows from pink on the left to orange/yellow on the right, creating a bright and energetic mood. The character's outfit uses white and a slightly muted pink for contrast. The overall mood is cheerful, energetic, and feminine."
+      },
+      {
+        "source": "Lovi -美女.png",
+        "brand_name": "Lovi",
+        "prompt": "A modern beauty app logo featuring a stylized female character. The character has long, flowing brown hair with golden highlights, styled in soft waves. She wears an elegant, off-the-shoulder white dress. Her pose is graceful and confident, with one hand gently touching her hair and the other on her hip. Her expression is serene with closed eyes and a subtle smile. She wears a single ornate gold hoop earring. The character is framed within a prominent circular border with a metallic gold sheen. The background features a radiant gradient from vibrant purple to warm golden yellow, with subtle bokeh lights and sparkles. The overall style is a gradient glow, conveying luxury and elegance. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant purple (#8A2BE2) transitioning to a warm golden yellow (#FFD700) in the background, creating a radiant gradient from left-bottom to right-top. The character's dress is a soft off-white (#F5F5DC), and her hair is a rich brown with golden highlights. The overall color mood is luxurious, warm, and inviting."
+      },
+      {
+        "source": "LumaSign -美女.png",
+        "brand_name": "Luwen",
+        "prompt": "A modern beauty app logo featuring a stylized female character. The character is depicted in a dynamic, alluring pose, kneeling with one arm raised behind her head. She has long, flowing dark hair and wears a simple, form-fitting short dress. The character is rendered with a vibrant, luminous gradient glow, transitioning from a warm orange-yellow to a bright pink, creating a striking silhouette against a soft, gradient pink background. The overall aesthetic is energetic, feminine, and glamorous, emphasizing confidence and allure. The design should be clean and impactful, suitable for a contemporary digital platform. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant pink (#FFC0CB) transitioning to a warm orange-yellow glow (#FFD700) around the character, creating a luminous effect. The background is a soft, gradient pink. The character's dress is a deep magenta/plum. The overall mood is energetic, feminine, and glamorous."
+      },
+      {
+        "source": "Elra.png",
+        "brand_name": "Elra",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette in profile, facing right, holding a smartphone. Her long, flowing hair cascades elegantly. The silhouette is framed within a glowing, translucent circle, radiating a soft, ethereal light. The color palette should be vibrant and feminine, with a primary focus on fuchsia and deep pinks for the silhouette, transitioning into warm oranges and golden yellows for the glowing elements and background gradients. Incorporate subtle sparkling light effects and small, scattered dots to enhance a magical and luxurious feel. The overall design should be clean, sophisticated, and convey a sense of modern elegance and digital engagement. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia (#FF00FF, though the specific shade in the image is closer to #E00080 for the silhouette), transitioning into warm oranges and yellows (#FFA500, #FFFF00) in the background and within the glowing elements. The background itself is a gradient from pink/fuchsia at the bottom to orange and then a hint of lime green at the top right. The overall mood is energetic, feminine, and luxurious."
+      },
+      {
+        "source": "Meni.png",
+        "brand_name": "Meni",
+        "prompt": "A modern beauty app logo featuring a stylized female character with long, flowing dark brown hair with warm orange and red highlights. She has large, expressive eyes, a playful wink, and a bright red smile. She wears large hoop earrings and a simple dark top, extending her arm as if taking a selfie. The character is framed within a glowing, warm orange circle, set against a vibrant gradient background transitioning from bright orange to deep pink/fuchsia. Small white sparkles are scattered around. The overall style is a gradient glow illustration, conveying a warm, energetic, and glamorous mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant orange (#FF8C00) used in the background circle and as highlights in the hair and skin. Secondary colors include a rich dark brown for the hair, bright red for the lips, and various shades of pink and fuchsia for the outer background and text outline. The overall color mood is warm, energetic, and inviting, with a strong gradient from bright orange to deep pink/fuchsia in the background."
+      },
+      {
+        "source": "Nova-美女.png",
+        "brand_name": "Nova",
+        "prompt": "A modern beauty app logo featuring a stylized female character with long, flowing dark brown hair, large hoop earrings, and a sleek black spaghetti strap top. She has a friendly, inviting expression with a slight smile and direct eye contact. Her right hand holds a modern, minimalist smartphone. The character is set against a vibrant, glowing circular background that transitions from a rich purple on the left to a warm, luminous orange-pink on the right. Sparkling starbursts and smaller scattered stars are subtly integrated into the background. The overall aesthetic should be glamorous, energetic, and appealing to a youthful, trend-conscious audience. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "Primary color is a vibrant purple (#6A0DAD) transitioning to a warm, glowing orange-pink (#FF69B4) in the background circle. The character's skin tone is warm, and her hair has rich brown tones with purple and orange highlights. The text 'Nova' is a metallic gold with a white outline and a purple shadow. The overall color mood is energetic, glamorous, and inviting."
+      },
+      {
+        "source": "WabiBeautyAlbum-美女.png",
+        "brand_name": "Waza",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette with long, flowing hair, sitting elegantly on a plush, rounded surface. The character is rendered as a dark silhouette with a vibrant, glowing outline in fuchsia and magenta. The background features a luminous gradient transitioning from a bright orange-yellow core to deep purple and violet at the edges, creating a dynamic and energetic aura. The overall design should evoke a sense of mystery, allure, and modern femininity. The style is gradient glow, with clean lines and a sophisticated aesthetic. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia/magenta (#FF00FF, inferred from the glow), complemented by a warm gradient background transitioning from bright orange/yellow (#FFA500) in the center to deep purple/violet (#800080) at the edges. The overall mood is energetic, luxurious, and mysterious, with a strong contrast between the dark silhouette and the luminous background."
+      },
+      {
+        "source": "Clari.png",
+        "brand_name": "Clari",
+        "prompt": "A modern beauty app logo featuring a stylized female character. She has long, wavy brown hair with blonde highlights, looking over her shoulder with a gentle smile. Her eyes are a captivating purple, and her lips are a soft pink. She wears a delicate pink spaghetti strap top, a thin silver chain necklace, and a small hoop earring. The background is a vibrant gradient from warm orange-pink to fuchsia pink, creating a soft glow effect. The art style is clean and illustrative with subtle shading and highlights, emphasizing a youthful and elegant aesthetic. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#FF00FF) with a gradient background that transitions from a warm orange-pink on the left to a deeper fuchsia on the right. The character's skin tone is fair, and her hair is a mix of warm browns and golden blondes. The text 'Clari' is white with a strong fuchsia pink neon glow outline, matching the background's dominant hue. The overall color mood is energetic, feminine, and modern."
+      },
+      {
+        "source": "Clemi.png",
+        "brand_name": "Clemi",
+        "prompt": "A modern beauty app logo featuring a stylized female character with long, wavy, dark hair, large expressive purple eyes, and a gentle smile. She wears a chic black off-the-shoulder top and small dangling earrings. The background is a vibrant, glowing pink with dynamic light streaks and sparkling elements, creating an energetic and glamorous atmosphere. The character is positioned centrally, looking towards the viewer with an inviting expression. The overall style is a gradient glow illustration, emphasizing soft lighting and vibrant colors. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is vibrant pink (#FF00FF) used in the background and for the text glow. Secondary colors include black for the hair and top, various shades of purple for the eyes, and light pink for the lips. The background features a gradient from lighter to darker pink, with bright white and yellow light streaks. The overall mood is energetic, feminine, and glamorous."
+      },
+      {
+        "source": "Doren.png",
+        "brand_name": "Doren",
+        "prompt": "A modern beauty app logo featuring a stylized anime-style female character. She has long, flowing dark purple hair and is wearing a strapless, form-fitting short purple dress. Her pose is elegant and inviting, with a soft, alluring smile. The background is a cosmic scene with glowing, swirling neon pink and purple rings, surrounded by numerous sparkling stars, creating a magical and ethereal ambiance. The color palette is rich and luxurious, dominated by vibrant purples, neon pinks, and subtle gold accents. The overall design should be sophisticated and captivating, with a gradient glow effect that enhances the magical feel. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant purple (#6A0DAD) with strong secondary accents of neon pink (#FF00FF) and gold (#FFD700) for the text. The background features a gradient glow from deep purple to bright pink, creating a dynamic and ethereal mood. The overall color palette is rich, luxurious, and feminine."
+      },
+      {
+        "source": "Karo.png",
+        "brand_name": "Karo",
+        "prompt": "A modern beauty app logo featuring a stylized female character with long, flowing blonde hair, styled in soft waves. She has large, expressive purple eyes with long lashes, a small nose, and full, glossy pink lips forming a gentle smile. She wears a white off-the-shoulder top and a delicate silver chain necklace. The character is looking over her shoulder, engaging directly with the viewer. The background is a vibrant gradient from bright pink to soft purple, adorned with sparkling starbursts and small pink heart icons. The overall style is a gradient glow illustration, emphasizing femininity, glamour, and a playful mood. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant pink (#FF69B4) transitioning to a soft purple (#C8A2C8) in the background, creating a gradient from bottom-right to top-left. The character's blonde hair is a warm yellow (#FFD700) with orange undertones, her eyes are a striking purple, and her lips are a glossy pink. The text 'Karo' is a bright, glowing pink with a white outline, standing out against the background. The overall color mood is playful, feminine, and glamorous."
+      },
+      {
+        "source": "Rectangle 24222-3.png",
+        "brand_name": "Bavi",
+        "prompt": "A modern beauty app logo for a brand, featuring a stylized female character with long, flowing dark brown hair, large golden hoop earrings, and a confident, alluring expression. She wears an elegant, off-the-shoulder, form-fitting white dress with long sleeves. The character is framed by a glowing golden circular halo and a golden ribbon-like element. The background is a vibrant radial gradient from warm orange-yellow in the center to hot pink and purple at the edges, with sparkling light effects and bokeh. The overall style is glamorous and inviting, with a gradient glow effect. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "primary color with hex: #FF69B4 (Hot Pink), secondary colors: vibrant orange, gold, white, purple. The background features a radial gradient from orange-yellow in the center to pink and purple at the edges. The overall color mood is glamorous, warm, and inviting."
+      },
+      {
+        "source": "Rectangle 24222-4.png",
+        "brand_name": "Meni",
+        "prompt": "A modern beauty app logo featuring a stylized female character. She has long, flowing dark hair with warm highlights, large expressive eyes, and a playful winking smile. She wears hoop earrings. Her right arm is extended forward as if taking a selfie. The character is framed within a radiant golden-orange circular glow, with subtle sparkling light effects around her. The background is a vibrant fuchsia pink, creating a lively and energetic mood. The overall style should be a gradient glow illustration, emphasizing warmth and vibrancy. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "Primary color is a vibrant fuchsia pink (#FF007F) for the background, transitioning to a warm orange-yellow (#FFD700) within the circular frame. Secondary colors include deep browns for hair, light pink for lips, and white for the text. The gradient within the circle moves from a brighter yellow at the top to a deeper orange at the bottom, creating a radiant glow. The overall color mood is energetic, playful, and warm."
+      },
+      {
+        "source": "Rinel.png",
+        "brand_name": "Rinel",
+        "prompt": "A modern beauty app logo featuring a stylized female character with long, wavy brown hair, fair skin, and expressive eyes. She has full, glossy pink lips and a confident, alluring expression. Her pose is elegant, with hands gently touching her hair, conveying movement and grace. She wears a simple white V-neck crop top. The background is a vibrant gradient from deep purple to bright pinkish-purple, with subtle swirling patterns and scattered white sparkles. The overall design should be clean, luminous, and energetic, with a gradient glow effect. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant purple (#8A2BE2) with a strong gradient transitioning to a lighter, brighter pinkish-purple (#FF69B4) towards the bottom right, creating a luminous and energetic mood. The background features subtle swirling patterns and scattered white sparkles, enhancing the magical and glamorous feel. The character's skin tone is fair, her hair is a rich brown with lighter highlights, and her lips are a striking fuchsia. The text 'Rinel' is white with a bold pink outline, making it pop against the background."
+      },
+      {
+        "source": "Tyras.png",
+        "brand_name": "Tyras",
+        "prompt": "A modern beauty app logo featuring a stylized female character in a selfie pose. She has long, flowing brown hair with subtle highlights, large expressive eyes, and pink lips. She wears a simple white long-sleeved top. The background is a vibrant gradient from bright pink to deep purple, adorned with soft bokeh lights and subtle glowing lines, creating an energetic and feminine atmosphere. The character should be the central focus, conveying youthfulness and approachability. The overall style should be a gradient glow illustration with clean lines and a polished finish. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "Primary color is vibrant pink (#FF007F) transitioning to deep purple (#800080) in the background. The character's skin tone is light, hair is brown with lighter streaks, and lips are pink. The text 'Tyras' uses a gradient from bright pink to purple, matching the background. The overall color mood is energetic, feminine, and playful."
+      },
+      {
+        "source": "Vely.png",
+        "brand_name": "Vely",
+        "prompt": "A modern beauty app logo featuring a stylized female character with long, flowing, wavy blonde hair cascading down. She has a confident, alluring expression with defined makeup and pink lips. She wears a simple black spaghetti strap top. One hand is positioned near her hair. The background is a vibrant diagonal gradient from deep purple on the left to bright pink/magenta on the right, with dynamic light streaks and scattered white sparkling stars. The overall style is a gradient glow illustration, conveying glamour, confidence, and modern femininity. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a deep purple (#8A2BE2) transitioning to a bright pink/magenta (#FF00FF) in a diagonal gradient from left to right. The character's hair is a rich blonde/golden yellow with warm highlights. Her lips are pink, and her top is black. The overall color mood is energetic, glamorous, and confident, with dynamic light effects enhancing the vibrant atmosphere."
+      },
+      {
+        "source": "Wavio.png",
+        "brand_name": "wavio",
+        "prompt": "A modern beauty app logo featuring a stylized female character. She has long, wavy, dark magenta hair and is wearing an elegant white dress with a low-cut back. She is looking over her shoulder with a confident expression. Her hands rest on a dark railing. The background is a vibrant gradient of purple and pink with soft bokeh lights and subtle light streaks, creating a dreamy, nocturnal atmosphere. The character has a distinct white outline. The overall style is flat illustration, conveying modern elegance and femininity. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "flat_illustration",
+        "color_scheme": "Primary colors are various shades of purple and pink (#8A2BE2 to #FF00FF for the background, #C71585 for hair, #FFFFFF for the dress). The gradient in the background moves from a deeper purple at the bottom to a brighter pink at the top, creating a vibrant and energetic mood. The overall color palette is feminine, glamorous, and modern."
+      },
+      {
+        "source": "template-2.1-4-theme-fit.txt",
+        "brand_name": "Aurel",
+        "prompt": "A modern beauty app logo featuring a stylized, curvaceous female character shown from the waist up as a glowing silhouette with a voluptuous figure, facing the viewer. Her form is outlined and lit by a soft luminous glow. She holds a prop in her hands that suits the app's theme, presented as a clear framing element in the composition. The background is filled with shiny, star-like glowing points and sparkling light accents. At the bottom, the brand name 'Aurel' is rendered as bold, rounded, glossy 3D artistic lettering with a smooth gradient fill in a color that contrasts against the background. The overall aesthetic is energetic, glamorous, and inviting, emphasizing luminous glow and modern femininity. Square canvas, no rounded corners, no circular crop.",
+        "design_style": "gradient_glow",
+        "color_scheme": "A luminous glow outlines the character against a sparkling starlit background. The brand lettering uses a smooth gradient fill in a color chosen to contrast against the background. The overall color mood is energetic, glamorous, and inviting."
+      }
+    ],
+    "silhouette_minimal": [
+      {
+        "source": "Haze- logo.png",
+        "brand_name": "Haze",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette. The character has short, chic hair and a confident, alluring pose, with one hand near her shoulder and the other on her hip, wearing a form-fitting garment. The silhouette is black, outlined with a vibrant, glowing neon line that transitions from bright yellow to fuchsia pink. The background is a smooth gradient from warm orange at the top to a rich magenta at the bottom right, with subtle, soft-focus bokeh lights. Include subtle sparkle effects around the character's head and hands. The overall aesthetic is energetic, glamorous, and modern. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant orange (#FF8C00) in the background, transitioning into a rich magenta/pink (#FF00FF) towards the bottom right. The silhouette itself is black, but its outline glows with a gradient from yellow to pink. The overall color mood is energetic, warm, and alluring, reminiscent of a sunset or neon lights."
+      },
+      {
+        "source": "Kipra- logo.png",
+        "brand_name": "Keto",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette in profile, facing right, from the waist up. Her hair is in a neat bun. She wears a two-piece outfit with thin straps, a crop top, and a skirt, in a gradient of light to deep blue. Her left hand is on her hip, and her right hand is extended forward with the palm open. The background is a deep indigo starry night sky with glowing white stars and soft white clouds at the bottom. The silhouette has a subtle white glow around its edges. The overall style is gradient glow and minimalist. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary background color is a deep indigo/purple (#2C005B, inferred). The female character's clothing is a gradient of blue, from a lighter sky blue at the top to a deeper blue at the bottom. The 'Keto' text is a gradient of purple to blue with a white outline. The stars and the silhouette's glow are white. The overall mood is serene, elegant, and somewhat mystical."
+      },
+      {
+        "source": "Kirel- logo.png",
+        "brand_name": "Kirel",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette. The silhouette is black, depicted from the waist up, with long flowing hair and one hand gently touching her hair, the other raised near her head. She wears a camisole or bra that emits a bright, luminous, soft pink glow. The background is a vibrant fuchsia pink with a subtle radial gradient, creating an energetic and alluring atmosphere. The overall design should be clean, elegant, and feminine, emphasizing confidence and modern beauty. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#E03B8B) used for the background, with a subtle radial gradient emanating from the center. The silhouette is black, providing strong contrast. The camisole/bra area is a bright, glowing white to light pink, creating a luminous effect. The text 'Kirel' is a lighter pink with a white outline, matching the glow of the clothing. The color mood is energetic, feminine, and alluring."
+      },
+      {
+        "source": "Noxi -logo.png",
+        "brand_name": "Noxi",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette. The silhouette should be elegant and confident, with long, flowing hair, outlined by a vibrant magenta and pink gradient glow. The background should be a dark, moody purple transitioning to a brighter pink, with subtle, blurred neon light elements in the distance. The overall aesthetic should be energetic and sophisticated, with a focus on gradient lighting and a sensual, modern feel. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant magenta/pink (#FF007F, inferred from the glow), with a gradient background transitioning from darker purple/pink at the top to lighter pink at the bottom. The overall mood is energetic, sensual, and modern. The text 'Noxi' is in a bright red-pink with a white outline, standing out against the background."
+      },
+      {
+        "source": "QuoteBox- logo.png",
+        "brand_name": "Quobo",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette. The silhouette should have long, flowing hair and be holding an open book, conveying elegance and intellectual curiosity. The entire figure should be outlined with a vibrant neon glow, transitioning smoothly from electric blue to deep purple. The background should be a dark, minimalist setting to enhance the glow effect. The composition should be centered, with the silhouette occupying most of the square canvas. The overall aesthetic should be sleek, sophisticated, and visually striking, with a focus on clean lines and luminous colors. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant blue (#00FFFF, though it shifts to purple), transitioning into a rich purple (#8A2BE2, also shifting). The glow effect creates a gradient from blue to purple, suggesting a modern and ethereal mood. The background is dark, making the neon glow pop. The text 'Quobo' in the speech bubble uses a lighter blue and purple gradient."
+      },
+      {
+        "source": "SooR- logo.png",
+        "brand_name": "Sook",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette. The silhouette is black with a vibrant neon yellow outline, striking a confident pose with flowing hair. The swimsuit area of the silhouette glows with a bright neon yellow gradient. The background is a textured, energetic neon yellow, adorned with scattered white starbursts of various sizes. The overall aesthetic is bold, glamorous, and playful, emphasizing modern femininity and allure. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant neon yellow (#DFFF00) used for the background, outline, and glowing elements. The secondary color is black for the silhouette. The overall color mood is energetic, bold, and playful."
+      },
+      {
+        "source": "Sora- logo.png",
+        "brand_name": "Sora",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette with long, wavy hair, leaning casually on a bar or counter. The silhouette should have a bright, glowing orange outline against a vibrant gradient background of deep purple and warm pink/orange, creating a neon, atmospheric mood. The overall style should be a gradient glow, emphasizing elegance and allure. The composition should be balanced, with the figure dominating the left and center. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant purple (#8A2BE2) and pink/orange gradient in the background, creating a neon, atmospheric mood. The silhouette is dark, outlined with a bright, glowing orange/yellow line (#FFA500). The text 'Sora' is in a light purple with a blue outline, and the bucket icon is blue and yellow. The overall mood is energetic and alluring."
+      },
+      {
+        "source": "Vant-logo.png",
+        "brand_name": "Vant",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette. The silhouette should have long, wavy hair and be posed confidently with one hand on her hip. The figure should be outlined with a vibrant gradient glow transitioning from electric purple to warm fuchsia and orange. The background should consist of two overlapping, translucent rectangular panels, also subtly glowing with a similar purple and pink gradient. The overall aesthetic should be sleek, energetic, and alluring, emphasizing the glow and the elegant form of the silhouette. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant purple (#8A2BE2) transitioning to a warm orange/pink (#FF69B4) in the gradient glow. The background panels also show a gradient from purple to pink/orange. The overall mood is energetic, modern, and alluring."
+      },
+      {
+        "source": "Yomi- logo.png",
+        "brand_name": "Yomi",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette. The character is depicted from the chest up, with long, flowing wavy hair and elegant hoop earrings. Her face is featureless, emphasizing the mysterious and alluring silhouette. The silhouette is outlined with a vibrant, glowing gradient that transitions from warm orange to soft pink. The background is a cosmic gradient from deep purple at the top to bright fuchsia at the bottom, adorned with scattered, sparkling star-like light flares. The overall aesthetic is sleek, energetic, and sophisticated, conveying a sense of modern femininity and allure. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary background color is a deep purple (#8A2BE2) transitioning to a bright pink/orange at the bottom. The glow around the silhouette is a warm gradient from orange to light pink/white. The overall mood is vibrant, energetic, and alluring. Scattered star-like light flares add to the cosmic/dreamy feel."
+      },
+      {
+        "source": "Zayo- logo.png",
+        "brand_name": "Zayo",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette. The silhouette has long, wavy hair and wears a strapless dress, holding a sparkling necklace with a teardrop pendant. The figure should have a subtle internal gradient from light pink to purple and a strong, soft outer glow. The background is a vibrant vertical gradient from fuchsia pink to deep purple, framed by delicate sparkling dots and stars. The overall aesthetic is glamorous and luxurious, emphasizing elegance and adornment. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia pink (#FF00FF) transitioning to a deep purple (#800080) in a vertical gradient from top to bottom. The internal gradient of the silhouette goes from light pink to purple. The overall mood is glamorous and luxurious."
+      },
+      {
+        "source": "Zuno- logo.png",
+        "brand_name": "Zuno",
+        "prompt": "A modern beauty app logo for a brand, featuring a stylized female silhouette with long, flowing hair, gently holding a fluffy cat. The character should be rendered in a gradient glow style, with the silhouette outlined by a soft, ethereal light. The background should be a vibrant vertical gradient, transitioning from a rich fuchsia pink at the top to a soft, warm peach-orange at the bottom. Scattered sparkling star elements should be subtly integrated into the background, adding a magical and dreamy touch. The overall aesthetic should be elegant, feminine, and warm, conveying a sense of gentle beauty and aspiration. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant pink (#FF69B4, though the image shows a range from light pink to fuchsia), transitioning into a soft, warm yellow-orange at the bottom. The gradient is vertical, from darker pink at the top to lighter pink/orange at the bottom, creating a glowing effect around the silhouette. The overall mood is dreamy, feminine, and warm."
+      },
+      {
+        "source": "Tailoria- logo.png",
+        "brand_name": "Tali",
+        "prompt": "A modern beauty app logo featuring a full-body female silhouette in a confident, elegant pose, with one arm gracefully raised and the other hand on her hip. The silhouette should have long, flowing hair and appear to be wearing a stylish one-piece garment. The character is outlined with a vibrant, glowing neon pink light. In the background, a large, stylized outline of a social media camera icon, also glowing with a soft pink and orange gradient, frames the figure. The overall color scheme should be dominated by energetic pinks, with subtle peach and white gradients creating depth and radiance. The design should be clean, impactful, and convey a sense of modern femininity and glamour. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant pink (#FF007F, inferred from the glow and background). Secondary colors include lighter pinks, white, and a subtle orange/peach gradient within the silhouette and background elements. The gradient within the silhouette goes from a lighter, almost white top to a darker pink bottom, creating depth. The overall color mood is energetic, feminine, and playful."
+      },
+      {
+        "source": "Clova- logo.png",
+        "brand_name": "Clova",
+        "prompt": "A modern beauty app logo featuring a stylized, full-body female silhouette. The silhouette should have long, flowing hair and a confident pose with one hand on the hip. A vibrant, almost neon lime green glow should emanate from within the silhouette's torso and outline her form. The background is a solid, bright lime green. Scattered sparkling starbursts are present in the background. The overall aesthetic is energetic, fresh, and glamorous, with a minimalist approach to the character's features. The color palette is dominated by neon lime green, black for the silhouette, and subtle dark green accents. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant, almost neon lime green (#99FF00), which dominates the background and the internal glow of the silhouette. Secondary colors include deep forest green for the base curve at the bottom and the text gradient, and black for the silhouette itself. The gradient within the silhouette is a radial glow from bright lime green to dark green/black. The overall color mood is energetic, fresh, and modern."
+      },
+      {
+        "source": "Luny-美女.png",
+        "brand_name": "Luny",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette in a graceful, elegant pose, looking to the right with one hand slightly extended. She has long, flowing hair and is wearing an off-the-shoulder dress. The silhouette is outlined with a vibrant neon pink and purple glow. Behind her, a large, glowing circular neon ring emits a warm orange and yellow light. The background is a smooth gradient from deep purple to magenta, with subtle glowing particles and two prominent starbursts on either side of the circle. The overall aesthetic is luxurious, enchanting, and sophisticated, with a strong emphasis on neon glow and vibrant color contrast. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a deep purple (#5A0080) transitioning to a brighter magenta/pink. The secondary colors include a warm orange/yellow glow within the circle and the neon outlines, creating a striking contrast. The gradient background moves from darker purple at the top to a slightly lighter purple at the bottom. The overall color mood is vibrant, luxurious, and enchanting."
+      },
+      {
+        "source": "Kivo-美女.png",
+        "brand_name": "Kivo",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette with long, flowing, wavy hair, depicted from the waist up in a confident pose with one hand on her hip. The character should be rendered in a vibrant neon glow outline, primarily in shades of electric pink and warm orange. A large, incomplete circular neon ring should frame the character, with small glowing stars and dots scattered around it. The background should be a dark, textured gradient transitioning from deep magenta at the bottom to a fiery orange-red at the top, creating an energetic and glamorous atmosphere. The overall design should be sleek, modern, and convey a sense of allure and confidence. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant magenta/pink (#FF00FF, though it shifts), transitioning to a warm orange/red (#FF4500) in a vertical gradient from bottom to top, especially in the background and the 'Kivo' text. The neon outlines of the character and text are a bright, glowing pink and orange. The overall mood is energetic, glamorous, and modern."
+      },
+      {
+        "source": "Kivra-美女.png",
+        "brand_name": "Kivra",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette in profile, facing right. Her long, flowing, wavy hair cascades down, outlined with a vibrant neon glow. Her left hand is delicately raised towards her face, fingers slightly splayed. The silhouette is set against a background of glowing concentric rings and subtle sparkling particles. The color scheme should be a gradient from deep purple to fuchsia pink, with bright neon outlines around the silhouette and background elements. The overall style should be a gradient glow, evoking a sense of mystery, elegance, and modern femininity. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a deep purple (#4B0082) transitioning to a bright fuchsia pink (#FF00FF) and hints of orange-pink (#FF69B4). The gradient emanates from the center-right, creating a radiant glow around the silhouette. The color mood is vibrant, mysterious, and alluring."
+      },
+      {
+        "source": "Tivo-美女.png",
+        "brand_name": "Tivo",
+        "prompt": "A modern beauty app logo featuring a stylized female silhouette. The character has long, flowing hair and is making a peace sign with her hand, exuding confidence and playfulness. She is wearing a crop top and hoop earrings. The silhouette is backlit by a vibrant, radial gradient glow transitioning from a warm orange at the center to a rich fuchsia at the edges. The background features swirling, ethereal light patterns in complementary shades of yellow, orange, and pink, creating an energetic and inviting atmosphere. The overall style is a gradient glow, emphasizing soft light and vibrant colors. Square canvas, no rounded corners, no circular crop. No text. No app name.",
+        "design_style": "gradient_glow",
+        "color_scheme": "The primary color is a vibrant fuchsia (#FF00FF) transitioning to a warm orange (#FFA500) in a radial gradient from the center. Secondary colors include deep purples and bright yellows in the background elements. The color mood is energetic, warm, and inviting."
+      },
+      {
+        "source": "template-2.1-3-silhouette.png",
+        "brand_name": "Selune",
+        "prompt": "A modern beauty app logo featuring a stylized, curvaceous female upper-body silhouette with a voluptuous hourglass figure, filled with a smooth gradient. She faces the viewer from a low, slightly upward-looking angle, striking a confident and alluring pose. The outer contour of her silhouette is traced by a bright, fluorescent neon glow that lights up her edges. Small shimmering sparkle elements and glinting light accents are scattered across the background. At the bottom, the brand name 'Selune' is rendered as bold, rounded, glossy 3D artistic lettering with a smooth gradient fill in a color that contrasts against the background. The overall aesthetic is energetic, glamorous, and modern, emphasizing luminous glow and a striking silhouette. Square canvas, no rounded corners, no circular crop.",
+        "design_style": "gradient_glow"
+      }
+    ]
+  }
+}

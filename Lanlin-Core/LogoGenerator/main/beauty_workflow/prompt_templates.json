@@ -1,0 +1,46 @@
+{
+  "base_prompt": {
+    "description": "基础 prompt，所有图片都会使用",
+    "content": "Professional portrait photo of a young woman. Front facing, looking directly at camera with eye contact. Bright, radiant smile with visible teeth, joyful and engaging expression, eyes smiling. Natural pose with social confidence. High quality, photorealistic, natural lighting. Keep the woman's facial features and style."
+  },
+  "themes": {
+    "coffee": {
+      "name": "咖啡主题",
+      "prompt": "holding a cup of coffee, cozy cafe atmosphere, warm tones",
+      "enabled": true
+    },
+    "office": {
+      "name": "办公主题",
+      "prompt": "professional business setting, modern office background, confident posture",
+      "enabled": true
+    },
+    "outdoor": {
+      "name": "户外主题",
+      "prompt": "natural outdoor setting, casual relaxed vibe, daylight",
+      "enabled": true
+    },
+    "shopping": {
+      "name": "购物主题",
+      "prompt": "holding shopping bags, retail environment, happy shopping moment",
+      "enabled": true
+    }
+  },
+  "modifiers": {
+    "description": "可选的修饰词，可通过 --extra 参数添加",
+    "lighting": [
+      "soft natural lighting",
+      "golden hour lighting",
+      "studio lighting"
+    ],
+    "background": [
+      "blurred background",
+      "simple clean background",
+      "contextual environment"
+    ],
+    "style": [
+      "vintage style, film grain",
+      "modern minimalist",
+      "vibrant colors"
+    ]
+  }
+}

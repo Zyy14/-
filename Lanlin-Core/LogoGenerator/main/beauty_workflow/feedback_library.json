@@ -1,0 +1,21 @@
+{
+  "description": "优质 prompt 反馈词库，按主题分类",
+  "version": "1.0",
+  "themes": {
+    "coffee": {
+      "approved_prompts": []
+    },
+    "office": {
+      "approved_prompts": []
+    },
+    "outdoor": {
+      "approved_prompts": []
+    },
+    "shopping": {
+      "approved_prompts": []
+    },
+    "custom": {
+      "approved_prompts": []
+    }
+  }
+}

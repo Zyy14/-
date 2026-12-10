@@ -1,0 +1,16 @@
+{
+  "branches": {
+    "main": {
+      "active": true,
+      "commit": "8c762807a86f8c3e955044618a3cf20005fb4df7",
+      "files": 351,
+      "tree": "e13fa286241acd5820e03a8d53a1d638f8922497"
+    }
+  },
+  "bundle_sha256": "7621910e0ffc15fc7f67c29f73b540a79e113a3ed840f519de09427ed48dc9ef",
+  "source": "https://codeup.aliyun.com/6366640f0cd435624679b545/Lanlin-Core/LogoGenerator.git",
+  "source_commits": 12,
+  "source_refs": [
+    "refs/heads/main 8c762807a86f8c3e955044618a3cf20005fb4df7"
+  ]
+}

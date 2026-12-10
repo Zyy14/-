@@ -1,0 +1,53 @@
+[
+  {
+    "id": "realistic_3d",
+    "name": "写实3D",
+    "keywords": "realistic 3D render, photorealistic female character, smooth skin texture, volumetric lighting, high-fidelity details",
+    "enabled": false,
+    "weight": 1
+  },
+  {
+    "id": "flat_illustration",
+    "name": "扁平插画",
+    "keywords": "flat illustration style, bold outlines, solid color fills, stylized female figure, modern graphic design, clean comic-style silhouette, bold graphic shapes, non-photorealistic cartoon look",
+    "enabled": true,
+    "weight": 5,
+    "distilled_hint": "Based on the approved prompts, successful designs consistently combine a central, stylized female silhouette with dynamic lighting. The character is always defined by long, flowing hair and a specific, confident pose or gesture that conveys a clear attitude (e.g., hand on hip, peace sign). To elevate the flat illustration style, every prompt incorporates a vibrant glow—either as a neon outline or a soft background gradient—using an energetic, modern color palette of pinks, purples, and oranges.",
+    "distilled_at": "2026-06-10",
+    "distilled_from_count": 5
+  },
+  {
+    "id": "line_art_beauty",
+    "name": "线条美女",
+    "keywords": "elegant line art, minimal strokes, graceful female silhouette, fine detail hair and features, monochrome or duotone, clean comic-style silhouette, bold graphic contour, non-photorealistic stylized look",
+    "enabled": true,
+    "weight": 5
+  },
+  {
+    "id": "watercolor_beauty",
+    "name": "水彩美女",
+    "keywords": "watercolor illustration, soft painterly washes, delicate female portrait, pastel tones, hand-drawn texture",
+    "enabled": true,
+    "weight": 1
+  },
+  {
+    "id": "gradient_glow",
+    "name": "渐变发光",
+    "keywords": "gradient glow style, luminous skin highlights, vibrant color transitions, glamorous aesthetic, smooth blending",
+    "enabled": true,
+    "weight": 3,
+    "distilled_hint": "Based on the approved prompts, successful designs for the `gradient_glow` style consistently feature a stylized female figure in an elegant, dynamic pose with long, flowing hair. The key stylistic decision is to apply the glow with clear intent, either as a vibrant \"neon outline\" defining the silhouette or as a luminous emission from a specific garment. For best results, explicitly describe the glow's color and gradient (e.g., \"transitioning from fuchsia to orange\") to fully leverage the style's potential.",
+    "distilled_at": "2026-06-10",
+    "distilled_from_count": 5
+  },
+  {
+    "id": "geometric_fashion",
+    "name": "几何时尚",
+    "keywords": "geometric shapes, abstract female form, bold color blocks, fashion-forward minimal design, sharp angles",
+    "enabled": true,
+    "weight": 1,
+    "distilled_hint": "Based on this analysis, successful prompts for the `几何时尚` (geometric_fashion) style consistently center on a stylized female silhouette with long, flowing hair as the primary subject. The key visual differentiator is a vibrant, luminous glow; prompts must specify the type (e.g., \"neon outline,\" \"internal gradient\") and a specific, often dual-toned, color palette like pink/purple or fuchsia/orange. Finally, defining a clear, elegant, or confident pose (such as \"hand on hip\" or a graceful profile) and occasionally framing the character with a simple glowing geometric element elevates the composition and ensures a dynamic result.",
+    "distilled_at": "2026-06-25",
+    "distilled_from_count": 10
+  }
+]

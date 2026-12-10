@@ -1,0 +1,103 @@
+{
+  "_meta": {
+    "description": "手写冷启动词库：扁平社交 brand-mark 语系（flat 2D vector + 对话气泡 + 极简五官 + 高饱和实底/单向渐变背景），按母题分类",
+    "total": 16,
+    "categories": {
+      "bubble_face": 4,
+      "blob_face": 4,
+      "orbit_ball": 4,
+      "dual_bubble": 4
+    },
+    "usage": "在 _build_logo_prompt() 中随机采样若干条作为 few-shot 示例注入 LLM"
+  },
+  "categories": {
+    "bubble_face": [
+      {
+        "source": "synthetic",
+        "brand_name": "Chatly",
+        "prompt": "A flat 2D vector app logo for Chatly, featuring a single rounded speech bubble with a friendly face. The bubble is a solid flat color with a small tail at the bottom-left. The face has two simple dot eyes and a tiny upward curved line for a smile, no other features. Bold clean outline, solid flat fill, absolutely no glossy 3D volume, no gradient shading on the subject, no big shiny eyes, no blush. Background is a single solid high-saturation color, perfectly centered composition, professional scalable social-app icon."
+      },
+      {
+        "source": "synthetic",
+        "brand_name": "Pingo",
+        "prompt": "A flat 2D vector app logo for Pingo, showing a square rounded chat bubble character with minimal features: two short vertical-slit eyes and a small flat mouth. The bubble tail points down-right. Crisp clean outline, solid flat vibrant color, no 3D volume, no highlights, no blush, no gradient on the subject. Set against a simple single-direction gradient background in one hue family. Centered, balanced, modern brand-mark style."
+      },
+      {
+        "source": "synthetic",
+        "brand_name": "Sayo",
+        "prompt": "A flat 2D vector app logo for Sayo, featuring a rounded speech bubble face with squint eyes (two small upward arcs) and a wide flat happy mouth, plus a tiny 'Hi' in short flat lettering inside the bubble. Bubble tail at the bottom. Bold clean outline, single solid flat fill color, no glossy 3D, no shading gradient on the subject, no oversized shiny eyes, no rosy cheeks. Solid saturated background, centered, clean social-app brand-mark."
+      },
+      {
+        "source": "synthetic",
+        "brand_name": "Bublr",
+        "prompt": "A flat 2D vector app logo for Bublr, a chat bubble character with no outline, separated from the background only by a soft flat drop shadow. Minimal features: two dot eyes and a short flat smile. Solid flat color body with a small tail. No 3D volume, no rim light, no big glossy eyes, no blush, no multi-color gradient on the subject. Background is a single solid high-saturation color, centered composition, modern scalable icon."
+      }
+    ],
+    "blob_face": [
+      {
+        "source": "synthetic",
+        "brand_name": "Blobby",
+        "prompt": "A flat 2D vector app logo for Blobby, a plump rounded blob character with a minimal face: two dot eyes and a tiny flat smile, plus a small speech-bubble tail nub to suggest chatting. Solid flat single color, bold clean outline, completely flat with no 3D volume, no glossy highlights, no gradient shading on the subject, no blush. Background is one solid saturated color, perfectly centered, clean social-app brand-mark."
+      },
+      {
+        "source": "synthetic",
+        "brand_name": "Dropsy",
+        "prompt": "A flat 2D vector app logo for Dropsy, a soft water-drop shaped blob with squint eyes and a small flat mouth. No outline, distinguished from the background by a subtle flat drop shadow. Solid flat fill color, no 3D bulge, no specular highlight, no gradient on the subject, no big shiny eyes, no rosy cheeks. Set on a simple single-direction gradient background in one hue family, centered, modern minimal icon."
+      },
+      {
+        "source": "synthetic",
+        "brand_name": "Squishy",
+        "prompt": "A flat 2D vector app logo for Squishy, a rounded squishy blob character with vertical-slit eyes and a tiny flat neutral mouth, sitting flat and simple. Bold clean white sticker border outline, solid flat saturated color body, no glossy 3D, no shading gradient on the subject, no highlights, no blush. Solid high-saturation background, centered composition, contemporary social-app sticker brand-mark."
+      },
+      {
+        "source": "synthetic",
+        "brand_name": "Mochio",
+        "prompt": "A flat 2D vector app logo for Mochio, a soft rounded mochi blob with two dot eyes and a small upward smile line, plus a little chat-bubble tail to hint at social messaging. Duotone flat palette of two solid colors, clean minimal shapes, no 3D volume, no glossy highlight, no complex gradient on the subject, no blush. Solid background, centered, elegant restrained brand-mark."
+      }
+    ],
+    "orbit_ball": [
+      {
+        "source": "synthetic",
+        "brand_name": "Orbio",
+        "prompt": "A flat 2D vector app logo for Orbio, a smooth round ball with a thin flat orbit ring around it and minimal features: two short vertical-slit eyes only. Solid flat single color ball, bold clean outline, completely flat with no 3D sphere shading, no glossy highlight, no gradient on the subject, no blush. Background is one solid saturated color with a couple of tiny flat star dots, centered, modern scalable icon."
+      },
+      {
+        "source": "synthetic",
+        "brand_name": "Planeto",
+        "prompt": "A flat 2D vector app logo for Planeto, a planet-like round ball with a flat orbit ring and two dot eyes plus a tiny flat smile. No outline, separated from the background by a soft flat drop shadow. Solid flat fill, no 3D volume, no specular highlight, no gradient shading on the subject, no big shiny eyes. Set on a simple single-direction gradient background in one hue family, centered, clean brand-mark."
+      },
+      {
+        "source": "synthetic",
+        "brand_name": "Spherly",
+        "prompt": "A flat 2D vector app logo for Spherly, a clean round ball with squint eyes and a thin flat orbit ellipse, plus a small speech-bubble nub to suggest social connection. Bold clean white sticker border, solid flat saturated color, no glossy 3D sphere, no shading gradient on the subject, no highlights, no blush. Solid high-saturation background, centered, contemporary sticker brand-mark."
+      },
+      {
+        "source": "synthetic",
+        "brand_name": "Nebby",
+        "prompt": "A flat 2D vector app logo for Nebby, a round ball character with a single flat orbit ring and two vertical-slit eyes, minimal and calm. Duotone flat palette of two solid colors, crisp geometric shapes, no 3D volume, no glossy highlight, no complex gradient on the subject, no blush. Solid background with a tiny flat star accent, centered composition, elegant restrained scalable icon."
+      }
+    ],
+    "dual_bubble": [
+      {
+        "source": "synthetic",
+        "brand_name": "Duome",
+        "prompt": "A flat 2D vector app logo for Duome, two rounded speech bubbles side by side, one large and one small, each with a minimal face of two dot eyes and a tiny smile, suggesting social companionship. Solid flat colors, bold clean outlines, completely flat with no 3D volume, no glossy highlights, no gradient shading on the subjects, no blush. Background is one solid saturated color, centered balanced composition, clean social-app brand-mark."
+      },
+      {
+        "source": "synthetic",
+        "brand_name": "Pairly",
+        "prompt": "A flat 2D vector app logo for Pairly, a big chat bubble and a small chat bubble overlapping slightly, each with squint eyes, conveying a friendly pair chatting. No outline, separated from the background by soft flat drop shadows. Solid flat fills in two hues, no 3D volume, no specular highlight, no gradient on the subjects, no big shiny eyes. Simple single-direction gradient background in one hue family, centered, modern icon."
+      },
+      {
+        "source": "synthetic",
+        "brand_name": "Twinbub",
+        "prompt": "A flat 2D vector app logo for Twinbub, two round blob bubbles next to each other with a tiny 'Hi' in short flat lettering between them, each blob has two dot eyes and a flat smile. Bold clean white sticker border, solid flat saturated colors, no glossy 3D, no shading gradient on the subjects, no highlights, no blush. Solid high-saturation background, centered, contemporary sticker brand-mark."
+      },
+      {
+        "source": "synthetic",
+        "brand_name": "Buddo",
+        "prompt": "A flat 2D vector app logo for Buddo, two speech bubbles of different sizes leaning toward each other with connecting friendly minimal faces (vertical-slit eyes, small flat mouths). Duotone flat palette of two solid colors, clean minimal shapes, no 3D volume, no glossy highlight, no complex gradient on the subjects, no blush. Solid background, centered composition, elegant restrained social brand-mark."
+      }
+    ]
+  }
+}
