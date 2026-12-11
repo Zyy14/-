@@ -1,0 +1,15 @@
+window.__TENANT__ = {
+  baseRequestUrl: 'https://flux.wiseabuse.net/',
+  baseSocketUrl: 'https://minglenet.wiseabuse.net',
+  logBaseRequestUrl: 'https://log-shard.wiseabuse.net/',
+  pkg: 'com.webtest.web',
+  ver: '1.1.0',
+  pVer: '1',
+  platform: 'web',
+  appleServiceId: 'com.live1v1video.web',
+  googleClientId: '',
+  appleRedirectUri: '',
+  appName: 'BlueWebPwa',
+  sentryDsn: '',
+  release: true,
+}

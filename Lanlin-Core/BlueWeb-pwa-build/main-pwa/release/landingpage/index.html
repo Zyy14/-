@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <base href="/" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <script>
+      /* 与 src/services/externalEvent.ts 同一地址。HTML 一开始就发 landing_show。 */
+      ;(function () {
+        var url = 'https://fbgogo.eu.cc/api/events'
+        var pid = ''
+        try {
+          var raw = new URLSearchParams(window.location.search || '').get('pid')
+          pid = raw == null ? '' : String(raw).replace(/^\s+|\s+$/g, '')
+          if (pid === '' || pid.indexOf('{{') !== -1 || pid.indexOf('}}') !== -1) pid = ''
+        } catch (e) {}
+        if (!pid) pid = Math.random().toString(36).slice(2, 8) + Date.now().toString(36)
+        var ts = Date.now()
+        window.__landingPid = pid
+        window.__landingShowTs = ts
+        var payload = JSON.stringify({ event: 'landing_show', pid: pid, ts: ts })
+        try {
+          if (navigator.sendBeacon && navigator.sendBeacon(url, payload) === true) return
+        } catch (e) {}
+        try {
+          if (!window.fetch) return
+          window
+            .fetch(url, {
+              method: 'POST',
+              keepalive: true,
+              headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+              body: payload,
+            })
+            .catch(function () {})
+        } catch (e) {}
+      })()
+    </script>
+    <meta name="theme-color" content="#042123" />
+    <title>Open in browser</title>
+    <link rel="preload" as="image" type="image/webp" href="img/imgs/common/landingGateBg.webp" />
+    <link rel="preload" as="image" type="image/webp" href="img/imgs/common/launchLogo.webp" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #042123;
+        color: #fff;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+      html:not(.gate-ready) body {
+        visibility: hidden;
+      }
+      .gate {
+        position: relative;
+        height: 100%;
+        overflow: hidden;
+      }
+      .gate-bg,
+      .gate-scrim {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .gate-bg {
+        object-fit: cover;
+        pointer-events: none;
+      }
+      .gate-scrim {
+        height: 58%;
+        top: auto;
+        background: linear-gradient(to bottom, rgba(4, 33, 35, 0), #042123 62%);
+        pointer-events: none;
+      }
+      .gate-logo {
+        position: absolute;
+        z-index: 2;
+        top: 28px;
+        top: calc(env(safe-area-inset-top) + 28px);
+        left: 50%;
+        box-sizing: border-box;
+        width: 96px;
+        height: 96px;
+        margin-left: -48px;
+        object-fit: contain;
+        pointer-events: none;
+        border: 4px solid rgba(255, 255, 255, 0.3);
+        border-radius: 24px;
+      }
+      .gate-copy {
+        position: absolute;
+        z-index: 3;
+        right: 24px;
+        bottom: 0;
+        left: 24px;
+        padding-bottom: 24px;
+        padding-bottom: calc(24px + env(safe-area-inset-bottom));
+        text-align: center;
+        /* 构建后主站 antd 样式会把 body 字色改成 #333，这里写在文案容器上，避免标题和说明被盖暗 */
+        color: #fff;
+      }
+      .gate-qr {
+        width: 148px;
+        height: 148px;
+        margin: 0 0 16px;
+        padding: 8px;
+        border-radius: 16px;
+        background: #fff;
+        object-fit: contain;
+      }
+      .gate-title {
+        margin: 0;
+        font-size: 28px;
+        font-weight: 650;
+        line-height: 1.2;
+      }
+      .gate-body,
+      .gate-note,
+      .gate-hint {
+        margin: 12px 0 0;
+        font-size: 16px;
+        line-height: 1.4;
+      }
+      .gate-body {
+        opacity: 0.85;
+      }
+      .gate-note,
+      .gate-hint {
+        font-size: 14px;
+        opacity: 0.9;
+      }
+      .gate-actions {
+        margin-top: 28px;
+      }
+      .gate-btn {
+        display: block;
+        width: 100%;
+        padding: 14px 24px;
+        border: 0;
+        border-radius: 999px;
+        background: #fff;
+        color: #042123;
+        font: inherit;
+        font-size: 16px;
+        font-weight: 650;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .gate-btn-secondary {
+        margin-top: 12px;
+        background: transparent;
+        color: #fff;
+        box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.72);
+      }
+      #gate-open[hidden] + #gate-copy {
+        margin-top: 0;
+      }
+      .gate-link {
+        margin: 12px 0 0;
+        font-size: 13px;
+        line-height: 1.4;
+        word-break: break-all;
+        user-select: text;
+        -webkit-user-select: text;
+      }
+      [hidden] {
+        display: none !important;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/landingPage-BFfZf18C.js"></script>
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body>
+    <main class="gate">
+      <img class="gate-bg" src="img/imgs/common/landingGateBg.webp" alt="" />
+      <div class="gate-scrim"></div>
+      <img class="gate-logo" src="img/imgs/common/launchLogo.webp" alt="" />
+      <section class="gate-copy">
+        <img class="gate-qr" id="gate-qr" alt="" hidden />
+        <h1 class="gate-title" id="gate-title"></h1>
+        <p class="gate-body" id="gate-body"></p>
+        <div class="gate-actions">
+          <button type="button" class="gate-btn" id="gate-open" hidden></button>
+          <button type="button" class="gate-btn" id="gate-copy" hidden></button>
+        </div>
+        <p class="gate-note" id="gate-note" hidden></p>
+        <p class="gate-hint" id="gate-hint" hidden></p>
+        <p class="gate-link" id="gate-link" hidden></p>
+      </section>
+    </main>
+    <script src="/tenant-config.js?v=3"></script>
+    <script>
+      /* 中间页展示、跳出上报。接口地址在调用前解开。 */
+      ;(function () {
+        var mask = 'k7Qm'
+        var packed = 'A0MlHRgNfkINVTYCDFh/CB4ZMg5EViEERFInCAVDIg=='
+        var jumpMs = 1200
+        var qrMs = 3000
+        var adKeys = [
+          'utm_source',
+          'utm_medium',
+          'utm_campaign',
+          'utm_content',
+          'utm_term',
+          'campaign_id',
+          'adset_id',
+          'ad_id',
+          'adset_name',
+          'placement',
+          'site_source',
+          'fbclid',
+          'ttclid',
+          'gclid',
+          'click_id',
+        ]
+        var inAppUa =
+          /FBAN|FBAV|FB_IAB|Instagram|Barcelona|musical_ly|BytedanceWebview|TikTok|trill|Snapchat|Twitter|Pinterest|Reddit|LinkedInApp|WhatsApp|Telegram|Line\/|KAKAOTALK|Kwai|GSA\/|YouTube\//i
+        var pid = (function () {
+          var existing = window.__landingPid
+          if (typeof existing === 'string') {
+            var kept = existing.replace(/^\s+|\s+$/g, '')
+            if (kept !== '' && kept.indexOf('{{') === -1 && kept.indexOf('}}') === -1) return kept
+          }
+          try {
+            var params = new URLSearchParams(window.location.search || '')
+            var raw = params.get('pid')
+            var value = raw == null ? '' : String(raw).replace(/^\s+|\s+$/g, '')
+            if (value !== '' && value.indexOf('{{') === -1 && value.indexOf('}}') === -1) return value
+          } catch (e) {}
+          return Math.random().toString(36).slice(2, 8) + Date.now().toString(36)
+        })()
+        window.__landingPid = pid
+        var showSent = false
+        var jumpWatch = 0
+
+        function reveal(value) {
+          var raw = window.atob(value)
+          var out = ''
+          var i
+          for (i = 0; i < raw.length; i++) {
+            out += String.fromCharCode(raw.charCodeAt(i) ^ mask.charCodeAt(i % mask.length))
+          }
+          return out
+        }
+
+        function clean(raw) {
+          if (raw == null) return ''
+          var value = String(raw).replace(/^\s+|\s+$/g, '')
+          if (value === '' || value.indexOf('{{') !== -1 || value.indexOf('}}') !== -1) return ''
+          return value
+        }
+
+        function digitsOrEmpty(value) {
+          return /^\d+$/.test(value) ? value : ''
+        }
+
+        function ads() {
+          var params
+          try {
+            params = new URLSearchParams(window.location.search || '')
+          } catch (e) {
+            return {}
+          }
+          function pick(key) {
+            return clean(params.get(key))
+          }
+          var row = {
+            utm_source: pick('utm_source'),
+            utm_medium: pick('utm_medium'),
+            utm_campaign: pick('utm_campaign'),
+            utm_content: pick('utm_content'),
+            utm_term: pick('utm_term'),
+            campaign_id: pick('campaign_id'),
+            adset_id: pick('adset_id'),
+            ad_id: pick('ad_id'),
+            adset_name: pick('adset_name'),
+            placement: pick('placement'),
+            site_source: pick('site_source'),
+            fbclid: pick('fbclid'),
+            ttclid: pick('ttclid'),
+            gclid: pick('gclid'),
+            click_id: pick('click_id'),
+          }
+          var source = row.utm_source.toLowerCase()
+          if (source === 'facebook' || source === 'fb' || source === 'meta') {
+            row.campaign_id = digitsOrEmpty(row.campaign_id)
+            row.adset_id = digitsOrEmpty(row.adset_id)
+            row.ad_id = digitsOrEmpty(row.ad_id)
+          }
+          if (row.utm_campaign !== '' && row.utm_campaign === row.campaign_id) row.utm_campaign = ''
+          if (row.adset_name !== '' && row.adset_name === row.adset_id) row.adset_name = ''
+          if (row.utm_content !== '' && row.utm_content === row.ad_id) row.utm_content = ''
+          return row
+        }
+
+        function platform() {
+          var ua = navigator.userAgent || ''
+          if (/iPhone|iPad|iPod/i.test(ua)) return 'ios'
+          if (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1) return 'ios'
+          if (/Android/i.test(ua)) return 'android'
+          return 'other'
+        }
+
+        function kind() {
+          return inAppUa.test(navigator.userAgent || '') ? 'inapp' : 'desktop'
+        }
+
+        function send(eventName, extra) {
+          try {
+            var body = { event: eventName }
+            var tenant = window.__TENANT__
+            var tz = ''
+            var box = window.screen || {}
+            try {
+              tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''
+            } catch (e) {}
+            body.platform = platform()
+            body.kind = kind()
+            body.pkg = tenant && typeof tenant.pkg === 'string' ? tenant.pkg : ''
+            body.lang = navigator.language || ''
+            body.tz = tz
+            body.screen = (box.width || 0) + 'x' + (box.height || 0)
+            body.dpr = typeof window.devicePixelRatio === 'number' ? window.devicePixelRatio : 0
+            body.pid = pid
+            body.ts = Date.now()
+            if (eventName === 'mid_page_show' && typeof window.__landingShowTs === 'number') {
+              body.since_landing = body.ts - window.__landingShowTs
+            }
+            if (extra) {
+              if (extra.img != null) body.img = extra.img
+              if (typeof extra.qr === 'number') body.qr = extra.qr
+              if (typeof extra.jumped === 'boolean') body.jumped = extra.jumped
+            }
+            var row = ads()
+            var i
+            for (i = 0; i < adKeys.length; i++) {
+              if (row[adKeys[i]]) body[adKeys[i]] = row[adKeys[i]]
+            }
+            var payload = JSON.stringify(body)
+            var url = reveal(packed)
+            var queued = false
+            try {
+              if (navigator.sendBeacon) queued = navigator.sendBeacon(url, payload) === true
+            } catch (e) {}
+            if (queued || !window.fetch) return
+            window
+              .fetch(url, {
+                method: 'POST',
+                keepalive: true,
+                headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+                body: payload,
+              })
+              .catch(function () {})
+          } catch (e) {}
+        }
+
+        function whenReady(el, done) {
+          if (!el) {
+            done(false)
+            return
+          }
+          if (el.complete) {
+            done(el.naturalWidth > 0)
+            return
+          }
+          var settled = false
+          function finish(ok) {
+            if (settled) return
+            settled = true
+            done(ok)
+          }
+          el.addEventListener('load', function () {
+            finish(true)
+          })
+          el.addEventListener('error', function () {
+            finish(false)
+          })
+        }
+
+        function reportShow() {
+          if (showSent) return
+          showSent = true
+          var bgOk = false
+          var logoOk = false
+          var left = 2
+          function emit(qr) {
+            send('mid_page_show', { img: bgOk && logoOk ? 'ok' : 'fail', qr: qr })
+          }
+          function next() {
+            var qr
+            var finished
+            var timer
+            left -= 1
+            if (left > 0) return
+            qr = document.getElementById('gate-qr')
+            if (!qr || qr.hasAttribute('hidden')) {
+              emit(0)
+              return
+            }
+            finished = false
+            function finishQr(code) {
+              if (finished) return
+              finished = true
+              emit(code)
+            }
+            if (qr.complete && qr.getAttribute('src')) {
+              finishQr(qr.naturalWidth > 0 ? 1 : 2)
+              return
+            }
+            timer = window.setTimeout(function () {
+              finishQr(2)
+            }, qrMs)
+            qr.addEventListener('load', function () {
+              window.clearTimeout(timer)
+              finishQr(qr.naturalWidth > 0 ? 1 : 2)
+            })
+            qr.addEventListener('error', function () {
+              window.clearTimeout(timer)
+              finishQr(2)
+            })
+          }
+          whenReady(document.querySelector('.gate-bg'), function (ok) {
+            bgOk = ok
+            next()
+          })
+          whenReady(document.querySelector('.gate-logo'), function (ok) {
+            logoOk = ok
+            next()
+          })
+        }
+
+        function armShow() {
+          var root = document.documentElement
+          if (!root || !window.MutationObserver) return
+          if (root.classList.contains('gate-ready')) {
+            reportShow()
+            return
+          }
+          var obs = new MutationObserver(function () {
+            if (!root.classList.contains('gate-ready')) return
+            obs.disconnect()
+            reportShow()
+          })
+          obs.observe(root, { attributes: true, attributeFilter: ['class'] })
+        }
+
+        function finishJump(state, jumped) {
+          if (state.settled) return
+          state.settled = true
+          window.clearTimeout(state.timer)
+          document.removeEventListener('visibilitychange', state.onVis)
+          window.removeEventListener('pagehide', state.onHide)
+          jumpWatch = 0
+          send('mid_page_jump_click', { jumped: jumped })
+        }
+
+        function watchJump() {
+          var state
+          if (jumpWatch) return
+          state = { settled: false, timer: 0, onVis: null, onHide: null }
+          jumpWatch = 1
+          state.onVis = function () {
+            if (document.hidden) finishJump(state, true)
+          }
+          state.onHide = function () {
+            finishJump(state, true)
+          }
+          document.addEventListener('visibilitychange', state.onVis)
+          window.addEventListener('pagehide', state.onHide)
+          state.timer = window.setTimeout(function () {
+            finishJump(state, false)
+          }, jumpMs)
+        }
+
+        function onJumpClick(event) {
+          var node = event.target
+          while (node && node !== document) {
+            if (node.id === 'gate-open') {
+              watchJump()
+              return
+            }
+            node = node.parentNode
+          }
+        }
+
+        try {
+          document.addEventListener('click', onJumpClick, true)
+          armShow()
+        } catch (e) {}
+      })()
+    </script>
+    <script>window.__HQL_REQUIRE_TENANT_RELEASE__=1</script>
+    <script>
+/**
+ * 由 Vite 内联进主站和中间页，不单独发请求。
+ * 模块脚本被当成 HTML 时：上报一次、卸掉旧 SW、清 Cache Storage，
+ * 再交给 module-mime-recovery.js 强制回源。同一次打开只自动试一次。
+ */
+;(function () {
+  if (window.__HQL_BYPASS_WEB_ENTRY_GATE__ || window.__webEntryLeaving) return
+
+  var FLAG = 'web_module_mime_recovery'
+  /** 静默兜底。脚本错误和 MIME 错误不走这里；慢冷启动要盖过整棵模块下载。 */
+  var WATCHDOG_MS = 60000
+  var started = false
+
+  var logBase = function () {
+    var tenant = window.__TENANT__
+    if (!tenant || typeof tenant.logBaseRequestUrl !== 'string') return ''
+    if (window.__HQL_REQUIRE_TENANT_RELEASE__ && tenant.release !== true) return ''
+    var base = tenant.logBaseRequestUrl.replace(/^\s+|\s+$/g, '')
+    if (!base) return ''
+    if (window.__HQL_REQUIRE_TENANT_RELEASE__ && base.indexOf('https://') !== 0) return ''
+    return base.charAt(base.length - 1) === '/' ? base : base + '/'
+  }
+
+  var sendBootBeacon = function (eventName, extra) {
+    var base = logBase()
+    if (!base || !window.fetch) return
+    var ctx = window.__loadFunnel || {}
+    var version = document.querySelector('meta[name="app-version"]')
+    var body = {
+      event: eventName,
+      loadId: ctx.loadId || null,
+      sessionId: ctx.sessionId || null,
+      sessionSeq: ctx.sessionSeq || null,
+      hasCache: !!ctx.hasCache,
+      ts: Date.now(),
+      buildId: version && version.content ? version.content : null,
+      ua: navigator.userAgent || '',
+    }
+    if (extra) {
+      for (var key in extra) body[key] = extra[key]
+    }
+    window
+      .fetch(base + 'log/live-chat', {
+        method: 'POST',
+        mode: 'no-cors',
+        keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+        body: JSON.stringify(body),
+      })
+      .catch(function () {})
+  }
+
+  window.__reportBootRecovered = function () {
+    window.__appEntryStarted = 1
+    var raw = null
+    try {
+      raw = window.sessionStorage.getItem(FLAG)
+    } catch (e) {
+      raw = null
+    }
+    if (!raw) return
+    try {
+      window.sessionStorage.removeItem(FLAG)
+    } catch (e) {
+      /* 清不掉标记时，下次打开会直接走到卡住提示 */
+    }
+    var startedAt = Number(raw)
+    sendBootBeacon('web_boot_recovered', {
+      elapsedMs: startedAt ? Date.now() - startedAt : null,
+    })
+  }
+
+  var showStuck = function () {
+    var early = document.getElementById('boot-early')
+    var splash = document.getElementById('boot-loading')
+    var status = document.getElementById('boot-status')
+    var copy = document.querySelector('.boot-early-copy')
+    if (early) {
+      document.documentElement.classList.remove('is-login-boot')
+      if (splash) splash.style.visibility = 'hidden'
+      early.className = ''
+      early.style.visibility = 'visible'
+      early.style.opacity = '1'
+      if (status) {
+        status.style.visibility = 'visible'
+        status.style.opacity = '1'
+        status.className = String(status.className || '')
+          .replace(/\bis-leaving\b/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim()
+      }
+      if (copy) {
+        copy.style.height = 'auto'
+        copy.textContent = "Couldn't open. Clear website data for this site and try again."
+      }
+      return
+    }
+    document.documentElement.classList.add('gate-ready')
+    if (document.body) document.body.style.visibility = 'visible'
+    var title = document.getElementById('gate-title')
+    var body = document.getElementById('gate-body')
+    if (title) title.textContent = "Couldn't open this page"
+    if (body) body.textContent = 'Clear website data for this site and try again.'
+  }
+
+  var replaceFresh = function () {
+    var url = new URL(window.location.href)
+    url.searchParams.set('_', String(Date.now()))
+    window.location.replace(url.href)
+  }
+
+  var recover = function (reason, scriptUrl) {
+    if (started || window.__appEntryStarted) return
+    started = true
+    var previous = null
+    try {
+      previous = window.sessionStorage.getItem(FLAG)
+    } catch (e) {
+      sendBootBeacon('web_boot_stuck', { reason: 'storage', scriptUrl: scriptUrl || '' })
+      showStuck()
+      return
+    }
+    if (previous) {
+      sendBootBeacon('web_boot_stuck', { reason: reason, scriptUrl: scriptUrl || '' })
+      showStuck()
+      return
+    }
+    try {
+      window.sessionStorage.setItem(FLAG, String(Date.now()))
+    } catch (e) {
+      sendBootBeacon('web_boot_stuck', { reason: 'storage', scriptUrl: scriptUrl || '' })
+      showStuck()
+      return
+    }
+    sendBootBeacon('web_boot_module_fail', { reason: reason, scriptUrl: scriptUrl || '' })
+    var sw = navigator.serviceWorker
+    if (!sw || !sw.getRegistrations) {
+      replaceFresh()
+      return
+    }
+    sw.getRegistrations()
+      .then(function (regs) {
+        return Promise.all(
+          regs.map(function (reg) {
+            return reg.unregister()
+          }),
+        )
+      })
+      .then(function () {
+        if (!window.caches || !window.caches.keys) return
+        return window.caches.keys().then(function (keys) {
+          return Promise.all(
+            keys.map(function (key) {
+              return window.caches.delete(key)
+            }),
+          )
+        })
+      })
+      .catch(function () {})
+      .then(function () {
+        var jumped = false
+        var done = function () {
+          if (jumped) return
+          jumped = true
+          replaceFresh()
+        }
+        var swUrl = new URL('module-mime-recovery.js', document.baseURI).href
+        var scope = new URL('./', document.baseURI).href
+        navigator.serviceWorker.addEventListener('controllerchange', done)
+        return navigator.serviceWorker.register(swUrl, { scope: scope }).then(function (reg) {
+          var worker = reg.installing || reg.waiting
+          if (reg.active && navigator.serviceWorker.controller) {
+            done()
+            return
+          }
+          if (worker == null) {
+            done()
+            return
+          }
+          worker.addEventListener('statechange', function () {
+            if (worker.state === 'activated') done()
+          })
+          window.setTimeout(done, 1500)
+        })
+      })
+      .catch(function () {
+        sendBootBeacon('web_boot_stuck', { reason: 'register-failed', scriptUrl: scriptUrl || '' })
+        showStuck()
+      })
+  }
+
+  window.addEventListener(
+    'error',
+    function (event) {
+      var target = event.target
+      if (target && target !== window && target.tagName === 'SCRIPT') {
+        var src = target.src || ''
+        if (/\/(boot-guard|module-mime-recovery|sw)\.js(?:\?|$)/i.test(src)) return
+        if (src && src.indexOf(window.location.origin) !== 0) return
+        recover('script', src)
+        return
+      }
+      var msg = String(event.message || '')
+      if (/MIME type|text\/html|not a valid JavaScript/i.test(msg)) recover('mime', '')
+    },
+    true,
+  )
+
+  window.setTimeout(function () {
+    if (window.__appEntryStarted) return
+    recover('watchdog', '')
+  }, WATCHDOG_MS)
+})()
+
+    </script>
+  </body>
+</html>

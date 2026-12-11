@@ -1,0 +1,23 @@
+{
+  "branches": {
+    "main-pwa/release": {
+      "active": true,
+      "commit": "f5d4783637a6f7445d1e7422b0c347f0ced691f6",
+      "files": 489,
+      "tree": "3e732b571b91bf8549fb0c94e866e4473db45723"
+    },
+    "master": {
+      "active": true,
+      "commit": "b63402896728ccbc210370ee9c01f636af888c47",
+      "files": 1,
+      "tree": "f93e3a1a1525fb5b91020da86e44810c87a2d7bc"
+    }
+  },
+  "bundle_sha256": "b9a731a79086bdb034f7b91c3bee53215197336b97960034d7ec724075412f0b",
+  "source": "https://codeup.aliyun.com/6366640f0cd435624679b545/Lanlin-Core/BlueWeb-pwa-build.git",
+  "source_commits": 26,
+  "source_refs": [
+    "refs/heads/main-pwa/release f5d4783637a6f7445d1e7422b0c347f0ced691f6",
+    "refs/heads/master b63402896728ccbc210370ee9c01f636af888c47"
+  ]
+}

@@ -1,0 +1,29 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 13.026 11.9322" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Union" filter="url(#filter0_dii_17692_5488)">
+<path d="M10.8045 6.03285C11.0827 6.35713 10.8523 6.85847 10.425 6.85847H8.76939V8.53224C8.76939 8.80839 8.54553 9.03224 8.26939 9.03224H4.75575C4.47961 9.03224 4.25575 8.80839 4.25575 8.53224V6.85847H2.60097C2.17364 6.85847 1.94324 6.35711 2.22154 6.03284L6.13372 1.47437C6.33326 1.24187 6.69306 1.24188 6.89259 1.47438L10.8045 6.03285Z" fill="var(--fill-0, #F7FBFF)"/>
+</g>
+<defs>
+<filter id="filter0_dii_17692_5488" x="0" y="8.9407e-08" width="13.026" height="11.9322" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="0.8"/>
+<feGaussianBlur stdDeviation="1.05"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.261963 0 0 0 0 0.0431554 0 0 0 0 0.119738 0 0 0 0.4 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_17692_5488"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_17692_5488" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="0.6" dy="0.6"/>
+<feGaussianBlur stdDeviation="0.4"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.957576 0 0 0 0 0.514269 0 0 0 0 0.69898 0 0 0 0.6 0"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_17692_5488"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-1.8" dy="1.8"/>
+<feGaussianBlur stdDeviation="1"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.694118 0 0 0 0 0.826667 0 0 0 0.4 0"/>
+<feBlend mode="normal" in2="effect2_innerShadow_17692_5488" result="effect3_innerShadow_17692_5488"/>
+</filter>
+</defs>
+</svg>

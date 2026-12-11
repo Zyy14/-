@@ -1,0 +1,1127 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <base href="/" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover, interactive-widget=overlays-content" />
+    <meta name="theme-color" content="#1a0a12" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>Datly</title>
+    <meta name="git-hash" content="2f1ee5befa2a06cdea7ab7f50b9fd5d807eb7233">
+    <meta name="app-version" content="3">
+    <!-- 第一帧：主题底色 + 居中进度条和英文文案，不请求图片 -->
+    <style id="boot-early-style">
+      html, body {
+        margin: 0;
+        height: var(--app-dvh, 100vh);
+        overflow: hidden;
+        background: #3B0B27;
+      }
+      html.is-pwa-standalone,
+      html.is-pwa-standalone body {
+        height: var(--app-dvh, 100lvh);
+      }
+      #boot-early,
+      #boot-status {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        transition: opacity 0.2s ease;
+      }
+      #boot-early {
+        z-index: 9999;
+        background: #3B0B27;
+        background-image: radial-gradient(circle at 50% 46%, rgba(255, 80, 150, 0.22), rgba(59, 11, 39, 0) 58%);
+      }
+      #boot-status {
+        z-index: 10000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+      }
+      #boot-early.is-gone,
+      #boot-early.is-leaving,
+      #boot-status.is-leaving {
+        opacity: 0;
+        pointer-events: none;
+      }
+      .boot-early-panel {
+        width: 200px;
+        text-align: center;
+      }
+      .boot-early-meters {
+        position: relative;
+        height: 3px;
+      }
+      .boot-early-brand {
+        margin: 0 0 22px;
+        color: #fff;
+        font: 600 13px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        letter-spacing: 0.42em;
+        text-indent: 0.42em;
+      }
+      .boot-early-line {
+        height: 22px;
+        margin: 0 0 16px;
+        color: rgba(255, 255, 255, 0.78);
+        font: 400 14px/22px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        transition: opacity 0.28s ease;
+      }
+      .boot-early-track {
+        position: relative;
+        height: 3px;
+        overflow: hidden;
+        border-radius: 3px;
+        background: rgba(255, 255, 255, 0.14);
+      }
+      .boot-early-bar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        border-radius: 3px;
+        transform-origin: left center;
+      }
+      /* 已知进度：从左填到当前比例 */
+      .boot-early-bar.is-progress {
+        width: 100%;
+        transform: scaleX(var(--boot-p, 0));
+        background: linear-gradient(90deg, #ff6b9d, #ffd25a);
+        box-shadow: 0 0 10px rgba(255, 47, 146, 0.75);
+      }
+      /* 卡住提示写入这里；平时为空，不占位 */
+      .boot-early-copy {
+        margin: 14px 0 0;
+        color: #fff;
+        font: 600 14px/20px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+      .boot-early-copy:empty {
+        display: none;
+      }
+      /* 登录后的整页跳转：主题色底 + 转圈，不显示进站加载页 */
+      html.is-login-boot #boot-early {
+        background-image: none;
+      }
+      html.is-login-boot #boot-status,
+      html.is-login-boot #boot-loading {
+        visibility: hidden;
+      }
+      .boot-login-spinner {
+        display: none;
+      }
+      html.is-login-boot .boot-login-spinner {
+        display: block;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 36px;
+        height: 36px;
+        margin: -18px 0 0 -18px;
+        animation: bootLoginSpin 0.8s linear infinite;
+      }
+      @keyframes bootLoginSpin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+    <!-- 与 src/services/webEntryGate.ts 同一判定：非 iOS/Android 系统浏览器立刻换到中间页，不留历史记录。Vite serve 会注入 __HQL_BYPASS_WEB_ENTRY_GATE__ 放行桌面。 -->
+    <script>
+      ;(function () {
+        window.__hqlLaunchHref = window.location.href
+        // 与 deviceContext.ts 的 LOGIN_BOOT_SESSION_KEY 一致；10s 内写入才算这次登录跳转
+        try {
+          var loginBootAt = Number(sessionStorage.getItem('hql_login_boot'))
+          sessionStorage.removeItem('hql_login_boot')
+          if (loginBootAt > 0 && Date.now() - loginBootAt < 10000) {
+            document.documentElement.className += ' is-login-boot'
+          }
+        } catch (e) {}
+        var ua = navigator.userAgent || ''
+        var ios =
+          /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1)
+        // 清单不写 start_url，iOS 添加到主屏幕时才会保留地址栏。v=3 用来避开已缓存的带 start_url 的清单。
+        var manifestHref = new URL('manifest.webmanifest?v=3', document.baseURI).href
+        var ensureManifest = function () {
+          if (!document.head) return
+          var nodes = document.querySelectorAll('link[rel="manifest"]')
+          var kept = null
+          for (var i = 0; i < nodes.length; i++) {
+            var node = nodes[i]
+            if (kept == null && node.href === manifestHref) {
+              kept = node
+              continue
+            }
+            if (node.parentNode) node.parentNode.removeChild(node)
+          }
+          if (kept != null) return
+          var link = document.createElement('link')
+          link.rel = 'manifest'
+          link.href = manifestHref
+          document.head.appendChild(link)
+        }
+        ensureManifest()
+        if (document.head && window.MutationObserver) {
+          new MutationObserver(ensureManifest).observe(document.head, { childList: true })
+        }
+        if (window.__HQL_BYPASS_WEB_ENTRY_GATE__) return
+        var inApp =
+          /FBAN|FBAV|FB_IAB|Instagram|Barcelona|musical_ly|BytedanceWebview|TikTok|trill|Snapchat|Twitter|Pinterest|Reddit|LinkedInApp|WhatsApp|Telegram|Line\/|KAKAOTALK|Kwai|GSA\/|YouTube\//i.test(
+            ua,
+          )
+        var android = /Android/i.test(ua)
+        if ((ios || android) && !inApp) return
+        var landing = new URL('landingpage/index.html', document.baseURI)
+        landing.search = window.location.search
+        landing.hash = ''
+        if (landing.pathname === window.location.pathname) return
+        window.__webEntryLeaving = 1
+        window.location.replace(landing.href)
+      })()
+    </script>
+    <script type="module" crossorigin src="/assets/main-DltjfLaX.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/vendor-misc-BMzBU5Qj.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" crossorigin href="/assets/vendor-misc-BMzBU5Qj.css"></noscript>
+    <link rel="stylesheet" crossorigin href="/assets/vendor-antd-mobile-C4mWCVA6.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" crossorigin href="/assets/vendor-antd-mobile-C4mWCVA6.css"></noscript>
+    <link rel="stylesheet" crossorigin href="/assets/vendor-swiper-vL0Q9Dr-.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" crossorigin href="/assets/vendor-swiper-vL0Q9Dr-.css"></noscript>
+    <link rel="stylesheet" crossorigin href="/assets/app-session-BYmG5KbQ.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" crossorigin href="/assets/app-session-BYmG5KbQ.css"></noscript>
+    <link rel="stylesheet" crossorigin href="/assets/main-qbNG_PdD.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" crossorigin href="/assets/main-qbNG_PdD.css"></noscript>
+    <link rel="modulepreload" href="/assets/vendor-react-90roS-X8.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/vendor-misc-DJaz2eOZ.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/vendor-localforage-DlUtvA1h.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/vendor-i18n-DOHM1OyP.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/vendor-crypto-DAZxvi92.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/vendor-antd-mobile-DEAKutqo.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/vendor-react-cool-img-CAynysy_.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/vendor-socket-e6kCmOZg.js" crossorigin="">
+    <link rel="prefetch" href="/assets/vendor-rong-CrYggi-G.js">
+    <link rel="modulepreload" href="/assets/vendor-marquee-CmjLjWYu.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/app-session-CNxXH8p-.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/vendor-virtual-d8ugOAdJ.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/vendor-swiper-Cb8SEWSS.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/vendor-agora-CZGw6Oau.js" crossorigin="">
+    <link rel="prefetch" href="/assets/vendor-emoji-picker-Av5k-60u.js">
+    <link rel="prefetch" href="/assets/vendor-photo-view-D7Jfe7yz.js">
+    <link rel="modulepreload" href="/assets/AnchorBottomTabBar-CjvsyYZS.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-CETCkXOu.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-CMkI22q_.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-RMaA9ifX.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-DMlD1tYZ.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-DIjAaOlG.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-ilotPB5j.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-BFt0sPS1.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/landingPage-BFfZf18C.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-DVNcSD2f.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-Dv6uMGEW.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-3yqNZxVR.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/useAnchorMoreActionsSheet-B26AYvXs.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-BlU1VqO3.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-Do7H0odF.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-DMqU4i4S.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-DtgVzknQ.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-etqbX3T1.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-DionZEKY.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-9A2li1bg.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-BDLJHokX.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/main-DltjfLaX.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-CgIT-sqb.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-6xKwWtz0.js" crossorigin="">
+    <link rel="modulepreload" href="/assets/index-DF3cF-qO.js" crossorigin="">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body style="background-color:#3B0B27">
+    <!-- 主题底。切图就绪后卸掉这层，进度条留在 #boot-status，跟到页面出来 -->
+    <div id="boot-early" aria-hidden="true"><img class="boot-login-spinner" width="36" height="36" alt="" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='16.5' fill='none' stroke='rgba(255,255,255,0.2)' stroke-width='3'/%3E%3Cpath d='M18 1.5A16.5 16.5 0 0 1 34.5 18' fill='none' stroke='rgba(255,255,255,0.78)' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" /></div>
+    <div id="boot-status" role="status" aria-busy="true" aria-label="Loading">
+      <div class="boot-early-panel">
+        <p class="boot-early-brand">DATLY</p>
+        <p class="boot-early-line" id="boot-early-line">Entering...</p>
+        <div class="boot-early-meters">
+          <div class="boot-early-track" aria-hidden="true">
+            <div class="boot-early-bar is-progress"></div>
+          </div>
+        </div>
+        <p class="boot-early-copy"></p>
+      </div>
+    </div>
+    <script>
+      ;(function () {
+        var line = document.getElementById('boot-early-line')
+        var bar = document.querySelector('.boot-early-bar.is-progress')
+        var shown = 0
+        var target = 0
+        var floor = 0.06
+        var rafId = 0
+        var lastTick = 0
+        var lines = ['Entering...', 'Setting things up...', 'Just a moment...', 'Almost there...']
+        var lineIndex = 0
+
+        var tick = function (now) {
+          rafId = 0
+          if (!bar || shown >= target) return
+          if (!lastTick) lastTick = now
+          var dt = (now - lastTick) / 1000
+          if (dt > 0.05) dt = 0.05
+          lastTick = now
+          shown += (target >= 1 ? 1.2 : 0.3) * dt
+          if (shown > target) shown = target
+          bar.style.setProperty('--boot-p', String(shown))
+          if (shown < target) rafId = window.requestAnimationFrame(tick)
+          else lastTick = 0
+        }
+        var bump = function (next) {
+          if (!(next > target) || !bar) return
+          target = next > 1 ? 1 : next
+          if (rafId || shown >= target) return
+          lastTick = 0
+          rafId = window.requestAnimationFrame(tick)
+        }
+        var resourceRatio = function () {
+          if (!window.performance || !performance.getEntriesByType) return 0
+          var entries = performance.getEntriesByType('resource')
+          if (!entries.length) return 0
+          var done = 0
+          var total = 0
+          for (var i = 0; i < entries.length; i++) {
+            var entry = entries[i]
+            var size = entry.decodedBodySize || entry.transferSize || 0
+            var unit = size > 0 ? size : 8000
+            total += unit
+            if (entry.responseEnd > 0) done += unit
+          }
+          if (total <= 0) return 0
+          return done / total
+        }
+        var sample = function () {
+          if (window.__bootSplashHidden) return
+          bump(Math.max(floor, resourceRatio() * 0.86))
+        }
+        window.__setBootProgress = function (value) {
+          if (typeof value !== 'number' || !isFinite(value)) return
+          if (value > floor) floor = value > 1 ? 1 : value
+          bump(floor)
+        }
+
+        sample()
+        window.setInterval(sample, 200)
+        if (window.PerformanceObserver) {
+          try {
+            var observer = new PerformanceObserver(function () {
+              sample()
+            })
+            observer.observe({ type: 'resource', buffered: true })
+          } catch (e) {}
+        }
+        document.addEventListener('DOMContentLoaded', function () {
+          if (floor < 0.28) floor = 0.28
+          sample()
+        })
+        window.addEventListener('load', function () {
+          if (floor < 0.72) floor = 0.72
+          sample()
+        })
+
+        if (!line) return
+        var lineTimer = window.setInterval(function () {
+          if (window.__bootSplashHidden || window.__webEntryLeaving) {
+            window.clearInterval(lineTimer)
+            return
+          }
+          var copy = document.querySelector('.boot-early-copy')
+          if (copy && copy.textContent) {
+            line.style.display = 'none'
+            window.clearInterval(lineTimer)
+            return
+          }
+          line.style.opacity = '0'
+          window.setTimeout(function () {
+            lineIndex = (lineIndex + 1) % lines.length
+            line.textContent = lines[lineIndex]
+            line.style.opacity = '1'
+          }, 260)
+        }, 1700)
+      })()
+    </script>
+    <!-- inject:after-boot-early -->
+    <link rel="icon" type="image/png" href="./icons/favicon.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon-180x180.png" />
+    <!--
+      iOS 点 input/textarea 时会 scroll-into-view 顶整页，随后又被钉回 → 上下抖。
+      在 touchend 抢焦点并 preventScroll，从源头禁止顶页（不做事后 scrollTo 拉回）。
+    -->
+    <script>
+      ;(function () {
+        var SKIP_TYPES = {
+          button: 1,
+          submit: 1,
+          reset: 1,
+          checkbox: 1,
+          radio: 1,
+          file: 1,
+          hidden: 1,
+          image: 1,
+          range: 1,
+          color: 1,
+        }
+        var resolveField = function (el) {
+          if (!(el instanceof Element)) return null
+          var field = el.closest('input, textarea, [contenteditable="true"]')
+          if (field == null) {
+            var label = el.closest('label')
+            if (label != null) {
+              var forId = label.htmlFor
+              field =
+                forId && forId !== ''
+                  ? document.getElementById(forId)
+                  : label.querySelector('input, textarea, [contenteditable="true"]')
+            }
+          }
+          if (field == null) return null
+          if (field instanceof HTMLTextAreaElement) {
+            if (field.readOnly || field.disabled) return null
+            return field
+          }
+          if (field instanceof HTMLInputElement) {
+            if (field.readOnly || field.disabled) return null
+            var typ = (field.type || 'text').toLowerCase()
+            if (SKIP_TYPES[typ]) return null
+            return field
+          }
+          if (field instanceof HTMLElement && field.isContentEditable) return field
+          return null
+        }
+        document.addEventListener(
+          'touchend',
+          function (e) {
+            var field = resolveField(e.target)
+            if (field == null) return
+            e.preventDefault()
+            try {
+              field.focus({ preventScroll: true })
+            } catch (err) {
+              field.focus()
+            }
+          },
+          { capture: true, passive: false },
+        )
+      })()
+    </script>
+
+    <!--
+      静默更新（构建后 finalizeDist 会写入 meta app-version / git-hash）：
+      与 version.json 的 buildId 不一致时：先钉住启动页 → 卸 SW、清 Cache → 保留查询参数并追加 `_` 后 replace。
+      防死循环标记与 JS 侧共用 web_build_reload_${buildId}。
+      探测时间戳 window.__webBuildVersionCheckedAt 与 JS 共用，内存 5 分钟内不重复请求。
+    -->
+    <script>
+      ;(function () {
+        try {
+          if (typeof window.fetch !== 'function') return
+          var meta = document.querySelector('meta[name="app-version"]')
+          var local = meta && meta.getAttribute('content') ? String(meta.getAttribute('content')).trim() : ''
+          if (!local) return
+          /** 与 JS `appForegroundState` 共用：内存内 5 分钟内不重复拉 version.json */
+          var VERSION_CHECK_GAP_MS = 5 * 60 * 1000
+          var lastChecked = window.__webBuildVersionCheckedAt
+          var now = Date.now()
+          if (typeof lastChecked === 'number' && isFinite(lastChecked) && now - lastChecked < VERSION_CHECK_GAP_MS) {
+            return
+          }
+          window.__webBuildVersionCheckedAt = now
+          var versionUrl = new URL('version.json', document.baseURI)
+          versionUrl.searchParams.set('_', String(now))
+          window.fetch(versionUrl.href, { cache: 'no-store' }).then(
+            function (res) {
+              if (!res || !res.ok) return null
+              return res.json()
+            },
+            function () {
+              return null
+            },
+          ).then(function (data) {
+            if (data == null || typeof data !== 'object') return
+            var remote = data.buildId
+            if (typeof remote === 'number' && isFinite(remote)) remote = String(Math.trunc(remote))
+            else if (typeof remote === 'string') remote = remote.trim()
+            else return
+            if (!remote || remote === local) return
+            var flag = 'web_build_reload_' + remote
+            try {
+              if (window.sessionStorage.getItem(flag) === '1') return
+              window.sessionStorage.setItem(flag, '1')
+            } catch (e) {
+              return
+            }
+            /** 清缓存 / reload 前钉住启动页，避免空 #root */
+            window.__webBuildUpdating = 1
+            window.__bootSplashHidden = 0
+            ;['boot-early', 'boot-loading', 'boot-status'].forEach(function (id) {
+              var el = document.getElementById(id)
+              if (!el) return
+              el.removeAttribute('data-leaving')
+              el.removeAttribute('aria-hidden')
+              el.style.visibility = 'visible'
+              el.style.opacity = '1'
+              el.className = String(el.className || '')
+                .replace(/\bis-leaving\b/g, ' ')
+                .replace(/\bis-gone\b/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim()
+              if (id === 'boot-loading' && el.className.indexOf('is-ready') < 0) {
+                el.className = (el.className ? el.className + ' ' : '') + 'is-ready'
+              }
+            })
+            var reload = function () {
+              var url = new URL(window.location.href)
+              url.searchParams.set('_', String(Date.now()))
+              window.location.replace(url.href)
+            }
+            var clearCaches = function () {
+              if (!window.caches || !caches.keys) return Promise.resolve()
+              return caches.keys().then(function (keys) {
+                return Promise.all(
+                  keys.map(function (k) {
+                    return caches.delete(k)
+                  }),
+                )
+              })
+            }
+            var unreg = Promise.resolve()
+            if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistrations) {
+              unreg = navigator.serviceWorker.getRegistrations().then(function (regs) {
+                return Promise.all(
+                  regs.map(function (r) {
+                    return r.unregister()
+                  }),
+                )
+              })
+            }
+            unreg
+              .catch(function () {})
+              .then(clearCaches)
+              .catch(function () {})
+              .then(reload)
+          })
+        } catch (e) {}
+      })()
+    </script>
+
+    <script>
+      // preconnect + S0：纯 Web 启动漏斗；有 appConfigOptions 时发 S0。
+      // __loadFunnel（loadId）始终同步挂上，保证 S1 早于 S0 发出时仍能关联。
+      // 设计见 docs/superpowers/specs/2026-07-24-web-load-funnel-trace-design.md
+      ;(function () {
+        try {
+          var rand = function () {
+            return Math.random().toString(36).slice(2, 10)
+          }
+
+          // loadId 每次执行新生成，且**只放内存**：写 sessionStorage 会在刷新后被读到旧值，导致里程碑串号
+          var loadId = 'l' + Date.now().toString(36) + rand()
+
+          // sessionId 刷新保持、sessionSeq 每次 +1；隐私模式下 sessionStorage 可能抛错，降级为内存默认值
+          var sessionId = ''
+          var sessionSeq = 1
+          try {
+            var ss = window.sessionStorage
+            sessionId = ss.getItem('load_funnel_session_id') || ''
+            if (!sessionId) {
+              sessionId = 's' + Date.now().toString(36) + rand()
+              ss.setItem('load_funnel_session_id', sessionId)
+            }
+            sessionSeq = (parseInt(ss.getItem('load_funnel_session_seq'), 10) || 0) + 1
+            ss.setItem('load_funnel_session_seq', String(sessionSeq))
+          } catch (e) {
+            if (!sessionId) sessionId = 's' + Date.now().toString(36) + rand()
+            sessionSeq = 1
+          }
+
+          // hasCache（冷/热启动）：对齐 flutter_ref 的 localStorage identity 比对思路，但本项目 index.html
+          // 无 app-version meta，只能用「本浏览器此前已加载过该部署路径」做**近似**口径，非资源缓存命中的真实判据；
+          // localStorage 不可用时缺省 false。口径待与数据侧确认。
+          var hasCache = false
+          try {
+            var identity = window.location.origin + window.location.pathname
+            hasCache = window.localStorage.getItem('load_funnel_seen') === identity
+            if (!hasCache) window.localStorage.setItem('load_funnel_seen', identity)
+          } catch (e) {}
+
+          // 统一 Date.now()（performance.now 后台可能冻结）；s0SentAt 以 HTML 到达为准
+          var s0SentAt = Date.now()
+
+          // 先整体覆盖挂 window.__loadFunnel：即使 S0 beacon 因无 log 域名未发出，S1~S3 仍有 loadId。
+          window.__loadFunnel = {
+            loadId: loadId,
+            sessionId: sessionId,
+            sessionSeq: sessionSeq,
+            s0SentAt: s0SentAt,
+            hasCache: hasCache,
+          }
+
+          var parseCfg = function () {
+            var cfg = window.appConfigOptions
+            if (typeof cfg === 'string') {
+              try {
+                cfg = JSON.parse(cfg)
+              } catch (e) {
+                return null
+              }
+            }
+            return cfg && typeof cfg === 'object' && !(cfg instanceof Array) ? cfg : null
+          }
+
+          var runPreconnect = function () {
+            try {
+              var u = parseCfg()
+              if (!u) return
+              var b = u.appBaseUrl
+              if (!b || typeof b !== 'object') return
+              var v = b.app
+              if (typeof v === 'string' && v) {
+                var l = document.createElement('link')
+                l.rel = 'preconnect'
+                l.href = new URL(v).origin
+                l.crossOrigin = 'anonymous'
+                document.head.appendChild(l)
+              }
+            } catch (e) {}
+          }
+
+          // 与 src/services/webAttributionCapture.ts 的 captureBluePid 同一套：
+          // 地址 pid 优先；web_blue_pid 只在为空时写入；PWA 且地址没有 pid 时留空。
+          var resolveBluePid = function () {
+            var fromUrl = ''
+            try {
+              var params = new URLSearchParams(window.location.search || '')
+              var raw = params.get('pid')
+              fromUrl = raw == null ? '' : String(raw).replace(/^\s+|\s+$/g, '')
+              if (fromUrl === '' || fromUrl.indexOf('{{') !== -1 || fromUrl.indexOf('}}') !== -1) {
+                fromUrl = ''
+              }
+            } catch (e) {}
+            var stored = ''
+            try {
+              stored = window.localStorage.getItem('web_blue_pid') || ''
+              stored = String(stored).replace(/^\s+|\s+$/g, '')
+              if (stored === '' || stored.indexOf('{{') !== -1 || stored.indexOf('}}') !== -1) {
+                stored = ''
+              }
+            } catch (e) {}
+            if (fromUrl && !stored) {
+              try {
+                window.localStorage.setItem('web_blue_pid', fromUrl)
+              } catch (e) {}
+            }
+            if (fromUrl) return fromUrl
+            var standalone = false
+            try {
+              if (navigator.standalone === true) standalone = true
+              else if (window.matchMedia('(display-mode: standalone)').matches) standalone = true
+              else if (window.matchMedia('(display-mode: fullscreen)').matches) standalone = true
+              else if (window.matchMedia('(display-mode: minimal-ui)').matches) standalone = true
+            } catch (e) {}
+            if (standalone) return ''
+            return stored
+          }
+
+          var sendS0Beacon = function () {
+            try {
+              // 先解析，避免没有日志域名时跳过上报、也没把第一次的 pid 记到本地
+              var bluepid = resolveBluePid()
+              // 可选注入 header（pkg / device-id / platform 等）；纯 Web 常为空
+              var shellHeaders = {}
+              try {
+                var cfg = parseCfg()
+                var h = cfg ? cfg.http_headers : null
+                if (typeof h === 'string') h = JSON.parse(h)
+                if (h && typeof h === 'object' && !(h instanceof Array)) {
+                  for (var k in h) {
+                    if (Object.prototype.hasOwnProperty.call(h, k) && typeof h[k] !== 'object') {
+                      shellHeaders[k] = h[k]
+                    }
+                  }
+                }
+              } catch (e) {}
+
+              // host 跟内容一致：从 appConfigOptions.appBaseUrl.log 取打点域名。
+              // 取不到 log 域名则本次不发 S0（分母会缺该次）。
+              var logBase = ''
+              try {
+                var cfgRoot = parseCfg()
+                var baseUrl = cfgRoot ? cfgRoot.appBaseUrl : null
+                var logRaw =
+                  baseUrl && typeof baseUrl === 'object' && typeof baseUrl.log === 'string'
+                    ? baseUrl.log.trim()
+                    : ''
+                if (logRaw) logBase = logRaw.charAt(logRaw.length - 1) === '/' ? logRaw : logRaw + '/'
+              } catch (e) {}
+              if (!logBase) return
+
+              // 明文端点：对应 apiEndpoints.logUrl='log/liveChatPostV2' 的明文版（V2 为加密版）
+              var BEACON_URL = logBase + 'log/live-chat'
+
+              var pick = function (key) {
+                return typeof shellHeaders[key] === 'string'
+                  ? shellHeaders[key]
+                  : shellHeaders[key] == null
+                    ? ''
+                    : String(shellHeaders[key])
+              }
+
+              var body = [
+                {
+                  log_type: 'event',
+                  subtype: 'client',
+                  behavior: 'event',
+                  data: [
+                    {
+                      event: 'web_load_s0_html',
+                      extData: JSON.stringify({
+                        stage: 's0',
+                        loadId: loadId,
+                        sessionId: sessionId,
+                        sessionSeq: sessionSeq,
+                        hasCache: hasCache,
+                        ts: s0SentAt,
+                        sinceS0: 0,
+                        uid: pick('user_id') || null,
+                        deviceId: pick('device-id') || null,
+                      }),
+                    },
+                  ],
+                  platform: pick('platform'),
+                  platform_ver: pick('platform_ver'),
+                  model: pick('model'),
+                  'device-id': pick('device-id'),
+                  pkg: pick('pkg'),
+                  p_ver: pick('p_ver'),
+                  ver: pick('ver'),
+                  sys_lan: pick('sys_lan'),
+                  user_id: pick('user_id') || null,
+                  country: pick('device_country') || pick('country') || null,
+                  chn_id: '',
+                  bizver: '',
+                  client_type: 'common',
+                  is_in_bg: false,
+                  is_anchor: false,
+                  tm: s0SentAt,
+                  sec_id: 0,
+                  lan_id: '',
+                  bluepid: bluepid,
+                },
+              ]
+
+              var reqHeaders = { 'Content-Type': 'application/json' }
+              for (var hk in shellHeaders) {
+                if (Object.prototype.hasOwnProperty.call(shellHeaders, hk)) {
+                  reqHeaders[hk] = shellHeaders[hk]
+                }
+              }
+              reqHeaders.bluepid = bluepid
+
+              if (typeof window.fetch === 'function') {
+                window
+                  .fetch(BEACON_URL, {
+                    method: 'POST',
+                    keepalive: true,
+                    headers: reqHeaders,
+                    body: JSON.stringify(body),
+                  })
+                  .catch(function () {})
+              }
+            } catch (e) {}
+          }
+
+          runPreconnect()
+          sendS0Beacon()
+        } catch (e) {}
+      })()
+    </script>
+
+    <!-- 切图页样式。图片未到之前第一帧已经在上面 -->
+    <style id="boot-loading-style">
+/* 与 #boot-loading 同一套盒子；高度跟 --app-dvh，勿 inset:0+大视口 height 互抢（Safari 收栏后点击偏移） */
+      #root {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: var(--app-dvh, 100vh);
+        /* 禁止 #root 滚动：业务滚动在子容器；overflow:auto 会被 iOS 聚焦 input 顶走 */
+        overflow: hidden;
+        background: #3B0B27;
+      }
+      #boot-loading {
+        position: fixed;
+        inset: 0;
+        z-index: 9998;
+        background: #3B0B27;
+        visibility: hidden;
+        transition: opacity 0.2s ease;
+      }
+      #boot-loading.is-ready {
+        visibility: visible;
+      }
+      #boot-loading.is-leaving {
+        opacity: 0;
+        pointer-events: none;
+      }
+      #boot-loading .boot-bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        pointer-events: none;
+      }
+      #boot-loading .boot-logo {
+        position: absolute;
+        left: 50%;
+        top: 42%;
+        box-sizing: border-box;
+        width: 96px;
+        height: 96px;
+        margin: -48px 0 0 -48px;
+        object-fit: contain;
+        pointer-events: none;
+        border: 4px solid rgba(255, 255, 255, 0.3);
+        border-radius: 24px;
+      }
+      #boot-loading .boot-welcome {
+        position: absolute;
+        left: 50%;
+        bottom: 16%;
+        width: 243px;
+        height: auto;
+        margin-left: -121.5px;
+        object-fit: contain;
+        pointer-events: none;
+      }
+      /* 进度条已经在 #boot-status，切图上不再叠三个点 */
+      #boot-loading .boot-loading-mark {
+        display: none;
+      }
+      @keyframes bootDot {
+        0%, 100% { transform: translateY(0) scale(0.78); opacity: 0.4; }
+        45% { transform: translateY(-9px) scale(1); opacity: 1; }
+      }
+      /* 略低于正中，躲开 logo（logo 中心在 42%）。首帧与切图页同一位置，交叉淡入时不跳动 */
+      .boot-loading-mark {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        height: 28px;
+        margin: 0;
+        transform: translate(-50%, 16px);
+      }
+      .boot-loading-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        animation: bootDot 0.96s ease-in-out infinite;
+      }
+      .boot-loading-dot:nth-child(1) {
+        background: #ff6b9d;
+        box-shadow: 0 0 14px rgba(255, 86, 140, 0.75);
+      }
+      .boot-loading-dot:nth-child(2) {
+        background: #ffd25a;
+        box-shadow: 0 0 14px rgba(255, 210, 90, 0.7);
+        animation-delay: 0.16s;
+      }
+      .boot-loading-dot:nth-child(3) {
+        background: #ff2f92;
+        box-shadow: 0 0 14px rgba(255, 0, 153, 0.72);
+        animation-delay: 0.32s;
+      }
+    </style>
+    <!-- 启动切图 preload 放在 #boot-early 之后，避免抢首帧 -->
+    <link rel="preload" as="image" type="image/webp" href="img/imgs/common/launchBg.webp" />
+    <link rel="preload" as="image" type="image/webp" href="img/imgs/common/launchLogo.webp" />
+    <link rel="preload" as="image" type="image/webp" href="img/imgs/common/launchWelcome.webp" />
+    <div id="boot-loading" role="status" aria-busy="true" aria-label="Welcome">
+      <img class="boot-bg" src="img/imgs/common/launchBg.webp" alt="" aria-hidden="true" />
+      <img class="boot-logo" src="img/imgs/common/launchLogo.webp" alt="" aria-hidden="true" />
+      <img class="boot-welcome" src="img/imgs/common/launchWelcome.webp" alt="" aria-hidden="true" />
+      <div class="boot-loading-mark" aria-hidden="true">
+        <span class="boot-loading-dot"></span>
+        <span class="boot-loading-dot"></span>
+        <span class="boot-loading-dot"></span>
+      </div>
+    </div>
+    <script>
+      window.__hideBootLoading = function () {
+        if (window.__webBuildUpdating) return
+        if (window.__bootHideQueued || window.__bootSplashHidden) return
+        window.__bootHideQueued = 1
+        var started = Date.now()
+        /** 正式包的业务 CSS 先以 print 下载，下完才改回 all。这时再揭开，避免露出没样式的页面。 */
+        var stylesApplied = function () {
+          var links = document.querySelectorAll('link[rel="stylesheet"]')
+          for (var i = 0; i < links.length; i++) {
+            var link = links[i]
+            if (link.media === 'print') return false
+            try {
+              if (link.sheet == null) return false
+            } catch (e) {
+              return false
+            }
+          }
+          return true
+        }
+        var finish = function () {
+          if (window.__bootSplashHidden) return
+          if (window.__setBootProgress) window.__setBootProgress(1)
+          window.__bootSplashHidden = 1
+          ;['boot-early', 'boot-loading', 'boot-status'].forEach(function (id) {
+            var el = document.getElementById(id)
+            if (!el || el.getAttribute('data-leaving') === '1') return
+            el.setAttribute('data-leaving', '1')
+            el.setAttribute('aria-hidden', 'true')
+            el.className = (el.className ? el.className + ' ' : '') + 'is-leaving'
+            window.setTimeout(function () {
+              el.style.visibility = 'hidden'
+            }, 220)
+          })
+        }
+        var wait = function () {
+          if (Date.now() - started < 8000 && !stylesApplied()) {
+            window.setTimeout(wait, 50)
+            return
+          }
+          window.requestAnimationFrame(function () {
+            window.requestAnimationFrame(finish)
+          })
+        }
+        wait()
+      }
+      /* 启动只保留主题这一屏，切图不再盖上来 */
+    </script>
+    <div id="root"></div>
+    <script src="/tenant-config.js?v=3"></script>
+    <script>window.__HQL_REQUIRE_TENANT_RELEASE__=1</script>
+    <script>
+/**
+ * 由 Vite 内联进主站和中间页，不单独发请求。
+ * 模块脚本被当成 HTML 时：上报一次、卸掉旧 SW、清 Cache Storage，
+ * 再交给 module-mime-recovery.js 强制回源。同一次打开只自动试一次。
+ */
+;(function () {
+  if (window.__HQL_BYPASS_WEB_ENTRY_GATE__ || window.__webEntryLeaving) return
+
+  var FLAG = 'web_module_mime_recovery'
+  /** 静默兜底。脚本错误和 MIME 错误不走这里；慢冷启动要盖过整棵模块下载。 */
+  var WATCHDOG_MS = 60000
+  var started = false
+
+  var logBase = function () {
+    var tenant = window.__TENANT__
+    if (!tenant || typeof tenant.logBaseRequestUrl !== 'string') return ''
+    if (window.__HQL_REQUIRE_TENANT_RELEASE__ && tenant.release !== true) return ''
+    var base = tenant.logBaseRequestUrl.replace(/^\s+|\s+$/g, '')
+    if (!base) return ''
+    if (window.__HQL_REQUIRE_TENANT_RELEASE__ && base.indexOf('https://') !== 0) return ''
+    return base.charAt(base.length - 1) === '/' ? base : base + '/'
+  }
+
+  var sendBootBeacon = function (eventName, extra) {
+    var base = logBase()
+    if (!base || !window.fetch) return
+    var ctx = window.__loadFunnel || {}
+    var version = document.querySelector('meta[name="app-version"]')
+    var body = {
+      event: eventName,
+      loadId: ctx.loadId || null,
+      sessionId: ctx.sessionId || null,
+      sessionSeq: ctx.sessionSeq || null,
+      hasCache: !!ctx.hasCache,
+      ts: Date.now(),
+      buildId: version && version.content ? version.content : null,
+      ua: navigator.userAgent || '',
+    }
+    if (extra) {
+      for (var key in extra) body[key] = extra[key]
+    }
+    window
+      .fetch(base + 'log/live-chat', {
+        method: 'POST',
+        mode: 'no-cors',
+        keepalive: true,
+        headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+        body: JSON.stringify(body),
+      })
+      .catch(function () {})
+  }
+
+  window.__reportBootRecovered = function () {
+    window.__appEntryStarted = 1
+    var raw = null
+    try {
+      raw = window.sessionStorage.getItem(FLAG)
+    } catch (e) {
+      raw = null
+    }
+    if (!raw) return
+    try {
+      window.sessionStorage.removeItem(FLAG)
+    } catch (e) {
+      /* 清不掉标记时，下次打开会直接走到卡住提示 */
+    }
+    var startedAt = Number(raw)
+    sendBootBeacon('web_boot_recovered', {
+      elapsedMs: startedAt ? Date.now() - startedAt : null,
+    })
+  }
+
+  var showStuck = function () {
+    var early = document.getElementById('boot-early')
+    var splash = document.getElementById('boot-loading')
+    var status = document.getElementById('boot-status')
+    var copy = document.querySelector('.boot-early-copy')
+    if (early) {
+      document.documentElement.classList.remove('is-login-boot')
+      if (splash) splash.style.visibility = 'hidden'
+      early.className = ''
+      early.style.visibility = 'visible'
+      early.style.opacity = '1'
+      if (status) {
+        status.style.visibility = 'visible'
+        status.style.opacity = '1'
+        status.className = String(status.className || '')
+          .replace(/\bis-leaving\b/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim()
+      }
+      if (copy) {
+        copy.style.height = 'auto'
+        copy.textContent = "Couldn't open. Clear website data for this site and try again."
+      }
+      return
+    }
+    document.documentElement.classList.add('gate-ready')
+    if (document.body) document.body.style.visibility = 'visible'
+    var title = document.getElementById('gate-title')
+    var body = document.getElementById('gate-body')
+    if (title) title.textContent = "Couldn't open this page"
+    if (body) body.textContent = 'Clear website data for this site and try again.'
+  }
+
+  var replaceFresh = function () {
+    var url = new URL(window.location.href)
+    url.searchParams.set('_', String(Date.now()))
+    window.location.replace(url.href)
+  }
+
+  var recover = function (reason, scriptUrl) {
+    if (started || window.__appEntryStarted) return
+    started = true
+    var previous = null
+    try {
+      previous = window.sessionStorage.getItem(FLAG)
+    } catch (e) {
+      sendBootBeacon('web_boot_stuck', { reason: 'storage', scriptUrl: scriptUrl || '' })
+      showStuck()
+      return
+    }
+    if (previous) {
+      sendBootBeacon('web_boot_stuck', { reason: reason, scriptUrl: scriptUrl || '' })
+      showStuck()
+      return
+    }
+    try {
+      window.sessionStorage.setItem(FLAG, String(Date.now()))
+    } catch (e) {
+      sendBootBeacon('web_boot_stuck', { reason: 'storage', scriptUrl: scriptUrl || '' })
+      showStuck()
+      return
+    }
+    sendBootBeacon('web_boot_module_fail', { reason: reason, scriptUrl: scriptUrl || '' })
+    var sw = navigator.serviceWorker
+    if (!sw || !sw.getRegistrations) {
+      replaceFresh()
+      return
+    }
+    sw.getRegistrations()
+      .then(function (regs) {
+        return Promise.all(
+          regs.map(function (reg) {
+            return reg.unregister()
+          }),
+        )
+      })
+      .then(function () {
+        if (!window.caches || !window.caches.keys) return
+        return window.caches.keys().then(function (keys) {
+          return Promise.all(
+            keys.map(function (key) {
+              return window.caches.delete(key)
+            }),
+          )
+        })
+      })
+      .catch(function () {})
+      .then(function () {
+        var jumped = false
+        var done = function () {
+          if (jumped) return
+          jumped = true
+          replaceFresh()
+        }
+        var swUrl = new URL('module-mime-recovery.js', document.baseURI).href
+        var scope = new URL('./', document.baseURI).href
+        navigator.serviceWorker.addEventListener('controllerchange', done)
+        return navigator.serviceWorker.register(swUrl, { scope: scope }).then(function (reg) {
+          var worker = reg.installing || reg.waiting
+          if (reg.active && navigator.serviceWorker.controller) {
+            done()
+            return
+          }
+          if (worker == null) {
+            done()
+            return
+          }
+          worker.addEventListener('statechange', function () {
+            if (worker.state === 'activated') done()
+          })
+          window.setTimeout(done, 1500)
+        })
+      })
+      .catch(function () {
+        sendBootBeacon('web_boot_stuck', { reason: 'register-failed', scriptUrl: scriptUrl || '' })
+        showStuck()
+      })
+  }
+
+  window.addEventListener(
+    'error',
+    function (event) {
+      var target = event.target
+      if (target && target !== window && target.tagName === 'SCRIPT') {
+        var src = target.src || ''
+        if (/\/(boot-guard|module-mime-recovery|sw)\.js(?:\?|$)/i.test(src)) return
+        if (src && src.indexOf(window.location.origin) !== 0) return
+        recover('script', src)
+        return
+      }
+      var msg = String(event.message || '')
+      if (/MIME type|text\/html|not a valid JavaScript/i.test(msg)) recover('mime', '')
+    },
+    true,
+  )
+
+  window.setTimeout(function () {
+    if (window.__appEntryStarted) return
+    recover('watchdog', '')
+  }, WATCHDOG_MS)
+})()
+
+    </script>
+  </body>
+</html>
