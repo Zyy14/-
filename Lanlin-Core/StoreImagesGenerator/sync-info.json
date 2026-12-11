@@ -2,9 +2,9 @@
   "branches": {
     "dev": {
       "active": true,
-      "commit": "6723e62585c23385efef3d7332420bd4d56abad3",
+      "commit": "202523134fdce760eb2e4e36b347afbaa09e3b6b",
       "files": 2142,
-      "tree": "d21efc8cb1961df26b9a2d48f086ff1aa80e10f7"
+      "tree": "75154600f35c5c84bede352f5681aed7eb73529e"
     },
     "feat/multi-layout": {
       "active": true,
@@ -38,21 +38,21 @@
     },
     "master": {
       "active": true,
-      "commit": "bf097cd52d13c65244693ac16fcc912bb081eb39",
+      "commit": "ec538b7a94b91b9849b0a2cd2b596a66842be76b",
       "files": 2619,
-      "tree": "f666dfb0ab791b8f4d20c0fcb73cb02f3a3ea159"
+      "tree": "27fa169b5cd17a76a806c33467ec432d9f8e3ee4"
     }
   },
-  "bundle_sha256": "66a43c17ec6dd36c962550a3155aa6b3301c1c6ba26b47940cf18c09f9061710",
+  "bundle_sha256": "5bae827ed3b29d9d92d9908f5afe2d24398e53509829e8d101800c43464f1ca0",
   "source": "https://codeup.aliyun.com/6366640f0cd435624679b545/Lanlin-Core/StoreImagesGenerator.git",
-  "source_commits": 540,
+  "source_commits": 542,
   "source_refs": [
-    "refs/heads/dev 6723e62585c23385efef3d7332420bd4d56abad3",
+    "refs/heads/dev 202523134fdce760eb2e4e36b347afbaa09e3b6b",
     "refs/heads/feat/multi-layout ab23869f42281b3d8afa327d4834eaf441016e54",
     "refs/heads/feat/rembg-matting 7b17149c217341c216ec191478dd359fe1b36c0d",
     "refs/heads/feature/android c35ec6c39bd5d42f8d1c3683b337e0e3769e1d60",
     "refs/heads/feature/app_process 16b7a892aecc8249a92b934050ca86f8650c50e2",
     "refs/heads/feature/new_layout a2edd840d849dd201cd0d269f583820d44b1083c",
-    "refs/heads/master bf097cd52d13c65244693ac16fcc912bb081eb39"
+    "refs/heads/master ec538b7a94b91b9849b0a2cd2b596a66842be76b"
   ]
 }
