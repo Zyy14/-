@@ -1,0 +1,244 @@
+'use strict';
+const { app, BrowserWindow, Menu, Tray, ipcMain, dialog, shell, screen } = require('electron');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const { pathToFileURL } = require('node:url');
+
+const selfTest = process.argv.includes('--self-test');
+if (selfTest) app.disableHardwareAcceleration();
+const webRoot = app.isPackaged ? path.join(process.resourcesPath, 'web') : path.resolve(__dirname, '../web');
+const entryURL = pathToFileURL(path.join(webRoot, 'index.html')).href;
+const icon = path.join(__dirname, 'assets', 'icon.ico');
+let win, tray, quitting = false, mini = false, pinned = false, initialized = false;
+let normalBounds = { width: 1060, height: 780 }, miniBounds = { width: 360, height: 322 };
+let writes = Promise.resolve();
+let geometryTimer;
+let testStarted = false;
+const execute = code => win.webContents.executeJavaScript(code);
+
+function showWindow() {
+  if (win.isMinimized()) win.restore();
+  win.show(); win.focus();
+}
+
+function safeBounds(bounds) {
+  const display = screen.getDisplayMatching({ x: bounds.x ?? 0, y: bounds.y ?? 0, width: bounds.width, height: bounds.height }).workArea;
+  bounds = { ...bounds, width: Math.min(bounds.width, display.width), height: Math.min(bounds.height, display.height) };
+  return {
+    ...bounds,
+    x: Math.max(display.x, Math.min(bounds.x ?? display.x + 40, display.x + display.width - bounds.width)),
+    y: Math.max(display.y, Math.min(bounds.y ?? display.y + 40, display.y + display.height - bounds.height))
+  };
+}
+
+async function setMini(enabled) {
+  enabled = enabled === true;
+  if (mini !== enabled) {
+    const oldBounds = win.isMaximized() ? win.getNormalBounds() : win.getBounds();
+    if (mini) miniBounds = oldBounds; else normalBounds = oldBounds;
+    if (win.isMaximized()) win.unmaximize();
+    mini = enabled;
+    win.setMinimumSize(280, mini ? 220 : 260);
+    win.setBounds(safeBounds(mini ? miniBounds : normalBounds));
+  }
+  await execute(`window.studio.setMini(${mini})`);
+  refreshTray();
+  saveGeometry();
+}
+
+function validBounds(value, minimumHeight) {
+  return value && ['width', 'height'].every(key => Number.isFinite(value[key])) && value.width >= 280 && value.height >= minimumHeight &&
+    ['x', 'y'].every(key => value[key] === undefined || Number.isFinite(value[key]));
+}
+
+async function readGeometry() {
+  if (selfTest) return;
+  try {
+    const saved = JSON.parse(await fs.readFile(path.join(app.getPath('userData'), 'window.json'), 'utf8'));
+    if (validBounds(saved.normalBounds, 260)) normalBounds = safeBounds(saved.normalBounds);
+    if (validBounds(saved.miniBounds, 220)) miniBounds = safeBounds(saved.miniBounds);
+    mini = saved.mini === true;
+  } catch (error) { if (error.code !== 'ENOENT') reportError(error); }
+}
+
+function recordGeometry() {
+  if (!win || win.isDestroyed() || win.isMinimized()) return;
+  const bounds = win.isMaximized() ? win.getNormalBounds() : win.getBounds();
+  if (mini) miniBounds = bounds; else normalBounds = bounds;
+  clearTimeout(geometryTimer); geometryTimer = setTimeout(saveGeometry, 180);
+}
+
+function saveGeometry() {
+  if (selfTest) return;
+  clearTimeout(geometryTimer);
+  const value = JSON.stringify({ normalBounds, miniBounds, mini });
+  writes = writes.then(async () => {
+    const directory = app.getPath('userData');
+    await fs.mkdir(directory, { recursive: true });
+    const temporary = path.join(directory, 'window.json.tmp');
+    await fs.writeFile(temporary, value, 'utf8');
+    await fs.rename(temporary, path.join(directory, 'window.json'));
+  }).catch(reportError);
+}
+
+function refreshTray() {
+  if (!tray) return;
+  tray.setContextMenu(Menu.buildFromTemplate([
+    { label: '显示 Vue 样式台', click: showWindow },
+    { label: '窗口置顶', type: 'checkbox', checked: pinned, click: item => { pinned = item.checked; win.setAlwaysOnTop(pinned); refreshTray(); } },
+    { label: '迷你模式', type: 'checkbox', checked: mini, click: () => { showWindow(); setMini(!mini).catch(reportError); } },
+    { type: 'separator' },
+    { label: '退出', click: () => app.quit() }
+  ]));
+}
+
+function reportError(error) { console.error(error); }
+
+async function readDraft() {
+  if (selfTest) return null;
+  try { return JSON.parse(await fs.readFile(path.join(app.getPath('userData'), 'draft.json'), 'utf8')); }
+  catch (error) { if (error.code !== 'ENOENT') reportError(error); return null; }
+}
+
+function saveDraft(value) {
+  if (selfTest) return;
+  writes = writes.then(async () => {
+    const parsed = JSON.parse(value);
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) throw Error('Invalid draft');
+    const directory = app.getPath('userData');
+    const target = path.join(directory, 'draft.json');
+    const temporary = path.join(directory, 'draft.json.tmp');
+    await fs.mkdir(directory, { recursive: true });
+    await fs.writeFile(temporary, JSON.stringify(parsed), 'utf8');
+    await fs.rename(temporary, target);
+    if (!win.isDestroyed()) await execute('window.studio.saved(true)');
+  }).catch(async error => {
+    reportError(error);
+    if (!win.isDestroyed()) await execute('window.studio.saved(false)').catch(reportError);
+  });
+}
+
+async function exportHTML(value) {
+  if (selfTest) return;
+  const result = await dialog.showSaveDialog(win, {
+    title: '导出离线 HTML', defaultPath: 'vue-preview.html',
+    filters: [{ name: 'HTML', extensions: ['html'] }]
+  });
+  if (!result.canceled && result.filePath) await fs.writeFile(result.filePath, value, 'utf8');
+}
+
+function trustedSender(event) {
+  return win && event.sender === win.webContents && event.senderFrame === win.webContents.mainFrame && event.senderFrame.url === entryURL;
+}
+
+ipcMain.on('studio:native', (event, message) => {
+  if (!trustedSender(event) || !message || typeof message !== 'object') return;
+  const { action, value } = message;
+  if (action === 'ready' && !initialized) {
+    initialized = true;
+    (async () => {
+      await execute(`window.studio.restore(${JSON.stringify(await readDraft())})`);
+      await setMini(mini);
+      if (selfTest && !testStarted) { testStarted = true; await runSelfTest(); }
+    })().catch(error => selfTest ? finishTest({ passed: false, error: String(error) }) : reportError(error));
+  } else if (initialized && action === 'toggleMini') setMini(!mini).catch(reportError);
+  else if (initialized && typeof value === 'string' && Buffer.byteLength(value, 'utf8') <= 20 * 1024 * 1024) {
+    if (action === 'save') saveDraft(value);
+    if (action === 'export') exportHTML(value).catch(reportError);
+  }
+});
+
+async function finishTest(result) {
+  clearTimeout(testTimeout);
+  const output = JSON.stringify(result, null, 2);
+  console.log(output);
+  try { if (process.env.STUDIO_TEST_RESULT) await fs.writeFile(process.env.STUDIO_TEST_RESULT, output, 'utf8'); }
+  catch (error) { console.error(error); result.passed = false; }
+  app.exit(result.passed ? 0 : 1);
+}
+
+async function runSelfTest() {
+  const result = await execute('window.studio.selfTest()');
+  const check = (name, passed) => result.checks.push({ name, passed: !!passed });
+  check('原生普通窗口最小尺寸', JSON.stringify(win.getMinimumSize()) === '[280,260]');
+  await execute(`window.__nativeMiniProbe = { source: document.getElementById('code').value, frame: document.getElementById('preview'), runtime: document.getElementById('preview').contentWindow, document: document, srcdoc: document.getElementById('preview').srcdoc };`);
+  const before = win.getBounds();
+  await setMini(true);
+  check('原生迷你窗口最小尺寸', JSON.stringify(win.getMinimumSize()) === '[280,220]');
+  check('原生迷你模式进入', await execute(`document.body.classList.contains('mini-mode') && getComputedStyle(document.getElementById('editorPane')).display === 'none'`));
+  const miniBefore = win.getBounds();
+  await setMini(false);
+  const after = win.getBounds();
+  check('普通窗口尺寸恢复', before.width === after.width && before.height === after.height);
+  check('切换保留源码及预览运行时', await execute(`(() => { const p = window.__nativeMiniProbe; return p.source === document.getElementById('code').value && p.frame === document.getElementById('preview') && p.runtime === document.getElementById('preview').contentWindow && p.document === document && p.srcdoc === document.getElementById('preview').srcdoc && !document.body.classList.contains('mini-mode'); })()`));
+  await setMini(true);
+  check('迷你窗口尺寸恢复', win.getBounds().width === miniBefore.width && win.getBounds().height === miniBefore.height);
+  await setMini(false);
+  check('原生桥仅在主框架', await execute(`!!window.webkit?.messageHandlers?.native && document.getElementById('preview').sandbox.contains('allow-scripts') && !document.getElementById('preview').sandbox.contains('allow-same-origin')`));
+  result.passed = result.checks.every(item => item.passed);
+  await finishTest(result);
+}
+
+const testTimeout = selfTest ? setTimeout(() => finishTest({ passed: false, error: 'Native self-test timed out' }), 60000) : undefined;
+
+if (!selfTest && !app.requestSingleInstanceLock()) app.quit();
+else {
+  app.on('second-instance', () => { if (win) showWindow(); });
+  app.whenReady().then(async () => {
+    await readGeometry();
+    win = new BrowserWindow({
+      ...safeBounds(mini ? miniBounds : normalBounds), minWidth: 280, minHeight: mini ? 220 : 260, title: 'Vue 样式台', icon,
+      show: !selfTest, autoHideMenuBar: true, backgroundColor: '#303030',
+      webPreferences: {
+        preload: path.join(__dirname, 'preload.cjs'), contextIsolation: true,
+        sandbox: true, nodeIntegration: false, webviewTag: false, backgroundThrottling: false,
+        ...(selfTest ? { partition: 'studio-self-test' } : {})
+      }
+    });
+    Menu.setApplicationMenu(Menu.buildFromTemplate([
+      { label: '文件', submenu: [
+        { label: '运行预览', accelerator: 'CmdOrCtrl+Return', click: () => execute('window.studio.run()').catch(reportError) },
+        { label: '保存草稿', accelerator: 'CmdOrCtrl+S', click: () => execute('window.studio.save()').catch(reportError) },
+        { label: '导出 HTML', accelerator: 'CmdOrCtrl+Shift+E', click: () => execute('window.studio.exportHTML()').catch(reportError) },
+        { label: '迷你模式', accelerator: 'CmdOrCtrl+Shift+M', click: () => setMini(!mini).catch(reportError) },
+        { role: 'quit', label: '退出' }
+      ] },
+      { label: '编辑', submenu: [{ role: 'undo' }, { role: 'redo' }, { type: 'separator' }, { role: 'cut' }, { role: 'copy' }, { role: 'paste' }, { role: 'selectAll' }] }
+    ]));
+    const openExternal = url => { try { if (new URL(url).protocol === 'https:') shell.openExternal(url).catch(reportError); } catch {} };
+    win.webContents.setWindowOpenHandler(({ url }) => { openExternal(url); return { action: 'deny' }; });
+    win.webContents.on('will-navigate', (event, url) => {
+      if (url !== entryURL) { event.preventDefault(); openExternal(url); }
+    });
+    win.webContents.on('will-redirect', event => event.preventDefault());
+    win.webContents.on('will-attach-webview', event => event.preventDefault());
+    win.webContents.session.setPermissionRequestHandler((_contents, _permission, callback) => callback(false));
+    win.on('resize', recordGeometry); win.on('move', recordGeometry);
+    win.on('close', event => {
+      if (!quitting && !selfTest) {
+        event.preventDefault(); recordGeometry(); saveGeometry();
+        if (initialized) execute('window.studio.save()').catch(reportError);
+        win.hide();
+      }
+    });
+    if (!selfTest) {
+      tray = new Tray(icon); tray.setToolTip('Vue 样式台');
+      tray.on('double-click', showWindow); refreshTray();
+    }
+    await win.loadURL(entryURL);
+  }).catch(error => selfTest ? finishTest({ passed: false, error: String(error) }) : (reportError(error), app.exit(1)));
+}
+app.on('before-quit', event => {
+  if (!quitting && !selfTest) {
+    event.preventDefault(); quitting = true;
+    (async () => {
+      if (win && !win.isDestroyed() && initialized) {
+        await execute('window.studio.save()').catch(reportError);
+        await new Promise(resolve => setTimeout(resolve, 75));
+      }
+      recordGeometry(); saveGeometry(); await writes;
+      app.quit();
+    })().catch(error => { reportError(error); app.exit(1); });
+  } else quitting = true;
+});
+app.on('activate', () => { if (win) showWindow(); });

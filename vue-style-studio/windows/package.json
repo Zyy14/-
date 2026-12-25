@@ -1,0 +1,31 @@
+{
+  "name": "vue-style-studio",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Offline Vue style studio for Windows",
+  "author": "Vue Style Studio",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --win --x64 --dir",
+    "dist": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.vue-style-studio.windows",
+    "productName": "Vue Style Studio",
+    "asar": true,
+    "directories": { "output": "dist" },
+    "files": ["main.cjs", "preload.cjs", "package.json", "assets/**/*"],
+    "extraResources": [{ "from": "../web", "to": "web", "filter": ["**/*"] }],
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": [{ "target": "portable", "arch": ["x64"] }],
+      "artifactName": "Vue-Style-Studio-1.3-Windows-x64-Portable.exe"
+    },
+    "portable": { "requestExecutionLevel": "user" }
+  }
+}

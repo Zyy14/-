@@ -1,0 +1,75 @@
+# Vue 样式台
+
+一个在本机编写 Vue、即时查看样式的独立桌面小工具。编辑区在上方，预览区在下方；界面采用暗灰色和绿色 V／图标。
+
+## 下载与安装
+
+前往 [Vue 样式台 v1.3.0 发布页](https://github.com/Zyy14/-/releases/tag/vue-style-studio-v1.3.0)。
+
+| 平台 | 下载文件 | 使用方式 |
+| --- | --- | --- |
+| Mac，Apple Silicon | `Vue-Style-Studio-1.3-AppleSilicon.dmg` | 打开 DMG，把应用拖入 Applications |
+| Windows x64 | `Vue-Style-Studio-1.3-Windows-x64-Portable.exe` | 下载后双击运行，无需安装开发环境 |
+
+Mac 版本面向 macOS 11 及以上的 M 系列设备。Windows 版本面向 Windows 10/11 x64，自带 Electron 运行环境；首次打开便携包需要解压运行文件。Mac 使用本机 ad-hoc 签名；发行包未购买 Apple Developer ID 或 Windows 代码签名证书。
+
+## 使用
+
+- **默认开始内容**与 Vue 官方教程第一步相同：`Hello World!`，不附带自定义卡片样式。
+- **HTML 模式**只有 `index.html`，在同一文件内编写 HTML、`<style>` 和 `<script type="module">`。可以直接使用 `import { createApp, ref } from 'vue'`，Vue 已内置并离线运行。
+- **单文件模式**只有 `App.vue`。组合式使用 `<script setup>`；选项式使用 `<script>` 与 `export default`。支持普通 CSS 与 `style scoped`。
+- 四种模式各自保存草稿。改变 API 偏好不会猜测或改写手写代码，编译器按实际源码执行。
+- 拖动中间分隔条调整上下高度。在预览底部输入像素宽度，或留空自适应窗口。
+- 预览底色可选择暗灰、浅灰、白色和跟随代码。明确选择底色时覆盖页面背景，组件自己的内部卡片背景仍由代码控制。
+- 关闭窗口后保留在菜单栏或托盘，点击菜单可以恢复或退出。
+
+### 迷你窗口
+
+点击“迷你窗口”，或按 Mac 的 `Command+Shift+M` / Windows 的 `Ctrl+Shift+M`。
+
+迷你模式默认只显示预览；点击顶部“编辑”，在同一小窗口内展开上方编辑区，下方继续实时预览；点击“收起编辑”返回纯预览。点击“展开”恢复普通窗口。切换复用同一页面，不重置代码或当前预览里的按钮计数等状态；手动运行或修改代码仍会重新渲染。
+
+普通和迷你窗口分别记住尺寸及位置，可继续缩小并自动紧凑排列。代码字号不随窗口缩小。长代码可以在编辑区滚动，预览内容超出窗口时也可以滚动查看。
+
+### HTML 示例
+
+```html
+<script type="module">
+import { createApp, ref } from 'vue'
+
+createApp({
+  setup() {
+    const count = ref(0)
+    return { count }
+  }
+}).mount('#app')
+</script>
+
+<div id="app">
+  <button @click="count++">点击次数：{{ count }}</button>
+</div>
+
+<style>
+button { padding: 10px 16px; border-radius: 8px; }
+</style>
+```
+
+## 保存与隐私
+
+源码和发行包托管在本 GitHub 仓库。应用草稿保存在用户自己的设备，不随代码提交或 Release 上传。
+
+Mac 草稿位置：`~/Library/Application Support/VueStyleStudio/draft.json`。Windows 草稿位于应用的用户数据目录。界面自动保存四种模式的内容；“开始示例”载入前会保留一份可通过“切换上次草稿”恢复的副本。
+
+预览在隔离框架中运行，不能直接访问桌面文件或原生保存接口。源代码指定的 HTTPS 图片、字体仍可能需要联网。导出 HTML 会包含自己输入的全部代码与内置 Vue，请按自己的内容决定分享范围。
+
+## 开发与构建
+
+Mac 原生外壳使用 Swift、AppKit 和 WebKit，运行 `bash build.sh` 构建。脚本会编译、签名、运行功能检查并生成 DMG。
+
+Windows 外壳使用 Electron，共用 `web` 目录里的编辑与预览功能。在 Windows 上进入 `windows` 目录，运行 `npm ci` 和相应的构建脚本。依赖锁定在该目录的锁文件中。
+
+仓库根目录的 `vue-style-studio-release.yml` 工作流在 Mac 与 Windows 环境分别构建和运行检查，成功后发布 GitHub Release 与 `SHA256SUMS.txt`。发布标签使用 `vue-style-studio-v*`，避免与仓库其他项目混淆。
+
+本工具参考 [Vue 官方教程的文件生成规则](https://github.com/vuejs/docs/blob/main/src/examples/utils.ts)，不包含完整 15 课教程或其说明内容。暂不支持 npm 外部依赖、TypeScript、多文件工程或 `.vue` 文件导入。
+
+Vue 与 Vue SFC 编译器使用 MIT 许可证，相关许可证随源码和应用打包。Electron 及其依赖的许可证随 Windows 发行包附带。

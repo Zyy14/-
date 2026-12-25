@@ -1,0 +1,2 @@
+web/compiler-source.js linguist-vendored -whitespace
+web/vue-source.js linguist-vendored -whitespace

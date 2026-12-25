@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; frame-src 'self' about:; img-src 'self' data: https:; font-src 'self' data: https:">
+  <title>Vue 样式台</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vue-source.js"></script>
+  <script defer src="compiler-source.js"></script>
+  <script defer src="sfc-engine.js"></script>
+  <script defer src="html-engine.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <aside class="toolbar sidebar" id="sidebar" aria-label="应用侧栏">
+    <button id="toggleSidebar" class="subtle collapseButton" aria-label="收起左侧栏" aria-expanded="true" aria-controls="sidebarContent" title="收起左侧栏"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M12 5l-5 5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div id="sidebarContent" class="sidebarContent">
+    <div class="brand"><img class="mark" src="logo.svg" alt=""><div><h1>Vue 样式台</h1><p>写一点，立即看见。</p></div></div>
+    <div class="actions"><span id="saveStatus" role="status">本机草稿</span><button id="starter" title="载入与 Vue 官方教程相同的开始示例，当前内容可恢复">开始示例</button><button id="previousDraft" hidden>切换上次草稿</button><button id="export" aria-label="导出 HTML" title="导出 HTML · ⌘⇧E"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 3v9m-3-3 3 3 3-3M4 13v4h12v-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>导出 HTML</span></button></div>
+    </div>
+  </aside>
+  <div class="appContent">
+  <div class="miniToolbar" aria-label="迷你窗口工具栏"><div class="miniBrand"><img src="logo.svg" alt=""><span>Vue 样式台</span></div><div><button id="miniEdit" class="subtle" aria-pressed="false">编辑</button><button id="miniRestore" class="subtle" title="恢复完整窗口 · ⌘⇧M">展开</button></div></div>
+  <section class="preferences" aria-label="编辑模式设置">
+    <div class="preference"><span class="preferenceLabel">API 风格</span><div class="segmented" role="group" aria-label="API 风格"><button data-api="options" aria-pressed="false">选项式</button><button data-api="composition" aria-pressed="true">组合式</button></div></div>
+    <div class="preference"><span class="preferenceLabel">编写方式</span><div class="segmented" role="group" aria-label="编写方式"><button data-format="html" aria-pressed="true">HTML</button><button data-format="sfc" aria-pressed="false">单文件组件</button></div></div>
+    <button id="miniMode" class="subtle windowModeButton" title="切换迷你窗口 · ⌘⇧M"><span class="fullLabel">迷你窗口</span><span class="compactLabel">迷你</span></button>
+  </section>
+  <main id="workspace">
+    <section id="editorPane" aria-label="代码编辑区">
+      <div class="sectionbar"><div role="tablist" aria-label="代码文件"><button role="tab" aria-selected="true" aria-controls="code" id="tab-html" data-tab="html">index.html</button><button role="tab" aria-selected="false" aria-controls="code" id="tab-sfc" data-tab="sfc" tabindex="-1" hidden>App.vue</button></div><button id="run" class="subtle" title="刷新预览 ⌘↵">运行 <kbd>⌘↵</kbd></button></div>
+      <div class="codewrap"><pre id="lines" aria-hidden="true">1</pre><textarea id="code" aria-label="HTML 内容代码" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off"></textarea></div>
+      <div class="editorfoot"><span id="hint">编写 HTML，支持 {{ 插值 }} 和 Vue 指令。</span><span id="position">1:1</span></div>
+    </section>
+    <div id="splitter" role="separator" aria-label="调整编辑与预览高度" aria-orientation="horizontal" aria-valuemin="25" aria-valuemax="75" aria-valuenow="50" tabindex="0"><span></span></div>
+    <section class="previewPane" aria-label="实时预览区">
+      <div class="sectionbar"><div class="previewtitle"><i aria-hidden="true"></i>实时预览<span id="renderStatus" role="status">准备就绪</span></div><div class="previewactions"><label for="background">底色</label><select id="background" aria-label="预览底色"><option value="dark">暗灰</option><option value="light">浅灰</option><option value="white">白色</option><option value="code">跟随代码</option></select></div></div>
+      <div id="previewCanvas"><iframe id="preview" sandbox="allow-scripts" title="Vue 实时预览" referrerpolicy="no-referrer"></iframe></div>
+      <pre id="error" role="alert" hidden></pre>
+      <div class="previewsettings"><label for="width">预览宽度</label><input id="width" type="number" min="240" max="3840" step="1" inputmode="numeric" placeholder="自适应" aria-describedby="widthHint"><span>px</span><button id="fitWidth" class="subtle">自适应</button><span id="widthHint">留空填满窗口</span></div>
+    </section>
+  </main>
+  <footer><span>VUE 3 · 离线可用</span><span>上方写内容 · 下方看样式</span><a href="https://cn.vuejs.org/tutorial/" class="link">Vue 中文教程 ↗</a></footer>
+  </div>
+</body>
+</html>

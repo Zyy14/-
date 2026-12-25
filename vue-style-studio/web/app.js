@@ -1,0 +1,223 @@
+'use strict';
+(() => {
+  const startHTML = '<div id="app">\n  <h1>Hello World!</h1>\n</div>';
+  const startSFC = '<template>\n  <h1>Hello World!</h1>\n</template>';
+  const starters = () => ({'composition-html':startHTML,'options-html':startHTML,'composition-sfc':startSFC,'options-sfc':startSFC});
+  const initial = {version:3, sources:starters(), previousSources:null, api:'composition', format:'html', ratio:48, width:'', background:'dark', sidebarCollapsed:false};
+  let state = {...initial, sources:starters()}, booted = false, composing = false, loading = false;
+  let timer, saveTimer, generation = 0, activeToken = '';
+  let miniMode = false, miniEditing = false;
+  const $ = id => document.getElementById(id);
+  const native = (action, value) => window.webkit?.messageHandlers?.native?.postMessage({action, value});
+  const escapeScript = text => text.replace(/<\/script/gi, '<\\/script');
+  const key = () => state.api + '-' + state.format;
+  const capture = () => { if (!loading) state.sources[key()] = $('code').value; };
+  function numbers() {
+    const editor = $('code'), before = editor.value.slice(0, editor.selectionStart).split('\n');
+    $('lines').textContent = Array.from({length:editor.value.split('\n').length}, (_,i) => i+1).join('\n');
+    $('lines').scrollTop = editor.scrollTop;
+    $('position').textContent = `${before.length}:${before[before.length-1].length+1}`;
+  }
+  function showEditor() {
+    for (const button of document.querySelectorAll('[data-tab]')) {
+      button.hidden = button.dataset.tab !== state.format;
+      button.setAttribute('aria-selected', !button.hidden); button.tabIndex = button.hidden ? -1 : 0;
+    }
+    for (const button of document.querySelectorAll('[data-api]')) button.setAttribute('aria-pressed', button.dataset.api === state.api);
+    for (const button of document.querySelectorAll('[data-format]')) button.setAttribute('aria-pressed', button.dataset.format === state.format);
+    $('code').value = state.sources[key()];
+    $('code').setAttribute('aria-label', state.format === 'sfc' ? 'App.vue 单文件组件代码' : 'index.html 完整页面代码');
+    $('hint').textContent = state.format === 'html'
+      ? 'index.html · HTML、style 和 script 写在同一文件；支持从 vue 导入。'
+      : state.api === 'composition' ? 'App.vue · 组合式使用 <script setup>，从 vue 导入。' : 'App.vue · 选项式使用 <script> 与 export default。';
+    $('previousDraft').hidden = !state.previousSources;
+    numbers();
+  }
+  function save() {
+    if (!booted) return;
+    capture(); $('saveStatus').textContent = '保存中…'; native('save',JSON.stringify(state));
+  }
+  function chooseMode(type, value) {
+    capture(); state[type] = value; showEditor(); run(); save();
+  }
+  function loadStarter() {
+    capture(); state.previousSources = {...state.sources};
+    state.sources[key()] = state.format === 'html' ? startHTML : startSFC;
+    showEditor(); run(); save();
+  }
+  function swapPrevious() {
+    if (!state.previousSources) return;
+    capture(); const previous = state.previousSources; state.previousSources = {...state.sources}; state.sources = {...previous};
+    showEditor(); run(); save();
+  }
+  function documentHTML(snapshot, token = '') {
+    const palette = {dark:['#303030','#eeeeee','dark'],light:['#e5e5e5','#242424','light'],white:['#fff','#242424','light']};
+    const colors = palette[snapshot.background] || palette.dark;
+    const source = snapshot.sources[snapshot.api+'-'+snapshot.format];
+    let body, head = '', scripts = [];
+    if (snapshot.format === 'html') {
+      const compiled = window.StudioHTML.compile(source);
+      body = compiled.bodyHTML; head = compiled.headHTML; scripts = compiled.scripts;
+    } else {
+      const compiled = window.StudioSFC.compile(source);
+      body = '<div id="app"></div>'; head = `<style>${compiled.css.replace(/<\/style/gi,'<\\/style')}</style>`;
+      scripts = [{code:`Vue.createApp(${compiled.componentCode}).mount('#app');`,module:true}];
+    }
+    const report = `window.__previewError='';window.__studioReport=(type,message)=>{if(type==='error')window.__previewError=String(message);parent.postMessage({studioToken:${JSON.stringify(token)},type,message:String(message)},'*')};window.addEventListener('error',e=>__studioReport('error',e.message));window.addEventListener('unhandledrejection',e=>__studioReport('error',e.reason));const __originalCreateApp=Vue.createApp;Vue.createApp=(...args)=>{const app=__originalCreateApp(...args);app.config.errorHandler=e=>__studioReport('error',e);app.config.warnHandler=m=>__studioReport('error',m);return app};`;
+    const scriptTags = scripts.map(script => {
+      const executable = script.module ? `(async()=>{try{\n${script.code}\n}catch(e){__studioReport('error',e)}})()` : script.code;
+      return `<script>${escapeScript(executable)}<\/script>`;
+    }).join('\n');
+    const override = snapshot.background === 'code' ? '' : `html,body{background:${colors[0]} !important;color-scheme:${colors[2]};min-height:100%;}`;
+    return `<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline'; img-src data: https:; font-src data: https:; connect-src 'none'; form-action 'none'; base-uri 'none'"><style>html{color-scheme:${colors[2]}}body{background:${colors[0]};color:${colors[1]};font-family:Arial,sans-serif}</style>${head}<style>${override}</style></head><body>${body}<script>${escapeScript(window.VUE_SOURCE)}<\/script><script>${escapeScript(report)}<\/script>${scriptTags}<script>setTimeout(()=>__studioReport('ready',''),0)<\/script></body></html>`;
+  }
+  function showError(message) { $('error').hidden=false; $('error').textContent=message; $('renderStatus').textContent='请检查代码'; }
+  function run() {
+    capture(); activeToken = `${++generation}-${Math.random().toString(36).slice(2)}`;
+    $('error').hidden=true; $('error').textContent=''; $('renderStatus').textContent='更新中…';
+    try { $('preview').srcdoc=documentHTML(state,activeToken); } catch(error) { showError(error.message || String(error)); }
+  }
+  window.addEventListener('message',event=>{
+    if(event.source!==$('preview').contentWindow || event.data?.studioToken!==activeToken)return;
+    if(event.data.type==='error')showError(event.data.message); else if($('error').hidden)$('renderStatus').textContent='已更新';
+  });
+  function resize(ratio) { state.ratio=Math.min(75,Math.max(25,ratio)); $('editorPane').style.height=state.ratio+'%'; $('splitter').setAttribute('aria-valuenow',Math.round(state.ratio)); }
+  function applyWidth(value,persist=true) {
+    let width='';
+    if(String(value).trim()!==''){
+      const number=Math.round(Number(value));
+      if(!Number.isFinite(number)||number<240||number>3840){$('width').setCustomValidity('请输入 240 到 3840 之间的像素宽度，或留空。');$('width').reportValidity();return false;}
+      width=String(number);
+    }
+    $('width').setCustomValidity('');state.width=width;$('width').value=width;$('preview').style.width=width?width+'px':'100%';
+    $('widthHint').textContent=width?`${width} px · 超出窗口可横向滚动`:'留空填满窗口';if(persist)save();return true;
+  }
+  function setSidebar(collapsed,persist=true){
+    state.sidebarCollapsed=collapsed;$('sidebar').classList.toggle('collapsed',collapsed);$('toggleSidebar').setAttribute('aria-expanded',!collapsed);
+    const label=collapsed?'展开左侧栏':'收起左侧栏';$('toggleSidebar').setAttribute('aria-label',label);$('toggleSidebar').title=label;if(persist)save();
+  }
+  function setMini(enabled) {
+    const previousMode = miniMode;
+    capture(); miniMode = enabled === true;
+    document.body.classList.toggle('mini-mode', miniMode);
+    document.body.classList.toggle('mini-editing', miniMode && miniEditing);
+    $('miniEdit').setAttribute('aria-pressed', miniEditing);
+    $('miniEdit').textContent = miniEditing ? '收起编辑' : '编辑';
+    if (previousMode !== miniMode) (miniMode ? $('miniEdit') : $('miniMode')).focus({preventScroll:true});
+  }
+  function toggleMini() {
+    if (window.webkit?.messageHandlers?.native) native('toggleMini', '');
+    else setMini(!miniMode);
+  }
+  function legacySources(draft) {
+    const result=starters(), template=typeof draft.html==='string'?draft.html:startHTML, css=typeof draft.css==='string'?draft.css:'';
+    const setup=typeof draft.js==='string'?draft.js:'return {};';
+    const options=(typeof draft.optionsJS==='string'?draft.optionsJS:'return {};').replace(/\bexport\s+default\s+/,'return ');
+    for(const api of ['composition','options']){
+      const component=api==='composition'?`{setup(){\n${setup}\n}}`:`(function(){\n${options}\n})()`;
+      result[api+'-html']=`<script type="module">\nimport * as Vue from 'vue'\nconst { createApp } = Vue\ncreateApp(${component}).mount('#app')\n<\/script>\n\n<div id="app">\n${template}\n</div>\n\n<style>\n${css}\n</style>`;
+      const sfc=api==='composition'?draft.sfcComposition:draft.sfcOptions;
+      result[api+'-sfc']=typeof sfc==='string'&&sfc?sfc:`<script>\nexport default ${component}\n<\/script>\n\n<template>\n${template}\n</template>\n\n<style>\n${css}\n</style>`;
+    }
+    return result;
+  }
+  function validSources(value){return value&&typeof value==='object'&&Object.keys(starters()).every(name=>typeof value[name]==='string');}
+  function restoreState(draft){
+    const next={...initial,sources:starters()};
+    if(draft&&typeof draft==='object'){
+      if(['composition','options'].includes(draft.api))next.api=draft.api;if(['html','sfc'].includes(draft.format))next.format=draft.format;
+      if(typeof draft.ratio==='number'&&Number.isFinite(draft.ratio))next.ratio=draft.ratio;
+      const width=String(draft.width||'').replace(/px$/,'');if(Number(width)>=240&&Number(width)<=3840)next.width=width;
+      if(['dark','light','white','code'].includes(draft.background))next.background=draft.background;next.sidebarCollapsed=draft.sidebarCollapsed===true;
+      if(validSources(draft.sources)){next.sources={...draft.sources};if(validSources(draft.previousSources))next.previousSources={...draft.previousSources};}
+      else if(typeof draft.html==='string'){
+        const migrated=legacySources(draft);
+        const oldExample=draft.html.includes('MY LITTLE PLAYGROUND')||draft.html=== '<div class="hello">\n  <h1>{{ title }}</h1>\n  <p>上方写内容，下方看样式。</p>\n  <button @click="count++">点一点 · {{ count }}</button>\n</div>';
+        if(oldExample)next.previousSources=migrated;else next.sources=migrated;
+      }
+    }
+    return next;
+  }
+  $('toggleSidebar').addEventListener('click',()=>setSidebar(!state.sidebarCollapsed));
+  $('miniMode').addEventListener('click', toggleMini); $('miniRestore').addEventListener('click', toggleMini);
+  $('miniEdit').addEventListener('click',()=>{miniEditing=!miniEditing;setMini(miniMode);if(miniEditing)$('code').focus({preventScroll:true});});
+  $('starter').addEventListener('click',loadStarter);$('previousDraft').addEventListener('click',swapPrevious);
+  $('splitter').addEventListener('pointerdown',event=>{$('splitter').setPointerCapture(event.pointerId);$('preview').style.pointerEvents='none';});
+  $('splitter').addEventListener('pointermove',event=>{if(!$('splitter').hasPointerCapture(event.pointerId))return;const rect=$('workspace').getBoundingClientRect();resize((event.clientY-rect.top)/rect.height*100);});
+  $('splitter').addEventListener('pointerup',event=>{$('splitter').releasePointerCapture(event.pointerId);$('preview').style.pointerEvents='';save();});
+  $('splitter').addEventListener('lostpointercapture',()=>{$('preview').style.pointerEvents='';});
+  $('splitter').addEventListener('keydown',event=>{if(['ArrowUp','ArrowDown','Home','End'].includes(event.key)){event.preventDefault();resize(event.key==='Home'?25:event.key==='End'?75:state.ratio+(event.key==='ArrowUp'?-3:3));save();}});
+  for(const button of document.querySelectorAll('[data-api]'))button.addEventListener('click',()=>chooseMode('api',button.dataset.api));
+  for(const button of document.querySelectorAll('[data-format]'))button.addEventListener('click',()=>chooseMode('format',button.dataset.format));
+  function edited(){capture();numbers();clearTimeout(saveTimer);saveTimer=setTimeout(save,180);if(composing)return;clearTimeout(timer);timer=setTimeout(run,300);}
+  $('code').addEventListener('input',edited);$('code').addEventListener('compositionstart',()=>{composing=true;clearTimeout(timer);});$('code').addEventListener('compositionend',()=>{composing=false;edited();});
+  $('code').addEventListener('scroll',()=>{$('lines').scrollTop=$('code').scrollTop;});$('code').addEventListener('keyup',numbers);$('code').addEventListener('click',numbers);
+  $('code').addEventListener('keydown',event=>{if(event.key==='Tab'){event.preventDefault();document.execCommand('insertText',false,'  ');}});
+  $('run').addEventListener('click',run);$('width').addEventListener('change',()=>applyWidth($('width').value));$('width').addEventListener('input',()=>$('width').setCustomValidity(''));
+  $('width').addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();applyWidth($('width').value);}});$('fitWidth').addEventListener('click',()=>applyWidth(''));
+  $('background').addEventListener('change',()=>{state.background=$('background').value;run();save();});
+  function exportHTML(){capture();try{native('export',documentHTML(state));}catch(error){showError('无法导出：'+error.message);}}
+  $('export').addEventListener('click',exportHTML);
+  window.studio={
+    run,save,exportHTML,setMini,
+    saved(ok){$('saveStatus').textContent=ok?'已保存到本机':'保存失败，请导出备份';},
+    restore(draft){
+      if(booted)return;loading=true;state=restoreState(draft);showEditor();resize(state.ratio);applyWidth(state.width,false);setSidebar(state.sidebarCollapsed,false);$('background').value=state.background;
+      loading=false;booted=true;$('saveStatus').textContent=draft?'已恢复本机草稿':'本机草稿 · 自动保存';run();
+    },
+    async selfTest(){
+      const checks=[],before=JSON.parse(JSON.stringify(state)),check=(name,passed,detail='')=>checks.push({name,passed:!!passed,...(passed?{}:{detail})});
+      const probe=(source,format,expression,extra={})=>new Promise(resolve=>{
+        const token='test-'+Math.random(),frame=document.createElement('iframe');frame.sandbox='allow-scripts';frame.hidden=true;let done=false;
+        const finish=result=>{if(done)return;done=true;clearTimeout(timeout);window.removeEventListener('message',receive);frame.remove();resolve(result);};
+        const receive=event=>{if(event.source===frame.contentWindow&&event.data?.probe===token)finish(event.data);};window.addEventListener('message',receive);
+        const timeout=setTimeout(()=>finish({ok:false,error:'preview timeout'}),3500);
+        const test=`setTimeout(async()=>{try{${expression};parent.postMessage({probe:${JSON.stringify(token)},ok:true},'*')}catch(e){parent.postMessage({probe:${JSON.stringify(token)},ok:false,error:String(e)},'*')}},100)`;
+        const snapshot={...initial,...extra,format,sources:{...starters(),['composition-'+format]:source},api:'composition'};
+        try{const html=documentHTML(snapshot);const end=html.lastIndexOf('</body>');frame.srcdoc=html.slice(0,end)+`<script>${escapeScript(test)}<\/script>`+html.slice(end);document.body.append(frame);}catch(error){finish({ok:false,error:String(error)});}
+      });
+      const verify=async(name,source,format,expression,extra)=>{const result=await probe(source,format,expression,extra);check(name,result.ok,result.error);};
+      await verify('官方开始 HTML 原样渲染',startHTML,'html',`if(document.querySelector('h1').textContent!=='Hello World!')throw Error('Hello World');if(document.querySelector('article'))throw Error('custom demo remained')`);
+      const composition='<script type="module">import { createApp, ref } from "vue";createApp({setup(){const count=ref(0);return {count}}}).mount("#app")<\/script><div id="app"><button @click="count++">{{count}}</button></div>';
+      await verify('官方 HTML 组合式导入与挂载',composition,'html',`const b=document.querySelector('button');b.click();await Vue.nextTick();if(b.textContent!=='1')throw Error('reactivity')`);
+      const options='<script type="module">import {createApp} from "vue";createApp({data(){return {title:"Options"}}}).mount("#app")<\/script><div id="app"><h1>{{title}}</h1></div>';
+      await verify('官方 HTML 选项式 data',options,'html',`if(document.querySelector('h1').textContent!=='Options')throw Error('data')`);
+      const setupSFC='<script setup>import { ref } from "vue";const count=ref(1)<\/script><template><button class="test" @click="count++">{{count}}</button></template><style scoped>.test{padding:17px}</style>';
+      await verify('标准 script setup 与 scoped 样式',setupSFC,'sfc',`const b=document.querySelector('button');b.click();await Vue.nextTick();if(b.textContent!=='2'||getComputedStyle(b).paddingTop!=='17px')throw Error('setup or scoped')`);
+      await verify('标准单文件选项式','<script>export default {data(){return {title:"Options"}}}<\/script><template><h1>{{title}}</h1></template>','sfc',`if(document.querySelector('h1').textContent!=='Options')throw Error('SFC')`);
+      await verify('同文件 HTML CSS 与底色覆盖','<style>body{background:white!important;color:#123456}h1{padding:19px}</style>'+startHTML,'html',`if(getComputedStyle(document.body).backgroundColor!=='rgb(48, 48, 48)'||getComputedStyle(document.querySelector('h1')).paddingTop!=='19px')throw Error('style')`);
+      await verify('白底切换保留文字色','<style>body{color:#123456}</style>'+startHTML,'html',`if(getComputedStyle(document.body).backgroundColor!=='rgb(255, 255, 255)'||getComputedStyle(document.body).color!=='rgb(18, 52, 86)')throw Error('palette')`,{background:'white'});
+      await verify('跟随代码背景','<style>body{background:#123456}</style>'+startHTML,'html',`if(getComputedStyle(document.body).backgroundColor!=='rgb(18, 52, 86)')throw Error('source background')`,{background:'code'});
+      await verify('模块运行错误提示','<script type="module">throw Error("test failure")<\/script>'+startHTML,'html',`if(!window.__previewError.includes('test failure'))throw Error('error missing')`);
+      await verify('预览来源隔离',startHTML,'html',`let blocked=false;try{void parent.document.body}catch(e){blocked=true}if(!blocked)throw Error('parent access')`);
+      state={...initial,sources:starters()};showEditor();check('HTML 仅显示 index.html',!$('tab-html').hidden&&$('tab-sfc').hidden&&document.querySelectorAll('[data-tab]:not([hidden])').length===1);
+      $('code').value='<h1>我的代码</h1>';capture();chooseMode('format','sfc');check('单文件显示 App.vue',!$('tab-sfc').hidden&&$('tab-html').hidden&&$('code').value===startSFC);
+      chooseMode('api','options');check('四种模式初始内容与网页一致',$('code').value===startSFC);chooseMode('format','html');chooseMode('api','composition');check('切换模式保留手写内容',$('code').value==='<h1>我的代码</h1>');
+      loadStarter();check('开始示例为 Hello World',$('code').value===startHTML);swapPrevious();check('可恢复之前的草稿',$('code').value==='<h1>我的代码</h1>');
+      const migrated=restoreState({html:'<h1>{{title}}</h1>',js:'return {title:"旧稿"}',css:'h1{color:red}'});check('旧版编辑内容转换为完整 HTML',migrated.sources['composition-html'].includes(".mount('#app')")&&migrated.sources['composition-html'].includes('旧稿'));
+      const legacyDefault=restoreState({html:'<article>MY LITTLE PLAYGROUND</article>',js:'return {}'});check('旧默认示例替换且保留恢复副本',legacyDefault.sources['composition-html']===startHTML&&!!legacyDefault.previousSources);
+      applyWidth('414',false);check('自定义预览宽度',$('preview').style.width==='414px');applyWidth('',false);check('自适应预览宽度',$('preview').style.width==='100%');
+      setSidebar(true,false);check('侧栏收起',$('toggleSidebar').getAttribute('aria-expanded')==='false');setSidebar(false,false);check('侧栏展开',$('toggleSidebar').getAttribute('aria-expanded')==='true');
+      check('导出内置离线 Vue',documentHTML({...initial,sources:starters()}).includes('Vue.createApp'));
+      const sourceBeforeMini=$('code').value, sourcesBeforeMini=JSON.stringify(state.sources), frameBeforeMini=$('preview'), generationBeforeMini=generation;
+      setMini(true);check('迷你模式显示预览并隐藏编辑区',document.body.classList.contains('mini-mode')&&getComputedStyle($('editorPane')).display==='none');
+      $('miniEdit').click();check('迷你窗口可展开编辑',getComputedStyle($('editorPane')).display!=='none');
+      setMini(false);check('迷你切换保留代码与原始预览',$('code').value===sourceBeforeMini&&JSON.stringify(state.sources)===sourcesBeforeMini&&$('preview')===frameBeforeMini&&generation===generationBeforeMini);
+      setMini(true);if(!miniEditing)$('miniEdit').click();
+      const miniToken='mini-edit-'+Math.random();
+      const miniRendered=new Promise(resolve=>{
+        const timeout=setTimeout(()=>{window.removeEventListener('message',receive);resolve(false);},2200);
+        const receive=event=>{if(event.source===$('preview').contentWindow&&event.data?.miniEditTest===miniToken){clearTimeout(timeout);window.removeEventListener('message',receive);resolve(event.data.text==='迷你编辑成功');}};
+        window.addEventListener('message',receive);
+      });
+      state.format='html';showEditor();
+      $('code').value=`<h1>迷你编辑成功</h1><script>parent.postMessage({miniEditTest:${JSON.stringify(miniToken)},text:document.querySelector('h1').textContent},'*')<\/script>`;
+      $('code').dispatchEvent(new Event('input',{bubbles:true}));
+      check('迷你窗口输入代码后实时更新预览',await miniRendered);
+      clearTimeout(timer);clearTimeout(saveTimer);
+      miniEditing=false;setMini(false);
+      state=before;showEditor();resize(state.ratio);applyWidth(state.width,false);setSidebar(state.sidebarCollapsed,false);$('background').value=state.background;run();return {passed:checks.every(item=>item.passed),checks};
+    }
+  };
+  native('ready','');if(!window.webkit?.messageHandlers?.native)window.studio.restore(null);
+})();

@@ -1,0 +1,63 @@
+Vue 样式台 · 1.3
+适用于 Apple Silicon（M 系列）Mac，macOS 11 或更新版本。
+
+安装与使用
+1. 打开 DMG，将“Vue 样式台”拖进 Applications（应用程序）。
+2. 双击应用。上方编辑内容，下方即时查看样式。
+3. 上方选择“组合式 / 选项式”API，以及“HTML / 单文件组件”。
+4. HTML 模式只有 index.html，和 Vue 官方教程一致：模板、style 与 script 均写在同一文件。
+5. HTML 组合式写法：<script type="module"> 中 import { createApp, ref } from 'vue'，通过 createApp({ setup() { ... } }).mount('#app') 挂载。
+6. HTML 选项式写法：import { createApp } from 'vue'，通过 createApp({ data() { ... }, methods: { ... } }).mount('#app') 挂载。
+7. 单文件模式只有 App.vue；组合式使用 script setup，选项式使用 script 与 export default，均支持 template 与 style scoped。
+8. 开始内容与官方教程第一步相同：HTML 为包含 Hello World! 的 div#app；单文件为包含 Hello World! 的 template。第一步没有组件逻辑，所以选择两种 API 时内容相同。
+9. 四种模式分别保存。手写代码切换时保留，不对代码进行猜测或强制转换。API 选择不阻止用户编写另一种 Vue API，和 Vue 编译器一样按实际源码执行。
+10. 左侧“开始示例”载入 Hello World!；“切换上次草稿”可来回恢复载入前的内容或旧版草稿。
+
+功能
+- 普通窗口可继续缩小，工具栏和编辑预览区随窗口自动紧凑排布。
+- 点击上方“迷你窗口”或按 Command+Shift+M，在普通与迷你窗口间切换。
+- 迷你窗口默认只显示预览；点击“编辑”展开原编辑区，点击“展开”恢复普通窗口。
+- 两种模式复用同一页面和预览，不会因为切换窗口而重置代码、按钮计数等交互状态；改变源代码或手动运行仍会重新渲染。
+- 普通和迷你窗口各自记住尺寸及位置。支持菜单栏“窗口置顶”。
+- Logo、标题与导出入口放在左侧栏，可点击顶部箭头收起或展开，状态自动保存。
+- 停止输入约 300 毫秒后自动更新预览；中文输入时等待选词结束。
+- 拖动中间的分隔条，调整上下区域的高度。
+- 预览区下方可输入 240～3840 像素宽度；留空或点击“自适应”填满窗口。
+- 界面与预览默认暗灰色。底色可选暗灰、浅灰、白色或跟随代码。
+- 明确选择的底色优先于 body CSS（含 background !important）；“跟随代码”恢复源码背景。
+- 自动保存四种模式的草稿与上次草稿副本，下次启动恢复。
+- 导出 HTML 含 Vue 运行库，可在浏览器直接离线打开。
+- 关闭窗口后仍留在菜单栏，可从 </> 菜单或 Dock 恢复；Command+Q 完全退出。
+- 菜单栏“窗口置顶”可让小工具浮在其他窗口上方。
+
+快捷键
+Command+Enter：立即刷新预览
+Command+S：保存草稿
+Command+Shift+E：导出 HTML
+Command+Shift+M：切换普通 / 迷你窗口
+Command+W：隐藏窗口
+Command+Q：退出
+
+本机保存位置
+~/Library/Application Support/VueStyleStudio/draft.json
+导出 HTML 前请注意：导出文件包含自己输入的内容与代码。
+
+运行方式
+这是独立 Mac 应用，不依赖 DeepSeek Harness、Node.js、.NET 或本地服务器。
+Vue 3.5.26 已打包，编辑与预览无需联网。
+支持官方教程 index.html 的 Vue 模块导入，运行时自动替换为内置 Vue，不访问 CDN。
+HTML 中没有脚本时只渲染原始 HTML；需要 Vue 指令时自行 createApp(...).mount('#app')，与官方教程一致。
+支持直接粘贴 Vue 单文件组件代码，尚不提供文件导入、npm 包、TypeScript 与多文件工程。
+预览禁止网络请求与表单提交；用户指定的 HTTPS 图片、字体需联网加载。
+底色控制页面画布与 body；组件自己设置的卡片等内部元素背景保留。
+
+发行说明
+此版本在本机 ad-hoc 签名，未使用 Apple Developer ID 或 Apple 公证。
+若另一台 Mac 提示无法验证开发者，可在系统设置“隐私与安全性”中确认打开。
+Vue 及 Vue SFC 编译器使用 MIT 许可证，许可证随应用附带。
+Logo 按最初的绿色 V／设计重新绘制为矢量，界面使用 SVG，Mac 图标包含 16～1024 像素的透明高清版本。
+
+开发
+源码目录 native 为 Swift 原生窗口、菜单栏与保存逻辑；web 为编辑器与 Vue 预览。
+官方开始示例与文件生成规则参考 https://github.com/vuejs/docs/blob/main/src/examples/utils.ts 及 https://github.com/vuejs/docs/blob/main/src/tutorial/src/step-1/App/template.html 。本工具不包含官方完整 15 课教程。
+安装 Xcode Command Line Tools 后，在 Apple Silicon Mac 运行 bash build.sh 即可构建。
