@@ -1,0 +1,163 @@
+name: Vue Style Studio release
+
+on:
+  push:
+    tags: ['vue-style-studio-v*']
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: 'Release tag'
+        required: true
+        default: 'vue-style-studio-v1.3.0'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vue-style-studio-release-${{ inputs.tag_name || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: vue-style-studio/windows
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: vue-style-studio
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: vue-style-studio/windows/package-lock.json
+      - run: npm ci
+      - name: Build unpacked Windows executable
+        run: npm run pack
+      - name: Smoke test actual Windows executable
+        run: |
+          $env:STUDIO_TEST_RESULT = Join-Path $env:RUNNER_TEMP 'vue-studio-self-test.json'
+          $executable = Join-Path $PWD 'dist/win-unpacked/Vue Style Studio.exe'
+          if (!(Test-Path $executable)) { throw "Missing executable: $executable" }
+          $process = Start-Process -FilePath $executable -ArgumentList '--self-test' -PassThru
+          if (!$process.WaitForExit(90000)) { $process.Kill(); throw 'Self-test process timed out' }
+          $process.Refresh()
+          if (Test-Path $env:STUDIO_TEST_RESULT) { Get-Content $env:STUDIO_TEST_RESULT }
+          if ($process.ExitCode -ne 0) { throw "Self-test exited $($process.ExitCode)" }
+          if (!(Test-Path $env:STUDIO_TEST_RESULT)) { throw 'No self-test JSON result' }
+          $result = Get-Content $env:STUDIO_TEST_RESULT -Raw | ConvertFrom-Json
+          if (!$result.passed -or !$result.checks -or @($result.checks | Where-Object { !$_.passed }).Count -gt 0) {
+            Get-Content $env:STUDIO_TEST_RESULT
+            throw 'Self-test assertions failed'
+          }
+          Write-Host "Passed $($result.checks.Count) browser and native checks"
+      - name: Preserve Windows verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-verification-report
+          path: ${{ runner.temp }}/vue-studio-self-test.json
+          if-no-files-found: ignore
+      - name: Package portable executable
+        run: |
+          npm run dist
+          if ($LASTEXITCODE -ne 0) { throw 'Portable packaging failed' }
+          if (!(Test-Path 'dist/Vue-Style-Studio-1.3-Windows-x64-Portable.exe')) { throw 'Portable artifact missing' }
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vue-style-studio-windows
+          path: vue-style-studio/windows/dist/Vue-Style-Studio-1.3-Windows-x64-Portable.exe
+          if-no-files-found: error
+
+  macos:
+    runs-on: macos-15
+    defaults:
+      run:
+        working-directory: vue-style-studio
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: vue-style-studio
+          sparse-checkout-cone-mode: true
+      - name: Build and self-test native Mac app
+        run: |
+          test "$(uname -m)" = arm64
+          bash build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vue-style-studio-macos
+          path: vue-style-studio/dist/Vue-Style-Studio-1.3-AppleSilicon.dmg
+          if-no-files-found: error
+
+  publish:
+    needs: [windows, macos]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            vue-style-studio
+            .github
+          sparse-checkout-cone-mode: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: vue-style-studio-*
+          merge-multiple: true
+          path: release-assets
+      - name: Archive project source without unrelated repository files
+        shell: python
+        run: |
+          import pathlib, subprocess, zipfile
+          tracked = subprocess.check_output(['git', 'ls-files', '-z', '--', 'vue-style-studio', '.github/workflows/vue-style-studio-release.yml']).decode().split('\0')
+          excluded = {'dist', 'artifacts', 'node_modules', '.git', '__pycache__', '.DS_Store', 'draft.json', 'draft.json.tmp'}
+          with zipfile.ZipFile('release-assets/Vue-Style-Studio-1.3-Source.zip', 'w', zipfile.ZIP_DEFLATED) as archive:
+              for name in sorted(filter(None, tracked)):
+                  source = pathlib.Path(name)
+                  if excluded.intersection(source.parts) or source.suffix == '.log' or source.is_symlink():
+                      continue
+                  if name.startswith('vue-style-studio/.github/'):
+                      continue
+                  if source.is_file():
+                      archive.write(source, name)
+      - name: Generate SHA256 checksums
+        working-directory: release-assets
+        run: sha256sum *.exe *.dmg *.zip > SHA256SUMS.txt
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.tag_name || github.ref_name }}
+          target_commitish: ${{ github.sha }}
+          name: Vue 样式台 v1.3.0
+          generate_release_notes: false
+          body: |
+            独立的 Vue 编写与样式预览小工具，支持 Mac 与 Windows。
+
+            - 上方写内容，下方实时预览；支持 HTML 和 Vue 单文件组件、选项式和组合式 API。
+            - 新增迷你窗口：默认预览，点击“编辑”即可在小窗口内编写并即时查看效果。
+            - 普通/迷你窗口切换保留代码和当前预览交互状态，并分别记住尺寸与位置。
+            - 暗灰主题、可收缩侧栏、原始绿色 V／图标，离线 Vue 运行库与自动保存草稿。
+            - Mac 使用 Command+Shift+M、Windows 使用 Ctrl+Shift+M 切换迷你窗口。
+
+            Mac：Apple Silicon，macOS 11 及以上，打开 DMG 后拖入 Applications。
+            Windows：x64 便携 EXE，面向 Windows 10/11，自带运行环境。
+            源码压缩包只包含本工具，不包含仓库里的其他项目。
+
+            本工作流要求两个平台构建和自动化运行检查通过后才发布。Mac 为 ad-hoc 签名，未做 Apple 公证；Windows 未购买代码签名证书。
+            个人草稿、令牌和日志不包含在源码或发行包中。使用 SHA256SUMS.txt 核对下载文件。
+          fail_on_unmatched_files: true
+          files: |
+            release-assets/*.exe
+            release-assets/*.dmg
+            release-assets/*.zip
+            release-assets/SHA256SUMS.txt
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

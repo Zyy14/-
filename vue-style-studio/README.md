@@ -68,7 +68,7 @@ Mac 原生外壳使用 Swift、AppKit 和 WebKit，运行 `bash build.sh` 构建
 
 Windows 外壳使用 Electron，共用 `web` 目录里的编辑与预览功能。在 Windows 上进入 `windows` 目录，运行 `npm ci` 和相应的构建脚本。依赖锁定在该目录的锁文件中。
 
-仓库根目录的 `vue-style-studio-release.yml` 工作流在 Mac 与 Windows 环境分别构建和运行检查，成功后发布 GitHub Release 与 `SHA256SUMS.txt`。发布标签使用 `vue-style-studio-v*`，避免与仓库其他项目混淆。
+源码压缩包包含 `vue-style-studio-release.yml` 工作流模板，用于在 Mac 与 Windows 环境分别构建和运行检查，成功后发布 GitHub Release 与 `SHA256SUMS.txt`。启用时需把模板放到仓库根目录 `.github/workflows`，提交所用 GitHub 令牌需要工作流写权限；仓库源文件本身不代表 Actions 已启用。发布标签使用 `vue-style-studio-v*`，避免与仓库其他项目混淆。
 
 本工具参考 [Vue 官方教程的文件生成规则](https://github.com/vuejs/docs/blob/main/src/examples/utils.ts)，不包含完整 15 课教程或其说明内容。暂不支持 npm 外部依赖、TypeScript、多文件工程或 `.vue` 文件导入。
 
