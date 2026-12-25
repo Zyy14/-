@@ -161,7 +161,7 @@ async function runSelfTest() {
   const result = await execute('window.studio.selfTest()');
   const check = (name, passed) => result.checks.push({ name, passed: !!passed });
   check('原生普通窗口最小尺寸', JSON.stringify(win.getMinimumSize()) === '[280,260]');
-  await execute(`window.__nativeMiniProbe = { source: document.getElementById('code').value, frame: document.getElementById('preview'), runtime: document.getElementById('preview').contentWindow, document: document, srcdoc: document.getElementById('preview').srcdoc };`);
+  await execute(`window.__nativeMiniProbe = { source: document.getElementById('code').value, frame: document.getElementById('preview'), runtime: document.getElementById('preview').contentWindow, document: document, srcdoc: document.getElementById('preview').srcdoc }; true;`);
   const before = win.getBounds();
   await setMini(true);
   check('原生迷你窗口最小尺寸', JSON.stringify(win.getMinimumSize()) === '[280,220]');
