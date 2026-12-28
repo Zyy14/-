@@ -6,7 +6,7 @@
   const initial = {version:3, sources:starters(), previousSources:null, api:'composition', format:'html', ratio:48, width:'', background:'dark', sidebarCollapsed:false};
   let state = {...initial, sources:starters()}, booted = false, composing = false, loading = false;
   let timer, saveTimer, generation = 0, activeToken = '';
-  let miniMode = false, miniEditing = false;
+  let miniMode = false, miniEditing = false, pinned = false;
   const $ = id => document.getElementById(id);
   const native = (action, value) => window.webkit?.messageHandlers?.native?.postMessage({action, value});
   const escapeScript = text => text.replace(/<\/script/gi, '<\\/script');
@@ -25,6 +25,7 @@
     }
     for (const button of document.querySelectorAll('[data-api]')) button.setAttribute('aria-pressed', button.dataset.api === state.api);
     for (const button of document.querySelectorAll('[data-format]')) button.setAttribute('aria-pressed', button.dataset.format === state.format);
+    $('apiChoice').value = state.api; $('formatChoice').value = state.format;
     $('code').value = state.sources[key()];
     $('code').setAttribute('aria-label', state.format === 'sfc' ? 'App.vue 单文件组件代码' : 'index.html 完整页面代码');
     $('hint').textContent = state.format === 'html'
@@ -102,12 +103,19 @@
     document.body.classList.toggle('mini-mode', miniMode);
     document.body.classList.toggle('mini-editing', miniMode && miniEditing);
     $('miniEdit').setAttribute('aria-pressed', miniEditing);
-    $('miniEdit').textContent = miniEditing ? '收起编辑' : '编辑';
+    const editLabel = miniEditing ? '收起编辑区' : '展开编辑区';
+    $('miniEdit').setAttribute('aria-label', editLabel); $('miniEdit').title = editLabel;
     if (previousMode !== miniMode) (miniMode ? $('miniEdit') : $('miniMode')).focus({preventScroll:true});
   }
   function toggleMini() {
     if (window.webkit?.messageHandlers?.native) native('toggleMini', '');
     else setMini(!miniMode);
+  }
+  function setPinned(enabled) {
+    pinned = enabled === true;
+    $('miniPin').setAttribute('aria-pressed', pinned);
+    $('miniPin').setAttribute('aria-label', pinned ? '取消窗口置顶' : '窗口置顶');
+    $('miniPin').title = pinned ? '取消窗口置顶' : '窗口置顶';
   }
   function legacySources(draft) {
     const result=starters(), template=typeof draft.html==='string'?draft.html:startHTML, css=typeof draft.css==='string'?draft.css:'';
@@ -141,6 +149,10 @@
   $('toggleSidebar').addEventListener('click',()=>setSidebar(!state.sidebarCollapsed));
   $('miniMode').addEventListener('click', toggleMini); $('miniRestore').addEventListener('click', toggleMini);
   $('miniEdit').addEventListener('click',()=>{miniEditing=!miniEditing;setMini(miniMode);if(miniEditing)$('code').focus({preventScroll:true});});
+  $('miniPin').addEventListener('click',()=>{if(window.webkit?.messageHandlers?.native)native('togglePin','');else setPinned(!pinned);});
+  for (const action of ['windowMinimize','windowMaximize','windowClose']) $(action).addEventListener('click',()=>native(action,''));
+  $('apiChoice').addEventListener('change',()=>chooseMode('api',$('apiChoice').value));
+  $('formatChoice').addEventListener('change',()=>chooseMode('format',$('formatChoice').value));
   $('starter').addEventListener('click',loadStarter);$('previousDraft').addEventListener('click',swapPrevious);
   $('splitter').addEventListener('pointerdown',event=>{$('splitter').setPointerCapture(event.pointerId);$('preview').style.pointerEvents='none';});
   $('splitter').addEventListener('pointermove',event=>{if(!$('splitter').hasPointerCapture(event.pointerId))return;const rect=$('workspace').getBoundingClientRect();resize((event.clientY-rect.top)/rect.height*100);});
@@ -154,12 +166,12 @@
   $('code').addEventListener('scroll',()=>{$('lines').scrollTop=$('code').scrollTop;});$('code').addEventListener('keyup',numbers);$('code').addEventListener('click',numbers);
   $('code').addEventListener('keydown',event=>{if(event.key==='Tab'){event.preventDefault();document.execCommand('insertText',false,'  ');}});
   $('run').addEventListener('click',run);$('width').addEventListener('change',()=>applyWidth($('width').value));$('width').addEventListener('input',()=>$('width').setCustomValidity(''));
-  $('width').addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();applyWidth($('width').value);}});$('fitWidth').addEventListener('click',()=>applyWidth(''));
+  $('width').addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();applyWidth($('width').value);}});
   $('background').addEventListener('change',()=>{state.background=$('background').value;run();save();});
   function exportHTML(){capture();try{native('export',documentHTML(state));}catch(error){showError('无法导出：'+error.message);}}
   $('export').addEventListener('click',exportHTML);
   window.studio={
-    run,save,exportHTML,setMini,
+    run,save,exportHTML,setMini,setPinned,
     saved(ok){$('saveStatus').textContent=ok?'已保存到本机':'保存失败，请导出备份';},
     restore(draft){
       if(booted)return;loading=true;state=restoreState(draft);showEditor();resize(state.ratio);applyWidth(state.width,false);setSidebar(state.sidebarCollapsed,false);$('background').value=state.background;
@@ -201,6 +213,9 @@
       check('导出内置离线 Vue',documentHTML({...initial,sources:starters()}).includes('Vue.createApp'));
       const sourceBeforeMini=$('code').value, sourcesBeforeMini=JSON.stringify(state.sources), frameBeforeMini=$('preview'), generationBeforeMini=generation;
       setMini(true);check('迷你模式显示预览并隐藏编辑区',document.body.classList.contains('mini-mode')&&getComputedStyle($('editorPane')).display==='none');
+      check('迷你模式无标题栏文字',getComputedStyle(document.querySelector('.previewPane .sectionbar')).display==='none'&&!document.querySelector('.miniBrand'));
+      check('窗口操作均为右上角图标',Array.from(document.querySelectorAll('.actionIcons button')).every(button=>!!button.querySelector('svg')&&!button.textContent.trim()&&!!button.getAttribute('aria-label')));
+      setPinned(true);check('置顶图标反馈状态',$('miniPin').getAttribute('aria-pressed')==='true');setPinned(false);
       $('miniEdit').click();check('迷你窗口可展开编辑',getComputedStyle($('editorPane')).display!=='none');
       setMini(false);check('迷你切换保留代码与原始预览',$('code').value===sourceBeforeMini&&JSON.stringify(state.sources)===sourcesBeforeMini&&$('preview')===frameBeforeMini&&generation===generationBeforeMini);
       setMini(true);if(!miniEditing)$('miniEdit').click();

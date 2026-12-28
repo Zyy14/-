@@ -37,6 +37,7 @@ main { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 1
 .sectionbar { height: 39px; flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 9px; background: var(--panel); border-bottom: 1px solid var(--line); gap: 8px; }
 [role=tablist] { height: 100%; display: flex; gap: 4px; }
 [role=tab] { font: 11px Menlo, Monaco, monospace; border: 0; background: none; border-radius: 0; padding: 0 11px; color: var(--muted); border-bottom: 2px solid transparent; }
+[role=tab] { display: inline-flex; align-items: center; }
 [role=tab][aria-selected=true] { color: var(--accent); border-bottom-color: var(--accent); background: #333; }
 .subtle { padding: 5px 8px; border: 0; background: transparent; font-size: 11px; }
 kbd { font: 10px Menlo, monospace; color: var(--muted); margin-left: 4px; }
@@ -91,24 +92,28 @@ body { flex-direction: row; }
 .appContent footer>span:nth-child(2) { display: none; }
 .sidebar #starter, .sidebar #previousDraft { font-size: 11px; }
 .sidebar.collapsed #starter, .sidebar.collapsed #previousDraft { display: none; }
-.windowModeButton { margin-left: auto; white-space: nowrap; }
-.compactLabel { display: none; }
-.miniToolbar { display: none; flex-shrink: 0; align-items: center; justify-content: space-between; gap: 6px; height: 35px; padding: 3px 8px; border-bottom: 1px solid var(--line); }
-.miniBrand { display: flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 550; }
-.miniBrand img { width: 20px; height: 20px; }
-.miniToolbar>div:last-child { display: flex; gap: 4px; }
+.iconSprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.globalActions { height: 34px; flex-shrink: 0; display: flex; justify-content: flex-end; align-items: center; position: relative; padding: 3px 7px; -webkit-app-region: drag; }
+.miniDragArea { flex: 1; height: 100%; min-width: 8px; -webkit-app-region: drag; }
+.actionIcons { display: flex; align-items: center; gap: 2px; -webkit-app-region: no-drag; }
+.iconButton { width: 26px; height: 26px; border: 0; background: transparent; padding: 5px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; -webkit-app-region: no-drag; }
+.iconButton svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.iconButton[aria-pressed=true] { color: var(--accent); background: #3b4a43; }
+.closeButton:hover { color: #ffd0d0; background: #593338; }
+.miniOnly { display: none; }
+body.mini-mode .miniOnly { display: inline-flex; }
+body.mini-mode .normalOnly { display: none; }
 #miniEdit[aria-pressed=true] { color: var(--accent); background: #414141; }
-body.mini-mode .miniToolbar { display: flex; }
 body.mini-mode .sidebar, body.mini-mode .preferences, body.mini-mode footer { display: none; }
-body.mini-mode main { padding: 6px; }
-body.mini-mode .previewPane { min-height: 0; }
-body.mini-mode .previewsettings, body.mini-mode .editorfoot { display: none; }
+body.mini-mode main { padding: 0 6px 6px; }
+body.mini-mode .previewPane { min-height: 0; border: 0; border-radius: 6px; }
+body.mini-mode .previewsettings, body.mini-mode .editorfoot, body.mini-mode .sectionbar { display: none; }
 body.mini-mode:not(.mini-editing) #editorPane, body.mini-mode:not(.mini-editing) #splitter { display: none; }
 body.mini-mode.mini-editing #editorPane { min-height: 62px; }
-body.mini-mode .sectionbar { height: 31px; padding: 0 7px; }
-body.mini-mode .previewtitle { font-size: 11px; }
 body.mini-mode .codewrap { padding: 5px 0; }
 body.mini-mode #error { max-height: 55px; }
+body.mini-mode { border: 1px solid #44574d; border-radius: 12px; }
+body.mini-mode #previewCanvas { background: var(--editor); }
 @media(max-width:600px) {
   .toolbar.sidebar { width: 38px; padding: 6px 3px; gap: 8px; }
   .sidebar .brand { padding: 0; align-items: center; }
@@ -119,7 +124,6 @@ body.mini-mode #error { max-height: 55px; }
   .preferences { gap: 5px 8px; padding: 7px 8px 0; }
   .preferenceLabel { display: none; }
   .segmented button { padding: 5px 8px; }
-  .windowModeButton { margin-left: 0; padding: 5px 6px; }
   main { padding: 7px 7px 0; }
   #editorPane { min-height: 70px; }
   .previewPane { min-height: 80px; }
@@ -132,8 +136,6 @@ body.mini-mode #error { max-height: 55px; }
   footer { padding: 0 9px; height: 27px; }
 }
 @media(max-width:440px) {
-  .windowModeButton .fullLabel { display: none; }
-  .windowModeButton .compactLabel { display: inline; }
   .toolbar.sidebar { display: none; }
   #renderStatus, .editorfoot { display: none; }
   .codewrap { padding: 7px 0; }
@@ -141,6 +143,7 @@ body.mini-mode #error { max-height: 55px; }
   footer { display: none; }
   #splitter { height: 12px; }
 }
+@media(max-width:360px) { .iconButton { width: 23px; padding: 4px; } .actionIcons { gap: 1px; } }
 @media(max-height:280px) { .previewsettings { display: none; } }
 @media(max-height:400px) {
   .editorfoot, footer { display: none; }

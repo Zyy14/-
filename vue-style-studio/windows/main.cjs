@@ -50,6 +50,13 @@ async function setMini(enabled) {
   saveGeometry();
 }
 
+async function setPinned(enabled) {
+  pinned = enabled === true;
+  win.setAlwaysOnTop(pinned);
+  if (initialized) await execute(`window.studio.setPinned(${pinned})`);
+  refreshTray();
+}
+
 function validBounds(value, minimumHeight) {
   return value && ['width', 'height'].every(key => Number.isFinite(value[key])) && value.width >= 280 && value.height >= minimumHeight &&
     ['x', 'y'].every(key => value[key] === undefined || Number.isFinite(value[key]));
@@ -89,7 +96,7 @@ function refreshTray() {
   if (!tray) return;
   tray.setContextMenu(Menu.buildFromTemplate([
     { label: '显示 vie', click: showWindow },
-    { label: '窗口置顶', type: 'checkbox', checked: pinned, click: item => { pinned = item.checked; win.setAlwaysOnTop(pinned); refreshTray(); } },
+    { label: '窗口置顶', type: 'checkbox', checked: pinned, click: item => setPinned(item.checked).catch(reportError) },
     { label: '迷你模式', type: 'checkbox', checked: mini, click: () => { showWindow(); setMini(!mini).catch(reportError); } },
     { type: 'separator' },
     { label: '退出', click: () => app.quit() }
@@ -141,11 +148,17 @@ ipcMain.on('studio:native', (event, message) => {
   if (action === 'ready' && !initialized) {
     initialized = true;
     (async () => {
+      await execute("document.body.classList.add('windows-shell')");
       await execute(`window.studio.restore(${JSON.stringify(await readDraft())})`);
+      await setPinned(pinned);
       await setMini(mini);
       if (selfTest && !testStarted) { testStarted = true; await runSelfTest(); }
     })().catch(error => selfTest ? finishTest({ passed: false, error: String(error) }) : reportError(error));
   } else if (initialized && action === 'toggleMini') setMini(!mini).catch(reportError);
+  else if (initialized && action === 'togglePin') setPinned(!pinned).catch(reportError);
+  else if (initialized && action === 'windowMinimize') win.minimize();
+  else if (initialized && action === 'windowMaximize') { if (win.isMaximized()) win.unmaximize(); else win.maximize(); }
+  else if (initialized && action === 'windowClose') win.close();
   else if (initialized && typeof value === 'string' && Buffer.byteLength(value, 'utf8') <= 20 * 1024 * 1024) {
     if (action === 'save') saveDraft(value);
     if (action === 'export') exportHTML(value).catch(reportError);
@@ -164,21 +177,37 @@ async function finishTest(result) {
 async function runSelfTest() {
   const result = await execute('window.studio.selfTest()');
   const check = (name, passed) => result.checks.push({ name, passed: !!passed });
+  const waitFor = async predicate => {
+    const deadline = Date.now() + 3000;
+    do {
+      if (await predicate()) return true;
+      await new Promise(resolve => setTimeout(resolve, 20));
+    } while (Date.now() < deadline);
+    return false;
+  };
   check('应用名称 vie', app.getName() === 'vie');
   check('保留原草稿和窗口配置目录', app.getPath('userData') === path.join(app.getPath('appData'), 'Vue Style Studio'));
+  check('普通窗口没有系统标题栏', win.getContentBounds().height === win.getBounds().height);
+  check('Windows 原生窗口控制图标可见', await execute(`document.body.classList.contains('windows-shell') && ['windowMinimize', 'windowMaximize', 'windowClose'].every(id => document.getElementById(id)?.getClientRects().length > 0)`));
   check('原生普通窗口最小尺寸', JSON.stringify(win.getMinimumSize()) === '[280,260]');
   await execute(`window.__nativeMiniProbe = { source: document.getElementById('code').value, frame: document.getElementById('preview'), runtime: document.getElementById('preview').contentWindow, document: document, srcdoc: document.getElementById('preview').srcdoc }; true;`);
   const before = win.getBounds();
   await setMini(true);
   check('原生迷你窗口最小尺寸', JSON.stringify(win.getMinimumSize()) === '[280,220]');
   check('原生迷你模式进入', await execute(`document.body.classList.contains('mini-mode') && getComputedStyle(document.getElementById('editorPane')).display === 'none'`));
+  check('迷你窗口没有系统标题栏', win.getContentBounds().height === win.getBounds().height);
+  await execute("document.getElementById('miniPin').click(); true");
+  check('置顶图标同步原生窗口开启', await waitFor(async () => pinned && win.isAlwaysOnTop() && await execute("document.getElementById('miniPin').getAttribute('aria-pressed') === 'true'")));
   const miniBefore = win.getBounds();
   await setMini(false);
+  check('展开窗口保留置顶状态', pinned && win.isAlwaysOnTop() && await execute("document.getElementById('miniPin').getAttribute('aria-pressed') === 'true'"));
   const after = win.getBounds();
   check('普通窗口尺寸恢复', before.width === after.width && before.height === after.height);
   check('切换保留源码及预览运行时', await execute(`(() => { const p = window.__nativeMiniProbe; return p.source === document.getElementById('code').value && p.frame === document.getElementById('preview') && p.runtime === document.getElementById('preview').contentWindow && p.document === document && p.srcdoc === document.getElementById('preview').srcdoc && !document.body.classList.contains('mini-mode'); })()`));
   await setMini(true);
   check('迷你窗口尺寸恢复', win.getBounds().width === miniBefore.width && win.getBounds().height === miniBefore.height);
+  await execute("document.getElementById('miniPin').click(); true");
+  check('置顶图标同步原生窗口关闭', await waitFor(async () => !pinned && !win.isAlwaysOnTop() && await execute("document.getElementById('miniPin').getAttribute('aria-pressed') === 'false'")));
   await setMini(false);
   check('原生桥仅在主框架', await execute(`!!window.webkit?.messageHandlers?.native && document.getElementById('preview').sandbox.contains('allow-scripts') && !document.getElementById('preview').sandbox.contains('allow-same-origin')`));
   result.passed = result.checks.every(item => item.passed);
@@ -194,7 +223,7 @@ else {
     await readGeometry();
     win = new BrowserWindow({
       ...safeBounds(mini ? miniBounds : normalBounds), minWidth: 280, minHeight: mini ? 220 : 260, title: 'vie', icon,
-      show: !selfTest, autoHideMenuBar: true, backgroundColor: '#303030',
+      show: !selfTest, frame: false, autoHideMenuBar: true, backgroundColor: '#303030',
       webPreferences: {
         preload: path.join(__dirname, 'preload.cjs'), contextIsolation: true,
         sandbox: true, nodeIntegration: false, webviewTag: false, backgroundThrottling: false,

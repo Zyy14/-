@@ -2,6 +2,12 @@ import AppKit
 import WebKit
 import Darwin
 
+// Borderless windows still need to accept keyboard input in the editor.
+final class StudioWindow: NSWindow {
+    override var canBecomeKey: Bool { true }
+    override var canBecomeMain: Bool { true }
+}
+
 /// AppKit owns the desktop lifecycle; the bundled page owns the editor and preview.
 final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptMessageHandler, WKNavigationDelegate, WKUIDelegate {
     private var window: NSWindow!
@@ -13,6 +19,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
     private var changingFrame = false
     private var normalFrame = NSRect.zero
     private var miniFrame = NSRect.zero
+    private var dragMonitor: Any?
+    private var zoomRestoreFrame: NSRect?
     private var entryURL: URL!
     private var initialNavigation = true
     private var ready = false
@@ -74,15 +82,30 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
         webView.uiDelegate = self
         webView.setValue(false, forKey: "drawsBackground")
         webView.setAccessibilityLabel("Vue 样式编辑器和预览")
-        window = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 850, height: 850),
-                          styleMask: [.titled, .closable, .miniaturizable, .resizable],
+        window = StudioWindow(contentRect: NSRect(x: 0, y: 0, width: 850, height: 850),
+                          styleMask: [.borderless, .miniaturizable, .resizable],
                           backing: .buffered, defer: false)
         window.title = "vie"
         window.minSize = NSSize(width: 280, height: 260)
-        window.backgroundColor = NSColor(calibratedWhite: 0.15, alpha: 1)
+        window.isOpaque = false
+        window.backgroundColor = .clear
         window.isReleasedWhenClosed = false
+        window.hasShadow = true
         window.delegate = self
         window.contentView = webView
+        webView.wantsLayer = true
+        webView.layer?.cornerRadius = 12
+        webView.layer?.masksToBounds = true
+        dragMonitor = NSEvent.addLocalMonitorForEvents(matching: .leftMouseDown) { [weak self] event in
+            guard let self = self, event.window === self.window else { return event }
+            let point = event.locationInWindow
+            let controlsWidth: CGFloat = self.mini ? 132 : 310
+            if point.y >= self.window.contentLayoutRect.height - 34 && point.x < self.window.frame.width - controlsWidth {
+                self.window.performDrag(with: event)
+                return nil
+            }
+            return event
+        }
         window.center()
         if !automated {
             if let frame = UserDefaults.standard.string(forKey: "VueStyleStudio.NormalFrame") {
@@ -227,6 +250,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
         let pinned = window.level != .floating
         window.level = pinned ? .floating : .normal
         pinItems.forEach { $0.state = pinned ? .on : .off }
+        if ready { webView.evaluateJavaScript("window.studio.setPinned(\(pinned ? "true" : "false"))", completionHandler: nil) }
     }
     @objc private func runPreview(_ sender: Any?) { callStudio("run") }
     @objc private func saveDraft(_ sender: Any?) { callStudio("save") }
@@ -284,6 +308,27 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
         case "setMini":
             guard ready, let enabled = body["value"] as? Bool else { return }
             setMini(enabled)
+        case "togglePin":
+            guard ready else { return }
+            togglePin(nil)
+        case "windowMinimize":
+            guard ready else { return }
+            window.miniaturize(nil)
+        case "windowMaximize":
+            guard ready else { return }
+            if let area = (window.screen ?? NSScreen.main)?.visibleFrame {
+                if window.frame == area, let previous = zoomRestoreFrame {
+                    window.setFrame(visibleFrame(previous), display: true)
+                    zoomRestoreFrame = nil
+                } else {
+                    zoomRestoreFrame = window.frame
+                    window.setFrame(area, display: true)
+                }
+            }
+        case "windowClose":
+            guard ready else { return }
+            callStudio("save")
+            hideWindow(nil)
         default: break
         }
     }
@@ -300,6 +345,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
             switch result {
             case .success:
                 self.webView.evaluateJavaScript("window.studio.setMini(\(self.mini ? "true" : "false"))", completionHandler: nil)
+                self.webView.evaluateJavaScript("window.studio.setPinned(\(self.window.level == .floating ? "true" : "false"))", completionHandler: nil)
                 if CommandLine.arguments.contains("--mini-edit"), self.mini {
                     self.webView.evaluateJavaScript("document.getElementById('miniEdit').click()", completionHandler: nil)
                 }
@@ -354,7 +400,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
             ["name": "原生窗口支持小尺寸", "passed": window.minSize.width <= 280 && window.minSize.height <= 260],
             ["name": "迷你窗口最小尺寸", "passed": miniMinimum.width <= 280 && miniMinimum.height <= 260],
             ["name": "原生切换复用同一 WebView", "passed": webView === originalWebView],
-            ["name": "展开恢复普通窗口尺寸", "passed": window.frame == originalFrame]
+            ["name": "展开恢复普通窗口尺寸", "passed": window.frame == originalFrame],
+            ["name": "普通与迷你窗口均无系统标题栏", "passed": !window.styleMask.contains(.titled)],
+            ["name": "无边框编辑窗口可接收键盘", "passed": window.canBecomeKey]
         ]
         webView.callAsyncJavaScript("return await window.studio.selfTest();", arguments: [:], in: nil, in: .page) { [weak self] result in
             switch result {
