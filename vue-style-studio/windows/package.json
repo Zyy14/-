@@ -1,6 +1,6 @@
 {
   "name": "vue-style-studio",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "private": true,
   "description": "Offline Vue style studio for Windows",
   "author": "Vue Style Studio",
@@ -16,7 +16,7 @@
   },
   "build": {
     "appId": "com.vue-style-studio.windows",
-    "productName": "Vue Style Studio",
+    "productName": "vie",
     "asar": true,
     "directories": { "output": "dist" },
     "files": ["main.cjs", "preload.cjs", "package.json", "assets/**/*"],
@@ -24,7 +24,7 @@
     "win": {
       "icon": "assets/icon.ico",
       "target": [{ "target": "portable", "arch": ["x64"] }],
-      "artifactName": "Vue-Style-Studio-1.3-Windows-x64-Portable.exe"
+      "artifactName": "vie-1.3.1-Windows-x64-Portable.exe"
     },
     "portable": { "requestExecutionLevel": "user" }
   }

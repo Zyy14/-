@@ -1,15 +1,17 @@
-# Vue 样式台
+# vie
 
 一个在本机编写 Vue、即时查看样式的独立桌面小工具。编辑区在上方，预览区在下方；界面采用暗灰色和绿色 V／图标。
 
+v1.3.1 将应用统一改名为 **vie**，并修复 Dock 图标铺满画布造成的视觉偏大。Mac 图标在 1024 像素画布上采用居中的 832 像素主体和四周 96 像素透明留白，无黑边；旧版草稿及窗口设置继续保留。
+
 ## 下载与安装
 
-前往 [Vue 样式台 v1.3.0 发布页](https://github.com/Zyy14/-/releases/tag/vue-style-studio-v1.3.0)。
+前往 [vie v1.3.1 发布页](https://github.com/Zyy14/-/releases/tag/vie-v1.3.1)。
 
 | 平台 | 下载文件 | 使用方式 |
 | --- | --- | --- |
-| Mac，Apple Silicon | `Vue-Style-Studio-1.3-AppleSilicon.dmg` | 打开 DMG，把应用拖入 Applications |
-| Windows x64 | `Vue-Style-Studio-1.3-Windows-x64-Portable.exe` | 下载后双击运行，无需安装开发环境 |
+| Mac，Apple Silicon | `vie-1.3.1-AppleSilicon.dmg` | 打开 DMG，把应用拖入 Applications |
+| Windows x64 | `vie-1.3.1-Windows-x64-Portable.exe` | 下载后双击运行，无需安装开发环境 |
 
 Mac 版本面向 macOS 11 及以上的 M 系列设备。Windows 版本面向 Windows 10/11 x64，自带 Electron 运行环境；首次打开便携包需要解压运行文件。Mac 使用本机 ad-hoc 签名；发行包未购买 Apple Developer ID 或 Windows 代码签名证书。
 
@@ -68,7 +70,7 @@ Mac 原生外壳使用 Swift、AppKit 和 WebKit，运行 `bash build.sh` 构建
 
 Windows 外壳使用 Electron，共用 `web` 目录里的编辑与预览功能。在 Windows 上进入 `windows` 目录，运行 `npm ci` 和相应的构建脚本。依赖锁定在该目录的锁文件中。
 
-源码压缩包包含 `vue-style-studio-release.yml` 工作流模板，用于在 Mac 与 Windows 环境分别构建和运行检查，成功后发布 GitHub Release 与 `SHA256SUMS.txt`。启用时需把模板放到仓库根目录 `.github/workflows`，提交所用 GitHub 令牌需要工作流写权限；仓库源文件本身不代表 Actions 已启用。发布标签使用 `vue-style-studio-v*`，避免与仓库其他项目混淆。
+源码压缩包包含 `docs/release-workflow-template.yml` 工作流模板，用于在 Mac 与 Windows 环境分别构建和运行检查，成功后发布 GitHub Release 与 `SHA256SUMS.txt`。启用时需把模板放到仓库根目录 `.github/workflows`，提交所用 GitHub 令牌需要工作流写权限；仓库源文件本身不代表 Actions 已启用。发布标签使用 `vie-v*`，避免与仓库其他项目混淆。
 
 本工具参考 [Vue 官方教程的文件生成规则](https://github.com/vuejs/docs/blob/main/src/examples/utils.ts)，不包含完整 15 课教程或其说明内容。暂不支持 npm 外部依赖、TypeScript、多文件工程或 `.vue` 文件导入。
 

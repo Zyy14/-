@@ -77,7 +77,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
         window = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 850, height: 850),
                           styleMask: [.titled, .closable, .miniaturizable, .resizable],
                           backing: .buffered, defer: false)
-        window.title = "Vue 样式台"
+        window.title = "vie"
         window.minSize = NSSize(width: 280, height: 260)
         window.backgroundColor = NSColor(calibratedWhite: 0.15, alpha: 1)
         window.isReleasedWhenClosed = false
@@ -154,12 +154,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
     private func makeMenus() {
         let bar = NSMenu()
         let application = NSMenu()
-        application.addItem(item("显示 Vue 样式台", #selector(showWindow(_:))))
+        application.addItem(item("显示 vie", #selector(showWindow(_:))))
         application.addItem(.separator())
-        let hide = NSMenuItem(title: "隐藏 Vue 样式台", action: #selector(NSApplication.hide(_:)), keyEquivalent: "h")
+        let hide = NSMenuItem(title: "隐藏 vie", action: #selector(NSApplication.hide(_:)), keyEquivalent: "h")
         application.addItem(hide)
         application.addItem(.separator())
-        application.addItem(NSMenuItem(title: "退出 Vue 样式台", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q"))
+        application.addItem(NSMenuItem(title: "退出 vie", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q"))
         let appRoot = NSMenuItem(); appRoot.submenu = application; bar.addItem(appRoot)
 
         let file = NSMenu(title: "文件")
@@ -200,16 +200,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
     private func makeStatusItem() {
         let status = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         status.button?.title = "</>"
-        status.button?.setAccessibilityLabel("Vue 样式台")
+        status.button?.setAccessibilityLabel("vie")
         let menu = NSMenu()
-        menu.addItem(item("显示 Vue 样式台", #selector(showWindow(_:))))
+        menu.addItem(item("显示 vie", #selector(showWindow(_:))))
         let miniItem = item("迷你窗口", #selector(toggleMini(_:)))
         miniItems.append(miniItem); menu.addItem(miniItem)
         miniItem.state = mini ? .on : .off
         let pin = item("窗口置顶", #selector(togglePin(_:)))
         pinItems.append(pin); menu.addItem(pin)
         menu.addItem(.separator())
-        menu.addItem(NSMenuItem(title: "退出 Vue 样式台", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q"))
+        menu.addItem(NSMenuItem(title: "退出 vie", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q"))
         status.menu = menu
         statusItem = status
     }
@@ -401,7 +401,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
 
     private func failLaunch(_ message: String) {
         if selfTesting || screenshotPath != nil { finishSelfTest(["passed": false, "error": message]); return }
-        showError("无法打开 Vue 样式台", message)
+        showError("无法打开 vie", message)
     }
     private func showError(_ title: String, _ message: String) {
         let alert = NSAlert(); alert.messageText = title; alert.informativeText = message
@@ -438,12 +438,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
     }
     func webView(_ webView: WKWebView, runJavaScriptAlertPanelWithMessage message: String, initiatedByFrame frame: WKFrameInfo, completionHandler: @escaping () -> Void) {
         guard frame.isMainFrame, !selfTesting else { completionHandler(); return }
-        let alert = NSAlert(); alert.messageText = "Vue 样式台"; alert.informativeText = message
+        let alert = NSAlert(); alert.messageText = "vie"; alert.informativeText = message
         alert.beginSheetModal(for: window) { _ in completionHandler() }
     }
     func webView(_ webView: WKWebView, runJavaScriptConfirmPanelWithMessage message: String, initiatedByFrame frame: WKFrameInfo, completionHandler: @escaping (Bool) -> Void) {
         guard frame.isMainFrame, !selfTesting else { completionHandler(false); return }
-        let alert = NSAlert(); alert.messageText = "Vue 样式台"; alert.informativeText = message
+        let alert = NSAlert(); alert.messageText = "vie"; alert.informativeText = message
         alert.addButton(withTitle: "确定"); alert.addButton(withTitle: "取消")
         alert.beginSheetModal(for: window) { completionHandler($0 == .alertFirstButtonReturn) }
     }

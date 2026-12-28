@@ -4,6 +4,10 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 
+// Keep existing drafts and window preferences when the public app name changes.
+app.setPath('userData', path.join(app.getPath('appData'), 'Vue Style Studio'));
+app.setName('vie');
+
 const selfTest = process.argv.includes('--self-test');
 if (selfTest) app.disableHardwareAcceleration();
 const webRoot = app.isPackaged ? path.join(process.resourcesPath, 'web') : path.resolve(__dirname, '../web');
@@ -84,7 +88,7 @@ function saveGeometry() {
 function refreshTray() {
   if (!tray) return;
   tray.setContextMenu(Menu.buildFromTemplate([
-    { label: '显示 Vue 样式台', click: showWindow },
+    { label: '显示 vie', click: showWindow },
     { label: '窗口置顶', type: 'checkbox', checked: pinned, click: item => { pinned = item.checked; win.setAlwaysOnTop(pinned); refreshTray(); } },
     { label: '迷你模式', type: 'checkbox', checked: mini, click: () => { showWindow(); setMini(!mini).catch(reportError); } },
     { type: 'separator' },
@@ -160,6 +164,8 @@ async function finishTest(result) {
 async function runSelfTest() {
   const result = await execute('window.studio.selfTest()');
   const check = (name, passed) => result.checks.push({ name, passed: !!passed });
+  check('应用名称 vie', app.getName() === 'vie');
+  check('保留原草稿和窗口配置目录', app.getPath('userData') === path.join(app.getPath('appData'), 'Vue Style Studio'));
   check('原生普通窗口最小尺寸', JSON.stringify(win.getMinimumSize()) === '[280,260]');
   await execute(`window.__nativeMiniProbe = { source: document.getElementById('code').value, frame: document.getElementById('preview'), runtime: document.getElementById('preview').contentWindow, document: document, srcdoc: document.getElementById('preview').srcdoc }; true;`);
   const before = win.getBounds();
@@ -187,7 +193,7 @@ else {
   app.whenReady().then(async () => {
     await readGeometry();
     win = new BrowserWindow({
-      ...safeBounds(mini ? miniBounds : normalBounds), minWidth: 280, minHeight: mini ? 220 : 260, title: 'Vue 样式台', icon,
+      ...safeBounds(mini ? miniBounds : normalBounds), minWidth: 280, minHeight: mini ? 220 : 260, title: 'vie', icon,
       show: !selfTest, autoHideMenuBar: true, backgroundColor: '#303030',
       webPreferences: {
         preload: path.join(__dirname, 'preload.cjs'), contextIsolation: true,
@@ -222,7 +228,7 @@ else {
       }
     });
     if (!selfTest) {
-      tray = new Tray(icon); tray.setToolTip('Vue 样式台');
+      tray = new Tray(icon); tray.setToolTip('vie');
       tray.on('double-click', showWindow); refreshTray();
     }
     await win.loadURL(entryURL);
