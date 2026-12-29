@@ -246,7 +246,11 @@
     if(!composing){rememberSelection();pendingInput=editorSnapshot();}
   });
   $('code').addEventListener('input',event=>{
-    if(!composing&&!event.isComposing)recordEdit(editorSnapshot(),event.inputType||'input',pendingInput);
+    if(!composing&&!event.isComposing){
+      const editor=$('code'),completion=pendingInput&&window.StudioTags.complete({value:editor.value,start:editor.selectionStart,end:editor.selectionEnd,inputType:event.inputType,data:event.data,beforeValue:pendingInput.value,beforeStart:pendingInput.start,beforeEnd:pendingInput.end});
+      if(completion){editor.value=completion.value;editor.setSelectionRange(completion.start,completion.end);}
+      recordEdit(editorSnapshot(),completion?'autoTag':event.inputType||'input',pendingInput);
+    }
     pendingInput=null;edited();
   });
   $('code').addEventListener('compositionstart',()=>{rememberSelection();historyFor().group=null;compositionBefore=editorSnapshot();composing=true;clearTimeout(timer);});
@@ -254,6 +258,10 @@
   $('code').addEventListener('select',rememberSelection);
   $('code').addEventListener('scroll',()=>{$('lines').scrollTop=$('code').scrollTop;});$('code').addEventListener('keyup',numbers);$('code').addEventListener('click',numbers);
   $('code').addEventListener('keydown',event=>{
+    if(event.key==='Enter'&&!composing&&!event.isComposing&&!event.metaKey&&!event.ctrlKey&&!event.altKey&&!event.shiftKey){
+      const before=editorSnapshot(),completion=window.StudioTags.enter(before);
+      if(completion){event.preventDefault();const editor=$('code');editor.value=completion.value;editor.setSelectionRange(completion.start,completion.end);pendingInput=null;recordEdit(editorSnapshot(),'autoTag',before);edited();return;}
+    }
     if(event.key==='Tab'&&!composing){
       event.preventDefault();const before=editorSnapshot(),editor=$('code');
       editor.setRangeText('  ',editor.selectionStart,editor.selectionEnd,'end');
@@ -371,6 +379,19 @@
       const beforeStarter=editor.value;loadStarter();undo();check('载入开始示例可撤销',editor.value===beforeStarter);
       const widthEvent=new KeyboardEvent('keydown',{key:'z',ctrlKey:true,bubbles:true,cancelable:true});$('width').focus();$('width').dispatchEvent(widthEvent);
       check('宽度输入保留原生撤销键',!widthEvent.defaultPrevented);
+      const tagSeed=(value,caret=value.length)=>{state.sources[key()]=value;histories.delete(key());showEditor();focusEditor();editor.setSelectionRange(caret,caret);};
+      tagSeed('<section');input('>');
+      check('输入右尖括号自动补齐标签并保留中间光标',editor.value==='<section></section>'&&editor.selectionStart===9&&editor.selectionEnd===9);
+      check('自动标签与右尖括号一次撤销',undo()&&editor.value==='<section'&&editor.selectionStart===8);
+      check('自动标签重做恢复内容与光标',redo()&&editor.value==='<section></section>'&&editor.selectionStart===9);
+      const enterTag=new KeyboardEvent('keydown',{key:'Enter',bubbles:true,cancelable:true});editor.dispatchEvent(enterTag);
+      check('空标签对回车插入子级缩进',enterTag.defaultPrevented&&editor.value==='<section>\n  \n</section>'&&editor.selectionStart===12);
+      check('标签回车一次撤销重做',undo()&&editor.value==='<section></section>'&&editor.selectionStart===9&&redo()&&editor.value==='<section>\n  \n</section>'&&editor.selectionStart===12);
+      tagSeed('<MyComponent @click="count > 0"');input('>');check('Vue 组件和含比较符属性补齐',editor.value==='<MyComponent @click="count > 0"></MyComponent>');
+      tagSeed('<div');input('>','insertFromPaste');check('粘贴右尖括号不补齐',editor.value==='<div>');
+      tagSeed('<div');editor.dispatchEvent(new CompositionEvent('compositionstart',{bubbles:true}));input('>','insertCompositionText');editor.dispatchEvent(new CompositionEvent('compositionend',{bubbles:true,data:'>'}));check('输入法提交不触发标签补齐',editor.value==='<div>');
+      for(const prefix of ['<script>const text="<div','<style>/* <div']){tagSeed(prefix);input('>');check(prefix.startsWith('<script>')?'脚本字符串不补齐标签':'CSS 注释不补齐标签',editor.value===prefix+'>');}
+      tagSeed('<div');input('>');input('child');undo();check('标签后的文字保持独立撤销',editor.value==='<div></div>');
       clearTimeout(timer);clearTimeout(saveTimer);pendingInput=null;composing=false;
       miniEditing=editingBefore;setMini(miniBefore);state=before;histories=historyBefore;shownKey=shownBefore;showEditor();restoreSelection(selectionBefore);resize(state.ratio);applyWidth(state.width,false);setSidebar(state.sidebarCollapsed,false);$('background').value=state.background;run();return {passed:checks.every(item=>item.passed),checks};
     }

@@ -222,10 +222,12 @@ async function runSelfTest() {
   await setMini(false);
   check('原生桥仅在主框架', await execute(`!!window.webkit?.messageHandlers?.native && document.getElementById('preview').sandbox.contains('allow-scripts') && !document.getElementById('preview').sandbox.contains('allow-same-origin')`));
   const clickElement = async id => {
+    app.focus({ steal: true }); win.focus(); win.webContents.focus();
+    await waitFor(() => execute('document.hasFocus()'));
     const bounds = await execute(`(() => { const r = document.getElementById(${JSON.stringify(id)}).getBoundingClientRect(); return { x: Math.round(r.left + Math.min(r.width / 2, 30)), y: Math.round(r.top + Math.min(r.height / 2, 20)) }; })()`);
     win.webContents.sendInputEvent({ type: 'mouseDown', ...bounds, button: 'left', clickCount: 1 });
     win.webContents.sendInputEvent({ type: 'mouseUp', ...bounds, button: 'left', clickCount: 1 });
-    return waitFor(() => execute(`document.activeElement.id === ${JSON.stringify(id)}`));
+    return waitFor(() => execute(`document.hasFocus() && document.activeElement.id === ${JSON.stringify(id)}`));
   };
   const typeCharacter = character => {
     win.webContents.sendInputEvent({ type: 'keyDown', keyCode: character });
@@ -278,6 +280,45 @@ async function runSelfTest() {
   check('宽度框接收原生输入', await waitFor(() => execute("document.getElementById('width').value === '640'")));
   nativeMenu('editorUndo');
   check('宽度框原生撤销不修改代码历史', await waitFor(() => execute("document.getElementById('width').value === ''")) && await value() === sourceBeforeWidth);
+  // Only reached with --self-test: its ephemeral partition and disabled draft writes
+  // keep these real renderer input probes away from the user's saved workspace.
+  const seedEditor = async (source, caret = source.length) => {
+    await execute(`(() => {
+      const editor = document.getElementById('code'); editor.focus();
+      editor.setSelectionRange(0, editor.value.length);
+      editor.dispatchEvent(new InputEvent('beforeinput', { bubbles: true, cancelable: true, inputType: 'insertFromPaste', data: ${JSON.stringify(source)} }));
+      editor.setRangeText(${JSON.stringify(source)}, 0, editor.value.length, 'end');
+      editor.dispatchEvent(new InputEvent('input', { bubbles: true, inputType: 'insertFromPaste', data: ${JSON.stringify(source)} }));
+      editor.setSelectionRange(${caret}, ${caret});
+    })()`);
+  };
+  const caretAt = position => execute(`document.getElementById('code').selectionStart === ${position} && document.getElementById('code').selectionEnd === ${position}`);
+  await seedEditor('<div');
+  typeCharacter('>');
+  check('真实右尖括号自动闭合标签并定位内部', await waitFor(async () => await value() === '<div></div>' && await caretAt(5)));
+  nativeMenu('editorUndo');
+  check('原生菜单一步撤销自动标签和右尖括号', await waitFor(async () => await value() === '<div' && await caretAt(4)));
+  nativeMenu('editorRedo');
+  check('原生菜单重做自动标签并恢复光标', await waitFor(async () => await value() === '<div></div>' && await caretAt(5)));
+  typeCharacter('Enter');
+  check('真实回车展开标签并缩进', await waitFor(async () => await value() === '<div>\n  \n</div>' && await caretAt(8)));
+  nativeMenu('editorUndo');
+  check('原生菜单一步撤销标签内回车', await waitFor(async () => await value() === '<div></div>' && await caretAt(5)));
+  nativeMenu('editorRedo');
+  check('原生菜单重做标签内回车', await waitFor(async () => await value() === '<div>\n  \n</div>' && await caretAt(8)));
+  const nested = '<div>\n  <span></span>\n</div>';
+  await seedEditor(nested, nested.indexOf('</span>'));
+  typeCharacter('Enter');
+  check('真实回车保留嵌套标签缩进', await waitFor(async () => await value() === '<div>\n  <span>\n    \n  </span>\n</div>' && await caretAt(19)));
+  const css = '<style>\n.foo::after { content: "<span';
+  await seedEditor(css);
+  typeCharacter('>');
+  check('真实输入不补全 style 原始 CSS 内容', await waitFor(async () => await value() === css + '>'));
+  await seedEditor('<img');
+  typeCharacter('>');
+  check('真实输入不补全 img 空元素', await waitFor(async () => await value() === '<img>'));
+  await seedEditor('<article>');
+  check('粘贴完整起始标签不触发自动补全', await value() === '<article>');
   result.passed = result.checks.every(item => item.passed);
   await finishTest(result);
 }
