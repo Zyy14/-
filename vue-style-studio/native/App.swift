@@ -8,6 +8,12 @@ final class StudioWindow: NSWindow {
     override var canBecomeMain: Bool { true }
 }
 
+final class StudioWebView: WKWebView {
+    // Floating borderless windows must accept the activating click as an edit
+    // click; otherwise the first click can leave the textarea without a caret.
+    override func acceptsFirstMouse(for event: NSEvent?) -> Bool { true }
+}
+
 /// AppKit owns the desktop lifecycle; the bundled page owns the editor and preview.
 final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptMessageHandler, WKNavigationDelegate, WKUIDelegate {
     private var window: NSWindow!
@@ -77,7 +83,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
         changingFrame = true
         let configuration = WKWebViewConfiguration()
         configuration.userContentController.add(self, name: "native")
-        webView = WKWebView(frame: NSRect(x: 0, y: 0, width: 850, height: 822), configuration: configuration)
+        webView = StudioWebView(frame: NSRect(x: 0, y: 0, width: 850, height: 822), configuration: configuration)
         webView.navigationDelegate = self
         webView.uiDelegate = self
         webView.setValue(false, forKey: "drawsBackground")
@@ -98,9 +104,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
         webView.layer?.masksToBounds = true
         dragMonitor = NSEvent.addLocalMonitorForEvents(matching: .leftMouseDown) { [weak self] event in
             guard let self = self, event.window === self.window else { return event }
-            let point = event.locationInWindow
-            let controlsWidth: CGFloat = self.mini ? 132 : 310
-            if point.y >= self.window.contentLayoutRect.height - 34 && point.x < self.window.frame.width - controlsWidth {
+            if !self.selfTesting {
+                NSApp.activate(ignoringOtherApps: true)
+                self.window.makeKeyAndOrderFront(nil)
+            }
+            let point = self.webView.convert(event.locationInWindow, from: nil)
+            let top = self.webView.isFlipped ? point.y : self.webView.bounds.height - point.y
+            let controlsWidth: CGFloat = self.mini ? 190 : 390
+            // Restrict drag handling to the toolbar's empty area. Never swallow
+            // a click in the editor, its line numbers, or preview after a resize.
+            if top >= 0 && top < 32 && point.x >= 0 && point.x < self.webView.bounds.width - controlsWidth {
                 self.window.performDrag(with: event)
                 return nil
             }
@@ -194,11 +207,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
         let fileRoot = NSMenuItem(title: "文件", action: nil, keyEquivalent: ""); fileRoot.submenu = file; bar.addItem(fileRoot)
 
         let edit = NSMenu(title: "编辑")
+        edit.addItem(item("撤销", #selector(undoEditor(_:)), "z"))
+        edit.addItem(item("重做", #selector(redoEditor(_:)), "z", modifiers: [.command, .shift]))
+        edit.addItem(.separator())
         // A nil target lets AppKit route editing to WKWebView's current first responder.
         for (title, action, key, modifiers) in [
-            ("撤销", "undo:", "z", NSEvent.ModifierFlags.command),
-            ("重做", "redo:", "z", [.command, .shift]),
-            ("剪切", "cut:", "x", .command),
+            ("剪切", "cut:", "x", NSEvent.ModifierFlags.command),
             ("复制", "copy:", "c", .command),
             ("粘贴", "paste:", "v", .command),
             ("全选", "selectAll:", "a", .command)
@@ -247,6 +261,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
 
     @objc private func hideWindow(_ sender: Any?) { window.orderOut(nil) }
     @objc private func togglePin(_ sender: Any?) {
+        if !selfTesting {
+            NSApp.activate(ignoringOtherApps: true)
+            window.makeKeyAndOrderFront(nil)
+        }
         let pinned = window.level != .floating
         window.level = pinned ? .floating : .normal
         pinItems.forEach { $0.state = pinned ? .on : .off }
@@ -255,6 +273,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
     @objc private func runPreview(_ sender: Any?) { callStudio("run") }
     @objc private func saveDraft(_ sender: Any?) { callStudio("save") }
     @objc private func exportHTML(_ sender: Any?) { callStudio("exportHTML") }
+    @objc private func undoEditor(_ sender: Any?) { performHistory("undo") }
+    @objc private func redoEditor(_ sender: Any?) { performHistory("redo") }
+    private func performHistory(_ method: String) {
+        guard ready else { return }
+        webView.evaluateJavaScript("(() => { const a=document.activeElement; if(a && a.id!=='code' && (a.tagName==='INPUT' || a.tagName==='TEXTAREA' || a.isContentEditable)) { document.execCommand('\(method)'); } else { window.studio.\(method)(); } return true; })()", completionHandler: nil)
+    }
     private func callStudio(_ method: String) {
         guard ready else { return }
         webView.evaluateJavaScript("window.studio.\(method)()", completionHandler: nil)
@@ -347,7 +371,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
                 self.webView.evaluateJavaScript("window.studio.setMini(\(self.mini ? "true" : "false"))", completionHandler: nil)
                 self.webView.evaluateJavaScript("window.studio.setPinned(\(self.window.level == .floating ? "true" : "false"))", completionHandler: nil)
                 if CommandLine.arguments.contains("--mini-edit"), self.mini {
-                    self.webView.evaluateJavaScript("document.getElementById('miniEdit').click()", completionHandler: nil)
+                    self.webView.evaluateJavaScript("window.studio.focusEditor()", completionHandler: nil)
                 }
                 if self.selfTesting { self.startSelfTest() }
                 else if let path = self.screenshotPath {
@@ -410,8 +434,49 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKSc
                 var output = value as? [String: Any] ?? ["passed": false, "error": "Invalid self-test response."]
                 output["checks"] = (output["checks"] as? [[String: Any]] ?? []) + nativeChecks
                 output["passed"] = output["passed"] as? Bool == true && nativeChecks.allSatisfy { $0["passed"] as? Bool == true }
-                self?.finishSelfTest(output)
+                self?.runNativeEditingTest(output)
             case .failure(let error): self?.finishSelfTest(["passed": false, "error": error.localizedDescription])
+            }
+        }
+    }
+
+    private func runNativeEditingTest(_ initial: [String: Any]) {
+        var output = initial
+        setMini(true)
+        NSApp.activate(ignoringOtherApps: true)
+        window.makeKeyAndOrderFront(nil)
+        webView.callAsyncJavaScript("window.__nativeEditBefore=document.getElementById('code').value;window.studio.focusEditor();const r=document.getElementById('code').getBoundingClientRect();return {x:r.x+18,y:r.y+10};", arguments: [:], in: nil, in: .page) { [weak self] result in
+            guard let self = self else { return }
+            guard case .success(let data) = result, let location = data as? [String: Any],
+                  let x = location["x"] as? Double, let y = location["y"] as? Double else {
+                output["passed"] = false
+                output["error"] = "Unable to locate mini editor for native input test."
+                self.finishSelfTest(output)
+                return
+            }
+            let point = self.webView.convert(NSPoint(x: x, y: self.webView.isFlipped ? y : self.webView.bounds.height - y), to: nil)
+            for type in [NSEvent.EventType.leftMouseDown, .leftMouseUp] {
+                if let event = NSEvent.mouseEvent(with: type, location: point, modifierFlags: [], timestamp: ProcessInfo.processInfo.systemUptime, windowNumber: self.window.windowNumber, context: nil, eventNumber: 1, clickCount: 1, pressure: 1) {
+                    NSApp.sendEvent(event)
+                }
+            }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) {
+                for type in [NSEvent.EventType.keyDown, .keyUp] {
+                    if let event = NSEvent.keyEvent(with: type, location: .zero, modifierFlags: [], timestamp: ProcessInfo.processInfo.systemUptime, windowNumber: self.window.windowNumber, context: nil, characters: "q", charactersIgnoringModifiers: "q", isARepeat: false, keyCode: 12) {
+                        self.window.sendEvent(event)
+                    }
+                }
+                self.webView.callAsyncJavaScript("await new Promise(r=>setTimeout(r,450));const e=document.getElementById('code');const edited=e.value!==window.__nativeEditBefore;const focused=document.activeElement===e;const undone=window.studio.undo()&&e.value===window.__nativeEditBefore;const redone=window.studio.redo()&&e.value!==window.__nativeEditBefore;return {edited,focused,undone,redone};", arguments: [:], in: nil, in: .page) { final in
+                    var checks = output["checks"] as? [[String: Any]] ?? []
+                    if case .success(let value) = final, let values = value as? [String: Any] {
+                        for (key, name) in [("edited", "Mac 迷你窗口原生鼠标点击与键盘输入"), ("focused", "Mac 编辑后预览刷新保持焦点"), ("undone", "Mac 原生输入可撤销"), ("redone", "Mac 原生输入可重做")] {
+                            checks.append(["name": name, "passed": values[key] as? Bool == true])
+                        }
+                    } else { checks.append(["name": "Mac 原生编辑输入验证", "passed": false]) }
+                    output["checks"] = checks
+                    output["passed"] = output["passed"] as? Bool == true && checks.allSatisfy { $0["passed"] as? Bool == true }
+                    self.finishSelfTest(output)
+                }
             }
         }
     }

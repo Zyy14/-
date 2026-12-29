@@ -95,10 +95,11 @@ body { flex-direction: row; }
 .iconSprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 .globalActions { height: 34px; flex-shrink: 0; display: flex; justify-content: flex-end; align-items: center; position: relative; padding: 3px 7px; -webkit-app-region: drag; }
 .miniDragArea { flex: 1; height: 100%; min-width: 8px; -webkit-app-region: drag; }
-.actionIcons { display: flex; align-items: center; gap: 2px; -webkit-app-region: no-drag; }
+.actionIcons { display: flex; align-items: center; gap: 2px; min-width: 0; overflow-x: auto; -webkit-app-region: no-drag; }
 .iconButton { width: 26px; height: 26px; border: 0; background: transparent; padding: 5px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; -webkit-app-region: no-drag; }
 .iconButton svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
 .iconButton[aria-pressed=true] { color: var(--accent); background: #3b4a43; }
+.iconButton:disabled { opacity: .35; cursor: default; background: transparent; }
 .closeButton:hover { color: #ffd0d0; background: #593338; }
 .miniOnly { display: none; }
 body.mini-mode .miniOnly { display: inline-flex; }

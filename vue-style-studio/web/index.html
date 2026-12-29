@@ -17,6 +17,7 @@
     <symbol id="i-sidebar" viewBox="0 0 20 20"><rect x="3" y="3" width="14" height="14" rx="2"/><path d="M7 3v14"/></symbol>
     <symbol id="i-start" viewBox="0 0 20 20"><path d="M5 5v4H1M4 9a6 6 0 1 1 1 6"/></symbol>
     <symbol id="i-back" viewBox="0 0 20 20"><path d="m8 4-5 5 5 5M3 9h8a5 5 0 0 1 5 5v2"/></symbol>
+    <symbol id="i-redo" viewBox="0 0 20 20"><path d="m12 4 5 5-5 5M17 9H9a5 5 0 0 0-5 5v2"/></symbol>
     <symbol id="i-export" viewBox="0 0 20 20"><path d="M10 3v9m-3-3 3 3 3-3M4 13v4h12v-4"/></symbol>
     <symbol id="i-run" viewBox="0 0 20 20"><path d="m6 3 10 7-10 7Z"/></symbol>
     <symbol id="i-pin" viewBox="0 0 20 20"><path d="m7 3 7 0-1 5 3 3v2H5v-2l3-3-1-5ZM10.5 13v5"/></symbol>
@@ -36,12 +37,14 @@
   </aside>
   <div class="appContent">
     <div class="globalActions" aria-label="窗口操作"><div class="miniDragArea" aria-hidden="true"></div><div class="actionIcons">
+      <button id="undo" class="iconButton" aria-label="撤销编辑" title="撤销编辑 · ⌘Z / Ctrl+Z" disabled><svg><use href="#i-back"/></svg></button>
+      <button id="redo" class="iconButton" aria-label="重做编辑" title="重做编辑 · ⌘⇧Z / Ctrl+Y" disabled><svg><use href="#i-redo"/></svg></button>
       <button id="toggleSidebar" class="iconButton normalOnly" aria-label="收起左侧栏" aria-expanded="true" aria-controls="sidebarContent" title="收起左侧栏"><svg><use href="#i-sidebar"/></svg></button>
       <button id="starter" class="iconButton normalOnly" aria-label="载入开始示例" title="载入开始示例（保留当前稿）"><svg><use href="#i-start"/></svg></button>
       <button id="previousDraft" class="iconButton normalOnly" aria-label="切换上次草稿" title="切换上次草稿" hidden><svg><use href="#i-back"/></svg></button>
       <button id="export" class="iconButton normalOnly" aria-label="导出 HTML" title="导出 HTML · ⌘⇧E"><svg><use href="#i-export"/></svg></button>
       <button id="run" class="iconButton normalOnly" aria-label="运行预览" title="运行预览 · ⌘↵"><svg><use href="#i-run"/></svg></button>
-      <button id="miniEdit" class="iconButton miniOnly" aria-label="展开编辑区" aria-pressed="false" title="展开编辑区"><svg><use href="#i-edit"/></svg></button>
+      <button id="miniEdit" class="iconButton miniOnly" aria-label="收起编辑区" aria-pressed="true" title="收起编辑区"><svg><use href="#i-edit"/></svg></button>
       <button id="miniPin" class="iconButton" aria-label="窗口置顶" aria-pressed="false" title="窗口置顶"><svg><use href="#i-pin"/></svg></button>
       <button id="miniMode" class="iconButton normalOnly" aria-label="切换迷你窗口" title="切换迷你窗口 · ⌘⇧M"><svg><use href="#i-mini"/></svg></button>
       <button id="miniRestore" class="iconButton miniOnly" aria-label="展开完整窗口" title="展开完整窗口 · ⌘⇧M"><svg><use href="#i-expand"/></svg></button>

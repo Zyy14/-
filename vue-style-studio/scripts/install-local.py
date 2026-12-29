@@ -14,7 +14,7 @@ legacy_target = desktop_dir / "Vue 样式台.app"
 staged = desktop_dir / "vie-更新.app"
 source = root / "dist/vie.app"
 identifier = "studio.local.VueStyleStudio"
-assert root.name == "vue-style-studio" and source.is_dir()
+assert root.name in {"vie", "vue-style-studio"} and source.is_dir()
 assert target.resolve() == target and staged.resolve() == staged
 assert not staged.exists(), "An unfinished desktop update already exists."
 if target.exists():

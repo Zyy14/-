@@ -8,7 +8,7 @@ if (process.isMainFrame) {
       native: {
         postMessage(message) {
           if (!message || typeof message !== 'object') return;
-          if (!['ready', 'save', 'export', 'toggleMini', 'togglePin', 'windowMinimize', 'windowMaximize', 'windowClose'].includes(message.action)) return;
+          if (!['ready', 'save', 'export', 'toggleMini', 'togglePin', 'focusEditor', 'windowMinimize', 'windowMaximize', 'windowClose'].includes(message.action)) return;
           ipcRenderer.send('studio:native', { action: message.action, value: message.value });
         }
       }

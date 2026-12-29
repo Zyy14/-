@@ -8,7 +8,7 @@ on:
       tag_name:
         description: 'Release tag'
         required: true
-        default: 'vie-v1.3.2'
+        default: 'vie-v1.3.3'
         type: string
 
 permissions:
@@ -67,13 +67,13 @@ jobs:
         run: |
           npm run dist
           if ($LASTEXITCODE -ne 0) { throw 'Portable packaging failed' }
-          if (!(Test-Path 'dist/vie-1.3.2-Windows-x64-Portable.exe')) { throw 'Portable artifact missing' }
+          if (!(Test-Path 'dist/vie-1.3.3-Windows-x64-Portable.exe')) { throw 'Portable artifact missing' }
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'
       - uses: actions/upload-artifact@v4
         with:
           name: vue-style-studio-windows
-          path: vue-style-studio/windows/dist/vie-1.3.2-Windows-x64-Portable.exe
+          path: vue-style-studio/windows/dist/vie-1.3.3-Windows-x64-Portable.exe
           if-no-files-found: error
 
   macos:
@@ -94,7 +94,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: vue-style-studio-macos
-          path: vue-style-studio/dist/vie-1.3.2-AppleSilicon.dmg
+          path: vue-style-studio/dist/vie-1.3.3-AppleSilicon.dmg
           if-no-files-found: error
 
   publish:
@@ -119,7 +119,7 @@ jobs:
           import pathlib, subprocess, zipfile
           tracked = subprocess.check_output(['git', 'ls-files', '-z', '--', 'vue-style-studio', '.github/workflows/vue-style-studio-release.yml']).decode().split('\0')
           excluded = {'dist', 'artifacts', 'node_modules', '.git', '__pycache__', '.DS_Store', 'draft.json', 'draft.json.tmp'}
-          with zipfile.ZipFile('release-assets/vie-1.3.2-Source.zip', 'w', zipfile.ZIP_DEFLATED) as archive:
+          with zipfile.ZipFile('release-assets/vie-1.3.3-Source.zip', 'w', zipfile.ZIP_DEFLATED) as archive:
               for name in sorted(filter(None, tracked)):
                   source = pathlib.Path(name)
                   if excluded.intersection(source.parts) or source.suffix == '.log' or source.is_symlink():
@@ -136,7 +136,7 @@ jobs:
         with:
           tag_name: ${{ inputs.tag_name || github.ref_name }}
           target_commitish: ${{ github.sha }}
-          name: vie v1.3.2
+          name: vie v1.3.3
           generate_release_notes: false
           body: |
             独立的 Vue 编写与样式预览小工具，支持 Mac 与 Windows。

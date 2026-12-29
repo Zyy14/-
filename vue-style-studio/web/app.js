@@ -6,12 +6,75 @@
   const initial = {version:3, sources:starters(), previousSources:null, api:'composition', format:'html', ratio:48, width:'', background:'dark', sidebarCollapsed:false};
   let state = {...initial, sources:starters()}, booted = false, composing = false, loading = false;
   let timer, saveTimer, generation = 0, activeToken = '';
-  let miniMode = false, miniEditing = false, pinned = false;
+  let miniMode = false, miniEditing = true, pinned = false;
   const $ = id => document.getElementById(id);
   const native = (action, value) => window.webkit?.messageHandlers?.native?.postMessage({action, value});
   const escapeScript = text => text.replace(/<\/script/gi, '<\\/script');
   const key = () => state.api + '-' + state.format;
   const capture = () => { if (!loading) state.sources[key()] = $('code').value; };
+  let histories = new Map(), shownKey = '', pendingInput = null, compositionBefore = null, interaction = 0, previewFocus = null;
+  const editorSnapshot = () => {
+    const editor=$('code');
+    return {value:editor.value,start:editor.selectionStart,end:editor.selectionEnd,direction:editor.selectionDirection,top:editor.scrollTop,left:editor.scrollLeft};
+  };
+  const baseline = value => ({value,start:0,end:0,direction:'none',top:0,left:0});
+  function historyFor(name=key()) {
+    if(!histories.has(name))histories.set(name,{entries:[baseline(state.sources[name])],index:0,group:null});
+    return histories.get(name);
+  }
+  function historyButtons() {
+    const history=historyFor();
+    $('undo').disabled=history.index===0; $('redo').disabled=history.index===history.entries.length-1;
+  }
+  function rememberSelection() {
+    if(shownKey!==key())return;
+    const history=historyFor(), snapshot=editorSnapshot();
+    if(history.entries[history.index].value===snapshot.value)history.entries[history.index]=snapshot;
+  }
+  function trimHistory() {
+    let bytes=()=>Array.from(histories.values()).reduce((sum,h)=>sum+h.entries.reduce((n,s)=>n+s.value.length*2+96,0),0);
+    for(const history of histories.values())while(history.entries.length>100&&history.index>0){history.entries.shift();history.index--;}
+    while(bytes()>8*1024*1024){
+      const history=Array.from(histories.values()).find(h=>h.index>0);
+      if(history){history.entries.shift();history.index--;continue;}
+      const redo=Array.from(histories.values()).find(h=>h.entries.length>1);
+      if(!redo)break;redo.entries.pop();
+    }
+  }
+  function recordEdit(snapshot,type='programmatic',before=null,name=key(),now=Date.now()) {
+    const history=historyFor(name), current=history.entries[history.index];
+    if(current.value===snapshot.value){history.entries[history.index]=snapshot;historyButtons();return;}
+    const typing=type==='insertText'&&before&&before.start===before.end&&snapshot.start===snapshot.end;
+    const group=typing&&history.group&&now>=history.group.time&&now-history.group.time<=600&&history.group.end===before.start&&history.index===history.entries.length-1;
+    if(before&&before.value===current.value&&!group)history.entries[history.index]=before;
+    history.entries.splice(history.index+1);
+    if(group)history.entries[history.index]=snapshot;
+    else {history.entries.push(snapshot);history.index++;}
+    history.group=typing?{time:now,end:snapshot.end}:null;
+    trimHistory();historyButtons();
+  }
+  function restoreSelection(snapshot) {
+    const editor=$('code');editor.setSelectionRange(snapshot.start,snapshot.end,snapshot.direction);
+    editor.scrollTop=snapshot.top;editor.scrollLeft=snapshot.left;numbers();
+  }
+  function focusEditor() {
+    if(miniMode&&!miniEditing){miniEditing=true;setMini(true);}
+    $('code').focus({preventScroll:true});return true;
+  }
+  function travelHistory(direction) {
+    if(composing)return false;
+    const history=historyFor(), index=history.index+direction;
+    if(index<0||index>=history.entries.length)return false;
+    focusEditor();
+    rememberSelection();history.group=null;history.index=index;
+    const snapshot=history.entries[index];$('code').value=snapshot.value;restoreSelection(snapshot);
+    pendingInput=null;edited();historyButtons();return true;
+  }
+  const undo=()=>travelHistory(-1), redo=()=>travelHistory(1);
+  function replaceSource(name,value) {
+    if(name===shownKey)rememberSelection();
+    recordEdit(baseline(value),'programmatic',null,name);state.sources[name]=value;
+  }
   function numbers() {
     const editor = $('code'), before = editor.value.slice(0, editor.selectionStart).split('\n');
     $('lines').textContent = Array.from({length:editor.value.split('\n').length}, (_,i) => i+1).join('\n');
@@ -26,7 +89,12 @@
     for (const button of document.querySelectorAll('[data-api]')) button.setAttribute('aria-pressed', button.dataset.api === state.api);
     for (const button of document.querySelectorAll('[data-format]')) button.setAttribute('aria-pressed', button.dataset.format === state.format);
     $('apiChoice').value = state.api; $('formatChoice').value = state.format;
-    $('code').value = state.sources[key()];
+    const changed=shownKey!==key();
+    if(changed||$('code').value!==state.sources[key()]){
+      $('code').value=state.sources[key()];
+      restoreSelection(historyFor().entries[historyFor().index]);
+    }
+    shownKey=key();historyButtons();
     $('code').setAttribute('aria-label', state.format === 'sfc' ? 'App.vue 单文件组件代码' : 'index.html 完整页面代码');
     $('hint').textContent = state.format === 'html'
       ? 'index.html · HTML、style 和 script 写在同一文件；支持从 vue 导入。'
@@ -39,16 +107,17 @@
     capture(); $('saveStatus').textContent = '保存中…'; native('save',JSON.stringify(state));
   }
   function chooseMode(type, value) {
-    capture(); state[type] = value; showEditor(); run(); save();
+    capture();rememberSelection();historyFor().group=null;state[type] = value; showEditor(); run(); save();
   }
   function loadStarter() {
     capture(); state.previousSources = {...state.sources};
-    state.sources[key()] = state.format === 'html' ? startHTML : startSFC;
+    replaceSource(key(),state.format === 'html' ? startHTML : startSFC);
     showEditor(); run(); save();
   }
   function swapPrevious() {
     if (!state.previousSources) return;
-    capture(); const previous = state.previousSources; state.previousSources = {...state.sources}; state.sources = {...previous};
+    capture(); const previous = state.previousSources; state.previousSources = {...state.sources};
+    for(const name of Object.keys(previous))replaceSource(name,previous[name]);
     showEditor(); run(); save();
   }
   function documentHTML(snapshot, token = '') {
@@ -75,12 +144,22 @@
   function showError(message) { $('error').hidden=false; $('error').textContent=message; $('renderStatus').textContent='请检查代码'; }
   function run() {
     capture(); activeToken = `${++generation}-${Math.random().toString(36).slice(2)}`;
+    previewFocus=document.activeElement===$('code')?{snapshot:editorSnapshot(),interaction,token:activeToken}:null;
     $('error').hidden=true; $('error').textContent=''; $('renderStatus').textContent='更新中…';
     try { $('preview').srcdoc=documentHTML(state,activeToken); } catch(error) { showError(error.message || String(error)); }
   }
+  function protectEditorFocus() {
+    const guard=previewFocus,editor=$('code');
+    if(!guard||guard.token!==activeToken||guard.interaction!==interaction||document.activeElement!==$('preview')||(miniMode&&!miniEditing))return;
+    const current=editorSnapshot(),saved=guard.snapshot;
+    if(current.value===saved.value&&current.start===saved.start&&current.end===saved.end){editor.focus({preventScroll:true});restoreSelection(saved);}
+  }
+  $('preview').addEventListener('load',protectEditorFocus);
+  $('preview').addEventListener('pointerenter',()=>{interaction++;});
   window.addEventListener('message',event=>{
     if(event.source!==$('preview').contentWindow || event.data?.studioToken!==activeToken)return;
     if(event.data.type==='error')showError(event.data.message); else if($('error').hidden)$('renderStatus').textContent='已更新';
+    protectEditorFocus();
   });
   function resize(ratio) { state.ratio=Math.min(75,Math.max(25,ratio)); $('editorPane').style.height=state.ratio+'%'; $('splitter').setAttribute('aria-valuenow',Math.round(state.ratio)); }
   function applyWidth(value,persist=true) {
@@ -98,14 +177,14 @@
     const label=collapsed?'展开左侧栏':'收起左侧栏';$('toggleSidebar').setAttribute('aria-label',label);$('toggleSidebar').title=label;if(persist)save();
   }
   function setMini(enabled) {
-    const previousMode = miniMode;
+    const editorFocused=document.activeElement===$('code');
     capture(); miniMode = enabled === true;
     document.body.classList.toggle('mini-mode', miniMode);
     document.body.classList.toggle('mini-editing', miniMode && miniEditing);
     $('miniEdit').setAttribute('aria-pressed', miniEditing);
     const editLabel = miniEditing ? '收起编辑区' : '展开编辑区';
     $('miniEdit').setAttribute('aria-label', editLabel); $('miniEdit').title = editLabel;
-    if (previousMode !== miniMode) (miniMode ? $('miniEdit') : $('miniMode')).focus({preventScroll:true});
+    if(editorFocused&&miniMode&&!miniEditing)$('miniEdit').focus({preventScroll:true});
   }
   function toggleMini() {
     if (window.webkit?.messageHandlers?.native) native('toggleMini', '');
@@ -162,23 +241,53 @@
   for(const button of document.querySelectorAll('[data-api]'))button.addEventListener('click',()=>chooseMode('api',button.dataset.api));
   for(const button of document.querySelectorAll('[data-format]'))button.addEventListener('click',()=>chooseMode('format',button.dataset.format));
   function edited(){capture();numbers();clearTimeout(saveTimer);saveTimer=setTimeout(save,180);if(composing)return;clearTimeout(timer);timer=setTimeout(run,300);}
-  $('code').addEventListener('input',edited);$('code').addEventListener('compositionstart',()=>{composing=true;clearTimeout(timer);});$('code').addEventListener('compositionend',()=>{composing=false;edited();});
+  $('code').addEventListener('beforeinput',event=>{
+    if(event.inputType==='historyUndo'||event.inputType==='historyRedo'){event.preventDefault();(event.inputType==='historyUndo'?undo:redo)();return;}
+    if(!composing){rememberSelection();pendingInput=editorSnapshot();}
+  });
+  $('code').addEventListener('input',event=>{
+    if(!composing&&!event.isComposing)recordEdit(editorSnapshot(),event.inputType||'input',pendingInput);
+    pendingInput=null;edited();
+  });
+  $('code').addEventListener('compositionstart',()=>{rememberSelection();historyFor().group=null;compositionBefore=editorSnapshot();composing=true;clearTimeout(timer);});
+  $('code').addEventListener('compositionend',()=>{composing=false;recordEdit(editorSnapshot(),'composition',compositionBefore);compositionBefore=null;pendingInput=null;edited();});
+  $('code').addEventListener('select',rememberSelection);
   $('code').addEventListener('scroll',()=>{$('lines').scrollTop=$('code').scrollTop;});$('code').addEventListener('keyup',numbers);$('code').addEventListener('click',numbers);
-  $('code').addEventListener('keydown',event=>{if(event.key==='Tab'){event.preventDefault();document.execCommand('insertText',false,'  ');}});
+  $('code').addEventListener('keydown',event=>{
+    if(event.key==='Tab'&&!composing){
+      event.preventDefault();const before=editorSnapshot(),editor=$('code');
+      editor.setRangeText('  ',editor.selectionStart,editor.selectionEnd,'end');
+      recordEdit(editorSnapshot(),'insertTab',before);edited();
+    }
+  });
+  document.addEventListener('keydown',event=>{
+    if(event.key==='Tab')interaction++;
+    if(document.activeElement!==$('code')||event.isComposing||composing||event.altKey||!(event.metaKey||event.ctrlKey))return;
+    const command=event.key.toLowerCase();
+    if(command==='z'||(command==='y'&&event.ctrlKey&&!event.metaKey)){
+      event.preventDefault();(command==='y'||event.shiftKey?redo:undo)();
+    }
+  });
+  const focusActions=new Set(['undo','redo','miniPin','miniMode','miniRestore','miniEdit','run','starter','previousDraft','export','toggleSidebar']);
+  document.addEventListener('pointerdown',event=>{
+    interaction++;
+    if(document.activeElement===$('code')&&focusActions.has(event.target.closest('button')?.id))event.preventDefault();
+  },true);
+  $('undo').addEventListener('click',()=>{focusEditor();undo();});$('redo').addEventListener('click',()=>{focusEditor();redo();});
   $('run').addEventListener('click',run);$('width').addEventListener('change',()=>applyWidth($('width').value));$('width').addEventListener('input',()=>$('width').setCustomValidity(''));
   $('width').addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();applyWidth($('width').value);}});
   $('background').addEventListener('change',()=>{state.background=$('background').value;run();save();});
   function exportHTML(){capture();try{native('export',documentHTML(state));}catch(error){showError('无法导出：'+error.message);}}
   $('export').addEventListener('click',exportHTML);
   window.studio={
-    run,save,exportHTML,setMini,setPinned,
+    run,save,exportHTML,setMini,setPinned,undo,redo,focusEditor,
     saved(ok){$('saveStatus').textContent=ok?'已保存到本机':'保存失败，请导出备份';},
     restore(draft){
-      if(booted)return;loading=true;state=restoreState(draft);showEditor();resize(state.ratio);applyWidth(state.width,false);setSidebar(state.sidebarCollapsed,false);$('background').value=state.background;
+      if(booted)return;loading=true;state=restoreState(draft);histories=new Map();shownKey='';showEditor();resize(state.ratio);applyWidth(state.width,false);setSidebar(state.sidebarCollapsed,false);$('background').value=state.background;
       loading=false;booted=true;$('saveStatus').textContent=draft?'已恢复本机草稿':'本机草稿 · 自动保存';run();
     },
     async selfTest(){
-      const checks=[],before=JSON.parse(JSON.stringify(state)),check=(name,passed,detail='')=>checks.push({name,passed:!!passed,...(passed?{}:{detail})});
+      const checks=[],before=JSON.parse(JSON.stringify(state)),historyBefore=histories,shownBefore=shownKey,selectionBefore=editorSnapshot(),miniBefore=miniMode,editingBefore=miniEditing,check=(name,passed,detail='')=>checks.push({name,passed:!!passed,...(passed?{}:{detail})});
       const probe=(source,format,expression,extra={})=>new Promise(resolve=>{
         const token='test-'+Math.random(),frame=document.createElement('iframe');frame.sandbox='allow-scripts';frame.hidden=true;let done=false;
         const finish=result=>{if(done)return;done=true;clearTimeout(timeout);window.removeEventListener('message',receive);frame.remove();resolve(result);};
@@ -202,7 +311,7 @@
       await verify('跟随代码背景','<style>body{background:#123456}</style>'+startHTML,'html',`if(getComputedStyle(document.body).backgroundColor!=='rgb(18, 52, 86)')throw Error('source background')`,{background:'code'});
       await verify('模块运行错误提示','<script type="module">throw Error("test failure")<\/script>'+startHTML,'html',`if(!window.__previewError.includes('test failure'))throw Error('error missing')`);
       await verify('预览来源隔离',startHTML,'html',`let blocked=false;try{void parent.document.body}catch(e){blocked=true}if(!blocked)throw Error('parent access')`);
-      state={...initial,sources:starters()};showEditor();check('HTML 仅显示 index.html',!$('tab-html').hidden&&$('tab-sfc').hidden&&document.querySelectorAll('[data-tab]:not([hidden])').length===1);
+      state={...initial,sources:starters()};histories=new Map();shownKey='';showEditor();check('HTML 仅显示 index.html',!$('tab-html').hidden&&$('tab-sfc').hidden&&document.querySelectorAll('[data-tab]:not([hidden])').length===1);
       $('code').value='<h1>我的代码</h1>';capture();chooseMode('format','sfc');check('单文件显示 App.vue',!$('tab-sfc').hidden&&$('tab-html').hidden&&$('code').value===startSFC);
       chooseMode('api','options');check('四种模式初始内容与网页一致',$('code').value===startSFC);chooseMode('format','html');chooseMode('api','composition');check('切换模式保留手写内容',$('code').value==='<h1>我的代码</h1>');
       loadStarter();check('开始示例为 Hello World',$('code').value===startHTML);swapPrevious();check('可恢复之前的草稿',$('code').value==='<h1>我的代码</h1>');
@@ -212,11 +321,11 @@
       setSidebar(true,false);check('侧栏收起',$('toggleSidebar').getAttribute('aria-expanded')==='false');setSidebar(false,false);check('侧栏展开',$('toggleSidebar').getAttribute('aria-expanded')==='true');
       check('导出内置离线 Vue',documentHTML({...initial,sources:starters()}).includes('Vue.createApp'));
       const sourceBeforeMini=$('code').value, sourcesBeforeMini=JSON.stringify(state.sources), frameBeforeMini=$('preview'), generationBeforeMini=generation;
-      setMini(true);check('迷你模式显示预览并隐藏编辑区',document.body.classList.contains('mini-mode')&&getComputedStyle($('editorPane')).display==='none');
+      miniEditing=true;setMini(true);check('迷你模式默认显示编辑区',document.body.classList.contains('mini-mode')&&getComputedStyle($('editorPane')).display!=='none');
       check('迷你模式无标题栏文字',getComputedStyle(document.querySelector('.previewPane .sectionbar')).display==='none'&&!document.querySelector('.miniBrand'));
       check('窗口操作均为右上角图标',Array.from(document.querySelectorAll('.actionIcons button')).every(button=>!!button.querySelector('svg')&&!button.textContent.trim()&&!!button.getAttribute('aria-label')));
       setPinned(true);check('置顶图标反馈状态',$('miniPin').getAttribute('aria-pressed')==='true');setPinned(false);
-      $('miniEdit').click();check('迷你窗口可展开编辑',getComputedStyle($('editorPane')).display!=='none');
+      $('miniEdit').click();check('迷你窗口可收起编辑',getComputedStyle($('editorPane')).display==='none');$('miniEdit').click();check('迷你窗口可展开编辑',getComputedStyle($('editorPane')).display!=='none');
       setMini(false);check('迷你切换保留代码与原始预览',$('code').value===sourceBeforeMini&&JSON.stringify(state.sources)===sourcesBeforeMini&&$('preview')===frameBeforeMini&&generation===generationBeforeMini);
       setMini(true);if(!miniEditing)$('miniEdit').click();
       const miniToken='mini-edit-'+Math.random();
@@ -230,8 +339,40 @@
       $('code').dispatchEvent(new Event('input',{bubbles:true}));
       check('迷你窗口输入代码后实时更新预览',await miniRendered);
       clearTimeout(timer);clearTimeout(saveTimer);
-      miniEditing=false;setMini(false);
-      state=before;showEditor();resize(state.ratio);applyWidth(state.width,false);setSidebar(state.sidebarCollapsed,false);$('background').value=state.background;run();return {passed:checks.every(item=>item.passed),checks};
+      miniEditing=true;setMini(false);state={...initial,sources:starters()};histories=new Map();shownKey='';showEditor();focusEditor();
+      const editor=$('code'), input=(text,type='insertText')=>{
+        editor.dispatchEvent(new InputEvent('beforeinput',{bubbles:true,cancelable:true,inputType:type,data:text}));
+        editor.setRangeText(text,editor.selectionStart,editor.selectionEnd,'end');
+        editor.dispatchEvent(new InputEvent('input',{bubbles:true,inputType:type,data:text}));
+      };
+      editor.setSelectionRange(3,3);input('a');input('b');
+      check('连续输入合并并恢复撤销光标',undo()&&editor.value===startHTML&&editor.selectionStart===3);
+      check('重做恢复输入和光标',redo()&&editor.value===startHTML.slice(0,3)+'ab'+startHTML.slice(3)&&editor.selectionStart===5);
+      input('PASTE','insertFromPaste');undo();check('粘贴为独立历史',editor.value.includes('ab')&&!editor.value.includes('PASTE'));
+      input('x');check('分支编辑清除重做',!redo()&&$('redo').disabled);
+      const compositionStart=editor.value;
+      editor.dispatchEvent(new CompositionEvent('compositionstart',{bubbles:true}));
+      input('中','insertCompositionText');input('文','insertCompositionText');
+      editor.dispatchEvent(new CompositionEvent('compositionend',{bubbles:true,data:'中文'}));
+      undo();check('输入法整次组合只撤销一步',editor.value===compositionStart);redo();check('输入法可重做',editor.value.includes('中文'));
+      const selection=editor.selectionStart;showEditor();check('相同内容显示不重置光标',editor.selectionStart===selection);
+      const historyLength=historyFor().entries.length, snapshot=editorSnapshot();
+      recordEdit({...snapshot,value:snapshot.value+'1',start:snapshot.end+1,end:snapshot.end+1},'insertText',snapshot,key(),1000);
+      const timed=historyFor().entries[historyFor().index];
+      recordEdit({...timed,value:timed.value+'2',start:timed.end+1,end:timed.end+1},'insertText',timed,key(),1701);
+      check('超过600毫秒输入分组',historyFor().entries.length===historyLength+2);
+      // Return the textarea to the synthetic history's current snapshot before exercising UI actions.
+      editor.value=historyFor().entries[historyFor().index].value;capture();focusEditor();
+      const pinDown=new PointerEvent('pointerdown',{bubbles:true,cancelable:true});$('miniPin').dispatchEvent(pinDown);setPinned(true);
+      check('置顶操作保留编辑焦点',pinDown.defaultPrevented&&document.activeElement===editor);setPinned(false);
+      setMini(true);setMini(false);check('布局切换保留编辑焦点',document.activeElement===editor);
+      const source=editor.value;chooseMode('format','sfc');chooseMode('format','html');undo();
+      check('模式切换保留独立历史',editor.value!==source);redo();
+      const beforeStarter=editor.value;loadStarter();undo();check('载入开始示例可撤销',editor.value===beforeStarter);
+      const widthEvent=new KeyboardEvent('keydown',{key:'z',ctrlKey:true,bubbles:true,cancelable:true});$('width').focus();$('width').dispatchEvent(widthEvent);
+      check('宽度输入保留原生撤销键',!widthEvent.defaultPrevented);
+      clearTimeout(timer);clearTimeout(saveTimer);pendingInput=null;composing=false;
+      miniEditing=editingBefore;setMini(miniBefore);state=before;histories=historyBefore;shownKey=shownBefore;showEditor();restoreSelection(selectionBefore);resize(state.ratio);applyWidth(state.width,false);setSidebar(state.sidebarCollapsed,false);$('background').value=state.background;run();return {passed:checks.every(item=>item.passed),checks};
     }
   };
   native('ready','');if(!window.webkit?.messageHandlers?.native)window.studio.restore(null);

@@ -19,9 +19,9 @@ stage="$(mktemp -d "$output_root/installer.XXXXXX")"
 ditto "$app_bundle" "$stage/vie.app"
 cp "$project_root/使用说明.txt" "$stage/使用说明.txt"
 ln -s /Applications "$stage/Applications"
-image="$output_root/vie-1.3.2-AppleSilicon.dmg"
+image="$output_root/vie-1.3.3-AppleSilicon.dmg"
 if [[ -e "$image" ]]; then
-  image="$output_root/vie-1.3.2-AppleSilicon-$(date +%Y%m%d-%H%M%S).dmg"
+  image="$output_root/vie-1.3.3-AppleSilicon-$(date +%Y%m%d-%H%M%S).dmg"
 fi
 hdiutil create -volname 'vie' -srcfolder "$stage" -format UDZO "$image"
 hdiutil verify "$image"

@@ -25,6 +25,16 @@ function showWindow() {
   win.show(); win.focus();
 }
 
+async function editHistory(action) {
+  const handled = await execute(`(() => {
+    const active = document.activeElement;
+    if (active?.id !== 'code' && !['undo', 'redo'].includes(active?.id)) return false;
+    window.studio.${action}();
+    return true;
+  })()`);
+  if (!handled) win.webContents[action]();
+}
+
 function safeBounds(bounds) {
   const display = screen.getDisplayMatching({ x: bounds.x ?? 0, y: bounds.y ?? 0, width: bounds.width, height: bounds.height }).workArea;
   bounds = { ...bounds, width: Math.min(bounds.width, display.width), height: Math.min(bounds.height, display.height) };
@@ -156,6 +166,7 @@ ipcMain.on('studio:native', (event, message) => {
     })().catch(error => selfTest ? finishTest({ passed: false, error: String(error) }) : reportError(error));
   } else if (initialized && action === 'toggleMini') setMini(!mini).catch(reportError);
   else if (initialized && action === 'togglePin') setPinned(!pinned).catch(reportError);
+  else if (initialized && action === 'focusEditor') { win.focus(); win.webContents.focus(); }
   else if (initialized && action === 'windowMinimize') win.minimize();
   else if (initialized && action === 'windowMaximize') { if (win.isMaximized()) win.unmaximize(); else win.maximize(); }
   else if (initialized && action === 'windowClose') win.close();
@@ -194,7 +205,7 @@ async function runSelfTest() {
   const before = win.getBounds();
   await setMini(true);
   check('原生迷你窗口最小尺寸', JSON.stringify(win.getMinimumSize()) === '[280,220]');
-  check('原生迷你模式进入', await execute(`document.body.classList.contains('mini-mode') && getComputedStyle(document.getElementById('editorPane')).display === 'none'`));
+  check('原生迷你模式默认显示编辑区', await execute(`document.body.classList.contains('mini-mode') && getComputedStyle(document.getElementById('editorPane')).display !== 'none'`));
   check('迷你窗口没有系统标题栏', win.getContentBounds().height === win.getBounds().height);
   await execute("document.getElementById('miniPin').click(); true");
   check('置顶图标同步原生窗口开启', await waitFor(async () => pinned && win.isAlwaysOnTop() && await execute("document.getElementById('miniPin').getAttribute('aria-pressed') === 'true'")));
@@ -210,6 +221,63 @@ async function runSelfTest() {
   check('置顶图标同步原生窗口关闭', await waitFor(async () => !pinned && !win.isAlwaysOnTop() && await execute("document.getElementById('miniPin').getAttribute('aria-pressed') === 'false'")));
   await setMini(false);
   check('原生桥仅在主框架', await execute(`!!window.webkit?.messageHandlers?.native && document.getElementById('preview').sandbox.contains('allow-scripts') && !document.getElementById('preview').sandbox.contains('allow-same-origin')`));
+  const clickElement = async id => {
+    const bounds = await execute(`(() => { const r = document.getElementById(${JSON.stringify(id)}).getBoundingClientRect(); return { x: Math.round(r.left + Math.min(r.width / 2, 30)), y: Math.round(r.top + Math.min(r.height / 2, 20)) }; })()`);
+    win.webContents.sendInputEvent({ type: 'mouseDown', ...bounds, button: 'left', clickCount: 1 });
+    win.webContents.sendInputEvent({ type: 'mouseUp', ...bounds, button: 'left', clickCount: 1 });
+    return waitFor(() => execute(`document.activeElement.id === ${JSON.stringify(id)}`));
+  };
+  const typeCharacter = character => {
+    win.webContents.sendInputEvent({ type: 'keyDown', keyCode: character });
+    win.webContents.sendInputEvent({ type: 'char', keyCode: character });
+    win.webContents.sendInputEvent({ type: 'keyUp', keyCode: character });
+  };
+  const value = () => execute("document.getElementById('code').value");
+  const nativeMenu = id => Menu.getApplicationMenu().getMenuItemById(id).click();
+  win.show(); win.focus(); win.webContents.focus();
+  await setMini(true);
+  const originalSource = await value();
+  const originalPreview = await execute("document.getElementById('preview').srcdoc");
+  check('迷你窗口真实鼠标点击聚焦编辑器', await clickElement('code'));
+  await execute("document.getElementById('code').setSelectionRange(document.getElementById('code').value.length, document.getElementById('code').value.length)");
+  typeCharacter('x');
+  const firstInput = await waitFor(async () => await value() === originalSource + 'x');
+  check('迷你窗口真实键盘输入修改源码', firstInput);
+  check('真实输入触发预览重建', await waitFor(() => execute(`document.getElementById('preview').srcdoc !== ${JSON.stringify(originalPreview)} && document.getElementById('renderStatus').textContent === '已更新'`)));
+  check('预览重建保留编辑焦点', await execute("document.activeElement.id === 'code'"));
+  typeCharacter('y');
+  check('预览重建后继续真实输入', await waitFor(async () => await value() === originalSource + 'xy'));
+  const beforePinSource = await value();
+  await clickElement('miniPin');
+  check('真实置顶点击保留编辑焦点', await waitFor(async () => pinned && await execute("document.activeElement.id === 'code'")));
+  typeCharacter('z');
+  check('置顶后继续真实输入', await waitFor(async () => await value() === beforePinSource + 'z'));
+  nativeMenu('editorUndo');
+  check('原生编辑菜单撤销实际输入', await waitFor(async () => await value() !== beforePinSource + 'z'));
+  nativeMenu('editorRedo');
+  check('原生编辑菜单重做实际输入', await waitFor(async () => await value() === beforePinSource + 'z'));
+  nativeMenu('editorUndo');
+  await waitFor(async () => await value() !== beforePinSource + 'z');
+  nativeMenu('editorRedoAlternate');
+  check('Ctrl+Y 菜单入口重做实际输入', await waitFor(async () => await value() === beforePinSource + 'z'));
+  const otherWindow = new BrowserWindow({ width: 200, height: 150, show: true });
+  await otherWindow.loadURL('about:blank');
+  otherWindow.focus();
+  win.show(); win.focus();
+  check('窗口重新激活后真实点击可聚焦', await clickElement('code'));
+  await execute("document.getElementById('code').setSelectionRange(document.getElementById('code').value.length, document.getElementById('code').value.length)");
+  const activationSource = await value();
+  typeCharacter('a');
+  check('窗口重新激活后真实输入有效', await waitFor(async () => await value() === activationSource + 'a'));
+  otherWindow.destroy();
+  await setPinned(false);
+  await setMini(false);
+  const sourceBeforeWidth = await value();
+  await clickElement('width');
+  win.webContents.insertText('640');
+  check('宽度框接收原生输入', await waitFor(() => execute("document.getElementById('width').value === '640'")));
+  nativeMenu('editorUndo');
+  check('宽度框原生撤销不修改代码历史', await waitFor(() => execute("document.getElementById('width').value === ''")) && await value() === sourceBeforeWidth);
   result.passed = result.checks.every(item => item.passed);
   await finishTest(result);
 }
@@ -238,7 +306,12 @@ else {
         { label: '迷你模式', accelerator: 'CmdOrCtrl+Shift+M', click: () => setMini(!mini).catch(reportError) },
         { role: 'quit', label: '退出' }
       ] },
-      { label: '编辑', submenu: [{ role: 'undo' }, { role: 'redo' }, { type: 'separator' }, { role: 'cut' }, { role: 'copy' }, { role: 'paste' }, { role: 'selectAll' }] }
+      { label: '编辑', submenu: [
+        { id: 'editorUndo', label: '撤销', accelerator: 'CmdOrCtrl+Z', click: () => editHistory('undo').catch(reportError) },
+        { id: 'editorRedo', label: '重做', accelerator: 'CmdOrCtrl+Shift+Z', click: () => editHistory('redo').catch(reportError) },
+        { id: 'editorRedoAlternate', label: '重做', accelerator: 'Ctrl+Y', visible: false, acceleratorWorksWhenHidden: true, click: () => editHistory('redo').catch(reportError) },
+        { type: 'separator' }, { role: 'cut' }, { role: 'copy' }, { role: 'paste' }, { role: 'selectAll' }
+      ] }
     ]));
     const openExternal = url => { try { if (new URL(url).protocol === 'https:') shell.openExternal(url).catch(reportError); } catch {} };
     win.webContents.setWindowOpenHandler(({ url }) => { openExternal(url); return { action: 'deny' }; });
@@ -248,6 +321,7 @@ else {
     win.webContents.on('will-redirect', event => event.preventDefault());
     win.webContents.on('will-attach-webview', event => event.preventDefault());
     win.webContents.session.setPermissionRequestHandler((_contents, _permission, callback) => callback(false));
+    win.on('focus', () => win.webContents.focus());
     win.on('resize', recordGeometry); win.on('move', recordGeometry);
     win.on('close', event => {
       if (!quitting && !selfTest) {
